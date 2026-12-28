@@ -1,14 +1,15 @@
 {
 const $=s=>document.querySelector(s), raiz=document.documentElement;
 const quieto=matchMedia('(prefers-reduced-motion:reduce)');
-const TIPO={original:'Descripción original',genero:'Cambio de género',split:'Split: una especie se separa',lump:'Lump: varias especies se unen en una',revision:'Revisión, sin cambio de nombre',propuesta:'Propuesta'};
-const ESTADO={respaldo:'Con respaldo',sinref:'Sin referencia',disputa:'En disputa',pendiente:'Pendiente'};
-const HERMANAS={split:'Se separa de',lump:'Nombres que se unen'};
-let familias={},indice=[],esp=null,paso=0,reloj=0,trazos=[],ramas=[],activa=null; // activa: {i: rama elegida, hoy: si está en su nombre actual}
+let T; // textos del portal en el idioma elegido (textos.js)
+let idioma='es',nombres='en',familias={},indice=[],esp=null,paso=0,reloj=0,trazos=[],ramas=[],activa=null; // activa: {i: rama elegida, hoy: si está en su nombre actual}
 
 // Los datos entran siempre como texto; *así* se pone en cursiva.
 const el=(t,c,...h)=>{const e=document.createElement(t);if(c)e.className=c;e.append(...h.filter(x=>x!=null));return e};
 const rico=s=>s.split('*').map((x,i)=>i%2?el('i','',x):x);
+// Un texto de la ficha es una cadena (español) o {es,en,pt}; si falta la traducción, queda el español.
+const tr=v=>v&&typeof v==='object'?v[idioma]??v.es:v;
+const fecha=a=>/^antes de /.test(a)?T.antesDe+' '+a.slice(9):T.siglo(a);
 const svg=(t,a,txt)=>{const e=document.createElementNS('http://www.w3.org/2000/svg',t);for(const k in a)e.setAttribute(k,a[k]);if(txt)e.textContent=txt;return e};
 
 /* ---------- Nombre: las letras compartidas viajan, el resto entra o sale ---------- */
@@ -47,9 +48,9 @@ function armarRamas(C){ // a cada hermana, un tramo: nace en un split y termina 
   C.forEach((c,i)=>{
     if(c.hermanas&&c.tipo==='split'){
       const hoy=Object.fromEntries(Object.entries(c.hermanasHoy||{}).map(([a,b])=>[corto(a),b]));
-      let n=c.hermanas.filter(x=>corto(x)!==corto(c.nombre));
-      if(n.length>8)n=[...n.slice(0,7),`y ${n.length-7} más`];
-      n.forEach(x=>{const grupo=/^y \d/.test(x),r={n:grupo?x:corto(x),nombre:x,desde:i,hasta:null,hoy:hoy[corto(x)],antes:previo,grupo};ramas.push(r);abiertas.set(r.n,r)})}
+      let n=c.hermanas.filter(x=>corto(x)!==corto(c.nombre));const sobran=n.length>8?n.length-7:0;
+      if(sobran)n=[...n.slice(0,7),T.mas(sobran)];
+      n.forEach((x,k)=>{const grupo=sobran>0&&k===7,r={n:grupo?x:corto(x),nombre:x,desde:i,hasta:null,hoy:hoy[corto(x)],antes:previo,grupo};ramas.push(r);abiertas.set(r.n,r)})}
     if(c.hermanas&&c.tipo==='lump')
       new Map([...c.hermanas,c.nombre].filter(x=>corto(x)!==corto(previo)).map(x=>[corto(x),x])).forEach((nombre,x)=>{
         // la misma rama, aunque haya cambiado de género desde el split
@@ -91,7 +92,7 @@ function dibujarMapa(){
     if(a==null)marcas.push(svg('circle',{cx:Math.min(x0+(X(b)-x0)*.42,X(b)-giro),cy:y,r:5}));
     marcas.forEach(m=>m.dataset.i=clave);
     const punto=marcas.find(m=>m.tagName==='circle');let puntoHoy=null;
-    if(r.hoy&&b==null){const t=svg('text',{x:borde,y:y+20,'text-anchor':'end',class:'rama'},'hoy '+corto(r.hoy));puntoHoy=svg('circle',{cx:borde,cy:y,r:5});for(const m of[t,puntoHoy]){m.dataset.i=fin;marcas.push(m)}}
+    if(r.hoy&&b==null){const t=svg('text',{x:borde,y:y+20,'text-anchor':'end',class:'rama'},T.hoy+' '+corto(r.hoy));puntoHoy=svg('circle',{cx:borde,cy:y,r:5});for(const m of[t,puntoHoy]){m.dataset.i=fin;marcas.push(m)}}
     const lineas=trazar(d,'hermana',t=>C.map((_,k)=>k<clave?0:(b!=null&&k>=b)||k===fin?t:curva+X(k)-X(a)),...marcas);
     Object.assign(trazos.at(-1),{rama:ri,punto,puntoHoy});
     const toca=svg('path',{d,class:'toca'});toca.onclick=()=>tocarRama(ri);
@@ -99,7 +100,7 @@ function dibujarMapa(){
     const t=el('button','toque');t.type='button';t.dataset.rama=ri;
     const izqT=a!=null?X(a)-14:Math.max(0,x0-100),arriba=a!=null?fino-6:holgado?fino/2:9;
     t.style.cssText=`left:${izqT}px;top:${y-arriba}px;width:${(b!=null?X(b)-16:borde+6)-izqT}px;height:${a!=null?fino-1+(r.hoy?20:0):fino-1}px`;
-    t.setAttribute('aria-label',r.grupo?`Ver las otras especies del split de ${C[a].anio}`:`${vieneDe(r)?'Ir a la historia de':'Seguir a'} ${r.nombre}`+(r.hoy?`, hoy ${r.hoy}`:''));
+    t.setAttribute('aria-label',r.grupo?T.verOtras(fecha(C[a].anio)):(vieneDe(r)?T.irA:T.seguir)(r.nombre)+(r.hoy?`, ${T.hoy} ${r.hoy}`:''));
     t.onclick=()=>tocarRama(ri);t.onpointerenter=toca.onpointerenter;t.onpointerleave=toca.onpointerleave;toques.push(t);
     if(a==null){ // su origen no está en la ficha: la línea entra esfumada, sin sugerir una fecha de inicio
       const g=svg('linearGradient',{id:'entra'+b,gradientUnits:'userSpaceOnUse',x1:x0,x2:x0+giro*.6,y1:0,y2:0});
@@ -121,9 +122,9 @@ function dibujarMapa(){
     const baja=i>0&&!C[i].paralelo&&Y(k)>Y(via[i-1]);
     s.append(svg('text',{x:i?X(i):X(0)-10,y:Y(k)+(baja?28:-18),'text-anchor':i===0?'start':i===fin?'end':'middle'},k))});
   $('#nodos').replaceChildren(...toques,...C.map((c,i)=>{
-    const b=el('button','nodo '+c.estado),t=el('span','',...(/^antes de /.test(c.anio)?[el('small','','antes de'),c.anio.slice(9)]:[c.anio])),y=Y(c.carril);b.type='button';
+    const b=el('button','nodo '+c.estado),t=el('span','',...(/^antes de /.test(c.anio)?[el('small','',T.antesDe),c.anio.slice(9)]:[fecha(c.anio)])),y=Y(c.carril);b.type='button';
     b.style.left=X(i)+'px';b.style.top=y+'px';t.style.top=(H-y+2)+'px';
-    b.setAttribute('aria-label',`${c.anio}, ${c.nombre}. ${TIPO[c.tipo]}. ${ESTADO[c.estado]}`+(c.hermanas?`. ${HERMANAS[c.tipo]}: ${c.hermanas.map(n=>n+(c.hermanasHoy?.[n]?`, hoy ${c.hermanasHoy[n]}`:'')).join(', ')}`:''));
+    b.setAttribute('aria-label',`${fecha(c.anio)}, ${c.nombre}. ${T.tipo[c.tipo]}. ${T.estado[c.estado]}`+(c.hermanas?`. ${T.hermanas[c.tipo]}: ${c.hermanas.map(n=>n+(c.hermanasHoy?.[n]?`, ${T.hoy} ${c.hermanasHoy[n]}`:'')).join(', ')}`:''));
     b.onclick=()=>{parar();ir(i)};b.append(t);return b}));
   marcar()}
 function marcar(){
@@ -140,24 +141,26 @@ function marcar(){
 function ir(i,animar=!quieto.matches){
   activa=null;presentar();$('#ficha').hidden=true;
   paso=Math.max(0,Math.min(i,esp.cambios.length-1));const c=esp.cambios[paso];
-  $('#anio').textContent=c.anio;$('#tipo').textContent=TIPO[c.tipo]+(c.estado==='respaldo'?'':'. '+ESTADO[c.estado]);
-  $('#resumen').replaceChildren(...rico(c.resumen));
+  $('#anio').textContent=fecha(c.anio);$('#tipo').textContent=T.tipo[c.tipo]+(c.estado==='respaldo'?'':'. '+T.estado[c.estado]);
+  $('#resumen').replaceChildren(...rico(tr(c.resumen)));
   ponerNombre(c.nombre,animar);marcar();
   $('#anterior').disabled=paso===0;$('#siguiente').disabled=paso===esp.cambios.length-1}
 // Encabezado: la especie de la ficha o, en una rama, de dónde sale
-function presentar(rama){$('#comun').replaceChildren(...(rama?['Otra especie',el('span','',`En la historia de ${esp.nombre}`)]:[esp.comun,esp.familia?el('span','','Familia '+esp.familia):'']))}
+function presentar(rama){$('#comun').replaceChildren(...(rama?[T.otra,el('span','',T.enHistoria(esp.nombre))]:[comunDe(esp),esp.familia?el('span','',T.familia(esp.familia)):'']))}
+// Nombre común en el idioma elegido; si la especie no tiene, en inglés. "lang" es para los lectores de pantalla.
+function comunDe(x){const k=x.comunes?.[nombres]?nombres:'en',n=x.comunes?.[k]??'',e=el('bdi','',n.charAt(0).toUpperCase()+n.slice(1));e.lang=k.replace('_','-');return e}
 function irRama(i,hoy=false,animar=!quieto.matches){
   const r=ramas[i],C=esp.cambios,sale=r.desde!=null,c=C[r.desde??r.hasta],nombre=hoy?r.hoy:r.nombre;
   activa={i,hoy};paso=hoy?C.length-1:r.desde??r.hasta;presentar(true);
-  $('#anio').textContent=hoy?'Hoy':sale?c.anio:/^antes/.test(c.anio)?c.anio:(/^\d/.test(c.anio)?'Hasta ':'Hasta el ')+c.anio;
-  $('#tipo').textContent=(hoy?'Nombre actual':sale?'Surge de un split':'Se une en un lump')+(hoy||c.estado==='respaldo'?'':'. '+ESTADO[c.estado]);
+  $('#anio').textContent=hoy?T.Hoy:sale||/^antes/.test(c.anio)?fecha(c.anio):T.hasta(fecha(c.anio));
+  $('#tipo').textContent=(hoy?T.actual:sale?T.surge:T.entra)+(hoy||c.estado==='respaldo'?'':'. '+T.estado[c.estado]);
   const ficha=fichaDe(r);
-  const texto=hoy?`Es la especie que se separó como *${r.nombre}* en ${c.anio}.`
-    :!sale?`Se contaba como una especie aparte hasta que se unió con *${C[r.hasta-1].nombre}*.`
-    :corto(r.antes)===r.n?`Conserva el nombre que hasta ${c.anio} reunía a las ${c.hermanas.length+1} especies del split.`
-    :`Hasta ${c.anio} formaba parte de *${r.antes}*.`;
-  $('#resumen').replaceChildren(...rico(texto+(ficha?'':' Todavía no tiene ficha propia.')));
-  const a=$('#ficha');a.hidden=!ficha;if(ficha){a.href='#'+ficha.slug;a.textContent='Abrir su historia completa'}
+  const texto=hoy?T.fueSplit(r.nombre,fecha(c.anio))
+    :!sale?T.eraAparte(C[r.hasta-1].nombre)
+    :corto(r.antes)===r.n?T.conserva(fecha(c.anio),c.hermanas.length+1)
+    :T.formaba(fecha(c.anio),r.antes);
+  $('#resumen').replaceChildren(...rico(texto+(ficha?'':' '+T.sinFicha)));
+  const a=$('#ficha');a.hidden=!ficha;if(ficha){a.href='#'+ficha.slug;a.textContent=T.abrir}
   ponerNombre(nombre,animar);marcar();
   $('#anterior').disabled=!sale;$('#siguiente').disabled=r.hasta==null&&(hoy||!r.hoy)}
 const fichaDe=r=>indice.find(x=>x.slug!==esp.slug&&(x.nombre===r.nombre||x.nombre===r.hoy));
@@ -171,10 +174,10 @@ function mover(d){ // avanza o retrocede por la línea en la que se está
   if(d>0){if(r.hoy&&!activa.hoy&&r.hasta==null)irRama(activa.i,true);else if(r.hasta!=null)ir(r.hasta)}
   else if(activa.hoy)irRama(activa.i);
   else if(r.desde!=null){let i=r.desde-1;while(i>0&&esp.cambios[i].paralelo)i--;ir(i)}}
-function parar(){clearInterval(reloj);reloj=0;$('#play').textContent='Reproducir'}
+function parar(){clearInterval(reloj);reloj=0;$('#play').textContent=T.reproducir}
 function reproducir(){
   if(activa||paso===esp.cambios.length-1)ir(0);
-  $('#play').textContent='Pausar';clearInterval(reloj);
+  $('#play').textContent=T.pausar;clearInterval(reloj);
   reloj=setInterval(()=>{ir(paso+1);if(paso===esp.cambios.length-1)parar()},3200)}
 $('#play').onclick=()=>reloj?parar():reproducir();
 $('#anterior').onclick=()=>mover(-1);
@@ -186,15 +189,15 @@ $('#ver').onclick=e=>{e.preventDefault();parar();const r=activa&&ramas[activa.i]
 function listar(){
   $('#lista').replaceChildren(...esp.cambios.map(c=>{
     const bloque=(t,...h)=>el('section','',el('h3','',t),...h);
-    const sum=el('summary','',el('span','a',c.anio),el('span','',el('span','nom',c.nombre),el('span','k',TIPO[c.tipo])),el('span','estado '+c.estado,ESTADO[c.estado]));
-    const izq=el('div','',bloque('Qué pasó',el('p','',...rico(c.detalle))));
-    if(c.hermanas)izq.append(bloque(HERMANAS[c.tipo],el('p','',...c.hermanas.flatMap((n,i)=>[i?', ':'',el('i','',n),...(c.hermanasHoy?.[n]?[' (hoy ',el('i','',c.hermanasHoy[n]),')']:[])]))));
-    if(c.motivo)izq.append(bloque('Por qué',el('p','',...rico(c.motivo))));
-    if(c.sinMotivo)izq.append(bloque('Por qué: sin referencia',el('p','',...rico(c.sinMotivo))));
-    if(c.versiones)izq.append(bloque('Las dos versiones',...c.versiones.map(v=>el('div','version',el('b','',v.q),...rico(v.t)))));
-    izq.append(bloque('Documentos',el('ul','',...c.docs.map(d=>{let t=d.t;if(d.u){t=el('a','',d.t);t.href=d.u;t.target='_blank';t.rel='noopener'}
-      return el('li','',t,d.v?null:el('small','','Citado por otra fuente. Falta consultar el original.'))}))));
-    const dl=el('dl');[['Quién lo decidió',c.autoridad],['Fecha de la decisión',c.decision||'Sin referencia'],['En eBird',c.ebird||'Anterior a eBird']].forEach(([k,v])=>dl.append(el('div','',el('dt','',k),el('dd','',v))));
+    const sum=el('summary','',el('span','a',fecha(c.anio)),el('span','',el('span','nom',c.nombre),el('span','k',T.tipo[c.tipo])),el('span','estado '+c.estado,T.estado[c.estado]));
+    const izq=el('div','',bloque(T.que,el('p','',...rico(tr(c.detalle)))));
+    if(c.hermanas)izq.append(bloque(T.hermanas[c.tipo],el('p','',...c.hermanas.flatMap((n,i)=>[i?', ':'',el('i','',n),...(c.hermanasHoy?.[n]?[` (${T.hoy} `,el('i','',c.hermanasHoy[n]),')']:[])]))));
+    if(c.motivo)izq.append(bloque(T.porque,el('p','',...rico(tr(c.motivo)))));
+    if(c.sinMotivo)izq.append(bloque(T.porqueSin,el('p','',...rico(tr(c.sinMotivo)))));
+    if(c.versiones)izq.append(bloque(T.versiones,...c.versiones.map(v=>el('div','version',el('b','',tr(v.q)),...rico(tr(v.t))))));
+    izq.append(bloque(T.documentos,el('ul','',...c.docs.map(d=>{let t=tr(d.t);if(d.u){t=el('a','',t);t.href=d.u;t.target='_blank';t.rel='noopener'}
+      return el('li','',t,d.v?null:el('small','',T.citado))}))));
+    const dl=el('dl');[[T.quien,tr(c.autoridad)],[T.fecha,tr(c.decision)||T.sinref],[T.enEbird,tr(c.ebird)||T.anteriorEbird]].forEach(([k,v])=>dl.append(el('div','',el('dt','',k),el('dd','',v))));
     return el('details','',sum,el('div','ficha',izq,dl))}))}
 
 /* ---------- Imagen: img/<archivo de la ficha>; si no existe, la silueta genérica ---------- */
@@ -219,14 +222,18 @@ function pintarFondo(e){
 async function abrir(slug){
   parar();
   try{const r=await fetch(`data/${slug}.json`);if(!r.ok)throw 0;esp=await r.json()}
-  catch{$('#resumen').textContent='No se pudo cargar la ficha. Recargá la página para volver a intentar.';return}
+  catch{$('#resumen').textContent=T.errorFicha;return}
   pintarFondo(esp);ponerImagen(esp.imagen||slug+'.webp');
-  $('#vigencia').textContent=esp.vigencia;$('#borrador').hidden=esp.aprobada;
+  $('#borrador').hidden=esp.aprobada;
   $('#nota-paralelo').hidden=!esp.cambios.some(c=>c.paralelo);
   $('#nota-ramas').hidden=!esp.cambios.some(c=>c.hermanas);
   $('#nombre').replaceChildren();delete $('#nombre').dataset.n;
-  paso=0;activa=null;ramas=armarRamas(esp.cambios);listar();dibujarMapa();
+  paso=0;activa=null;textosFicha();dibujarMapa();
   if(quieto.matches)ir(esp.cambios.length-1);else{ir(0,false);reproducir()}}
+function textosFicha(){ // lo que depende de la ficha y del idioma del portal
+  $('#vigencia').textContent=T.vigente(esp.vigencia);
+  $('#sin-traducir').textContent=T.sinTraducir;$('#sin-traducir').hidden=idioma==='es'||esp.cambios.every(c=>c.resumen?.[idioma]);
+  ramas=armarRamas(esp.cambios);listar()}
 const ruta=()=>{const h=location.hash.slice(1);if(h==='cambios'||h==='glosario')return esp?null:indice[0].slug;return indice.some(x=>x.slug===h)?h:indice[0].slug};
 addEventListener('hashchange',()=>{const r=ruta();if(r&&r!==esp?.slug)abrir(r)});
 
@@ -235,10 +242,12 @@ const inp=$('#busqueda'),ul=$('#sugerencias');let op=[],sel=-1;
 const llano=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
 function sugerir(){
   const q=llano(inp.value);
-  op=indice.map(x=>({...x,via:q&&!llano(x.nombre).includes(q)?x.anteriores.find(a=>llano(a).includes(q)):null})).filter(x=>!q||x.via||llano(x.nombre+' '+x.comun).includes(q));
+  op=indice.map(x=>({...x,via:q&&!llano(x.nombre).includes(q)?x.anteriores.find(a=>llano(a).includes(q)):null,
+    // si coincide un nombre común de otro idioma, se lo muestra al lado
+    otro:q&&!llano(comunDe(x).textContent).includes(q)?Object.values(x.comunes).find(n=>llano(n).includes(q)):null})).filter(x=>!q||x.via||x.otro||llano(x.nombre+' '+comunDe(x).textContent).includes(q));
   sel=q&&op.length?0:-1;
-  ul.replaceChildren(...(op.length?op.map((x,i)=>{const li=el('li','',el('span','nom',x.nombre),el('small','',x.via?`Antes ${x.via}. ${x.comun}`:x.comun));li.id='op'+i;li.setAttribute('role','option');li.onpointerdown=e=>{e.preventDefault();elegir(i)};return li})
-    :[el('li','nada','Todavía no hay una ficha con ese nombre. Por ahora podés ver '+indice.map(x=>x.nombre).join(', ')+'.')]));
+  ul.replaceChildren(...(op.length?op.map((x,i)=>{const li=el('li','',el('span','nom',x.nombre),el('small','',x.via?T.antes(x.via)+' ':null,comunDe(x),!x.via&&x.otro&&!llano(x.nombre).includes(q)?` (${x.otro})`:null));li.id='op'+i;li.setAttribute('role','option');li.onpointerdown=e=>{e.preventDefault();elegir(i)};return li})
+    :[el('li','nada',T.noHay(indice.map(x=>x.nombre).join(', ')))]));
   ul.hidden=false;inp.setAttribute('aria-expanded','true');pintar()}
 function pintar(){[...ul.children].forEach((l,i)=>l.setAttribute('aria-selected',i===sel));sel>=0?inp.setAttribute('aria-activedescendant','op'+sel):inp.removeAttribute('aria-activedescendant')}
 function cerrar(){ul.hidden=true;inp.setAttribute('aria-expanded','false')}
@@ -247,8 +256,39 @@ inp.oninput=inp.onfocus=sugerir;inp.onblur=cerrar;
 inp.onkeydown=e=>{if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(ul.hidden)return sugerir();if(op.length){sel=(sel+(e.key==='ArrowDown'?1:-1)+op.length)%op.length;pintar()}}else if(e.key==='Escape')cerrar()};
 $('#form-busqueda').onsubmit=e=>{e.preventDefault();if(ul.hidden)sugerir();else elegir(Math.max(sel,0))};
 
+/* ---------- Idiomas: el del portal y el de los nombres comunes se eligen por separado ---------- */
+const LOCAL={es:'es-AR',en:'en',pt:'pt-BR'},fijos=[...document.querySelectorAll('[data-t]')],enEspanol=fijos.map(e=>e.innerHTML);
+const guardado=k=>{try{return localStorage.getItem('sinonimia-'+k)}catch{}},guardar=(k,v)=>{try{localStorage.setItem('sinonimia-'+k,v)}catch{}};
+const preferidos=navigator.languages?.length?navigator.languages:[navigator.language||'en'];
+function llenar(sel,opciones,valor){sel.replaceChildren(...opciones.map(([v,t])=>{const o=el('option','',t);o.value=v;return o}));sel.value=valor}
+function idiomaInicial(){const g=guardado('portal');return TEXTOS[g]?g:preferidos.map(l=>l.slice(0,2)).find(l=>TEXTOS[l])??'en'}
+function nombresIniciales(){ // es-AR → es_AR; si no hay nombres de ese país, los del idioma; si tampoco, inglés
+  const hay=codigos(),g=guardado('nombres');if(hay.includes(g))return g;
+  for(const l of preferidos){const [a,b]=l.split('-'),k=[`${a}_${b}`,a,a==='pt'?'pt_BR':''].find(x=>hay.includes(x));if(k)return k}
+  return'en'}
+const codigos=()=>[...new Set(indice.flatMap(x=>Object.keys(x.comunes)))];
+function listarNombres(){
+  let dn;try{dn=new Intl.DisplayNames(LOCAL[idioma],{type:'language',languageDisplay:'standard'})}catch{}
+  const rotulo=k=>{const n=dn?.of(k.replace('_','-'))??k;return n[0].toUpperCase()+n.slice(1)};
+  llenar($('#idioma-nombres'),codigos().map(k=>[k,rotulo(k)]).sort((a,b)=>a[1].localeCompare(b[1],idioma)),nombres)}
+function ponerIdioma(k){
+  idioma=k;T=TEXTOS[k];raiz.lang=LOCAL[k];
+  fijos.forEach((e,i)=>e.innerHTML=T.fijo?.[e.dataset.t]??enEspanol[i]); // textos propios, no entra nada de afuera
+  inp.placeholder=T.ejemplo;for(const [id,t] of[['#escena',T.evolucion],['#mapa',T.linea],['#anterior',T.anterior],['#siguiente',T.siguiente]])$(id).setAttribute('aria-label',t);
+  $('#play').textContent=reloj?T.pausar:T.reproducir;
+  if(indice.length)listarNombres();
+  if(!esp)return;
+  const abiertos=[...$('#lista').children].map(d=>d.open),a=activa;
+  textosFicha();[...$('#lista').children].forEach((d,i)=>d.open=abiertos[i]);
+  dibujarMapa();a?irRama(a.i,a.hoy,false):ir(paso,false)}
+llenar($('#idioma-portal'),Object.entries(TEXTOS).map(([k,t])=>[k,t.idioma]),idiomaInicial());
+$('#idioma-portal').onchange=e=>{ponerIdioma(e.target.value);guardar('portal',idioma)};
+$('#idioma-nombres').onchange=e=>{nombres=e.target.value;guardar('nombres',nombres);if(esp)presentar(!!activa)};
+ponerIdioma(idiomaInicial());
+
 const ro=new ResizeObserver(dibujarMapa);ro.observe($('#mapa'));
 (async()=>{
   try{familias=await(await fetch('data/familias.json')).json()}catch{} // sin este archivo, los colores se calculan
-  try{indice=await(await fetch('data/indice.json')).json()}catch{$('#resumen').textContent='No se pudo cargar el listado de especies. Recargá la página para volver a intentar.';return}abrir(ruta())})();
+  try{indice=await(await fetch('data/indice.json')).json()}catch{$('#resumen').textContent=T.errorLista;return}
+  nombres=nombresIniciales();listarNombres();abrir(ruta())})();
 }
