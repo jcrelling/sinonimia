@@ -45,9 +45,10 @@ function armarRamas(C){ // a cada hermana, un tramo: nace en un split y termina 
   const ramas=[],abiertas=new Map();let previo=C[0].nombre;
   C.forEach((c,i)=>{
     if(c.hermanas&&c.tipo==='split'){
+      const hoy=Object.fromEntries(Object.entries(c.hermanasHoy||{}).map(([a,b])=>[corto(a),corto(b)]));
       let n=c.hermanas.filter(x=>corto(x)!==corto(c.nombre)).map(corto);
       if(n.length>8)n=[...n.slice(0,7),`y ${n.length-7} más`];
-      n.forEach(x=>{const r={n:x,desde:i,hasta:null};ramas.push(r);abiertas.set(x,r)})}
+      n.forEach(x=>{const r={n:x,desde:i,hasta:null,hoy:hoy[x]};ramas.push(r);abiertas.set(x,r)})}
     if(c.hermanas&&c.tipo==='lump')
       new Set([...c.hermanas,c.nombre].map(corto).filter(x=>x!==corto(previo))).forEach(x=>{
         const r=abiertas.get(x);if(r){r.hasta=i;abiertas.delete(x)}else ramas.push({n:x,desde:null,hasta:i})});
@@ -57,8 +58,10 @@ function dibujarMapa(){
   if(!esp)return;
   const s=$('#mapa svg'),W=$('#mapa').clientWidth,C=esp.cambios,L=esp.carriles,fin=C.length-1,alto=W<620?46:52,fino=29;
   const ramas=armarRamas(C),extra=[...new Set(ramas.map(r=>r.n).filter(n=>!L.includes(n)))];
-  const base0=34+(L.length-1)*alto,H=base0+(extra.length?extra.length*fino+10:0)+62;
-  const Y=k=>L.includes(k)?34+L.indexOf(k)*alto:base0+10+(extra.indexOf(k)+1)*fino;
+  const base0=34+(L.length-1)*alto,yExtra={};let y0=base0+10;
+  extra.forEach(n=>{yExtra[n]=y0+=fino;if(ramas.some(r=>r.n===n&&r.hoy))y0+=20}); // lugar para el nombre actual, debajo de la línea
+  const H=(extra.length?y0:base0)+62;
+  const Y=k=>L.includes(k)?34+L.indexOf(k)*alto:yExtra[k];
   const izq=24,der=C[fin].tipo==='split'?136:54,dx=(W-izq-der)/fin,X=i=>izq+i*dx,borde=W-6,giro=Math.min(dx*.72,120);
   let base=C[0].carril;const via=C.map(c=>c.paralelo?base:(base=c.carril));
   const tramo=(x1,y1,x2,y2)=>y1===y2?`L${x2} ${y2}`:`C${(x1+x2)/2} ${y1} ${(x1+x2)/2} ${y2} ${x2} ${y2}`;
@@ -78,6 +81,7 @@ function dibujarMapa(){
     if(a!=null)marcas.push(svg('circle',{cx:X(a),cy:y,r:5}),svg('text',{x:X(a)+12,y:y-7,class:'rama'},r.n));
     else if(y!==Y(via[b])||!L.includes(r.n))marcas.push(svg('text',{x:x0,y:y-7,class:'rama'},r.n));
     marcas.forEach(m=>m.dataset.i=clave);
+    if(r.hoy&&b==null){const t=svg('text',{x:borde,y:y+20,'text-anchor':'end',class:'rama'},'hoy '+r.hoy);t.dataset.i=fin;marcas.push(t)}
     const lineas=trazar(d,'hermana',t=>C.map((_,k)=>k<clave?0:(b!=null&&k>=b)||k===fin?t:curva+X(k)-X(a)),...marcas);
     if(a==null){ // su origen no está en la ficha: la línea entra esfumada, sin sugerir una fecha de inicio
       const g=svg('linearGradient',{id:'entra'+b,gradientUnits:'userSpaceOnUse',x1:x0,x2:x0+giro*.6,y1:0,y2:0});
@@ -101,7 +105,7 @@ function dibujarMapa(){
   $('#nodos').replaceChildren(...C.map((c,i)=>{
     const b=el('button',c.estado),t=el('span','',c.anio),y=Y(c.carril);b.type='button';
     b.style.left=X(i)+'px';b.style.top=y+'px';t.style.top=(H-y+2)+'px';
-    b.setAttribute('aria-label',`${c.anio}, ${c.nombre}. ${TIPO[c.tipo]}. ${ESTADO[c.estado]}`+(c.hermanas?`. ${HERMANAS[c.tipo]}: ${c.hermanas.join(', ')}`:''));
+    b.setAttribute('aria-label',`${c.anio}, ${c.nombre}. ${TIPO[c.tipo]}. ${ESTADO[c.estado]}`+(c.hermanas?`. ${HERMANAS[c.tipo]}: ${c.hermanas.map(n=>n+(c.hermanasHoy?.[n]?`, hoy ${c.hermanasHoy[n]}`:'')).join(', ')}`:''));
     b.onclick=()=>{parar();ir(i)};b.append(t);return b}));
   marcar()}
 function marcar(){
@@ -134,7 +138,7 @@ function listar(){
     const bloque=(t,...h)=>el('section','',el('h3','',t),...h);
     const sum=el('summary','',el('span','a',c.anio),el('span','',el('span','nom',c.nombre),el('span','k',TIPO[c.tipo])),el('span','estado '+c.estado,ESTADO[c.estado]));
     const izq=el('div','',bloque('Qué pasó',el('p','',...rico(c.detalle))));
-    if(c.hermanas)izq.append(bloque(HERMANAS[c.tipo],el('p','',...c.hermanas.flatMap((n,i)=>[i?', ':'',el('i','',n)]))));
+    if(c.hermanas)izq.append(bloque(HERMANAS[c.tipo],el('p','',...c.hermanas.flatMap((n,i)=>[i?', ':'',el('i','',n),...(c.hermanasHoy?.[n]?[' (hoy ',el('i','',c.hermanasHoy[n]),')']:[])]))));
     if(c.motivo)izq.append(bloque('Por qué',el('p','',...rico(c.motivo))));
     if(c.sinMotivo)izq.append(bloque('Por qué: sin referencia',el('p','',...rico(c.sinMotivo))));
     if(c.versiones)izq.append(bloque('Las dos versiones',...c.versiones.map(v=>el('div','version',el('b','',v.q),...rico(v.t)))));
@@ -143,13 +147,19 @@ function listar(){
     const dl=el('dl');[['Quién lo decidió',c.autoridad],['Fecha de la decisión',c.decision||'Sin referencia'],['En eBird',c.ebird||'Anterior a eBird']].forEach(([k,v])=>dl.append(el('div','',el('dt','',k),el('dd','',v))));
     return el('details','',sum,el('div','ficha',izq,dl))}))}
 
+/* ---------- Imagen: img/<archivo de la ficha>; si no existe, la silueta genérica ---------- */
+const GENERICA='generica.webp',foto=$('#ave img');
+function ponerImagen(archivo){foto.hidden=true;foto.dataset.archivo=archivo;foto.src='img/'+encodeURIComponent(archivo)}
+foto.onerror=()=>{if(foto.dataset.archivo!==GENERICA)ponerImagen(GENERICA)};
+foto.onload=()=>{foto.hidden=false;
+  if(!quieto.matches)foto.animate([{transform:'translateX(60px)',opacity:0},{transform:'none',opacity:1}],{duration:700,easing:'cubic-bezier(.2,.7,.2,1)'})};
+
 /* ---------- Carga y rutas ---------- */
 async function abrir(slug){
   parar();
   try{const r=await fetch(`data/${slug}.json`);if(!r.ok)throw 0;esp=await r.json()}
   catch{$('#resumen').textContent='No se pudo cargar la ficha. Recargá la página para volver a intentar.';return}
-  raiz.dataset.ave=slug;$('#ave').innerHTML=AVES[slug]||'';
-  if(!quieto.matches)$('#ave').animate([{transform:'translateX(60px)',opacity:0},{transform:'none',opacity:1}],{duration:700,easing:'cubic-bezier(.2,.7,.2,1)'});
+  raiz.dataset.ave=slug;ponerImagen(esp.imagen||slug+'.webp');
   $('#comun').textContent=esp.comun;$('#vigencia').textContent=esp.vigencia;$('#borrador').hidden=esp.aprobada;
   $('#nota-paralelo').hidden=!esp.cambios.some(c=>c.paralelo);
   $('#nota-ramas').hidden=!esp.cambios.some(c=>c.hermanas);

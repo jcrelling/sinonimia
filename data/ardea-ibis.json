@@ -1,5 +1,5 @@
 {
-"slug":"ardea-ibis","nombre":"Ardea ibis","comun":"Garcita bueyera","aprobada":false,
+"slug":"ardea-ibis","nombre":"Ardea ibis","comun":"Garcita bueyera","imagen":"ardea-ibis.webp","aprobada":false,
 "vigencia":"Confirmado en eBird v2024. Falta confirmarlo en v2026.",
 "carriles":["Egretta","Ardeola","Ardea","Bubulcus"],
 "cambios":[
@@ -23,12 +23,12 @@
 "detalle":"Estos autores ya sugerían que las formas del oeste y del este podían ser dos especies. En 2005, Kushlan y Hancock la ubicaron directamente en *Ardea*.",
 "motivo":null,"sinMotivo":"Falta consultar el trabajo de Payne y Risley.",
 "docs":[{"t":"SACC, propuesta 994","u":"https://www.museum.lsu.edu/~Remsen/SACCprop994.htm","v":true},{"t":"SACC, propuesta 1049","u":"https://www.museum.lsu.edu/~Remsen/SACCprop1049.htm","v":true}]},
-{"anio":"2023","tipo":"split","nombre":"Bubulcus ibis","carril":"Bubulcus","estado":"disputa","autoridad":"eBird/Clements","decision":"eBird: sin referencia. SACC: no la aprobó (propuesta 994, de marzo de 2024)","ebird":"v2023, octubre de 2023","hermanas":["Bubulcus coromandus"],
+{"anio":"2023","tipo":"split","nombre":"Bubulcus ibis","carril":"Bubulcus","estado":"disputa","autoridad":"eBird/Clements","decision":"eBird: sin referencia. SACC: no la aprobó (propuesta 994, de marzo de 2024)","ebird":"v2023, octubre de 2023","hermanas":["Bubulcus coromandus"],"hermanasHoy":{"Bubulcus coromandus":"Ardea coromanda"},
 "resumen":"eBird separa a la garcita de Asia y Oceanía. El SACC no lo acepta.",
-"detalle":"La forma occidental, la que colonizó América, conservó el nombre *ibis*. La oriental pasó a llamarse *Bubulcus coromandus*.",
+"detalle":"La forma occidental, la que colonizó América, conservó el nombre *ibis*. La oriental pasó a llamarse *Bubulcus coromandus*. Desde la versión 2024 figura como *Ardea coromanda*, y así seguía en la de 2025.",
 "motivo":"No conocemos el fundamento propio de eBird.",
 "versiones":[{"q":"A favor de separar","t":"El plumaje reproductivo y las proporciones difieren, y no se conocen ejemplares intermedios. También la aprobaron el NACC y el grupo mundial que compara listas de aves (WGAC)."},{"q":"En contra","t":"Las medidas se superponen, las diferencias de voz se discuten y faltan datos genéticos de ambas formas."}],
-"docs":[{"t":"eBird: actualización taxonómica 2023","u":"https://ebird.org/news/2023-taxonomy-update","v":true},{"t":"SACC, propuesta 994","u":"https://www.museum.lsu.edu/~Remsen/SACCprop994.htm","v":true},{"t":"SACC, listado de propuestas (no aprobada)","u":"https://www.museum.lsu.edu/~Remsen/SACCproproster.htm","v":true}]},
+"docs":[{"t":"eBird: actualización taxonómica 2023","u":"https://ebird.org/news/2023-taxonomy-update","v":true},{"t":"Avibase: versiones de Clements para Ardea coromanda","u":"https://avibase.bsc-eoc.org/species.jsp?avibaseid=0653A8ADF672E188","v":true},{"t":"SACC, propuesta 994","u":"https://www.museum.lsu.edu/~Remsen/SACCprop994.htm","v":true},{"t":"SACC, listado de propuestas (no aprobada)","u":"https://www.museum.lsu.edu/~Remsen/SACCproproster.htm","v":true}]},
 {"anio":"2024","tipo":"genero","nombre":"Ardea ibis","carril":"Ardea","estado":"respaldo","autoridad":"NACC, el comité de Norteamérica, y eBird/Clements","decision":"NACC: propuesta de 2024, aprobada 10 a 3","ebird":"v2024, 22 de octubre de 2024",
 "resumen":"Vuelve a *Ardea*. Es el mismo nombre que le puso Linneo en 1758.",
 "detalle":"El SACC recibió la propuesta equivalente (1049) en mayo de 2025. En el último listado consultado figuraba pendiente.",

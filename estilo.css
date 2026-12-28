@@ -28,7 +28,7 @@ input::placeholder{color:inherit;opacity:.65}
 #escena{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,38%);grid-template-areas:"dato ave" "nombre ave" "relato ave" "mapa mapa" "mandos mandos";column-gap:24px;padding-block:12px 28px;container-type:inline-size}
 .dato{grid-area:dato;display:flex;gap:20px;align-items:baseline;flex-wrap:wrap;align-self:end}
 #comun{font-size:20px}#anio{font-weight:700;font-size:32px;line-height:1;font-variant-numeric:lining-nums}
-#ave{grid-area:ave;align-self:end}#ave svg{display:block;width:100%;height:auto;max-height:430px}
+#ave{grid-area:ave;align-self:end}#ave img{display:block;width:100%;aspect-ratio:44/38;max-height:430px;object-fit:contain;object-position:right bottom}
 #nombre{grid-area:nombre;font-weight:500;font-size:clamp(50px,10cqw,124px);line-height:.94;letter-spacing:-.015em;padding-block:10px 14px;white-space:nowrap}
 #nombre .fila{display:block;position:relative;width:max-content}
 #nombre b{display:inline-block;font-weight:inherit;white-space:pre;will-change:transform}
@@ -92,7 +92,7 @@ footer{padding-block:32px 44px;font-size:16px;display:grid;gap:6px;color:var(--s
 @media(max-width:700px){
  form{flex:1 1 100%}
  #escena{grid-template-columns:minmax(0,1fr) minmax(0,42%);grid-template-areas:"dato ave" "nombre nombre" "relato relato" "mandos mandos" "mapa mapa"}
- .dato{display:grid;gap:4px;padding-bottom:10px}#ave svg{max-height:170px}
+ .dato{display:grid;gap:4px;padding-bottom:10px}#ave img{max-height:170px}
  #nombre{font-size:min(17.5cqw,84px);padding-block:4px 8px}
  #mapa text{font-size:16px}#mapa .rama{font-size:15px}#nodos span{font-size:15px}
  .relato{min-height:148px}.mandos{margin-top:0}.mandos p{margin-left:0;flex-basis:100%;line-height:1.3}
