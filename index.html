@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es-AR"><head><meta charset="utf-8">
+<title>Sinonimia</title>
+<meta name="claude:search" content="Sinonimia, historia de un nombre: sitio en español que muestra cómo cambió el nombre científico de un ave, desde la descripción original hasta el nombre vigente en eBird. Se busca una especie por nombre actual o anterior y se recorre una línea de tiempo animada con splits, lumps, cambios de género y documentos. Campo de color a pantalla completa, nombre en letra cursiva grande y un ave ilustrada.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@1,500;1,700&family=Alegreya+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head><body>
+<header>
+  <a class="marca" href="#inicio">Sinonimia<span>Historia de un nombre</span></a>
+  <form id="form-busqueda" role="search" autocomplete="off">
+    <label for="busqueda">Nombre científico, actual o anterior</label>
+    <input id="busqueda" type="text" placeholder="Por ejemplo, Carduelis magellanica" role="combobox" aria-expanded="false" aria-controls="sugerencias" autocapitalize="off" spellcheck="false">
+    <ul id="sugerencias" role="listbox" hidden></ul>
+  </form>
+</header>
+<main>
+  <section id="escena" aria-label="Evolución del nombre">
+    <div class="dato"><p id="comun"></p><p id="anio"></p></div>
+    <div id="ave" aria-hidden="true"></div>
+    <h1 id="nombre"></h1>
+    <div class="relato"><p id="tipo"></p><p id="resumen" aria-live="polite"></p>
+      <a id="ver" href="#cambios">Ver motivo y documentos</a></div>
+    <div id="mapa" role="group" aria-label="Línea de tiempo de los cambios"><svg aria-hidden="true"></svg><div id="nodos"></div></div>
+    <div class="mandos">
+      <button id="anterior" type="button" aria-label="Cambio anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button id="play" type="button">Reproducir</button>
+      <button id="siguiente" type="button" aria-label="Cambio siguiente"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+      <p>Las distancias entre años no están a escala.<span id="nota-paralelo"> La línea punteada marca un nombre que convivió con el principal.</span><span id="nota-ramas"> Las líneas finas son otras especies, con el nombre que tenían al separarse o unirse.</span></p>
+    </div>
+  </section>
+
+  <section id="cambios" class="cuerpo">
+    <div class="cab"><h2>Qué cambió y quién lo decidió</h2><p id="vigencia"></p>
+    <p id="borrador">Ficha en borrador: todavía no fue revisada.</p></div>
+    <div id="lista"></div>
+  </section>
+
+  <section id="glosario" class="cuerpo">
+    <h2>Por qué cambia un nombre</h2>
+    <div class="terminos">
+      <div><svg viewBox="0 0 240 100" aria-hidden="true"><path pathLength="1" d="M8 50H90C130 50 130 20 170 20H232"/><path pathLength="1" d="M8 50H90C130 50 130 80 170 80H232"/></svg><h3>Split</h3><p>Una especie se separa en dos o más. Suele pasar cuando se descubre que poblaciones parecidas son linajes distintos.</p></div>
+      <div><svg viewBox="0 0 240 100" aria-hidden="true"><path pathLength="1" d="M8 20H70C110 20 110 50 150 50H232"/><path pathLength="1" d="M8 80H70C110 80 110 50 150 50H232"/></svg><h3>Lump</h3><p>Dos o más especies se unen en una. Queda el nombre publicado primero, salvo excepciones.</p></div>
+      <div><svg viewBox="0 0 240 100" aria-hidden="true"><path pathLength="1" d="M8 80H80C120 80 120 20 160 20H232"/></svg><h3>Cambio de género</h3><p>La especie es la misma, pero se la agrupa con otros parientes. Cambia la primera palabra del nombre y a veces la terminación de la segunda.</p></div>
+    </div>
+    <h2>Quién decide</h2>
+    <dl><div><dt>eBird/Clements</dt><dd>La lista que toma este sitio como base. Se actualiza una vez por año, en octubre.</dd></div>
+    <div><dt>SACC</dt><dd>El comité que clasifica las aves de Sudamérica. Vota propuestas públicas y no siempre coincide con eBird.</dd></div>
+    <div><dt>NACC</dt><dd>El comité equivalente para América del Norte y Central.</dd></div></dl>
+    <h2>Cómo se marca cada cambio</h2>
+    <dl><div><dt><span class="estado respaldo">Con respaldo</span></dt><dd>Hay al menos una fuente consultada que documenta el cambio.</dd></div>
+    <div><dt><span class="estado sinref">Sin referencia</span></dt><dd>El cambio ocurrió, pero falta el documento que lo decidió.</dd></div>
+    <div><dt><span class="estado disputa">En disputa</span></dt><dd>Las autoridades o las fuentes se contradicen. Se muestran las versiones.</dd></div>
+    <div><dt><span class="estado pendiente">Pendiente</span></dt><dd>Hay una propuesta, pero no un resultado confirmado.</dd></div></dl>
+  </section>
+</main>
+<footer><p>Proyecto personal e independiente. No es un producto de eBird ni del Cornell Lab of Ornithology, ni cuenta con su respaldo.</p><p>Versión de prueba con tres especies de Argentina.</p></footer>
+<script src="aves.js"></script>
+<script src="app.js"></script>
+</body></html>
