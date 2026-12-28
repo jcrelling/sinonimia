@@ -41,6 +41,7 @@ function ponerNombre(nombre,animar){
 /* ---------- Línea de tiempo: cada nombre es un carril ----------
    Trazo grueso: la especie de la ficha. Trazos finos: las otras especies de un split o un lump (campo "hermanas"). */
 const corto=n=>{const p=n.split(' ');return p.length>1?p[0][0]+'. '+p.slice(1).join(' '):n};
+const raizDe=n=>n.split(' ').pop().replace(/(us|a|um|is|e)$/,'');
 function armarRamas(C){ // a cada hermana, un tramo: nace en un split y termina en el borde o en un lump
   const ramas=[],abiertas=new Map();let previo=C[0].nombre;
   C.forEach((c,i)=>{
@@ -51,18 +52,19 @@ function armarRamas(C){ // a cada hermana, un tramo: nace en un split y termina 
       n.forEach(x=>{const grupo=/^y \d/.test(x),r={n:grupo?x:corto(x),nombre:x,desde:i,hasta:null,hoy:hoy[corto(x)],antes:previo,grupo};ramas.push(r);abiertas.set(r.n,r)})}
     if(c.hermanas&&c.tipo==='lump')
       new Map([...c.hermanas,c.nombre].filter(x=>corto(x)!==corto(previo)).map(x=>[corto(x),x])).forEach((nombre,x)=>{
-        const r=abiertas.get(x);if(r){r.hasta=i;abiertas.delete(x)}else ramas.push({n:x,nombre,desde:null,hasta:i})});
+        // la misma rama, aunque haya cambiado de género desde el split
+        const [clave,r]=[...abiertas].find(([k])=>k===x)??[...abiertas].find(([k])=>raizDe(k)===raizDe(x))??[];if(r){r.hasta=i;abiertas.delete(clave)}else ramas.push({n:x,nombre,desde:null,hasta:i})});
     if(!c.paralelo)previo=c.nombre});
   return ramas}
 function dibujarMapa(){
   if(!esp)return;
   const s=$('#mapa svg'),W=$('#mapa').clientWidth,C=esp.cambios,L=esp.carriles,fin=C.length-1,alto=W<620?46:52,fino=W<620?34:29;
-  // Las ramas sin carril propio van debajo. Las de splits más nuevos quedan más cerca del tronco, así no cruzan a las anteriores;
-  // dos ramas que no coinciden en el tiempo comparten renglón.
-  const extra=[],tramoDe=r=>[r.desde??r.hasta-1,r.hasta??fin+1];
-  ramas.filter(r=>!L.includes(r.n)).sort((a,b)=>(b.desde??-1)-(a.desde??-1)).forEach(r=>{const[ini,ter]=tramoDe(r);
-    let k=extra.findIndex(e=>e.usos.every(([a,b])=>b<=ini-1||ter<=a-1));if(k<0)k=extra.push({usos:[]})-1;
-    extra[k].usos.push([ini,ter]);if(r.hoy&&r.hasta==null)extra[k].hoy=true;r.renglon=k});
+  // Las ramas sin carril propio van debajo. Las más breves quedan más cerca del tronco, así ninguna cruza a otra;
+  // dos ramas que no coinciden en el tiempo comparten renglón, si hay lugar para sus nombres.
+  const extra=[],tramoDe=r=>[r.desde??r.hasta-1,r.hasta??fin+1],aire=r=>r.desde==null&&W<620?2:1;
+  ramas.filter(r=>!L.includes(r.n)).map(r=>({r,t:tramoDe(r)})).sort((a,b)=>(a.t[1]-a.t[0])-(b.t[1]-b.t[0])).forEach(({r,t:[ini,ter]})=>{
+    let k=extra.findIndex(e=>e.usos.every(u=>u.ter<=ini-aire(r)||ter<=u.ini-aire(u.r)));if(k<0)k=extra.push({usos:[]})-1;
+    extra[k].usos.push({ini,ter,r});if(r.hoy&&r.hasta==null)extra[k].hoy=true;r.renglon=k});
   const base0=34+(L.length-1)*alto,yExtra=[];let y0=base0+10;
   extra.forEach((e,k)=>{yExtra[k]=y0+=fino;if(e.hoy)y0+=20}); // lugar para el nombre actual, debajo de la línea
   const H=(extra.length?y0:base0)+62;
@@ -85,8 +87,8 @@ function dibujarMapa(){
     const clave=a??b,curva=a!=null?largo(`M${x0} ${Y(via[a-1]??via[a])}`+tramo(x0,Y(via[a-1]??via[a]),X(a),y)):0;
     const marcas=[],holgado=x0>84;
     if(a!=null)marcas.push(svg('circle',{cx:X(a),cy:y,r:5}),svg('text',{x:X(a)+12,y:y-7,class:'rama'},r.n));
-    else marcas.push(svg('text',{...(holgado?{x:x0-4,y:y+5,'text-anchor':'end'}:X(b)-giro>94?{x:X(b)-giro+2,y:y+19,'text-anchor':'end'}:{x:-12,y:y+19}),class:'rama'},r.n)); // a la izquierda o, si no hay lugar, debajo: nunca sobre las curvas
-    if(a==null)marcas.push(svg('circle',{cx:x0+(X(b)-x0)*.42,cy:y,r:5}));
+    else marcas.push(svg('text',{...(ramas.some(o=>o.desde===b-1&&!L.includes(o.n))?{x:x0+6,y:y+19}:holgado?{x:x0-4,y:y+5,'text-anchor':'end'}:X(b)-giro>94?{x:X(b)-giro+2,y:y+19,'text-anchor':'end'}:{x:-12,y:y+19}),class:'rama'},r.n)); // a la izquierda o, si no hay lugar, debajo: nunca sobre las curvas
+    if(a==null)marcas.push(svg('circle',{cx:Math.min(x0+(X(b)-x0)*.42,X(b)-giro),cy:y,r:5}));
     marcas.forEach(m=>m.dataset.i=clave);
     const punto=marcas.find(m=>m.tagName==='circle');let puntoHoy=null;
     if(r.hoy&&b==null){const t=svg('text',{x:borde,y:y+20,'text-anchor':'end',class:'rama'},'hoy '+corto(r.hoy));puntoHoy=svg('circle',{cx:borde,cy:y,r:5});for(const m of[t,puntoHoy]){m.dataset.i=fin;marcas.push(m)}}
@@ -119,7 +121,7 @@ function dibujarMapa(){
     const baja=i>0&&!C[i].paralelo&&Y(k)>Y(via[i-1]);
     s.append(svg('text',{x:i?X(i):X(0)-10,y:Y(k)+(baja?28:-18),'text-anchor':i===0?'start':i===fin?'end':'middle'},k))});
   $('#nodos').replaceChildren(...toques,...C.map((c,i)=>{
-    const b=el('button','nodo '+c.estado),t=el('span','',c.anio),y=Y(c.carril);b.type='button';
+    const b=el('button','nodo '+c.estado),t=el('span','',...(/^antes de /.test(c.anio)?[el('small','','antes de'),c.anio.slice(9)]:[c.anio])),y=Y(c.carril);b.type='button';
     b.style.left=X(i)+'px';b.style.top=y+'px';t.style.top=(H-y+2)+'px';
     b.setAttribute('aria-label',`${c.anio}, ${c.nombre}. ${TIPO[c.tipo]}. ${ESTADO[c.estado]}`+(c.hermanas?`. ${HERMANAS[c.tipo]}: ${c.hermanas.map(n=>n+(c.hermanasHoy?.[n]?`, hoy ${c.hermanasHoy[n]}`:'')).join(', ')}`:''));
     b.onclick=()=>{parar();ir(i)};b.append(t);return b}));
@@ -147,7 +149,7 @@ function presentar(rama){$('#comun').replaceChildren(...(rama?['Otra especie',el
 function irRama(i,hoy=false,animar=!quieto.matches){
   const r=ramas[i],C=esp.cambios,sale=r.desde!=null,c=C[r.desde??r.hasta],nombre=hoy?r.hoy:r.nombre;
   activa={i,hoy};paso=hoy?C.length-1:r.desde??r.hasta;presentar(true);
-  $('#anio').textContent=hoy?'Hoy':sale?c.anio:(/^\d/.test(c.anio)?'Hasta ':'Hasta el ')+c.anio;
+  $('#anio').textContent=hoy?'Hoy':sale?c.anio:/^antes/.test(c.anio)?c.anio:(/^\d/.test(c.anio)?'Hasta ':'Hasta el ')+c.anio;
   $('#tipo').textContent=(hoy?'Nombre actual':sale?'Surge de un split':'Se une en un lump')+(hoy||c.estado==='respaldo'?'':'. '+ESTADO[c.estado]);
   const ficha=fichaDe(r);
   const texto=hoy?`Es la especie que se separó como *${r.nombre}* en ${c.anio}.`

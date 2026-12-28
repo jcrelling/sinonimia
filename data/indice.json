@@ -3,5 +3,6 @@
 {"slug": "troglodytes-musculus", "nombre": "Troglodytes musculus", "comun": "Ratona común", "anteriores": ["Troglodytes aedon"]},
 {"slug": "ardea-ibis", "nombre": "Ardea ibis", "comun": "Garcita bueyera", "anteriores": ["Bubulcus ibis", "Ardeola ibis", "Egretta ibis"]},
 {"slug": "troglodytes-aedon", "nombre": "Troglodytes aedon", "comun": "Northern House Wren", "anteriores": ["Sylvia domestica"]},
-{"slug": "bubo-nacurutu", "nombre": "Bubo nacurutu", "comun": "Ñacurutú", "anteriores": ["Strix nacurutu", "Bubo virginianus"]}
+{"slug": "bubo-nacurutu", "nombre": "Bubo nacurutu", "comun": "Ñacurutú", "anteriores": ["Strix nacurutu", "Bubo virginianus"]},
+{"slug": "leucocarbo-atriceps", "nombre": "Leucocarbo atriceps", "comun": "Cormorán imperial", "anteriores": ["Phalacrocorax atriceps", "Phalacrocorax albiventer", "Leucocarbo bransfieldensis"]}
 ]
