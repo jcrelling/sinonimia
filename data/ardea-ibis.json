@@ -1,5 +1,5 @@
 {
-"slug":"ardea-ibis","nombre":"Ardea ibis","comun":"Garcita bueyera","imagen":"ardea-ibis.webp","aprobada":false,
+"slug":"ardea-ibis","nombre":"Ardea ibis","comun":"Garcita bueyera","familia":"Ardeidae","imagen":"ardea-ibis.webp","aprobada":false,
 "vigencia":"Confirmado en eBird v2024. Falta confirmarlo en v2026.",
 "carriles":["Egretta","Ardeola","Ardea","Bubulcus"],
 "cambios":[

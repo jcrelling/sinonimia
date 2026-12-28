@@ -4,7 +4,7 @@ const quieto=matchMedia('(prefers-reduced-motion:reduce)');
 const TIPO={original:'Descripción original',genero:'Cambio de género',split:'Split: una especie se separa',lump:'Lump: dos especies se unen',revision:'Revisión, sin cambio de nombre',propuesta:'Propuesta en evaluación'};
 const ESTADO={respaldo:'Con respaldo',sinref:'Sin referencia',disputa:'En disputa',pendiente:'Pendiente'};
 const HERMANAS={split:'Se separa de',lump:'Nombres que se unen'};
-let indice=[],esp=null,paso=0,reloj=0,trazos=[];
+let familias={},indice=[],esp=null,paso=0,reloj=0,trazos=[];
 
 // Los datos entran siempre como texto; *así* se pone en cursiva.
 const el=(t,c,...h)=>{const e=document.createElement(t);if(c)e.className=c;e.append(...h.filter(x=>x!=null));return e};
@@ -154,13 +154,24 @@ foto.onerror=()=>{if(foto.dataset.archivo!==GENERICA)ponerImagen(GENERICA)};
 foto.onload=()=>{foto.hidden=false;
   if(!quieto.matches)foto.animate([{transform:'translateX(60px)',opacity:0},{transform:'none',opacity:1}],{duration:700,easing:'cubic-bezier(.2,.7,.2,1)'})};
 
+/* ---------- Color: el de la ficha, si no el de la familia, si no uno calculado con el nombre de la familia ---------- */
+const hex=c=>/^#[0-9a-f]{6}$/i.test(c||'')?c:null;
+function oscuro(c){const [r,g,b]=[1,3,5].map(i=>{const v=parseInt(c.slice(i,i+2),16)/255;return v<=.04045?v/12.92:((v+.055)/1.055)**2.4}),l=.2126*r+.7152*g+.0722*b;
+  return 1.05/(l+.05)>=(l+.05)/.06} // ¿se lee mejor el texto claro que el oscuro?
+function calculado(familia){ // mismo nombre, mismo color; siempre oscuro para que el texto claro se lea
+  let n=0;for(const l of familia||'')n=(n*31+l.charCodeAt(0))>>>0;
+  return familia?`hsl(${n%360} 42% 27%)`:'#45463b'}
+function pintarFondo(e){
+  const c=hex(e.color)||hex(familias[e.familia]),noche=!c||oscuro(c),s=raiz.style;
+  s.setProperty('--campo',c||calculado(e.familia));s.setProperty('--tinta',noche?'#fff':'#1b1c12');s.setProperty('--punto',noche?'#ffc67e':'#fff')}
+
 /* ---------- Carga y rutas ---------- */
 async function abrir(slug){
   parar();
   try{const r=await fetch(`data/${slug}.json`);if(!r.ok)throw 0;esp=await r.json()}
   catch{$('#resumen').textContent='No se pudo cargar la ficha. Recargá la página para volver a intentar.';return}
-  raiz.dataset.ave=slug;ponerImagen(esp.imagen||slug+'.webp');
-  $('#comun').textContent=esp.comun;$('#vigencia').textContent=esp.vigencia;$('#borrador').hidden=esp.aprobada;
+  pintarFondo(esp);ponerImagen(esp.imagen||slug+'.webp');
+  $('#comun').replaceChildren(esp.comun,esp.familia?el('span','','Familia '+esp.familia):'');$('#vigencia').textContent=esp.vigencia;$('#borrador').hidden=esp.aprobada;
   $('#nota-paralelo').hidden=!esp.cambios.some(c=>c.paralelo);
   $('#nota-ramas').hidden=!esp.cambios.some(c=>c.hermanas);
   $('#nombre').replaceChildren();delete $('#nombre').dataset.n;
@@ -187,5 +198,7 @@ inp.onkeydown=e=>{if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();
 $('#form-busqueda').onsubmit=e=>{e.preventDefault();if(ul.hidden)sugerir();else elegir(Math.max(sel,0))};
 
 const ro=new ResizeObserver(dibujarMapa);ro.observe($('#mapa'));
-(async()=>{try{indice=await(await fetch('data/indice.json')).json()}catch{$('#resumen').textContent='No se pudo cargar el listado de especies. Recargá la página para volver a intentar.';return}abrir(ruta())})();
+(async()=>{
+  try{familias=await(await fetch('data/familias.json')).json()}catch{} // sin este archivo, los colores se calculan
+  try{indice=await(await fetch('data/indice.json')).json()}catch{$('#resumen').textContent='No se pudo cargar el listado de especies. Recargá la página para volver a intentar.';return}abrir(ruta())})();
 }

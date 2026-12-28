@@ -1,5 +1,5 @@
 {
-"slug":"troglodytes-musculus","nombre":"Troglodytes musculus","comun":"Ratona común","imagen":"troglodytes-musculus.webp","aprobada":false,
+"slug":"troglodytes-musculus","nombre":"Troglodytes musculus","comun":"Ratona común","familia":"Troglodytidae","imagen":"troglodytes-musculus.webp","aprobada":false,
 "vigencia":"Confirmado en eBird v2024. Falta confirmarlo en v2026.",
 "carriles":["T. musculus","T. aedon"],
 "cambios":[
