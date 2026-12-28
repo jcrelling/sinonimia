@@ -1,7 +1,7 @@
 {
 const $=s=>document.querySelector(s), raiz=document.documentElement;
 const quieto=matchMedia('(prefers-reduced-motion:reduce)');
-const TIPO={original:'Descripción original',genero:'Cambio de género',split:'Split: una especie se separa',lump:'Lump: varias especies se unen en una',revision:'Revisión, sin cambio de nombre',propuesta:'Propuesta en evaluación'};
+const TIPO={original:'Descripción original',genero:'Cambio de género',split:'Split: una especie se separa',lump:'Lump: varias especies se unen en una',revision:'Revisión, sin cambio de nombre',propuesta:'Propuesta'};
 const ESTADO={respaldo:'Con respaldo',sinref:'Sin referencia',disputa:'En disputa',pendiente:'Pendiente'};
 const HERMANAS={split:'Se separa de',lump:'Nombres que se unen'};
 let familias={},indice=[],esp=null,paso=0,reloj=0,trazos=[],ramas=[],activa=null; // activa: {i: rama elegida, hoy: si está en su nombre actual}
@@ -57,9 +57,12 @@ function armarRamas(C){ // a cada hermana, un tramo: nace en un split y termina 
 function dibujarMapa(){
   if(!esp)return;
   const s=$('#mapa svg'),W=$('#mapa').clientWidth,C=esp.cambios,L=esp.carriles,fin=C.length-1,alto=W<620?46:52,fino=W<620?34:29;
-  // Las ramas sin carril propio van debajo; dos que no coinciden en el tiempo comparten renglón
-  const extra=[];ramas.filter(r=>!L.includes(r.n)).forEach(r=>{const ini=r.desde??r.hasta-1,ter=r.hasta??fin;
-    let k=extra.findIndex(e=>e.ter<=ini-1);if(k<0)k=extra.push({})-1;extra[k].ter=ter;if(r.hoy&&r.hasta==null)extra[k].hoy=true;r.renglon=k});
+  // Las ramas sin carril propio van debajo. Las de splits más nuevos quedan más cerca del tronco, así no cruzan a las anteriores;
+  // dos ramas que no coinciden en el tiempo comparten renglón.
+  const extra=[],tramoDe=r=>[r.desde??r.hasta-1,r.hasta??fin+1];
+  ramas.filter(r=>!L.includes(r.n)).sort((a,b)=>(b.desde??-1)-(a.desde??-1)).forEach(r=>{const[ini,ter]=tramoDe(r);
+    let k=extra.findIndex(e=>e.usos.every(([a,b])=>b<=ini-1||ter<=a-1));if(k<0)k=extra.push({usos:[]})-1;
+    extra[k].usos.push([ini,ter]);if(r.hoy&&r.hasta==null)extra[k].hoy=true;r.renglon=k});
   const base0=34+(L.length-1)*alto,yExtra=[];let y0=base0+10;
   extra.forEach((e,k)=>{yExtra[k]=y0+=fino;if(e.hoy)y0+=20}); // lugar para el nombre actual, debajo de la línea
   const H=(extra.length?y0:base0)+62;
@@ -82,7 +85,7 @@ function dibujarMapa(){
     const clave=a??b,curva=a!=null?largo(`M${x0} ${Y(via[a-1]??via[a])}`+tramo(x0,Y(via[a-1]??via[a]),X(a),y)):0;
     const marcas=[],holgado=x0>84;
     if(a!=null)marcas.push(svg('circle',{cx:X(a),cy:y,r:5}),svg('text',{x:X(a)+12,y:y-7,class:'rama'},r.n));
-    else marcas.push(svg('text',{x:holgado?x0-4:X(b)-giro+2,y:y+(holgado?5:19),'text-anchor':'end',class:'rama'},r.n)); // a la izquierda o, si no hay lugar, debajo: nunca sobre las curvas
+    else marcas.push(svg('text',{...(holgado?{x:x0-4,y:y+5,'text-anchor':'end'}:X(b)-giro>94?{x:X(b)-giro+2,y:y+19,'text-anchor':'end'}:{x:-12,y:y+19}),class:'rama'},r.n)); // a la izquierda o, si no hay lugar, debajo: nunca sobre las curvas
     if(a==null)marcas.push(svg('circle',{cx:x0+(X(b)-x0)*.42,cy:y,r:5}));
     marcas.forEach(m=>m.dataset.i=clave);
     const punto=marcas.find(m=>m.tagName==='circle');let puntoHoy=null;
