@@ -245,9 +245,13 @@ function pintarFondo(e,s=raiz.style){
   s.setProperty('--campo',c||calculado(e.familia));s.setProperty('--tinta',noche?'#fff':'#1b1c12');s.setProperty('--punto',noche?'#ffc67e':'#fff');s.setProperty('--contra',noche?'#000':'#fff')}
 
 /* ---------- Carga y rutas ---------- */
-async function abrir(slug){
+const fichas=new Map(); // cada ficha se pide una sola vez
+function pedir(slug){
+  if(!fichas.has(slug))fichas.set(slug,fetch(`data/${slug}.json`).then(r=>{if(!r.ok)throw 0;return r.json()}).catch(e=>{fichas.delete(slug);throw e}));
+  return fichas.get(slug)}
+async function abrir(slug,uso){
   parar();
-  try{const r=await fetch(`data/${slug}.json`);if(!r.ok)throw 0;esp=await r.json()}
+  try{esp=await pedir(slug)}
   catch{$('#resumen').textContent=T.errorFicha;return}
   pintarFondo(esp);ponerImagen(esp.imagen||slug+'.webp');
   $('#borrador').hidden=esp.aprobada;
@@ -255,29 +259,60 @@ async function abrir(slug){
   $('#nota-ramas').hidden=!esp.cambios.some(c=>c.hermanas);
   $('#nombre').replaceChildren();delete $('#nombre').dataset.n;
   paso=0;activa=null;textosFicha();dibujarMapa();
+  if(uso&&irUso(uso))return;
   if(quieto.matches)ir(esp.cambios.length-1);else{ir(0,false);reproducir()}}
+// #especie/nombre-anterior: abre la historia en el momento en que llevaba ese nombre
+const enRuta=n=>n.toLowerCase().replace(/ /g,'-');
+function irUso(uso){
+  const C=esp.cambios,es=c=>enRuta(c.nombre)===uso;let i=C.findIndex(c=>es(c)&&!c.paralelo);if(i<0)i=C.findIndex(es);
+  if(i>=0){parar();ir(i,false);return true}
+  i=ramas.findIndex(r=>r.desde==null&&enRuta(r.nombre)===uso);if(i>=0){parar();irRama(i,false,false);return true} // especie que se unió en un lump
+  return false}
 function textosFicha(){ // lo que depende de la ficha y del idioma del portal
   $('#vigencia').textContent=T.vigente(esp.vigencia);
   $('#sin-traducir').textContent=T.sinTraducir;$('#sin-traducir').hidden=idioma==='es'||esp.cambios.every(c=>c.resumen?.[idioma]);
   ramas=armarRamas(esp.cambios);casos();otras()}
-const ruta=()=>{const h=location.hash.slice(1);if(h==='cambios'||h==='glosario')return esp?null:indice[0].slug;return indice.some(x=>x.slug===h)?h:indice[0].slug};
-addEventListener('hashchange',()=>{const r=ruta();if(r&&r!==esp?.slug){abrir(r);scrollTo({top:0,behavior:'instant'})}});
+const ruta=()=>{const h=location.hash.slice(1).split('/')[0];if(h==='cambios'||h==='glosario')return esp?null:indice[0].slug;return indice.some(x=>x.slug===h)?h:indice[0].slug};
+const usoRuta=()=>location.hash.split('/')[1];
+addEventListener('hashchange',()=>{const r=ruta(),u=usoRuta();if(!r)return;
+  if(r!==esp?.slug)abrir(r,u);else if(!u||!irUso(u)){parar();ir(0);reproducir()}
+  scrollTo({top:0,behavior:'instant'})});
 
-/* ---------- Búsqueda: también encuentra nombres anteriores ---------- */
+/* ---------- Búsqueda ----------
+   Un mismo nombre puede ser el actual de una especie y el anterior de otras. Primero van las que se llaman así hoy
+   y después, agrupados por nombre, sus otros usos, con los años que duró cada uno. */
 const inp=$('#busqueda'),ul=$('#sugerencias');let op=[],sel=-1;
-const llano=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+const llano=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\s+/g,' ').trim();
+function periodo(e,nombre){ // qué relación tuvo la especie con ese nombre, según su ficha
+  const l=e.cambios.filter(c=>!c.paralelo),t=[];
+  l.forEach((c,i)=>{if(c.nombre!==nombre||l[i-1]?.nombre===nombre)return;const f=l.slice(i).find(x=>x.nombre!==nombre);t.push(`${fecha(c.anio)}–${f?fecha(f.anio):T.hoy}`)});
+  if(t.length)return t;
+  const p=e.cambios.find(c=>c.paralelo&&c.nombre===nombre);if(p)return[T.alternativo,fecha(p.anio)];
+  const u=e.cambios.find(c=>c.tipo==='lump'&&c.hermanas?.includes(nombre));if(u)return[T.unida,fecha(u.anio)];
+  return[T.sinonimo]}
 function sugerir(){
-  const q=llano(inp.value);
-  op=indice.map(x=>({...x,via:q&&!llano(x.nombre).includes(q)?x.anteriores.find(a=>llano(a).includes(q)):null,
-    // si coincide un nombre común de otro idioma, se lo muestra al lado
-    otro:q&&!llano(comunDe(x).textContent).includes(q)?Object.values(x.comunes).find(n=>llano(n).includes(q)):null})).filter(x=>!q||x.via||x.otro||llano(x.nombre+' '+comunDe(x).textContent).includes(q)).slice(0,8);
+  const q=llano(inp.value),grupos=new Map();
+  const actuales=indice.filter(x=>!q||[x.nombre,...Object.values(x.comunes)].some(n=>llano(n).includes(q))).slice(0,8);
+  if(q)for(const x of indice){if(llano(x.nombre).includes(q))continue;
+    for(const n of x.anteriores)if(llano(n).includes(q))grupos.set(n,[...grupos.get(n)??[],x])}
+  op=[];const filas=[];
+  const fila=(x,uso)=>{const i=op.push({slug:x.slug,uso})-1,cuando=el('span','cuando',...(!uso&&grupos.size?[T.actual]:[]));
+    // si solo coincide un nombre común de otro idioma, se lo muestra al lado
+    const otro=!uso&&q&&!llano(x.nombre+' '+comunDe(x).textContent).includes(q)&&Object.values(x.comunes).find(n=>llano(n).includes(q));
+    const li=el('li','',el('span','',el('span','nom',x.nombre),el('small','',comunDe(x),otro?` (${otro})`:null)),cuando);
+    li.id='op'+i;li.setAttribute('role','option');li.onpointerdown=e=>e.preventDefault();li.onclick=()=>elegir(i);filas.push(li);
+    if(uso)pedir(x.slug).then(e=>cuando.replaceChildren(...periodo(e,uso).map(t=>el('span','',t)))).catch(()=>{})};
+  actuales.forEach(x=>fila(x));
+  // primero el nombre que se escribió completo
+  [...grupos].sort(([a],[b])=>(llano(b)===q)-(llano(a)===q)).forEach(([n,l])=>{
+    const t=el('li','grupo',...rico((indice.some(x=>x.nombre===n)?T.otrosUsos:T.nombreViejo)(n)));t.setAttribute('role','presentation');filas.push(t);
+    l.forEach(x=>fila(x,n))});
   sel=q&&op.length?0:-1;
-  ul.replaceChildren(...(op.length?op.map((x,i)=>{const li=el('li','',el('span','nom',x.nombre),el('small','',x.via?T.antes(x.via)+' ':null,comunDe(x),!x.via&&x.otro&&!llano(x.nombre).includes(q)?` (${x.otro})`:null));li.id='op'+i;li.setAttribute('role','option');li.onpointerdown=e=>{e.preventDefault();elegir(i)};return li})
-    :[el('li','nada',T.noHay(indice.map(x=>x.nombre).join(', ')))]));
-  ul.hidden=false;inp.setAttribute('aria-expanded','true');pintar()}
-function pintar(){[...ul.children].forEach((l,i)=>l.setAttribute('aria-selected',i===sel));sel>=0?inp.setAttribute('aria-activedescendant','op'+sel):inp.removeAttribute('aria-activedescendant')}
+  ul.replaceChildren(...(op.length?filas:[el('li','nada',T.noHay(indice.slice(0,4).map(x=>x.nombre).join(', ')))]));
+  ul.hidden=false;ul.scrollTop=0;inp.setAttribute('aria-expanded','true');pintar()}
+function pintar(){ul.querySelectorAll('[role=option]').forEach((l,i)=>{l.setAttribute('aria-selected',i===sel);if(i===sel&&i)l.scrollIntoView({block:'nearest',behavior:'instant'})});sel>=0?inp.setAttribute('aria-activedescendant','op'+sel):inp.removeAttribute('aria-activedescendant')}
 function cerrar(){ul.hidden=true;inp.setAttribute('aria-expanded','false')}
-function elegir(i){const x=op[i];if(!x)return;inp.value='';cerrar();inp.blur();if(x.slug===esp?.slug){parar();ir(0);reproducir()}else location.hash=x.slug;scrollTo({top:0})}
+function elegir(i){const x=op[i];if(!x)return;inp.value='';cerrar();inp.blur();const h='#'+x.slug+(x.uso?'/'+enRuta(x.uso):'');if(h===location.hash)dispatchEvent(new Event('hashchange'));else location.hash=h}
 inp.oninput=inp.onfocus=sugerir;inp.onblur=cerrar;
 inp.onkeydown=e=>{if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(ul.hidden)return sugerir();if(op.length){sel=(sel+(e.key==='ArrowDown'?1:-1)+op.length)%op.length;pintar()}}else if(e.key==='Escape')cerrar()};
 $('#form-busqueda').onsubmit=e=>{e.preventDefault();if(ul.hidden)sugerir();else elegir(Math.max(sel,0))};
@@ -318,5 +353,5 @@ const ro=new ResizeObserver(dibujarMapa);ro.observe($('#mapa'));
 (async()=>{
   try{familias=await(await fetch('data/familias.json')).json()}catch{} // sin este archivo, los colores se calculan
   try{indice=await(await fetch('data/indice.json')).json()}catch{$('#resumen').textContent=T.errorLista;return}
-  nombres=nombresIniciales();listarNombres();abrir(ruta())})();
+  nombres=nombresIniciales();listarNombres();abrir(ruta(),usoRuta())})();
 }

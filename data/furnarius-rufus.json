@@ -1,0 +1,316 @@
+{
+ "slug": "furnarius-rufus",
+ "nombre": "Furnarius rufus",
+ "comunes": {
+  "en": "Rufous Hornero",
+  "es": "Hornero común",
+  "es_AR": "Hornero",
+  "es_BO": "Hornero Común (Tiluchi)",
+  "es_EC": "Hornero",
+  "es_ES": "Hornero común",
+  "es_MX": "Hornero común",
+  "es_PY": "Hornero",
+  "es_UY": "Hornero",
+  "pt_BR": "joão-de-barro",
+  "pt_PT": "João-de-barro",
+  "fr": "Fournier roux",
+  "de": "Rosttöpfer"
+ },
+ "familia": "Furnariidae",
+ "imagen": "furnarius-rufus.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Furnarius",
+  "Merops",
+  "Opetiorhynchus"
+ ],
+ "cambios": [
+  {
+   "anio": "1788",
+   "tipo": "original",
+   "nombre": "Merops rufus",
+   "carril": "Merops",
+   "estado": "respaldo",
+   "autoridad": "Johann Friedrich Gmelin",
+   "decision": "1788",
+   "ebird": null,
+   "resumen": {
+    "es": "Gmelin le da su primer nombre científico y lo ubica en *Merops*, el género de los abejarucos.",
+    "en": "Gmelin gives it its first scientific name and places it in *Merops*, the genus of the bee-eaters.",
+    "pt": "Gmelin lhe dá o primeiro nome científico e o coloca em *Merops*, o gênero dos abelharucos."
+   },
+   "detalle": {
+    "es": "Está en la 13.ª edición del *Systema Naturae*, p. 465. Gmelin se basó en obras anteriores: cita el «Fournier» de Buffon y la lámina 739 de sus *Planches enluminées*, dedicada al hornero de Buenos Aires. Buffon presentaba al ave a mitad de camino entre los abejarucos y otro grupo, los promerops. Gmelin también cita a Latham, que en inglés ya lo llamaba «Rufous Bee-eater», abejaruco rufo. Buenos Aires es la localidad tipo.",
+    "en": "It appears in the 13th edition of *Systema Naturae*, p. 465. Gmelin relied on earlier works: he cites Buffon's “Fournier” and plate 739 of his *Planches enluminées*, devoted to the hornero of Buenos Aires. Buffon presented the bird as halfway between the bee-eaters and another group, the promerops. Gmelin also cites Latham, who already called it “Rufous Bee-eater” in English. Buenos Aires is the type locality.",
+    "pt": "Está na 13.ª edição do *Systema Naturae*, p. 465. Gmelin se baseou em obras anteriores: cita o “Fournier” de Buffon e a lâmina 739 de suas *Planches enluminées*, dedicada ao joão-de-barro de Buenos Aires. Buffon apresentava a ave a meio caminho entre os abelharucos e outro grupo, os promerops. Gmelin também cita Latham, que em inglês já o chamava de “Rufous Bee-eater”, abelharuco-ruivo. Buenos Aires é a localidade-tipo."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Gmelin no explica por qué eligió *Merops*.",
+    "en": "Gmelin does not explain why he chose *Merops*.",
+    "pt": "Gmelin não explica por que escolheu *Merops*."
+   },
+   "docs": [
+    {
+     "t": "Gmelin 1788, Systema Naturae, 13.ª ed., tomo I, p. 465",
+     "u": "https://www.biodiversitylibrary.org/item/10285#page/477/mode/1up",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Cory y Hellmayr 1925, Catalogue of Birds of the Americas, parte IV, p. 14-18",
+      "en": "Cory and Hellmayr 1925, Catalogue of Birds of the Americas, part IV, p. 14-18",
+      "pt": "Cory e Hellmayr 1925, Catalogue of Birds of the Americas, parte IV, p. 14-18"
+     },
+     "u": "https://archive.org/stream/biostor-264869/biostor-264869_djvu.txt",
+     "v": true
+    },
+    {
+     "t": "Buffon, Histoire naturelle des oiseaux, tomo 6, p. 476",
+     "v": true,
+     "u": "https://gallica.bnf.fr/ark:/12148/bpt6k1069718q/f548.item"
+    }
+   ]
+  },
+  {
+   "anio": "1817",
+   "tipo": "genero",
+   "nombre": "Furnarius rufus",
+   "carril": "Furnarius",
+   "estado": "respaldo",
+   "autoridad": "Louis Pierre Vieillot",
+   "decision": {
+    "es": "1816 (género) y 1817 (nombre completo)",
+    "en": "1816 (genus) and 1817 (full name)",
+    "pt": "1816 (gênero) e 1817 (nome completo)"
+   },
+   "ebird": null,
+   "resumen": {
+    "es": "Vieillot crea para el hornero un género propio, *Furnarius*. El nombre alude a su nido con forma de horno.",
+    "en": "Vieillot creates a genus of its own for the hornero, *Furnarius*. The name alludes to its oven-shaped nest.",
+    "pt": "Vieillot cria para o joão-de-barro um gênero próprio, *Furnarius*. O nome alude ao ninho em forma de forno."
+   },
+   "detalle": {
+    "es": "Presentó el género en 1816, con el hornero como único ejemplo, pero lo mencionó solo por su nombre en francés. En 1817 publicó el nombre completo, *Furnarius rufus*, y lo igualó a *Merops rufus*. Es el uso más antiguo que encontramos. El catálogo de Cory y Hellmayr (1925) empieza su lista de citas de *Furnarius rufus* recién con Gould, en 1839; el propio Gould se lo atribuye a Vieillot, aunque cita su obra de 1823.",
+    "en": "He introduced the genus in 1816, with the hornero as its only example, but mentioned the bird only by its French name. In 1817 he published the full name, *Furnarius rufus*, and equated it with *Merops rufus*. This is the oldest use we have found. The catalogue by Cory and Hellmayr (1925) begins its list of citations of *Furnarius rufus* only with Gould, in 1839; Gould himself credits it to Vieillot, though he cites his 1823 work.",
+    "pt": "Apresentou o gênero em 1816, com o joão-de-barro como único exemplo, mas o mencionou só pelo nome em francês. Em 1817 publicou o nome completo, *Furnarius rufus*, e o igualou a *Merops rufus*. É o uso mais antigo que encontramos. O catálogo de Cory e Hellmayr (1925) começa sua lista de citações de *Furnarius rufus* somente com Gould, em 1839; o próprio Gould o atribui a Vieillot, embora cite sua obra de 1823."
+   },
+   "motivo": {
+    "es": "En 1823 Vieillot aclaró que el parecido con los abejarucos se limitaba a la curva del pico. Como a los horneros les faltaban los demás caracteres de *Merops*, les dio un género aparte.",
+    "en": "In 1823 Vieillot explained that the resemblance to bee-eaters was limited to the curve of the bill. Since horneros lacked the other characters of *Merops*, he gave them a separate genus.",
+    "pt": "Em 1823 Vieillot esclareceu que a semelhança com os abelharucos se limitava à curva do bico. Como faltavam aos joões-de-barro os demais caracteres de *Merops*, deu a eles um gênero à parte."
+   },
+   "docs": [
+    {
+     "t": "Vieillot 1817, Nouveau dictionnaire d'histoire naturelle, tomo 12, p. 116",
+     "u": "https://www.biodiversitylibrary.org/page/18057868",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Vieillot 1816, Analyse d'une nouvelle ornithologie élémentaire, p. 47 (reimpresión de 1883)",
+      "en": "Vieillot 1816, Analyse d'une nouvelle ornithologie élémentaire, p. 47 (1883 reprint)",
+      "pt": "Vieillot 1816, Analyse d'une nouvelle ornithologie élémentaire, p. 47 (reimpressão de 1883)"
+     },
+     "u": "https://archive.org/details/vieillotsanalyse00viei",
+     "v": true
+    },
+    {
+     "t": "Vieillot 1823, Tableau encyclopédique et méthodique, Ornithologie, p. 513",
+     "u": "https://www.biodiversitylibrary.org/page/51116870",
+     "v": true
+    },
+    {
+     "t": "Peters 1951, Check-list of Birds of the World, vol. 7, p. 69-70",
+     "u": "https://archive.org/details/checklistofbirds71951pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Cory y Hellmayr 1925, Catalogue of Birds of the Americas, parte IV, p. 14-18",
+      "en": "Cory and Hellmayr 1925, Catalogue of Birds of the Americas, part IV, p. 14-18",
+      "pt": "Cory e Hellmayr 1925, Catalogue of Birds of the Americas, parte IV, p. 14-18"
+     },
+     "u": "https://archive.org/stream/biostor-264869/biostor-264869_djvu.txt",
+     "v": true
+    },
+    {
+     "t": "Gould 1839, The Zoology of the Voyage of H.M.S. Beagle, Birds, p. 64",
+     "u": "https://archive.org/details/zoologyofvoyageo31841fitz",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1820",
+   "tipo": "genero",
+   "nombre": "Opetiorhynchus rufus",
+   "carril": "Opetiorhynchus",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Coenraad Jacob Temminck",
+   "decision": {
+    "es": "1820 (género)",
+    "en": "1820 (genus)",
+    "pt": "1820 (gênero)"
+   },
+   "ebird": null,
+   "resumen": {
+    "es": "Temminck propone otro género para la misma ave. Quedó como sinónimo de *Furnarius*.",
+    "en": "Temminck proposes another genus for the same bird. It ended up as a synonym of *Furnarius*.",
+    "pt": "Temminck propõe outro gênero para a mesma ave. Ficou como sinônimo de *Furnarius*."
+   },
+   "detalle": {
+    "es": "Lo escribió *Opetiorynchos*. La única especie que nombra es el hornero, todavía como *Merops rufus*, y dice que hay varias más, nuevas. No escribe el nombre completo en esa página: que haya usado *Opetiorhynchus rufus* lo sabemos solo por Gould, que se lo atribuye al citarlo como sinónimo de *Furnarius rufus*. Wied usó la misma combinación para otra especie, *Furnarius figulus*. En las correcciones de esa obra, de 1841, George Robert Gray aclara que los dos géneros nombran exactamente al mismo grupo, así que el de Temminck es solo un sinónimo del de Vieillot.",
+    "en": "He spelled it *Opetiorynchos*. The only species he names is the hornero, still as *Merops rufus*, and he says there are several more, new ones. He does not write the full name on that page: that he used *Opetiorhynchus rufus* we know only from Gould, who credits it to him when citing it as a synonym of *Furnarius rufus*. Wied used the same combination for another species, *Furnarius figulus*. In the corrections to that work, from 1841, George Robert Gray explains that both genera name exactly the same group, so Temminck's is only a synonym of Vieillot's.",
+    "pt": "Ele o escreveu *Opetiorynchos*. A única espécie que nomeia é o joão-de-barro, ainda como *Merops rufus*, e diz que há várias outras, novas. Não escreve o nome completo nessa página: que tenha usado *Opetiorhynchus rufus* sabemos só por Gould, que o atribui a ele ao citá-lo como sinônimo de *Furnarius rufus*. Wied usou a mesma combinação para outra espécie, *Furnarius figulus*. Nas correções dessa obra, de 1841, George Robert Gray esclarece que os dois gêneros nomeiam exatamente o mesmo grupo, de modo que o de Temminck é só um sinônimo do de Vieillot."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "En la introducción, Temminck dice que conservó solo algunos de los nombres que Vieillot publicó en 1816 y critica a los demás en general. No encontramos que mencione a *Furnarius* ni que diga por qué nombró este género.",
+    "en": "In the introduction, Temminck says he kept only some of the names Vieillot published in 1816 and criticizes the rest in general terms. We did not find him mentioning *Furnarius* or saying why he named this genus.",
+    "pt": "Na introdução, Temminck diz que conservou só alguns dos nomes que Vieillot publicou em 1816 e critica os demais em geral. Não encontramos que mencione *Furnarius* nem que diga por que nomeou este gênero."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Cory y Hellmayr 1925, Catalogue of Birds of the Americas, parte IV, p. 14-18",
+      "en": "Cory and Hellmayr 1925, Catalogue of Birds of the Americas, part IV, p. 14-18",
+      "pt": "Cory e Hellmayr 1925, Catalogue of Birds of the Americas, parte IV, p. 14-18"
+     },
+     "u": "https://archive.org/stream/biostor-264869/biostor-264869_djvu.txt",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Gould 1839, The Zoology of the Voyage of H.M.S. Beagle, Birds, p. 64, y correcciones de Gray (1841)",
+      "en": "Gould 1839, The Zoology of the Voyage of H.M.S. Beagle, Birds, p. 64, and Gray's corrections (1841)",
+      "pt": "Gould 1839, The Zoology of the Voyage of H.M.S. Beagle, Birds, p. 64, e correções de Gray (1841)"
+     },
+     "u": "https://archive.org/details/zoologyofvoyageo31841fitz",
+     "v": true
+    },
+    {
+     "t": "Temminck 1820, Manuel d'ornithologie, 2.ª ed., tomo 1, p. LXXXIII",
+     "v": true,
+     "u": "https://www.biodiversitylibrary.org/page/41001532"
+    },
+    {
+     "t": {
+      "es": "Temminck 1820, Manuel d'ornithologie, 2.ª ed., tomo 1, introducción, p. XXIII",
+      "en": "Temminck 1820, Manuel d'ornithologie, 2nd ed., vol. 1, introduction, p. XXIII",
+      "pt": "Temminck 1820, Manuel d'ornithologie, 2.ª ed., tomo 1, introdução, p. XXIII"
+     },
+     "u": "https://www.biodiversitylibrary.org/page/41001474",
+     "v": true
+    },
+    {
+     "t": "Sclater 1890, Catalogue of the Birds in the British Museum, vol. 15, p. 11-12",
+     "u": "https://archive.org/details/11893712bsb",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1906",
+   "tipo": "lump",
+   "nombre": "Furnarius rufus",
+   "carril": "Furnarius",
+   "estado": "respaldo",
+   "autoridad": {
+    "es": "Charles Hellmayr, solo y con Auguste Ménégaux",
+    "en": "Charles Hellmayr, alone and with Auguste Ménégaux",
+    "pt": "Charles Hellmayr, sozinho e com Auguste Ménégaux"
+   },
+   "decision": "1906",
+   "ebird": null,
+   "hermanas": [
+    "Furnarius albogularis"
+   ],
+   "resumen": {
+    "es": "Hellmayr le une un hornero de Brasil y Bolivia que en 1890 figuraba como otra especie.",
+    "en": "Hellmayr lumps into it a hornero from Brazil and Bolivia that was listed as another species in 1890.",
+    "pt": "Hellmayr une a ele um joão-de-barro do Brasil e da Bolívia que em 1890 constava como outra espécie."
+   },
+   "detalle": {
+    "es": "Spix lo había descrito en 1824 como *Figulus albogularis*. Gould ya lo consideraba el mismo *Furnarius rufus* en 1839. Pelzeln, en cambio, separó en 1868 a *Furnarius badius* y *Furnarius commersoni*, y Sclater mantuvo en 1890 una especie aparte, con la grafía *albigularis*, que incluía a *commersoni*. Al revisar los ejemplares de Spix, Hellmayr dejó una sola especie con tres subespecies: *rufus*, *badius* (la de Spix, con un nombre anterior de Lichtenstein) y *commersoni*. Peters (1951) ya usa *albogularis* en lugar de *badius* y anota que Latham ya había usado *Turdus badius* en 1801. AviList reconoce hoy cuatro subespecies: *commersoni*, *paraguayae*, *rufus* y *albogularis*. 1906 es la referencia más antigua que encontramos para esta unión como subespecies. Ese mismo año Hellmayr publicó con Ménégaux otro trabajo con las mismas tres subespecies, basado en los ejemplares del museo de París. Ahí describen un ejemplar de Bolivia intermedio entre *rufus* y *commersoni*. No sabemos cuál de los dos salió primero.",
+    "en": "Spix had described it in 1824 as *Figulus albogularis*. Gould already considered it the same *Furnarius rufus* in 1839. Pelzeln, by contrast, separated *Furnarius badius* and *Furnarius commersoni* in 1868, and in 1890 Sclater kept a separate species, spelled *albigularis*, which included *commersoni*. On reviewing Spix's specimens, Hellmayr left a single species with three subspecies: *rufus*, *badius* (Spix's bird, under an earlier name by Lichtenstein) and *commersoni*. Peters (1951) already uses *albogularis* instead of *badius* and notes that Latham had already used *Turdus badius* in 1801. AviList now recognizes four subspecies: *commersoni*, *paraguayae*, *rufus* and *albogularis*. 1906 is the oldest reference we have found for this lump as subspecies. That same year Hellmayr published another paper with Ménégaux with the same three subspecies, based on the specimens of the Paris museum. There they describe a specimen from Bolivia intermediate between *rufus* and *commersoni*. We do not know which of the two came out first.",
+    "pt": "Spix o havia descrito em 1824 como *Figulus albogularis*. Gould já o considerava o mesmo *Furnarius rufus* em 1839. Pelzeln, por outro lado, separou em 1868 *Furnarius badius* e *Furnarius commersoni*, e Sclater manteve em 1890 uma espécie à parte, com a grafia *albigularis*, que incluía *commersoni*. Ao revisar os exemplares de Spix, Hellmayr deixou uma só espécie com três subespécies: *rufus*, *badius* (a de Spix, com um nome anterior de Lichtenstein) e *commersoni*. Peters (1951) já usa *albogularis* em vez de *badius* e anota que Latham já havia usado *Turdus badius* em 1801. O AviList reconhece hoje quatro subespécies: *commersoni*, *paraguayae*, *rufus* e *albogularis*. 1906 é a referência mais antiga que encontramos para essa união como subespécies. Nesse mesmo ano Hellmayr publicou com Ménégaux outro trabalho com as mesmas três subespécies, baseado nos exemplares do museu de Paris. Ali descrevem um exemplar da Bolívia intermediário entre *rufus* e *commersoni*. Não sabemos qual dos dois saiu primeiro."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Los dos trabajos de 1906 comparan los colores de las tres formas, pero ninguno dice por qué las considera una sola especie.",
+    "en": "Both 1906 papers compare the colors of the three forms, but neither says why it considers them a single species.",
+    "pt": "Os dois trabalhos de 1906 comparam as cores das três formas, mas nenhum diz por que as considera uma só espécie."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr 1906, revisión de los tipos de Spix, Abhandlungen de la Academia de Baviera 22, p. 626",
+      "en": "Hellmayr 1906, review of Spix's types, Abhandlungen of the Bavarian Academy 22, p. 626",
+      "pt": "Hellmayr 1906, revisão dos tipos de Spix, Abhandlungen da Academia da Baviera 22, p. 626"
+     },
+     "u": "https://www.biodiversitylibrary.org/page/35672115",
+     "v": true
+    },
+    {
+     "t": "Sclater 1890, Catalogue of the Birds in the British Museum, vol. 15, p. 11-12",
+     "u": "https://archive.org/details/11893712bsb",
+     "v": true
+    },
+    {
+     "t": "Pelzeln 1868, Zur Ornithologie Brasiliens, p. 34",
+     "u": "https://archive.org/details/zurornithologieb00pelz",
+     "v": true
+    },
+    {
+     "t": "Gould 1839, The Zoology of the Voyage of H.M.S. Beagle, Birds, p. 64",
+     "u": "https://archive.org/details/zoologyofvoyageo31841fitz",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Cory y Hellmayr 1925, Catalogue of Birds of the Americas, parte IV, p. 14-18",
+      "en": "Cory and Hellmayr 1925, Catalogue of Birds of the Americas, part IV, p. 14-18",
+      "pt": "Cory e Hellmayr 1925, Catalogue of Birds of the Americas, parte IV, p. 14-18"
+     },
+     "u": "https://archive.org/stream/biostor-264869/biostor-264869_djvu.txt",
+     "v": true
+    },
+    {
+     "t": "Peters 1951, Check-list of Birds of the World, vol. 7, p. 69-70",
+     "u": "https://archive.org/details/checklistofbirds71951pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: subespecies",
+      "en": "AviList v2026, explorer: subspecies",
+      "pt": "AviList v2026, explorador: subespécies"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Ménégaux y Hellmayr 1906, Société d'histoire naturelle d'Autun, tomo 19, p. 49-51",
+      "en": "Ménégaux and Hellmayr 1906, Société d'histoire naturelle d'Autun, vol. 19, p. 49-51",
+      "pt": "Ménégaux e Hellmayr 1906, Société d'histoire naturelle d'Autun, tomo 19, p. 49-51"
+     },
+     "v": true,
+     "u": "https://gallica.bnf.fr/ark:/12148/bpt6k475119x"
+    }
+   ]
+  }
+ ]
+}
