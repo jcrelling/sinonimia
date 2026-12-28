@@ -1,13 +1,13 @@
 {
 "slug":"spinus-magellanicus","nombre":"Spinus magellanicus","comun":"Cabecitanegra común","familia":"Fringillidae","imagen":"spinus-magellanicus.webp","aprobada":false,
-"vigencia":"Vigente en eBird v2026, según el historial de versiones de Avibase.",
+"vigencia":"Vigente en AviList v2026.",
 "carriles":["Sporagra","Fringilla","Spinus","Carduelis"],
 "cambios":[
 {"anio":"1805","tipo":"original","nombre":"Fringilla magellanica","carril":"Fringilla","estado":"respaldo","autoridad":"Louis Pierre Vieillot","decision":"1805","ebird":null,
 "resumen":"Vieillot la describe y la ubica en *Fringilla*, el género de los pinzones.",
 "detalle":"La descripción original salió en una obra sobre aves cantoras de la zona tórrida. Vieillot dio como origen el sur de América y los alrededores del estrecho de Magallanes. Avibase marca ese dato como un error y registra que Todd designó Buenos Aires como localidad tipo en 1926.",
 "motivo":null,
-"docs":[{"t":"Avibase: ficha de Spinus magellanicus","u":"https://avibase.bsc-eoc.org/species.jsp?avibaseid=77CB59D746394846","v":true},{"t":"Vieillot 1805, Histoire naturelle des plus beaux oiseaux chanteurs de la zone torride, p. 54","u":"https://www.biodiversitylibrary.org/page/55964339","v":false}]},
+"docs":[{"t": "AviList v2025: datos de la descripción original", "u": "https://doi.org/10.2173/avilist.v2025", "v": true},{"t":"Avibase: ficha de Spinus magellanicus","u":"https://avibase.bsc-eoc.org/species.jsp?avibaseid=77CB59D746394846","v":true},{"t":"Vieillot 1805, Histoire naturelle des plus beaux oiseaux chanteurs de la zone torride, p. 54","u":"https://www.biodiversitylibrary.org/page/55964339","v":false}]},
 {"anio":"1938","tipo":"genero","nombre":"Spinus magellanicus","carril":"Spinus","estado":"respaldo","autoridad":"Charles Hellmayr","decision":"1938","ebird":null,
 "resumen":"Para 1938, los cabecitanegras de América ya se clasifican en *Spinus*.",
 "detalle":"El SACC cita a Hellmayr (1938) y a Meyer de Schauensee (1966, 1970) entre quienes ubicaban estas especies en *Spinus*. 1938 es la referencia más antigua encontrada hasta ahora, no necesariamente el año del cambio: el tramo entre 1805 y 1938 está sin investigar.",

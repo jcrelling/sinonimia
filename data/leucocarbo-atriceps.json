@@ -5,7 +5,7 @@
 "familia":"Phalacrocoracidae",
 "imagen":"leucocarbo-atriceps.webp",
 "aprobada":false,
-"vigencia":"Vigente en eBird v2026, según el historial de versiones de Avibase.",
+"vigencia":"Vigente en AviList v2026.",
 "carriles":["Leucocarbo", "Phalacrocorax"],
 "cambios":[
 {"anio":"1828",
@@ -19,7 +19,7 @@
 "resumen":"King, un marino británico, la describe con un ejemplar del estrecho de Magallanes.",
 "detalle":"La descripción salió en una carta publicada en el *Zoological Journal*. El ejemplar era un ave joven.",
 "motivo":null,
-"docs":[{"t": "Avibase: Leucocarbo atriceps", "u": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=405403BD00323D03", "v": true}, {"t": "Wikipedia: Imperial shag", "u": "https://en.wikipedia.org/wiki/Imperial_shag", "v": true}, {"t": "King 1828, Zoological Journal 4: 102", "v": false}]},
+"docs":[{"t": "AviList v2025: datos de la descripción original", "u": "https://doi.org/10.2173/avilist.v2025", "v": true},{"t": "Avibase: Leucocarbo atriceps", "u": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=405403BD00323D03", "v": true}, {"t": "Wikipedia: Imperial shag", "u": "https://en.wikipedia.org/wiki/Imperial_shag", "v": true}, {"t": "King 1828, Zoological Journal 4: 102", "v": false}]},
 {"anio":"1988",
 "tipo":"split",
 "nombre":"Phalacrocorax atriceps",
@@ -73,6 +73,6 @@
 "resumen":"Siete especies pasan a ser una. El cormorán antártico, separado en 1988, vuelve a unirse.",
 "detalle":"Las otras seis viven en la Antártida e islas del océano Austral: Georgias del Sur, Crozet, Kerguelen, Heard y Macquarie. Ahora son subespecies de *Leucocarbo atriceps*, junto con *albiventer*.",
 "motivo":"Rawlence et al. (2022) encontraron que las formas de las islas son muy cercanas en lo genético. Clements agrega que las diferencias de aspecto no coinciden con la distancia entre islas, y aclara que nuevos estudios de genoma, voz o comportamiento podrían cambiar el resultado.",
-"docs":[{"t": "Clements: correcciones de octubre de 2025, página 2", "u": "https://www.birds.cornell.edu/clementschecklist/updates-and-corrections-october-2025-page-2/", "v": true}, {"t": "Avibase: bransfieldensis en cada versión de Clements", "u": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=89CBCA28F098E8A5", "v": true}, {"t": "Rawlence et al. 2022", "v": false}]}
+"docs":[{"t": "AviList v2025: resumen de la decisión 897", "u": "https://doi.org/10.2173/avilist.v2025", "v": true},{"t": "Clements: correcciones de octubre de 2025, página 2", "u": "https://www.birds.cornell.edu/clementschecklist/updates-and-corrections-october-2025-page-2/", "v": true}, {"t": "Avibase: bransfieldensis en cada versión de Clements", "u": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=89CBCA28F098E8A5", "v": true}, {"t": "Rawlence et al. 2022", "v": false}]}
 ]
 }

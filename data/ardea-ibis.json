@@ -1,13 +1,13 @@
 {
 "slug":"ardea-ibis","nombre":"Ardea ibis","comun":"Garcita bueyera","familia":"Ardeidae","imagen":"ardea-ibis.webp","aprobada":false,
-"vigencia":"Confirmado en eBird v2024. Falta confirmarlo en v2026.",
+"vigencia":"Vigente en AviList v2026.",
 "carriles":["Egretta","Ardeola","Ardea","Bubulcus"],
 "cambios":[
 {"anio":"1758","tipo":"original","nombre":"Ardea ibis","carril":"Ardea","estado":"respaldo","autoridad":"Carl Linnaeus","decision":"1758","ebird":null,
 "resumen":"Linneo la describe con ejemplares de Egipto, junto a las demás garzas.",
 "detalle":"Figura en la décima edición de *Systema Naturae*, página 144.",
 "motivo":null,
-"docs":[{"t":"Wikipedia: Western cattle egret","u":"https://en.wikipedia.org/wiki/Western_cattle_egret","v":true},{"t":"Linnaeus 1758, Systema Naturae, 10.ª ed., p. 144","v":false}]},
+"docs":[{"t": "AviList v2025: datos de la descripción original", "u": "https://doi.org/10.2173/avilist.v2025", "v": true},{"t":"Wikipedia: Western cattle egret","u":"https://en.wikipedia.org/wiki/Western_cattle_egret","v":true},{"t":"Linnaeus 1758, Systema Naturae, 10.ª ed., p. 144","v":false}]},
 {"anio":"1855","tipo":"genero","nombre":"Bubulcus ibis","carril":"Bubulcus","estado":"respaldo","autoridad":"Charles Lucien Bonaparte","decision":"1855","ebird":null,
 "resumen":"Bonaparte crea un género aparte, *Bubulcus*.",
 "detalle":"Se publicó en *Annales des Sciences Naturelles*. *Bubulcus* fue el género usado por eBird hasta 2024.",
@@ -28,10 +28,10 @@
 "detalle":"La forma occidental, la que colonizó América, conservó el nombre *ibis*. La oriental pasó a llamarse *Bubulcus coromandus*. Desde la versión 2024 figura como *Ardea coromanda*, y así seguía en la de 2025.",
 "motivo":"No conocemos el fundamento propio de eBird.",
 "versiones":[{"q":"A favor de separar","t":"El plumaje reproductivo y las proporciones difieren, y no se conocen ejemplares intermedios. También la aprobaron el NACC y el grupo mundial que compara listas de aves (WGAC)."},{"q":"En contra","t":"Las medidas se superponen, las diferencias de voz se discuten y faltan datos genéticos de ambas formas."}],
-"docs":[{"t":"eBird: actualización taxonómica 2023","u":"https://ebird.org/news/2023-taxonomy-update","v":true},{"t":"Avibase: versiones de Clements para Ardea coromanda","u":"https://avibase.bsc-eoc.org/species.jsp?avibaseid=0653A8ADF672E188","v":true},{"t":"SACC, propuesta 994","u":"https://www.museum.lsu.edu/~Remsen/SACCprop994.htm","v":true},{"t":"SACC, listado de propuestas (no aprobada)","u":"https://www.museum.lsu.edu/~Remsen/SACCproproster.htm","v":true}]},
+"docs":[{"t": "AviList v2025: resumen de la decisión 902", "u": "https://doi.org/10.2173/avilist.v2025", "v": true},{"t":"eBird: actualización taxonómica 2023","u":"https://ebird.org/news/2023-taxonomy-update","v":true},{"t":"Avibase: versiones de Clements para Ardea coromanda","u":"https://avibase.bsc-eoc.org/species.jsp?avibaseid=0653A8ADF672E188","v":true},{"t":"SACC, propuesta 994","u":"https://www.museum.lsu.edu/~Remsen/SACCprop994.htm","v":true},{"t":"SACC, listado de propuestas (no aprobada)","u":"https://www.museum.lsu.edu/~Remsen/SACCproproster.htm","v":true}]},
 {"anio":"2024","tipo":"genero","nombre":"Ardea ibis","carril":"Ardea","estado":"respaldo","autoridad":"NACC, el comité de Norteamérica, y eBird/Clements","decision":"NACC: propuesta de 2024, aprobada 10 a 3","ebird":"v2024, 22 de octubre de 2024",
 "resumen":"Vuelve a *Ardea*. Es el mismo nombre que le puso Linneo en 1758.",
 "detalle":"El SACC recibió la propuesta equivalente (1049) en mayo de 2025. En el último listado consultado figuraba pendiente.",
 "motivo":"Hruska et al. (2023) encontraron, con ADN nuclear, que esta garcita está dentro del grupo de *Ardea*. Mantener *Bubulcus* obligaba a dividir *Ardea* en dos. El ADN mitocondrial, en cambio, da un resultado menos firme. Es el argumento de la propuesta del NACC; no encontramos el fundamento propio de eBird.",
-"docs":[{"t":"eBird: cambios de 2024 en Centroamérica","u":"https://ebird.org/region/CR-P/post/taxonomy-update-2024-is-here","v":true},{"t":"SACC, propuesta 1049, que reproduce la del NACC","u":"https://www.museum.lsu.edu/~Remsen/SACCprop1049.htm","v":true},{"t":"Hruska et al. 2023, Ornithology 140: ukad005","u":"https://doi.org/10.1093/ornithology/ukad005","v":false}]}
+"docs":[{"t": "AviList v2025: resumen de la decisión 1187", "u": "https://doi.org/10.2173/avilist.v2025", "v": true},{"t":"eBird: cambios de 2024 en Centroamérica","u":"https://ebird.org/region/CR-P/post/taxonomy-update-2024-is-here","v":true},{"t":"SACC, propuesta 1049, que reproduce la del NACC","u":"https://www.museum.lsu.edu/~Remsen/SACCprop1049.htm","v":true},{"t":"Hruska et al. 2023, Ornithology 140: ukad005","u":"https://doi.org/10.1093/ornithology/ukad005","v":false}]}
 ]}
