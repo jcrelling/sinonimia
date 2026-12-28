@@ -1,5 +1,5 @@
 /* Color: app.js define --campo, --tinta y --punto según la familia (data/familias.json). */
-:root{color-scheme:light dark;--bg:light-dark(#fff,#15150f);--ink:light-dark(#1b1c12,#f3f1e6);--suave:light-dark(#5d5e50,#b5b3a2);--linea:light-dark(#d9d9cd,#3a3a2f);--campo:#f5cf24;--tinta:#1b1c12;--punto:#fff}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15150f);--ink:light-dark(#1b1c12,#f3f1e6);--suave:light-dark(#5d5e50,#b5b3a2);--linea:light-dark(#d9d9cd,#3a3a2f);--campo:#f5cf24;--tinta:#1b1c12;--punto:#fff;--contra:#fff}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:16px}
@@ -11,31 +11,39 @@ p,h1,h2,h3,dl,dd,ul{margin:0}a{color:inherit;text-underline-offset:.2em}
 header,#escena,.cuerpo,footer{padding-inline:max(16px,calc((100vw - 1240px)/2),5vw)}
 header,#escena{background:var(--campo);color:var(--tinta);transition:background-color .7s,color .4s}
 
-header{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 32px;padding-block:18px 8px;position:relative;z-index:3}
-.marca{font-weight:700;font-size:26px;line-height:1.15;text-decoration:none;min-height:44px}.marca span{display:block;font-weight:400;font-size:17px}
-.idiomas{display:flex;gap:18px;margin-left:auto}.idiomas span{display:block;font-size:15px}
-select{height:48px;width:100%;max-width:215px;border:0;border-bottom:2px solid currentColor;border-radius:0;background:transparent;color:inherit;font:500 17px "Alegreya Sans",Optima,Candara,sans-serif;padding:0;cursor:pointer;text-overflow:ellipsis}
+header{display:flex;align-items:center;gap:12px 24px;padding-block:12px;position:relative;z-index:3}
+/* La franja del encabezado se aleja del color del texto, así siempre gana contraste */
+header{background:color-mix(in oklab,var(--campo) 76%,var(--contra))}
+.marca{display:flex;align-items:baseline;gap:0 18px;font-weight:700;font-size:48px;line-height:1.05;letter-spacing:-.015em;text-decoration:none;margin-right:auto}.marca span{font-weight:500;font-size:24px;letter-spacing:0;white-space:nowrap}
+.oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+form{position:relative;flex:0 1 400px}
+form>svg{position:absolute;left:12px;top:13px;width:22px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;pointer-events:none}
+input{width:100%;height:48px;border:2px solid currentColor;border-radius:24px;background:transparent;color:inherit;font:500 18px "Alegreya Sans",sans-serif;padding:0 16px 0 44px}
+input::placeholder{color:inherit;opacity:.8}
+.idiomas{position:relative}
+.idiomas summary{display:flex;align-items:center;gap:10px;min-height:48px;cursor:pointer;font-weight:500;list-style:none}
+.idiomas summary::-webkit-details-marker{display:none}
+.idiomas summary::after{content:"";width:8px;height:8px;border:solid currentColor;border-width:0 2.5px 2.5px 0;rotate:45deg;translate:0 -2px}
+.idiomas>div{position:absolute;z-index:2;right:0;top:calc(100% + 6px);width:min(300px,calc(100vw - 32px));display:grid;gap:14px;padding:18px;background:var(--bg);color:var(--ink);border-radius:6px;box-shadow:0 10px 30px #0004}
+.idiomas label span{display:block;font-weight:700;font-size:16px}.idiomas p{font-size:15px;line-height:1.35;color:var(--suave)}
+select{height:46px;width:100%;border:0;border-bottom:2px solid currentColor;border-radius:0;background:transparent;color:inherit;font:400 18px "Alegreya Sans",Optima,Candara,sans-serif;padding:0;cursor:pointer}
 option{background:var(--bg);color:var(--ink)}
-form{position:relative;flex:0 1 360px}
-form label{display:block;font-size:15px}
-input{width:100%;height:48px;border:2px solid currentColor;border-radius:6px;background:transparent;color:inherit;font:italic 500 20px Alegreya,Georgia,serif;padding:0 14px}
-input::placeholder{color:inherit;opacity:.65}
 #sugerencias{position:absolute;inset:calc(100% + 6px) 0 auto;list-style:none;padding:6px;background:var(--bg);color:var(--ink);border-radius:6px;box-shadow:0 10px 30px #0004}
 #sugerencias li{padding:8px 10px;border-radius:4px;cursor:pointer;line-height:1.25}
 #sugerencias li[aria-selected=true],#sugerencias li:hover{background:var(--campo);color:var(--tinta)}
 #sugerencias .nom{font-size:20px}#sugerencias small{display:block;font-size:15px}
 #sugerencias .nada{cursor:default;background:none!important;color:inherit!important}
 
-#escena{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,38%);grid-template-areas:"dato ave" "nombre ave" "relato ave" "mapa mapa" "mandos mandos";column-gap:24px;padding-block:12px 28px;container-type:inline-size}
-.dato{grid-area:dato;display:flex;gap:20px;align-items:baseline;flex-wrap:wrap;align-self:end}
-#comun{font-size:20px;line-height:1.3}#comun span{display:block;font-size:16px}#anio::first-letter{text-transform:uppercase}#anio{font-weight:700;font-size:32px;line-height:1;font-variant-numeric:lining-nums}
-#ave{grid-area:ave;align-self:end}#ave img{display:block;width:100%;aspect-ratio:44/38;max-height:430px;object-fit:contain;object-position:right bottom}
-#nombre{grid-area:nombre;font-weight:500;font-size:clamp(50px,10cqw,124px);line-height:.94;letter-spacing:-.015em;padding-block:10px 14px;white-space:nowrap}
+#escena{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,36%);grid-template-areas:"dato ave" "nombre ave" "relato mandos" "mapa mapa" "notas notas";column-gap:24px;padding-block:16px 24px;container-type:inline-size}
+#comun{grid-area:dato;align-self:end;font-size:24px;line-height:1.2;font-weight:500}#comun span{display:block;font-size:17px;font-weight:400}
+#ave{grid-area:ave;align-self:end}#ave img{display:block;width:100%;height:clamp(220px,40vh,400px);aspect-ratio:auto;object-fit:contain;object-position:right bottom}
+#nombre{grid-area:nombre;font-weight:500;font-size:clamp(50px,min(10cqw,16vh),132px);line-height:.92;letter-spacing:-.015em;padding-block:6px 14px;white-space:nowrap}
 #nombre .fila{display:block;position:relative;width:max-content}
 #nombre b{display:inline-block;font-weight:inherit;white-space:pre;will-change:transform}
 #nombre .sale{position:absolute;top:0}
-.relato{grid-area:relato;max-width:560px;min-height:124px;padding-top:6px}
-#tipo{font-weight:700}#resumen{font-size:21px;line-height:1.35}#resumen i{font-size:1.04em}
+.relato{grid-area:relato;display:grid;grid-template-columns:112px minmax(0,1fr);max-width:700px;min-height:122px;padding-top:4px}
+#anio{font-weight:700;font-size:44px;line-height:1;font-variant-numeric:lining-nums}#anio small{display:block;font-size:18px;font-weight:500}#anio.largo{font-size:26px}#anio::first-letter{text-transform:uppercase}
+#tipo{font-weight:700;line-height:1.3}#resumen{font-size:21px;line-height:1.32}#resumen i{font-size:1.04em}
 #ver,#ficha{display:inline-flex;align-items:center;min-height:44px;font-weight:500}
 #mapa{grid-area:mapa;position:relative;margin-top:4px}
 #mapa svg{display:block;width:100%;overflow:visible}
@@ -54,59 +62,71 @@ input::placeholder{color:inherit;opacity:.65}
 #nodos .nodo{position:absolute;width:44px;height:44px;margin:-22px;border:0;background:none;padding:0;color:inherit;cursor:pointer}
 #nodos .nodo::before{content:"";position:absolute;inset:14px;border-radius:50%;background:var(--campo);border:4px solid currentColor;transition:inset .35s,background-color .35s}
 #nodos .nodo.pasado::before{background:currentColor}
-#nodos .nodo.sinref::before,#nodos .nodo.pendiente::before{border-style:dotted;background:var(--campo)}
+#nodos .nodo.sinref::before{border-style:dotted;background:var(--campo)}#nodos .nodo.pendiente::before{background:var(--campo)}
 #nodos .nodo.disputa::before{background:linear-gradient(90deg,currentColor 50%,var(--campo) 50%)}
 #nodos .nodo[aria-current]::before{inset:9px;background:var(--punto)}
 #nodos span{position:absolute;left:50%;transform:translateX(-50%);font:500 16px "Alegreya Sans",sans-serif;white-space:nowrap}
 #nodos small{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-size:14px;line-height:1;font-weight:400}
 #nodos [aria-current] span{font-weight:700;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}
-.mandos{grid-area:mandos;display:flex;align-items:center;gap:8px;margin-top:14px;flex-wrap:wrap}
-.mandos p{font-size:15px;margin-left:10px;flex:1 1 240px}
+.mandos{grid-area:mandos;display:flex;align-items:start;justify-content:end;gap:8px;padding-top:6px}
+#notas{grid-area:notas;font-size:15px;margin-top:10px}
 .mandos button{height:46px;min-width:46px;border:2px solid currentColor;background:none;color:inherit;border-radius:23px;font:700 17px "Alegreya Sans",sans-serif;cursor:pointer;padding:0 10px}
 #play{min-width:118px;background:var(--tinta);color:var(--campo);border-color:var(--tinta)}
 .mandos svg{width:22px;display:block;margin:auto;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
 .mandos button:disabled{opacity:.35;cursor:default}
 
-.cuerpo{padding-block:clamp(36px,5vw,68px)}
-h2{font-size:clamp(28px,3.4vw,38px);line-height:1.1;font-weight:700;text-wrap:balance}
-.cab{display:grid;gap:6px;margin-bottom:22px}.cab p{color:var(--suave)}
-#lista details{border-top:1px solid var(--linea)}#lista details:last-child{border-bottom:1px solid var(--linea)}
-summary{display:grid;grid-template-columns:92px minmax(0,1fr) auto 24px;gap:4px 18px;align-items:center;padding:16px 0;cursor:pointer;list-style:none}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"";width:10px;height:10px;border:solid currentColor;border-width:0 2.5px 2.5px 0;rotate:45deg;transition:rotate .25s;justify-self:center}
-details[open] summary::after{rotate:225deg}
-summary .a{font-weight:700;font-size:22px}summary .nom{font-size:25px;line-height:1.15;display:block}summary .k{color:var(--suave)}
-.estado{display:inline-block;font-size:15px;font-weight:700;line-height:1.2;padding:4px 10px;border-radius:4px;border:2px solid currentColor;white-space:nowrap}
-.respaldo.estado{border-color:transparent;padding-inline:0;font-weight:500;color:var(--suave)}
-.sinref.estado{border-style:dashed;color:light-dark(#a3260f,#ff9b83)}
-.disputa.estado{background:light-dark(#a3260f,#ff9b83);border-color:transparent;color:light-dark(#fff,#1b1c12)}
-.pendiente.estado{border-style:dotted}
-.ficha{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px 56px;padding:4px 0 30px 110px;animation:abre .35s ease-out}
-@keyframes abre{from{opacity:0;translate:0 -8px}}
-.ficha h3,.terminos h3{font-size:18px;line-height:1.3;font-weight:700}.ficha section+section{margin-top:16px}.ficha p{max-width:62ch}
-.ficha dl{display:grid;gap:14px;align-content:start}.ficha dt{font-weight:700}.ficha ul{padding:0;list-style:none;display:grid;gap:10px;margin-top:4px}
-.ficha li small{display:block;font-size:15px;color:var(--suave)}.ficha li{overflow-wrap:anywhere;line-height:1.35}
-.version{padding:10px 0}.version b{display:block}
+.cuerpo{padding-block:clamp(36px,5vw,64px)}
+h2{font-size:clamp(28px,3.2vw,36px);line-height:1.1;font-weight:700;text-wrap:balance}
+/* El color de la familia sigue, muy diluido, detrás del detalle */
+#cambios{background:color-mix(in oklab,var(--campo) 13%,var(--bg))}
+.titular{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:end;justify-content:space-between}
+.titular h2{outline:0;font-size:clamp(38px,5vw,60px);line-height:1;font-variant-numeric:lining-nums}.titular h2 span{display:block;font-size:22px;line-height:1.3;margin-top:4px}
+/* Mismos símbolos que los puntos de la línea de tiempo */
+.estado{display:inline-flex;align-items:center;gap:9px;font-weight:700;line-height:1.3;white-space:nowrap}
+.estado::before{content:"";flex:none;box-sizing:border-box;width:18px;height:18px;border:4px solid currentColor;border-radius:50%}
+.respaldo.estado::before{background:currentColor}.sinref.estado::before{border-style:dotted}.disputa.estado::before{background:linear-gradient(90deg,currentColor 50%,transparent 50%)}
+.nombres{display:flex;flex-wrap:wrap;gap:10px 56px;margin-top:22px}.nombres dt{color:var(--suave)}
+.nombres dd{font-size:clamp(30px,3.6vw,44px);line-height:1.15}
+mark{background:var(--campo);color:var(--tinta);padding:0 .16em .04em .1em;margin-inline:-.04em;border-radius:3px}
+.ficha{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:28px 72px;margin-top:30px}
+.ficha h3,.terminos h3{font-size:19px;line-height:1.3;font-weight:700}.ficha section+section{margin-top:20px}.ficha p{max-width:62ch}
+.datos{display:grid;gap:12px;margin-bottom:24px}.datos dt{color:var(--suave);line-height:1.3}.datos dd{font-weight:500;line-height:1.35}
+.ficha ul{padding:0;list-style:none;display:grid;gap:10px;margin-top:6px}
+.ficha li{overflow-wrap:anywhere;line-height:1.35}.ficha li small{display:block;font-size:15px;color:var(--suave)}
+.versiones{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px 32px;margin-top:6px}
+.pasar{display:flex;justify-content:space-between;gap:16px;margin-top:38px}
+.pasar button{border:0;background:none;color:inherit;font:inherit;text-align:left;padding:8px 0;min-height:44px;cursor:pointer;line-height:1.3}.pasar .sigue{text-align:right}
+.pasar small{display:block;font-size:17px;font-weight:700;text-decoration:underline;text-underline-offset:.2em}.pasar button:hover small{text-decoration-thickness:3px}
+.situacion{margin-top:26px;font-size:16px;color:var(--suave)}
 
-#glosario{background:light-dark(#f1f1e8,#1f1f17);display:grid;gap:22px}#glosario h2:not(:first-child){margin-top:26px}
+#glosario{display:grid;gap:26px}
 .terminos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 48px}
-.terminos svg{width:100%;max-width:280px;margin-bottom:8px}
-.terminos path{fill:none;stroke:currentColor;stroke-width:7;stroke-linecap:round;stroke-dasharray:1;animation:traza 5s ease-in-out infinite}
-@keyframes traza{0%{stroke-dashoffset:1}35%,100%{stroke-dashoffset:0}}
-.terminos h3{font-size:22px}
-#glosario dl{display:grid;gap:12px}#glosario dl div{display:grid;grid-template-columns:170px minmax(0,1fr);gap:4px 24px}#glosario dt{font-weight:700}#glosario dd{max-width:64ch}
-footer{padding-block:32px 44px;font-size:16px;display:grid;gap:6px;color:var(--suave)}
+.terminos svg{width:100%;max-width:240px;margin-bottom:8px}
+.terminos path{fill:none;stroke:currentColor;stroke-width:7;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1}
+.terminos .visto path{stroke-dashoffset:0;transition:stroke-dashoffset 1.6s ease-in-out}
+.casos button{border:0;background:none;color:inherit;font:700 18px "Alegreya Sans",sans-serif;text-decoration:underline;text-underline-offset:.2em;min-height:44px;padding:0 6px;cursor:pointer}
+.claves{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 72px;margin-top:28px}
+.claves dl{display:grid;gap:14px;margin-top:16px}.claves dl div{display:grid;grid-template-columns:136px minmax(0,1fr);gap:2px 20px}.claves dt{font-weight:700}
 
+#otras h2{padding-inline:max(16px,calc((100vw - 1240px)/2),5vw);margin-bottom:20px}
+#otras div{display:flex;flex-wrap:wrap}
+#otras a{flex:1 1 max(300px,30%);position:relative;display:flex;flex-direction:column;justify-content:end;min-height:210px;padding:20px max(16px,2.4vw);background:var(--campo);color:var(--tinta);text-decoration:none;overflow:hidden;font-size:18px;line-height:1.3}
+#otras .nom{font-size:32px;line-height:1;margin-bottom:4px;max-width:min-content}
+#otras img{position:absolute;right:16px;bottom:16px;height:62%;max-width:46%;object-fit:contain;object-position:right bottom;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+#otras a:hover img{transform:translateX(-14px)}#otras a:hover .nom{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.14em}#otras a:focus-visible{outline-offset:-6px}
+footer{padding-block:32px 44px;font-size:16px;display:grid;gap:6px;color:var(--suave)}footer p{max-width:90ch}
+
+@media(max-width:1080px){.marca{display:block;font-size:42px;line-height:1}.marca span{display:block;font-size:21px;line-height:1.2}}
 @media(max-width:700px){
- form{flex:1 1 100%}.idiomas{order:1;flex:1 1 100%;display:grid;grid-template-columns:1fr 1.5fr}select{max-width:none}
- #escena{grid-template-columns:minmax(0,1fr) minmax(0,42%);grid-template-areas:"dato ave" "nombre nombre" "relato relato" "mandos mandos" "mapa mapa"}
- .dato{display:grid;gap:4px;padding-bottom:10px}#ave img{max-height:170px}
+ header{flex-wrap:wrap;row-gap:12px}.marca{font-size:40px}.marca span{font-size:20px}form{order:1;flex:1 1 100%}
+ #escena{grid-template-columns:minmax(0,1fr) minmax(0,42%);grid-template-areas:"dato ave" "nombre nombre" "relato relato" "mandos mandos" "mapa mapa" "notas notas"}
+ #comun{padding-bottom:10px;font-size:22px}#comun span{font-size:16px}#ave img{height:auto;aspect-ratio:44/38;max-height:150px}
  #nombre{font-size:min(17.5cqw,84px);padding-block:4px 8px}
  #mapa text{font-size:16px}#mapa .rama{font-size:15px}#nodos span{font-size:15px}
- .relato{min-height:148px}.mandos{margin-top:0}.mandos p{margin-left:0;flex-basis:100%;line-height:1.3}
- summary .a{font-size:19px;line-height:1.15}summary{grid-template-columns:74px minmax(0,1fr) 20px}summary .estado{grid-column:2;grid-row:2;justify-self:start}
- .ficha{grid-template-columns:minmax(0,1fr);padding-left:0}
- .terminos{grid-template-columns:minmax(0,1fr)}.terminos svg{max-width:200px}
- #glosario dl div{grid-template-columns:minmax(0,1fr)}
+ .relato{grid-template-columns:88px minmax(0,1fr);min-height:166px}#anio{font-size:36px}#anio.largo{font-size:21px}#resumen{font-size:20px}
+ .mandos{justify-content:start;padding:0 0 10px}#play{flex:1;max-width:200px}
+ .ficha,.terminos,.claves{grid-template-columns:minmax(0,1fr)}.terminos>div{display:grid;grid-template-columns:96px minmax(0,1fr);gap:0 18px}.terminos svg{grid-row:1/9;margin-top:6px}
+ .claves dl div{grid-template-columns:minmax(0,1fr)}
+ #otras a{min-height:132px;flex-basis:100%}#otras img{height:78%}
 }
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.terminos path{stroke-dasharray:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.terminos path{stroke-dashoffset:0}}

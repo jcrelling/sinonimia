@@ -8,57 +8,67 @@
 </head><body>
 <header>
   <a class="marca" href="#inicio">Sinonimia<span data-t="lema">Historia de un nombre</span></a>
-  <div class="idiomas">
-    <label><span data-t="sitio">Idioma del sitio</span><select id="idioma-portal"></select></label>
-    <label><span data-t="comunes">Nombres comunes</span><select id="idioma-nombres"></select></label>
-  </div>
   <form id="form-busqueda" role="search" autocomplete="off">
-    <label for="busqueda" data-t="buscar">Nombre científico, actual o anterior</label>
-    <input id="busqueda" type="text" placeholder="Por ejemplo, Carduelis magellanica" role="combobox" aria-expanded="false" aria-controls="sugerencias" autocapitalize="off" spellcheck="false">
+    <label for="busqueda" class="oculto" data-t="buscar">Nombre científico o común, actual o anterior</label>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>
+    <input id="busqueda" type="text" placeholder="Buscar un ave por cualquier nombre" role="combobox" aria-expanded="false" aria-controls="sugerencias" autocapitalize="off" spellcheck="false">
     <ul id="sugerencias" role="listbox" hidden></ul>
   </form>
+  <details class="idiomas">
+    <summary data-t="idiomas">Idiomas</summary>
+    <div>
+      <label><span data-t="sitio">Idioma del sitio</span><select id="idioma-portal"></select></label>
+      <label><span data-t="comunes">Nombres comunes</span><select id="idioma-nombres"></select></label>
+      <p data-t="ayuda">Si un ave no tiene nombre en ese idioma, aparece en inglés.</p>
+    </div>
+  </details>
 </header>
 <main>
   <section id="escena" aria-label="Evolución del nombre">
-    <div class="dato"><p id="comun"></p><p id="anio"></p></div>
+    <p id="comun"></p>
     <div id="ave" aria-hidden="true"><img alt="" hidden></div>
     <h1 id="nombre"></h1>
-    <div class="relato"><p id="tipo"></p><p id="resumen" aria-live="polite"></p>
-      <a id="ver" href="#cambios" data-t="ver">Ver motivo y documentos</a> <a id="ficha" href="#" hidden></a></div>
-    <div id="mapa" role="group" aria-label="Línea de tiempo de los cambios"><svg aria-hidden="true"></svg><div id="nodos"></div></div>
+    <div class="relato"><p id="anio"></p><div><p id="tipo"></p><p id="resumen" aria-live="polite"></p>
+      <a id="ver" href="#cambios" data-t="ver">Ver motivo y documentos</a> <a id="ficha" href="#" hidden></a></div></div>
     <div class="mandos">
       <button id="anterior" type="button" aria-label="Cambio anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
       <button id="play" type="button">Reproducir</button>
       <button id="siguiente" type="button" aria-label="Cambio siguiente"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
-      <p><span data-t="escala">Las distancias entre años no están a escala.</span><span id="nota-paralelo" data-t="paralelo"> La línea punteada marca un nombre que convivió con el principal.</span><span id="nota-ramas" data-t="ramas"> Las líneas finas son otras especies: tocá una para seguirla.</span></p>
     </div>
+    <div id="mapa" role="group" aria-label="Línea de tiempo de los cambios"><svg aria-hidden="true"></svg><div id="nodos"></div></div>
+    <p id="notas"><span data-t="escala">Las distancias entre años no están a escala.</span><span id="nota-paralelo" data-t="paralelo"> La línea punteada marca un nombre que convivió con el principal.</span><span id="nota-ramas" data-t="ramas"> Las líneas finas son otras especies: tocá una para seguirla.</span></p>
   </section>
 
   <section id="cambios" class="cuerpo">
-    <div class="cab"><h2 data-t="cambios">Qué cambió y quién lo decidió</h2><p id="vigencia"></p>
-    <p id="borrador" data-t="borrador">Ficha en borrador: todavía no fue revisada.</p>
-    <p id="sin-traducir" hidden></p></div>
-    <div id="lista"></div>
+    <div id="detalle"></div>
+    <p class="situacion"><span id="vigencia"></span> <span id="borrador" data-t="borrador">Ficha en borrador: todavía no fue revisada.</span> <span id="sin-traducir" hidden></span></p>
   </section>
 
   <section id="glosario" class="cuerpo">
     <h2 data-t="porque">Por qué cambia un nombre</h2>
     <div class="terminos">
-      <div><svg viewBox="0 0 240 100" aria-hidden="true"><path pathLength="1" d="M8 50H90C130 50 130 20 170 20H232"/><path pathLength="1" d="M8 50H90C130 50 130 80 170 80H232"/></svg><h3>Split</h3><p data-t="dSplit">Una especie se separa en dos o más. Suele pasar cuando se descubre que poblaciones parecidas son linajes distintos.</p></div>
-      <div><svg viewBox="0 0 240 100" aria-hidden="true"><path pathLength="1" d="M8 20H70C110 20 110 50 150 50H232"/><path pathLength="1" d="M8 80H70C110 80 110 50 150 50H232"/></svg><h3>Lump</h3><p data-t="dLump">Dos o más especies se unen en una. Queda el nombre publicado primero, salvo excepciones.</p></div>
-      <div><svg viewBox="0 0 240 100" aria-hidden="true"><path pathLength="1" d="M8 80H80C120 80 120 20 160 20H232"/></svg><h3 data-t="genero">Cambio de género</h3><p data-t="dGenero">La especie es la misma, pero se la agrupa con otros parientes. Cambia la primera palabra del nombre y a veces la terminación de la segunda.</p></div>
+      <div><svg viewBox="0 0 240 100" aria-hidden="true"><path pathLength="1" d="M8 50H90C130 50 130 20 170 20H232"/><path pathLength="1" d="M8 50H90C130 50 130 80 170 80H232"/></svg><h3>Split</h3><p data-t="dSplit">Una especie se separa en dos o más. Suele pasar cuando se descubre que poblaciones parecidas son linajes distintos.</p><p class="casos" data-tipo="split"></p></div>
+      <div><svg viewBox="0 0 240 100" aria-hidden="true"><path pathLength="1" d="M8 20H70C110 20 110 50 150 50H232"/><path pathLength="1" d="M8 80H70C110 80 110 50 150 50H232"/></svg><h3>Lump</h3><p data-t="dLump">Dos o más especies se unen en una. Queda el nombre publicado primero, salvo excepciones.</p><p class="casos" data-tipo="lump"></p></div>
+      <div><svg viewBox="0 0 240 100" aria-hidden="true"><path pathLength="1" d="M8 80H80C120 80 120 20 160 20H232"/></svg><h3 data-t="genero">Cambio de género</h3><p data-t="dGenero">La especie es la misma, pero se la agrupa con otros parientes. Cambia la primera palabra del nombre y a veces la terminación de la segunda.</p><p class="casos" data-tipo="genero"></p></div>
     </div>
+    <div class="claves"><div>
     <h2 data-t="quienes">Quién decide</h2>
     <dl><div><dt>AviList</dt><dd data-t="avilist">La lista que toma este sitio como base. Reúne a los equipos de las principales listas mundiales de aves y se actualiza en octubre. Su primera versión es de 2025.</dd></div>
     <div><dt>eBird/Clements</dt><dd data-t="ebird">La lista que usa eBird. Antes de 2025, este sitio la toma como guía para seguir los cambios de cada año.</dd></div>
     <div><dt>SACC</dt><dd data-t="sacc">El comité que clasifica las aves de Sudamérica. Vota propuestas públicas y no siempre coincide con las listas mundiales.</dd></div>
     <div><dt>NACC</dt><dd data-t="nacc">El comité equivalente para América del Norte y Central.</dd></div></dl>
+    </div><div>
     <h2 data-t="marcas">Cómo se marca cada cambio</h2>
     <dl><div><dt><span class="estado respaldo" data-t="respaldo">Con respaldo</span></dt><dd data-t="dRespaldo">Hay al menos una fuente consultada que documenta el cambio.</dd></div>
     <div><dt><span class="estado sinref" data-t="sinref">Sin referencia</span></dt><dd data-t="dSinref">El cambio ocurrió, pero falta el documento que lo decidió.</dd></div>
     <div><dt><span class="estado disputa" data-t="disputa">En disputa</span></dt><dd data-t="dDisputa">Las autoridades o las fuentes se contradicen. Se muestran las versiones.</dd></div>
     <div><dt><span class="estado pendiente" data-t="pendiente">Pendiente</span></dt><dd data-t="dPendiente">Hay una propuesta, pero no un resultado confirmado.</dd></div></dl>
+    </div></div>
   </section>
+  <nav id="otras" aria-labelledby="titulo-otras" hidden>
+    <h2 id="titulo-otras" data-t="otras">Otras historias</h2>
+    <div></div>
+  </nav>
 </main>
 <footer><p data-t="credito">Los nombres vigentes siguen a AviList Core Team, 2026, <a href="https://doi.org/10.2173/avilist.v2026" target="_blank" rel="noopener">AviList: The Global Avian Checklist, v2026</a>, con licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener">CC BY 4.0</a>. De esa lista se toman datos de cada especie; los textos y las líneas de tiempo son de este sitio.</p><p data-t="creditoComunes">Los nombres comunes, salvo los nombres en inglés de AviList, vienen de los conjuntos regionales de eBird, consultados en el explorador de AviList.</p><p data-t="independiente">Proyecto personal e independiente. No es un producto de AviList, de eBird ni del Cornell Lab of Ornithology, ni cuenta con su respaldo.</p><p data-t="prueba">Versión de prueba.</p></footer>
 <script src="textos.js"></script>

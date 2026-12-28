@@ -141,10 +141,12 @@ function marcar(){
 function ir(i,animar=!quieto.matches){
   activa=null;presentar();$('#ficha').hidden=true;
   paso=Math.max(0,Math.min(i,esp.cambios.length-1));const c=esp.cambios[paso];
-  $('#anio').textContent=fecha(c.anio);$('#tipo').textContent=T.tipo[c.tipo]+(c.estado==='respaldo'?'':'. '+T.estado[c.estado]);
+  ponerAnio(fecha(c.anio));$('#tipo').textContent=T.tipo[c.tipo]+(c.estado==='respaldo'?'':'. '+T.estado[c.estado]);
   $('#resumen').replaceChildren(...rico(tr(c.resumen)));
-  ponerNombre(c.nombre,animar);marcar();
+  ponerNombre(c.nombre,animar);marcar();detallar();
   $('#anterior').disabled=paso===0;$('#siguiente').disabled=paso===esp.cambios.length-1}
+// "antes de 1940" → "antes de" chico, 1940 grande
+function ponerAnio(t){const m=t.match(/^(.+) (\d{4})$/);$('#anio').replaceChildren(...(m?[el('small','',m[1]+' '),m[2]]:[t]));$('#anio').classList.toggle('largo',!m&&t.length>5)}
 // Encabezado: la especie de la ficha o, en una rama, de dónde sale
 function presentar(rama){$('#comun').replaceChildren(...(rama?[T.otra,el('span','',T.enHistoria(esp.nombre))]:[comunDe(esp),esp.familia?el('span','',T.familia(esp.familia)):'']))}
 // Nombre común en el idioma elegido; si la especie no tiene, en inglés. "lang" es para los lectores de pantalla.
@@ -152,7 +154,7 @@ function comunDe(x){const k=x.comunes?.[nombres]?nombres:'en',n=x.comunes?.[k]??
 function irRama(i,hoy=false,animar=!quieto.matches){
   const r=ramas[i],C=esp.cambios,sale=r.desde!=null,c=C[r.desde??r.hasta],nombre=hoy?r.hoy:r.nombre;
   activa={i,hoy};paso=hoy?C.length-1:r.desde??r.hasta;presentar(true);
-  $('#anio').textContent=hoy?T.Hoy:sale||/^antes/.test(c.anio)?fecha(c.anio):T.hasta(fecha(c.anio));
+  ponerAnio(hoy?T.Hoy:sale||/^antes/.test(c.anio)?fecha(c.anio):T.hasta(fecha(c.anio)));
   $('#tipo').textContent=(hoy?T.actual:sale?T.surge:T.entra)+(hoy||c.estado==='respaldo'?'':'. '+T.estado[c.estado]);
   const ficha=fichaDe(r);
   const texto=hoy?T.fueSplit(r.nombre,fecha(c.anio))
@@ -161,7 +163,7 @@ function irRama(i,hoy=false,animar=!quieto.matches){
     :T.formaba(fecha(c.anio),r.antes);
   $('#resumen').replaceChildren(...rico(texto+(ficha?'':' '+T.sinFicha)));
   const a=$('#ficha');a.hidden=!ficha;if(ficha){a.href='#'+ficha.slug;a.textContent=T.abrir}
-  ponerNombre(nombre,animar);marcar();
+  ponerNombre(nombre,animar);marcar();detallar();
   $('#anterior').disabled=!sale;$('#siguiente').disabled=r.hasta==null&&(hoy||!r.hoy)}
 const fichaDe=r=>indice.find(x=>x.slug!==esp.slug&&(x.nombre===r.nombre||x.nombre===r.hoy));
 const vieneDe=r=>r.desde==null?fichaDe(r):null; // especie que entra en un lump y tiene ficha: se abre su historia
@@ -183,22 +185,46 @@ $('#play').onclick=()=>reloj?parar():reproducir();
 $('#anterior').onclick=()=>mover(-1);
 $('#siguiente').onclick=()=>mover(1);
 $('#escena').addEventListener('keydown',e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(!d)return;e.preventDefault();mover(d);if(e.target.closest('#nodos'))$('#nodos [aria-current]')?.focus()});
-$('#ver').onclick=e=>{e.preventDefault();parar();const r=activa&&ramas[activa.i],d=$('#lista').children[r?r.desde??r.hasta:paso];d.open=true;d.scrollIntoView({behavior:quieto.matches?'auto':'smooth',block:'start'});d.firstChild.focus({preventScroll:true})};
+$('#ver').onclick=e=>{e.preventDefault();parar();verDetalle()};
 
-/* ---------- Detalle de cada cambio ---------- */
-function listar(){
-  $('#lista').replaceChildren(...esp.cambios.map(c=>{
-    const bloque=(t,...h)=>el('section','',el('h3','',t),...h);
-    const sum=el('summary','',el('span','a',fecha(c.anio)),el('span','',el('span','nom',c.nombre),el('span','k',T.tipo[c.tipo])),el('span','estado '+c.estado,T.estado[c.estado]));
-    const izq=el('div','',bloque(T.que,el('p','',...rico(tr(c.detalle)))));
-    if(c.hermanas)izq.append(bloque(T.hermanas[c.tipo],el('p','',...c.hermanas.flatMap((n,i)=>[i?', ':'',el('i','',n),...(c.hermanasHoy?.[n]?[` (${T.hoy} `,el('i','',c.hermanasHoy[n]),')']:[])]))));
-    if(c.motivo)izq.append(bloque(T.porque,el('p','',...rico(tr(c.motivo)))));
-    if(c.sinMotivo)izq.append(bloque(T.porqueSin,el('p','',...rico(tr(c.sinMotivo)))));
-    if(c.versiones)izq.append(bloque(T.versiones,...c.versiones.map(v=>el('div','version',el('b','',tr(v.q)),...rico(tr(v.t))))));
-    izq.append(bloque(T.documentos,el('ul','',...c.docs.map(d=>{let t=tr(d.t);if(d.u){t=el('a','',t);t.href=d.u;t.target='_blank';t.rel='noopener'}
-      return el('li','',t,d.v?null:el('small','',T.citado))}))));
-    const dl=el('dl');[[T.quien,tr(c.autoridad)],[T.fecha,tr(c.decision)||T.sinref],[T.enEbird,tr(c.ebird)||T.anteriorEbird]].forEach(([k,v])=>dl.append(el('div','',el('dt','',k),el('dd','',v))));
-    return el('details','',sum,el('div','ficha',izq,dl))}))}
+/* ---------- Detalle: siempre el del cambio en el que está la línea de tiempo ---------- */
+function detallar(){
+  const C=esp.cambios,c=C[paso];let k=paso-1;while(k>0&&C[k].paralelo)k--;const antes=C[k]?.nombre;
+  const bloque=(t,...h)=>el('section','',el('h3','',t),...h);
+  const fila=(t,...h)=>el('div','',el('dt','',t),el('dd','nom',...h));
+  const nombresDe=el('dl','nombres'); // qué nombre había, cuál quedó y qué palabra cambió
+  if(!antes||antes===c.nombre)nombresDe.append(fila(antes?T.igual:T.nombreSolo,c.nombre));
+  else{const viejas=antes.split(' ');nombresDe.append(fila(T.nombreAntes,antes),fila(T.nombreDespues,...c.nombre.split(' ').flatMap((p,i)=>[i?' ':'',p===viejas[i]?p:el('mark','',p)])))}
+  const h=el('h2','',fecha(c.anio).replace(/^./,l=>l.toUpperCase()),el('span','',T.tipo[c.tipo]));h.tabIndex=-1;
+  const izq=el('div','',bloque(T.que,el('p','',...rico(tr(c.detalle)))));
+  if(c.hermanas)izq.append(bloque(T.hermanas[c.tipo],el('p','',...c.hermanas.flatMap((n,i)=>[i?', ':'',el('i','',n),...(c.hermanasHoy?.[n]?[` (${T.hoy} `,el('i','',c.hermanasHoy[n]),')']:[])]))));
+  if(c.motivo)izq.append(bloque(T.porque,el('p','',...rico(tr(c.motivo)))));
+  if(c.sinMotivo)izq.append(bloque(T.porqueSin,el('p','',...rico(tr(c.sinMotivo)))));
+  if(c.versiones)izq.append(bloque(T.versiones,el('div','versiones',...c.versiones.map(v=>el('div','',el('b','',tr(v.q)),el('p','',...rico(tr(v.t))))))));
+  const datos=el('dl','datos');[[T.quien,tr(c.autoridad)],[T.fecha,tr(c.decision)||T.sinref],[T.enEbird,tr(c.ebird)||T.anteriorEbird]].forEach(([k,v])=>datos.append(el('div','',el('dt','',k),el('dd','',v))));
+  const der=el('div','',datos,bloque(T.documentos,el('ul','',...c.docs.map(d=>{let t=tr(d.t);if(d.u){t=el('a','',t);t.href=d.u;t.target='_blank';t.rel='noopener'}
+    return el('li','',t,d.v?null:el('small','',T.citado))}))));
+  const pasar=(i,t,clase)=>{if(!C[i])return el('span');const b=el('button',clase,el('small','',t),`${fecha(C[i].anio)}, `,el('span','nom',C[i].nombre));b.type='button';
+    b.onclick=()=>{parar();ir(i);verDetalle()};return b};
+  $('#detalle').replaceChildren(el('div','titular',h,el('span','estado '+c.estado,T.estado[c.estado])),nombresDe,el('div','ficha',izq,der),
+    el('div','pasar',pasar(paso-1,T.anterior,''),pasar(paso+1,T.siguiente,'sigue')))}
+function verDetalle(){$('#cambios').scrollIntoView({behavior:quieto.matches?'auto':'smooth',block:'start'});$('#detalle h2').focus({preventScroll:true})}
+// Si alguien baja a leer, la reproducción se detiene para no cambiarle el texto
+new IntersectionObserver(([e])=>{if(e.isIntersecting&&reloj)parar()},{rootMargin:'0px 0px -55% 0px'}).observe($('#cambios'));
+
+/* ---------- Glosario: cada término lleva a los pasos de esta historia donde ocurre ---------- */
+function casos(){document.querySelectorAll('.casos').forEach(p=>{
+  const l=esp.cambios.map((c,i)=>({c,i})).filter(({c})=>c.tipo===p.dataset.tipo);p.hidden=!l.length;
+  p.replaceChildren(T.casos+' ',...l.map(({c,i})=>{const b=el('button','',fecha(c.anio));b.type='button';b.onclick=()=>{parar();ir(i);scrollTo({top:0,behavior:quieto.matches?'auto':'smooth'})};return b}))})}
+const ojo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visto');ojo.unobserve(e.target)}}),{threshold:.6});
+document.querySelectorAll('.terminos svg').forEach(s=>ojo.observe(s));
+
+/* ---------- Otras historias: primero las de la misma familia ---------- */
+function otras(){
+  const l=indice.filter(x=>x.slug!==esp.slug).sort((a,b)=>(b.familia===esp.familia)-(a.familia===esp.familia)).slice(0,5);
+  $('#otras').hidden=!l.length;
+  $('#otras div').replaceChildren(...l.map(x=>{const a=el('a','',el('span','nom',x.nombre),comunDe(x)),i=el('img');a.href='#'+x.slug;pintarFondo(x,a.style);
+    i.alt='';i.loading='lazy';i.onerror=()=>i.remove();i.src=`img/${x.slug}.webp`;a.append(i);return a}))}
 
 /* ---------- Imagen: img/<archivo de la ficha>; si no existe, la silueta genérica ---------- */
 const GENERICA='generica.webp',foto=$('#ave img');
@@ -214,9 +240,9 @@ function oscuro(c){const [r,g,b]=[1,3,5].map(i=>{const v=parseInt(c.slice(i,i+2)
 function calculado(familia){ // mismo nombre, mismo color; siempre oscuro para que el texto claro se lea
   let n=0;for(const l of familia||'')n=(n*31+l.charCodeAt(0))>>>0;
   return familia?`hsl(${n%360} 42% 27%)`:'#45463b'}
-function pintarFondo(e){
-  const c=hex(e.color)||hex(familias[e.familia]),noche=!c||oscuro(c),s=raiz.style;
-  s.setProperty('--campo',c||calculado(e.familia));s.setProperty('--tinta',noche?'#fff':'#1b1c12');s.setProperty('--punto',noche?'#ffc67e':'#fff')}
+function pintarFondo(e,s=raiz.style){
+  const c=hex(e.color)||hex(familias[e.familia]),noche=!c||oscuro(c);
+  s.setProperty('--campo',c||calculado(e.familia));s.setProperty('--tinta',noche?'#fff':'#1b1c12');s.setProperty('--punto',noche?'#ffc67e':'#fff');s.setProperty('--contra',noche?'#000':'#fff')}
 
 /* ---------- Carga y rutas ---------- */
 async function abrir(slug){
@@ -233,9 +259,9 @@ async function abrir(slug){
 function textosFicha(){ // lo que depende de la ficha y del idioma del portal
   $('#vigencia').textContent=T.vigente(esp.vigencia);
   $('#sin-traducir').textContent=T.sinTraducir;$('#sin-traducir').hidden=idioma==='es'||esp.cambios.every(c=>c.resumen?.[idioma]);
-  ramas=armarRamas(esp.cambios);listar()}
+  ramas=armarRamas(esp.cambios);casos();otras()}
 const ruta=()=>{const h=location.hash.slice(1);if(h==='cambios'||h==='glosario')return esp?null:indice[0].slug;return indice.some(x=>x.slug===h)?h:indice[0].slug};
-addEventListener('hashchange',()=>{const r=ruta();if(r&&r!==esp?.slug)abrir(r)});
+addEventListener('hashchange',()=>{const r=ruta();if(r&&r!==esp?.slug){abrir(r);scrollTo({top:0,behavior:'instant'})}});
 
 /* ---------- Búsqueda: también encuentra nombres anteriores ---------- */
 const inp=$('#busqueda'),ul=$('#sugerencias');let op=[],sel=-1;
@@ -244,7 +270,7 @@ function sugerir(){
   const q=llano(inp.value);
   op=indice.map(x=>({...x,via:q&&!llano(x.nombre).includes(q)?x.anteriores.find(a=>llano(a).includes(q)):null,
     // si coincide un nombre común de otro idioma, se lo muestra al lado
-    otro:q&&!llano(comunDe(x).textContent).includes(q)?Object.values(x.comunes).find(n=>llano(n).includes(q)):null})).filter(x=>!q||x.via||x.otro||llano(x.nombre+' '+comunDe(x).textContent).includes(q));
+    otro:q&&!llano(comunDe(x).textContent).includes(q)?Object.values(x.comunes).find(n=>llano(n).includes(q)):null})).filter(x=>!q||x.via||x.otro||llano(x.nombre+' '+comunDe(x).textContent).includes(q)).slice(0,8);
   sel=q&&op.length?0:-1;
   ul.replaceChildren(...(op.length?op.map((x,i)=>{const li=el('li','',el('span','nom',x.nombre),el('small','',x.via?T.antes(x.via)+' ':null,comunDe(x),!x.via&&x.otro&&!llano(x.nombre).includes(q)?` (${x.otro})`:null));li.id='op'+i;li.setAttribute('role','option');li.onpointerdown=e=>{e.preventDefault();elegir(i)};return li})
     :[el('li','nada',T.noHay(indice.map(x=>x.nombre).join(', ')))]));
@@ -278,12 +304,14 @@ function ponerIdioma(k){
   $('#play').textContent=reloj?T.pausar:T.reproducir;
   if(indice.length)listarNombres();
   if(!esp)return;
-  const abiertos=[...$('#lista').children].map(d=>d.open),a=activa;
-  textosFicha();[...$('#lista').children].forEach((d,i)=>d.open=abiertos[i]);
+  const a=activa;textosFicha();
   dibujarMapa();a?irRama(a.i,a.hoy,false):ir(paso,false)}
 llenar($('#idioma-portal'),Object.entries(TEXTOS).map(([k,t])=>[k,t.idioma]),idiomaInicial());
 $('#idioma-portal').onchange=e=>{ponerIdioma(e.target.value);guardar('portal',idioma)};
-$('#idioma-nombres').onchange=e=>{nombres=e.target.value;guardar('nombres',nombres);if(esp)presentar(!!activa)};
+$('#idioma-nombres').onchange=e=>{nombres=e.target.value;guardar('nombres',nombres);if(esp){presentar(!!activa);otras()}};
+const menu=$('.idiomas'); // se cierra al tocar afuera o con Escape
+document.addEventListener('pointerdown',e=>{if(!menu.contains(e.target))menu.open=false});
+menu.addEventListener('keydown',e=>{if(e.key==='Escape'){menu.open=false;menu.firstElementChild.focus()}});
 ponerIdioma(idiomaInicial());
 
 const ro=new ResizeObserver(dibujarMapa);ro.observe($('#mapa'));
