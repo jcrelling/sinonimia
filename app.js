@@ -176,15 +176,19 @@ function mover(d){ // avanza o retrocede por la línea en la que se está
   if(d>0){if(r.hoy&&!activa.hoy&&r.hasta==null)irRama(activa.i,true);else if(r.hasta!=null)ir(r.hasta)}
   else if(activa.hoy)irRama(activa.i);
   else if(r.desde!=null){let i=r.desde-1;while(i>0&&esp.cambios[i].paralelo)i--;ir(i)}}
-function parar(){clearInterval(reloj);reloj=0;$('#play').textContent=T.reproducir}
+function parar(){clearTimeout(reloj);reloj=0;$('#play').textContent=T.reproducir;$('#resumen').ariaLive='polite'}
 function reproducir(){
+  if(esp.cambios.length<2)return; // con un solo paso no hay nada que recorrer
   if(activa||paso===esp.cambios.length-1)ir(0);
-  $('#play').textContent=T.pausar;clearInterval(reloj);
-  reloj=setInterval(()=>{ir(paso+1);if(paso===esp.cambios.length-1)parar()},3200)}
+  $('#play').textContent=T.pausar;clearTimeout(reloj);$('#resumen').ariaLive='off'; // en bucle, un lector de pantalla no terminaría nunca
+  const seguir=()=>{const final=paso===esp.cambios.length-1; // al llegar al nombre actual espera un poco más y vuelve a empezar
+    reloj=setTimeout(()=>{ir(final?0:paso+1);seguir()},final?5500:3200)};
+  seguir()}
 $('#play').onclick=()=>reloj?parar():reproducir();
 $('#anterior').onclick=()=>mover(-1);
 $('#siguiente').onclick=()=>mover(1);
 $('#escena').addEventListener('keydown',e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(!d)return;e.preventDefault();mover(d);if(e.target.closest('#nodos'))$('#nodos [aria-current]')?.focus()});
+$('#cambios').addEventListener('focusin',()=>{if(reloj)parar()}); // quien entra al detalle con el teclado no lo pierde
 $('#ver').onclick=e=>{e.preventDefault();parar();verDetalle()};
 
 /* ---------- Detalle: siempre el del cambio en el que está la línea de tiempo ---------- */
@@ -277,7 +281,7 @@ async function abrir(slug,uso){
   $('#nombre').replaceChildren();delete $('#nombre').dataset.n;
   // la palabra más larga de toda la historia fija el tamaño del nombre, para que no salte de un paso a otro
   $('#nombre').style.setProperty('--largo',Math.max(...esp.cambios.flatMap(c=>[c.nombre,...c.hermanas??[],...Object.values(c.hermanasHoy??{})]).flatMap(n=>n.split(' ')).map(p=>p.length)));
-  paso=0;activa=null;textosFicha();dibujarMapa();
+  paso=0;activa=null;$('#play').disabled=esp.cambios.length<2;textosFicha();dibujarMapa();
   if(uso&&irUso(uso))return;
   if(quieto.matches)ir(esp.cambios.length-1);else{ir(0,false);reproducir()}}
 // #especie/nombre-anterior: abre la historia en el momento en que llevaba ese nombre
@@ -291,7 +295,16 @@ function textosFicha(){ // lo que depende de la ficha y del idioma del portal
   $('#vigencia').textContent=T.vigente(esp.vigencia);
   $('#sin-traducir').textContent=T.sinTraducir;$('#sin-traducir').hidden=idioma==='es'||esp.cambios.every(c=>c.resumen?.[idioma]);
   ramas=armarRamas(esp.cambios);casos();otras();citar()}
-const ruta=()=>{const h=location.hash.slice(1).split('/')[0];if(h==='cambios'||h==='glosario'||h==='citar')return esp?null:indice[0].slug;return indice.some(x=>x.slug===h)?h:indice[0].slug};
+// Sin una especie en la dirección (la raíz o el nombre del sitio), se muestra una al azar
+function azar(){const l=indice.filter(x=>x.slug!==esp?.slug);return(l[Math.floor(Math.random()*l.length)]??indice[0]).slug}
+function ruta(){
+  const h=location.hash.slice(1).split('/')[0];if(indice.some(x=>x.slug===h))return h;
+  if(esp&&['cambios','glosario','citar'].includes(h))return null;
+  // se recuerda en el historial: con el botón Atrás vuelve la misma; al recargar, sale otra
+  const previa=esp&&history.state?.azar,s=indice.some(x=>x.slug===previa)?previa:azar();
+  try{history.replaceState({azar:s},'')}catch{}
+  return s}
+$('.marca').onclick=e=>{if(!esp||location.hash!=='#inicio')return;e.preventDefault();history.replaceState(null,'');dispatchEvent(new Event('hashchange'))};
 const usoRuta=()=>location.hash.split('/')[1];
 addEventListener('hashchange',()=>{const r=ruta(),u=usoRuta();if(!r)return;
   if(r!==esp?.slug)abrir(r,u);else if(!u||!irUso(u)){parar();ir(0);reproducir()}
@@ -342,8 +355,20 @@ const guardado=k=>{try{return localStorage.getItem('sinonimia-'+k)}catch{}},guar
 const preferidos=navigator.languages?.length?navigator.languages:[navigator.language||'en'];
 function llenar(sel,opciones,valor){sel.replaceChildren(...opciones.map(([v,t])=>{const o=el('option','',t);o.value=v;return o}));sel.value=valor}
 function idiomaInicial(){const g=guardado('portal');return TEXTOS[g]?g:preferidos.map(l=>l.slice(0,2)).find(l=>TEXTOS[l])??'en'}
-function nombresIniciales(){ // es-AR → es_AR; si no hay nombres de ese país, los del idioma; si tampoco, inglés
+/* Los nombres comunes arrancan con el conjunto más cercano al lugar. El lugar sale de la zona horaria del equipo:
+   no pide permiso ni consulta a nadie. Donde no hay conjunto propio va el del país vecino más cercano. */
+const ZONAS={
+  es_AR:'Argentina Buenos_Aires Cordoba Rosario Jujuy Catamarca Mendoza',es_BO:'La_Paz',es_CL:'Santiago Coyhaique Punta_Arenas Easter Chile',es_CR:'Costa_Rica',es_CU:'Havana Cuba',es_DO:'Santo_Domingo',
+  es_EC:'Guayaquil Galapagos Bogota',es_ES:'Madrid Ceuta Canary',es_HN:'Tegucigalpa Guatemala El_Salvador Managua',
+  es_MX:'Mexico_City Cancun Merida Monterrey Matamoros Chihuahua Ciudad_Juarez Ojinaga Mazatlan Bahia_Banderas Hermosillo Tijuana Ensenada Santa_Isabel Mexico',
+  es_PA:'Panama',es_PE:'Lima',es_PR:'Puerto_Rico',es_PY:'Asuncion',es_UY:'Montevideo',es_VE:'Caracas',
+  pt_BR:'Noronha Belem Fortaleza Recife Araguaina Maceio Bahia Sao_Paulo Campo_Grande Cuiaba Santarem Porto_Velho Boa_Vista Manaus Eirunepe Rio_Branco Porto_Acre Brazil',
+  pt_PT:'Lisbon Madeira Azores Portugal',fr:'Paris Monaco Brussels Luxembourg',de:'Berlin Busingen Vienna Zurich Vaduz',it:'Rome San_Marino Vatican'};
+function nombresDelLugar(){let z='';try{z=Intl.DateTimeFormat().resolvedOptions().timeZone??''}catch{}
+  const partes=z.split('/').slice(0,3);return Object.keys(ZONAS).find(k=>ZONAS[k].split(' ').some(c=>partes.includes(c)))}
+function nombresIniciales(){ // lo elegido a mano; si no, el lugar; si no, el idioma del navegador; si tampoco, inglés
   const hay=codigos(),g=guardado('nombres');if(hay.includes(g))return g;
+  const lugar=nombresDelLugar();if(hay.includes(lugar))return lugar;
   for(const l of preferidos){const [a,b]=l.split('-'),k=[`${a}_${b}`,a,a==='pt'?'pt_BR':''].find(x=>hay.includes(x));if(k)return k}
   return'en'}
 const codigos=()=>[...new Set(indice.flatMap(x=>Object.keys(x.comunes)))];
