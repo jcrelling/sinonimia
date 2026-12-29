@@ -1,6 +1,10 @@
 {
  "slug": "nothoprocta-ornata",
  "nombre": "Nothoprocta ornata",
+ "otrosNombres": [
+  "Nothoprocta branickii",
+  "Nothoprocta kalinowskii"
+ ],
  "comunes": {
   "en": "Ornate Tinamou",
   "es": "Tinamú pisacca",

@@ -1,6 +1,9 @@
 {
  "slug": "chloephaga-picta",
  "nombre": "Chloephaga picta",
+ "otrosNombres": [
+  "Chloephaga dispar"
+ ],
  "comunes": {
   "en": "Upland Goose",
   "es": "Cauquén común",

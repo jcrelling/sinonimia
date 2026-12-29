@@ -1,6 +1,9 @@
 {
  "slug": "tachyeres-pteneres",
  "nombre": "Tachyeres pteneres",
+ "otrosNombres": [
+  "Tachyeres brachypterus"
+ ],
  "comunes": {
   "en": "Fuegian Steamer Duck",
   "es": "Quetro austral",

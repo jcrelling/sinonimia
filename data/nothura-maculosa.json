@@ -1,6 +1,9 @@
 {
  "slug": "nothura-maculosa",
  "nombre": "Nothura maculosa",
+ "otrosNombres": [
+  "Nothura chacoensis"
+ ],
  "comunes": {
   "en": "Spotted Nothura",
   "es": "Tinamú manchado",

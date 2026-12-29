@@ -1,6 +1,9 @@
 {
  "slug": "furnarius-rufus",
  "nombre": "Furnarius rufus",
+ "otrosNombres": [
+  "Furnarius albogularis"
+ ],
  "comunes": {
   "en": "Rufous Hornero",
   "es": "Hornero común",

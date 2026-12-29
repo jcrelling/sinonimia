@@ -1,6 +1,9 @@
 {
  "slug": "rhea-americana",
  "nombre": "Rhea americana",
+ "otrosNombres": [
+  "Rhea macrorhyncha"
+ ],
  "comunes": {
   "en": "Greater Rhea",
   "es": "Ñandú común",

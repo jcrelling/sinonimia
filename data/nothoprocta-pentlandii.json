@@ -1,6 +1,11 @@
 {
  "slug": "nothoprocta-pentlandii",
  "nombre": "Nothoprocta pentlandii",
+ "otrosNombres": [
+  "Nothoprocta ambigua",
+  "Nothoprocta oustaleti",
+  "Nothoprocta fulvescens"
+ ],
  "comunes": {
   "en": "Andean Tinamou",
   "es": "Tinamú andino",

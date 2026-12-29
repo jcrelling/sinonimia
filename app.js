@@ -515,12 +515,11 @@ lista.addEventListener('keydown',e=>{if(!['ArrowDown','ArrowUp','Home','End'].in
    y después, agrupados por nombre, sus otros usos, con los años que duró cada uno. */
 const inp=$('#busqueda'),ul=$('#sugerencias');let op=[],sel=-1;
 const llano=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\s+/g,' ').trim();
-function periodo(e,nombre){ // qué relación tuvo la especie con ese nombre, según su ficha
-  const l=e.cambios.filter(c=>!c.paralelo),t=[];
-  l.forEach((c,i)=>{if(c.nombre!==nombre||l[i-1]?.nombre===nombre)return;const f=l.slice(i).find(x=>x.nombre!==nombre);t.push(`${fecha(c.anio)}–${f?fecha(f.anio):T.hoy}`)});
-  if(t.length)return t;
-  const p=e.cambios.find(c=>c.paralelo&&c.nombre===nombre);if(p)return[T.alternativo,fecha(p.anio)];
-  const u=e.cambios.find(c=>c.tipo==='lump'&&c.hermanas?.includes(nombre));if(u)return[T.unida,fecha(u.anio)];
+function periodo(x,nombre){ // qué relación tuvo la especie con ese nombre. El dato lo calcula scripts/indice.mjs a partir de la ficha
+  const p=x.periodos?.[nombre];if(!p)return[]; // falta correr indice.mjs: no se afirma nada
+  if(p.tramos)return p.tramos.map(([a,b])=>`${fecha(a)}–${b?fecha(b):T.hoy}`);
+  if(p.paralelo)return[T.alternativo,fecha(p.paralelo)];
+  if(p.lump)return[T.unida,fecha(p.lump)];
   return[T.sinonimo]}
 // "T. aedon", "T aedon" o "Tr. aedon": inicial del género y comienzo de la especie. Solo para nombres científicos.
 const abreviado=q=>q.match(/^([a-z]{1,3})\. ?(.*)$/)??q.match(/^([a-z]) (.+)$/);
@@ -544,12 +543,11 @@ function sugerir(){
   const q=llano(inp.value);let va=coincide,{actuales,grupos}=buscar(q,va);
   const cerca=!actuales.length&&!grupos.size;if(cerca)({actuales,grupos}=buscar(q,va=parecido));
   op=[];const filas=[],nota=(clase,...h)=>{const t=el('li',clase,...h);t.setAttribute('role','presentation');filas.push(t)};
-  const fila=(x,uso)=>{const i=op.push({slug:x.slug,uso})-1,cuando=el('span','cuando',...(!uso&&grupos.size?[T.actual]:[]));
+  const fila=(x,uso)=>{const i=op.push({slug:x.slug,uso})-1,cuando=el('span','cuando',...(uso?periodo(x,uso).map(t=>el('span','',t)):grupos.size?[T.actual]:[]));
     // si solo coincide un nombre común de otro idioma, se lo muestra al lado
     const otro=!uso&&q&&!va(q,x.nombre,true)&&!va(q,comunDe(x).textContent)&&Object.values(x.comunes).find(n=>va(q,n));
     const li=el('li','',el('span','',el('span','nom',x.nombre),el('small','',comunDe(x),otro?` (${otro})`:null)),cuando);
-    li.id='op'+i;li.setAttribute('role','option');li.onpointerdown=e=>e.preventDefault();li.onclick=()=>elegir(i);filas.push(li);
-    if(uso)pedir(x.slug).then(e=>cuando.replaceChildren(...periodo(e,uso).map(t=>el('span','',t)))).catch(()=>{})};
+    li.id='op'+i;li.setAttribute('role','option');li.onpointerdown=e=>e.preventDefault();li.onclick=()=>elegir(i);filas.push(li)};
   if(cerca)nota('grupo',T.quizas);
   actuales.slice(0,TOPE).forEach(x=>fila(x));
   if(actuales.length>TOPE)nota('nada',T.faltan(actuales.length-TOPE));
@@ -625,9 +623,11 @@ addEventListener('hashchange',()=>desplegar(location.hash));
 const ro=new ResizeObserver(dibujarMapa);ro.observe($('#mapa'));
 if(rutaDeLista())$('main').classList.add('listado'); // sin mostrar antes la escena vacía
 (async()=>{
-  try{familias=await(await traer('data/familias.json')).json()}catch{} // sin este archivo, los colores se calculan
-  try{sitio=await(await traer('data/sitio.json')).json();citar();ponerAviso()}catch{$('#cita-sitio').hidden=true} // sin este archivo no hay cita
-  try{indice=await(await traer('data/indice.json')).json()}catch{$('#resumen').textContent=$('#cuantas').textContent=T.errorLista;listo();return}
+  // Los tres se piden a la vez y se aplican siempre en el mismo orden. Si uno falla, los otros siguen
+  const [f,s,x]=await Promise.allSettled(['familias','sitio','indice'].map(async n=>(await traer(`data/${n}.json`)).json()));
+  if(f.value)familias=f.value; // sin este archivo, los colores se calculan
+  try{if(!s.value)throw 0;sitio=s.value;citar();ponerAviso()}catch{$('#cita-sitio').hidden=true} // sin este archivo no hay cita
+  if(x.value)indice=x.value;else{$('#resumen').textContent=$('#cuantas').textContent=T.errorLista;listo();return}
   nombres=nombresIniciales();listarNombres();await irRuta();
   if(['#citar','#glosario'].includes(location.hash))$(location.hash).scrollIntoView({behavior:'instant'})})(); // la escena recién ahora tiene su altura
 }

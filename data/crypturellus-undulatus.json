@@ -1,6 +1,10 @@
 {
  "slug": "crypturellus-undulatus",
  "nombre": "Crypturellus undulatus",
+ "otrosNombres": [
+  "Crypturus scolopax",
+  "Crypturus adspersus"
+ ],
  "comunes": {
   "en": "Undulated Tinamou",
   "es": "Tinamú ondeado",

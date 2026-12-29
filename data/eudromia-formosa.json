@@ -1,6 +1,9 @@
 {
  "slug": "eudromia-formosa",
  "nombre": "Eudromia formosa",
+ "otrosNombres": [
+  "Eudromia mira"
+ ],
  "comunes": {
   "en": "Quebracho Crested Tinamou",
   "es": "Martineta chaqueña",

@@ -1,6 +1,9 @@
 {
  "slug": "cygnus-melancoryphus",
  "nombre": "Cygnus melancoryphus",
+ "otrosNombres": [
+  "Cygnus melanocoryphus"
+ ],
  "comunes": {
   "en": "Black-necked Swan",
   "es": "Cisne cuellinegro",

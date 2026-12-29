@@ -1,6 +1,10 @@
 {
  "slug": "rhea-pennata",
  "nombre": "Rhea pennata",
+ "otrosNombres": [
+  "Pterocnemia tarapacensis",
+  "Rhea tarapacensis"
+ ],
  "comunes": {
   "en": "Lesser Rhea",
   "es": "Ñandú petiso",

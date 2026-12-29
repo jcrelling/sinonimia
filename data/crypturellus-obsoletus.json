@@ -1,6 +1,11 @@
 {
  "slug": "crypturellus-obsoletus",
  "nombre": "Crypturellus obsoletus",
+ "otrosNombres": [
+  "Crypturus griseiventris",
+  "Crypturornis cerviniventris",
+  "Crypturellus castaneus"
+ ],
  "comunes": {
   "en": "Brown Tinamou",
   "es": "Tinamú café",

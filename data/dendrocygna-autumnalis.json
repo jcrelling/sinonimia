@@ -1,6 +1,9 @@
 {
  "slug": "dendrocygna-autumnalis",
  "nombre": "Dendrocygna autumnalis",
+ "otrosNombres": [
+  "Dendrocygna discolor"
+ ],
  "comunes": {
   "en": "Black-bellied Whistling Duck",
   "es": "Suirirí piquirrojo",

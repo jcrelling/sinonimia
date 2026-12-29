@@ -1,6 +1,15 @@
 {
  "slug": "leucocarbo-atriceps",
  "nombre": "Leucocarbo atriceps",
+ "otrosNombres": [
+  "Phalacrocorax albiventer",
+  "Leucocarbo georgianus",
+  "Leucocarbo bransfieldensis",
+  "Leucocarbo melanogenis",
+  "Leucocarbo verrucosus",
+  "Leucocarbo nivalis",
+  "Leucocarbo purpurascens"
+ ],
  "comunes": {
   "en": "Imperial Shag",
   "es": "Cormorán imperial",

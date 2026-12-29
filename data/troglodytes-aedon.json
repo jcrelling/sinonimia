@@ -1,6 +1,9 @@
 {
 "slug":"troglodytes-aedon",
 "nombre":"Troglodytes aedon",
+"otrosNombres":[
+ "Sylvia domestica"
+],
 "comunes":{
  "en":"Northern House Wren",
  "es":"Chochín criollo norteño",
