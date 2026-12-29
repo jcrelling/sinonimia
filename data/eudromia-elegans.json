@@ -18,7 +18,7 @@
  },
  "familia": "Tinamidae",
  "imagen": "eudromia-elegans.webp",
- "aprobada": false,
+ "aprobada": true,
  "vigencia": "v2026",
  "carriles": [
   "Eudromia",

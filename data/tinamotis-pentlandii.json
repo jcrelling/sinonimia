@@ -19,7 +19,7 @@
  },
  "familia": "Tinamidae",
  "imagen": "tinamotis-pentlandii.webp",
- "aprobada": false,
+ "aprobada": true,
  "vigencia": "v2026",
  "carriles": [
   "Tinamotis",

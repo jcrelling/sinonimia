@@ -1,0 +1,338 @@
+{
+ "slug": "chloephaga-picta",
+ "nombre": "Chloephaga picta",
+ "comunes": {
+  "en": "Upland Goose",
+  "es": "Cauquén común",
+  "es_AR": "Cauquén Común",
+  "es_BO": "Cauquén Común",
+  "es_CL": "Caiquén",
+  "es_EC": "Caiquén",
+  "es_ES": "Cauquén común",
+  "es_MX": "Cauquén común",
+  "es_PY": "Cauquén común",
+  "es_UY": "Cauquén Común",
+  "pt_BR": "ganso-de-magalhães",
+  "pt_PT": "Ganso-de-magalhães",
+  "fr": "Ouette de Magellan",
+  "de": "Magellangans"
+ },
+ "familia": "Anatidae",
+ "imagen": "chloephaga-picta.webp",
+ "aprobada": true,
+ "vigencia": "v2026",
+ "carriles": [
+  "Chloephaga",
+  "Bernicla",
+  "Anas"
+ ],
+ "cambios": [
+  {
+   "anio": "1789",
+   "tipo": "original",
+   "nombre": "Anas picta",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "autoridad": "Johann Friedrich Gmelin",
+   "decision": "1789",
+   "ebird": null,
+   "resumen": {
+    "es": "Gmelin la nombra a partir de un ave de la Isla de los Estados que había descrito Latham. En el libro la nombra tres veces.",
+    "en": "Gmelin names it from a bird from Staten Island (Isla de los Estados) that Latham had described. In the book he names it three times.",
+    "pt": "Gmelin a nomeia a partir de uma ave da Ilha dos Estados que Latham havia descrito. No livro a nomeia três vezes."
+   },
+   "detalle": {
+    "es": "En la página siguiente están *Anas magellanica*, que es la hembra, del estrecho de Magallanes, y *Anas leucoptera*, de las Islas Malvinas. Hellmayr eligió *picta* en 1932.",
+    "en": "On the next page are *Anas magellanica*, which is the female, from the Strait of Magellan, and *Anas leucoptera*, from the Falkland Islands (Malvinas). Hellmayr chose *picta* in 1932.",
+    "pt": "Na página seguinte estão *Anas magellanica*, que é a fêmea, do estreito de Magalhães, e *Anas leucoptera*, das Ilhas Malvinas. Hellmayr escolheu *picta* em 1932."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No leímos la p. 504 de Gmelin, donde está *picta*, ni la descripción de Latham.",
+    "en": "We have not read p. 504 of Gmelin, where *picta* is, or Latham's description.",
+    "pt": "Não lemos a p. 504 de Gmelin, onde está *picta*, nem a descrição de Latham."
+   },
+   "docs": [
+    {
+     "t": "Gmelin 1789, Systema naturae, 13.ª ed., tomo 1, parte 2, p. 505",
+     "u": "https://archive.org/details/mobot31753002832563",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 309",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 309",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 309"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Hellmayr 1932, The Birds of Chile, p. 319",
+     "u": "https://archive.org/details/birdsofchile191hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 132",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1838",
+   "tipo": "sinonimo",
+   "nombre": "Chloephaga magellanica",
+   "carril": "Chloephaga",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Thomas Campbell Eyton",
+   "decision": "1838",
+   "ebird": null,
+   "resumen": {
+    "es": "Eyton crea el género *Chloephaga* con esta ave como modelo, pero usa el nombre *magellanica*. Se siguió usando hasta principios del siglo XX.",
+    "en": "Eyton creates the genus *Chloephaga* with this bird as its model, but uses the name *magellanica*. It remained in use until the early 20th century.",
+    "pt": "Eyton cria o gênero *Chloephaga* com esta ave como modelo, mas usa o nome *magellanica*. Continuou em uso até o início do século XX."
+   },
+   "detalle": {
+    "es": "Lo siguieron Darwin en 1841, Salvadori en 1895 y Brabourne y Chubb en 1912; otros, desde Stephens en 1824, escribían *Bernicla magellanica*. En realidad, *Anas magellanica* ya estaba ocupado: Sparrman lo había usado en 1787 para la hembra de la caranca. En 1923 y 1931, Peters escribió *Chloephaga leucoptera*.",
+    "en": "He was followed by Darwin in 1841, Salvadori in 1895 and Brabourne and Chubb in 1912; others, from Stephens in 1824 on, wrote *Bernicla magellanica*. In fact, *Anas magellanica* was already taken: Sparrman had used it in 1787 for the female Kelp Goose. In 1923 and 1931 Peters wrote *Chloephaga leucoptera*.",
+    "pt": "Seguiram-no Darwin em 1841, Salvadori em 1895 e Brabourne e Chubb em 1912; outros, desde Stephens em 1824, escreviam *Bernicla magellanica*. Na verdade, *Anas magellanica* já estava ocupado: Sparrman o havia usado em 1787 para a fêmea de *Chloephaga hybrida*. Em 1923 e 1931, Peters escreveu *Chloephaga leucoptera*."
+   },
+   "motivo": {
+    "es": "Según Eyton, por fuera parece un eslabón entre los gansos *Bernicla* y *Cereopsis*, y por la tráquea se acerca a los patos.",
+    "en": "According to Eyton, outwardly it seems a link between the geese *Bernicla* and *Cereopsis*, while its trachea brings it close to the ducks.",
+    "pt": "Segundo Eyton, por fora parece um elo entre os gansos *Bernicla* e *Cereopsis*, e pela traqueia se aproxima dos patos."
+   },
+   "docs": [
+    {
+     "t": "Eyton 1838, A monograph on the Anatidae, p. 13, 82",
+     "u": "https://archive.org/details/monographonanati00eyto",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 307-309",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 307-309",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 307-309"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 132-133",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Brabourne & Chubb 1912, The Birds of South America, vol. 1, p. 54",
+     "u": "https://archive.org/details/birdsofsouthamer01brab",
+     "v": true
+    },
+    {
+     "t": "Hellmayr 1932, The Birds of Chile, p. 319",
+     "u": "https://archive.org/details/birdsofchile191hell",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 151",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1862",
+   "tipo": "sinonimo",
+   "nombre": "Bernicla dispar",
+   "carril": "Bernicla",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Rudolph Amandus Philippi & Luis Landbeck",
+   "decision": "1862",
+   "ebird": null,
+   "resumen": {
+    "es": "Los machos con el pecho rayado de negro se describen como otra especie. Hoy se sabe que son la misma.",
+    "en": "Males with black-barred breasts are described as another species. Today they are known to be the same.",
+    "pt": "Os machos com o peito listrado de preto são descritos como outra espécie. Hoje se sabe que são a mesma."
+   },
+   "detalle": {
+    "es": "Se basaron en aves del centro de Chile. En 1895, Salvadori les cambió el nombre por *Chloephaga inornata*, tomado de King. En 1920, Blaauw revisó el ejemplar de King en Londres y mostró que era un macho joven de los de pecho blanco: había que volver a *dispar*. Peters todavía listaba dos especies en 1931.",
+    "en": "They relied on birds from central Chile. In 1895 Salvadori changed their name to *Chloephaga inornata*, taken from King. In 1920 Blaauw examined King's specimen in London and showed that it was a young male of the white-breasted kind: the name had to go back to *dispar*. Peters still listed two species in 1931.",
+    "pt": "Basearam-se em aves do centro do Chile. Em 1895, Salvadori lhes trocou o nome por *Chloephaga inornata*, tomado de King. Em 1920, Blaauw examinou o exemplar de King em Londres e mostrou que era um macho jovem dos de peito branco: era preciso voltar a *dispar*. Peters ainda listava duas espécies em 1931."
+   },
+   "motivo": {
+    "es": "Según Hellmayr, la separaron por la parte de abajo rayada de blanco y negro en el macho y la cabeza grisácea en la hembra.",
+    "en": "According to Hellmayr, they separated it by the black-and-white barred underparts of the male and the grayish head of the female.",
+    "pt": "Segundo Hellmayr, separaram-na pela parte de baixo listrada de branco e preto no macho e pela cabeça acinzentada na fêmea."
+   },
+   "docs": [
+    {
+     "t": "Hellmayr 1932, The Birds of Chile, p. 319-321",
+     "u": "https://archive.org/details/birdsofchile191hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 134-135",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Blaauw 1920, Ibis, p. 497-498",
+     "u": "https://archive.org/details/biostor-284490",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 310",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 310",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 310"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 151",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": "Philippi & Landbeck 1862, Anales de la Universidad de Chile 21, p. 431",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1932",
+   "tipo": "lump",
+   "nombre": "Chloephaga picta",
+   "carril": "Chloephaga",
+   "estado": "respaldo",
+   "autoridad": "Charles Hellmayr",
+   "decision": "1932",
+   "ebird": null,
+   "hermanas": [
+    "Chloephaga dispar"
+   ],
+   "resumen": {
+    "es": "Hellmayr une a los de pecho blanco y a los rayados en una sola especie y recupera el nombre más antiguo, *picta*. Es el que lleva hoy.",
+    "en": "Hellmayr unites the white-breasted and the barred birds in a single species and recovers the oldest name, *picta*. It is the one it bears today.",
+    "pt": "Hellmayr une os de peito branco e os listrados em uma só espécie e recupera o nome mais antigo, *picta*. É o que leva hoje."
+   },
+   "detalle": {
+    "es": "Bonaparte ya había escrito *Chloephaga picta* en 1856, pero como una especie más de la lista. Delacour y Mayr aceptaron la unión en 1945. Hellmayr y Conover, en 1948, dejaron a *dispar* como subespecie y admitieron que no podían decidir si era una variante de color, una subespecie o una especie.",
+    "en": "Bonaparte had already written *Chloephaga picta* in 1856, but as one more species in the list. Delacour and Mayr accepted the union in 1945. Hellmayr and Conover, in 1948, kept *dispar* as a subspecies and admitted they could not decide whether it was a color phase, a subspecies or a species.",
+    "pt": "Bonaparte já havia escrito *Chloephaga picta* em 1856, mas como mais uma espécie da lista. Delacour e Mayr aceitaram a união em 1945. Hellmayr e Conover, em 1948, deixaram *dispar* como subespécie e admitiram que não podiam decidir se era uma variante de cor, uma subespécie ou uma espécie."
+   },
+   "motivo": {
+    "es": "Reunió registros de otros autores con machos blancos y rayados en los mismos lugares, e intermedios frecuentes, y no pudo distinguir a las hembras. Creía que eran variantes individuales o razas locales mal separadas. Eligió *picta* porque está una página antes que los otros dos nombres.",
+    "en": "He gathered records by other authors of white and barred males in the same places, with frequent intermediates, and could not tell the females apart. He believed they were individual variants or poorly separated local races. He chose *picta* because it is one page before the other two names.",
+    "pt": "Reuniu registros de outros autores com machos brancos e listrados nos mesmos lugares, e intermediários frequentes, e não conseguiu distinguir as fêmeas. Acreditava que eram variantes individuais ou raças locais mal separadas. Escolheu *picta* porque está uma página antes dos outros dois nomes."
+   },
+   "docs": [
+    {
+     "t": "Hellmayr 1932, The Birds of Chile, p. 319-321",
+     "u": "https://archive.org/details/birdsofchile191hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 135",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Delacour & Mayr 1945, The Wilson Bulletin 57, p. 13",
+     "u": "https://archive.org/details/biostor-199532",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 310",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 310",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 310"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "antes de 1979",
+   "tipo": "revision",
+   "nombre": "Chloephaga picta",
+   "carril": "Chloephaga",
+   "estado": "respaldo",
+   "autoridad": "Check-list of Birds of the World",
+   "decision": "1979",
+   "ebird": null,
+   "resumen": {
+    "es": "Se reconocen dos subespecies: *picta* en el continente y *leucoptera* en las Islas Malvinas.",
+    "en": "Two subspecies are recognized: *picta* on the mainland and *leucoptera* on the Falkland Islands (Malvinas).",
+    "pt": "Reconhecem-se duas subespécies: *picta* no continente e *leucoptera* nas Ilhas Malvinas."
+   },
+   "detalle": {
+    "es": "La Check-list de 1979 remite a un trabajo de Delacour, de 1950. Clements mantuvo las dos en 2009 y aclaró que, aparte, hay dos variantes de color en los machos. AviList también las reconoce. En 2003, Jaramillo sugirió que podría haber más de una especie, y en 2014 Bulgarella y sus colegas encontraron diferencias genéticas entre las aves de las islas y las del continente. El SACC lo registra, sin ningún cambio aprobado.",
+    "en": "The 1979 Check-list refers to a 1950 paper by Delacour. Clements kept both in 2009 and noted that, separately, there are two color morphs in males. AviList also recognizes them. In 2003 Jaramillo suggested there might be more than one species, and in 2014 Bulgarella and colleagues found genetic differences between the birds of the islands and those of the mainland. SACC records this, with no change approved.",
+    "pt": "A Check-list de 1979 remete a um trabalho de Delacour, de 1950. O Clements manteve as duas em 2009 e esclareceu que, à parte, há duas variantes de cor nos machos. O AviList também as reconhece. Em 2003, Jaramillo sugeriu que poderia haver mais de uma espécie, e em 2014 Bulgarella e seus colegas encontraram diferenças genéticas entre as aves das ilhas e as do continente. O SACC o registra, sem nenhuma mudança aprovada."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el trabajo de Delacour de 1950, donde estaría la explicación.",
+    "en": "We have not opened Delacour's 1950 paper, where the explanation should be.",
+    "pt": "Não abrimos o trabalho de Delacour de 1950, onde estaria a explicação."
+   },
+   "docs": [
+    {
+     "t": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 447-448",
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on waterfowl",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de diciembre de 2009",
+      "en": "Clements, corrections of December 2009",
+      "pt": "Clements, correções de dezembro de 2009"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/dec09overview/dec09/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Delacour 1950, American Museum Novitates 1478",
+     "v": false
+    },
+    {
+     "t": "Bulgarella et al. 2014, Bird Conservation International 24: 59-71",
+     "u": "https://www.cambridge.org/core/product/000D3885CC8CE57B8CCB485603E4B814",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,323 @@
+{
+ "slug": "coscoroba-coscoroba",
+ "nombre": "Coscoroba coscoroba",
+ "comunes": {
+  "en": "Coscoroba Swan",
+  "es": "Cisne coscoroba",
+  "es_AR": "Coscoroba",
+  "es_BO": "Cisne Coscoroba",
+  "es_CL": "Cisne coscoroba",
+  "es_EC": "Cisne coscoroba",
+  "es_ES": "Cisne coscoroba",
+  "es_MX": "Cisne coscoroba",
+  "es_PY": "Coscoroba",
+  "es_UY": "Coscoroba",
+  "pt_BR": "capororoca",
+  "pt_PT": "Capororoca",
+  "fr": "Coscoroba blanc",
+  "de": "Coscorobaschwan"
+ },
+ "familia": "Anatidae",
+ "imagen": "coscoroba-coscoroba.webp",
+ "aprobada": true,
+ "vigencia": "v2026",
+ "carriles": [
+  "Coscoroba",
+  "Anas",
+  "Anser",
+  "Cygnus"
+ ],
+ "cambios": [
+  {
+   "anio": "1782",
+   "tipo": "original",
+   "nombre": "Anas coscoroba",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "autoridad": "Juan Ignacio Molina",
+   "decision": "1782",
+   "ebird": null,
+   "resumen": {
+    "es": "Molina lo describe en su historia natural de Chile y usa el nombre local como nombre científico.",
+    "en": "Molina describes it in his natural history of Chile and uses the local name as the scientific name.",
+    "pt": "Molina o descreve em sua história natural do Chile e usa o nome local como nome científico."
+   },
+   "detalle": {
+    "es": "Lo compara con las ocas y cuenta que se amansa con facilidad: sigue a todas partes a quien le da de comer. Delacour y Mayr anotan que su voz suena, justamente, como «cos-coroba».",
+    "en": "He compares it with geese and says it is easily tamed: it follows whoever feeds it everywhere. Delacour and Mayr note that its call sounds precisely like “cos-coroba”.",
+    "pt": "Compara-o com os gansos e conta que se amansa com facilidade: segue por toda parte quem lhe dá de comer. Delacour e Mayr anotam que sua voz soa, justamente, como “cos-coroba”."
+   },
+   "motivo": {
+    "es": "Lo distingue por el cuerpo todo blanco y el pico ancho y redondeado en la punta.",
+    "en": "He distinguishes it by the all-white body and the bill, broad and rounded at the tip.",
+    "pt": "Distingue-o pelo corpo todo branco e pelo bico largo e arredondado na ponta."
+   },
+   "docs": [
+    {
+     "t": "Molina 1782, Saggio sulla storia naturale del Chili, p. 234, 344",
+     "u": "https://archive.org/details/saggiosullastori01moli",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 323",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 323",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 323"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Delacour & Mayr 1945, The Wilson Bulletin 57, p. 10",
+     "u": "https://archive.org/details/biostor-199532",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1816",
+   "tipo": "sinonimo",
+   "nombre": "Anser candidus",
+   "carril": "Anser",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Louis Pierre Vieillot",
+   "decision": "1816",
+   "ebird": null,
+   "resumen": {
+    "es": "Vieillot le da otro nombre a partir del «Ganso blanco» de Azara. Se lo considera un ganso.",
+    "en": "Vieillot gives it another name from Azara's “Ganso blanco”. It is taken for a goose.",
+    "pt": "Vieillot lhe dá outro nome a partir do “Ganso blanco” de Azara. É considerado um ganso."
+   },
+   "detalle": {
+    "es": "Es el n.º 426 de Azara, de Paraguay y las lagunas del Río de la Plata. En 1831 recibió un nombre más: King lo llamó *Cygnus anatoides*, «cisne con forma de pato», por un ejemplar del extremo sur.",
+    "en": "It is Azara's no. 426, from Paraguay and the lagoons of the Río de la Plata. In 1831 it received yet another name: King called it *Cygnus anatoides*, “duck-like swan”, from a specimen from the far south.",
+    "pt": "É o n.º 426 de Azara, do Paraguai e das lagoas do Rio da Prata. Em 1831 recebeu mais um nome: King o chamou de *Cygnus anatoides*, “cisne com forma de pato”, por um exemplar do extremo sul."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el texto de Vieillot.",
+    "en": "We have not opened Vieillot's text.",
+    "pt": "Não abrimos o texto de Vieillot."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 323",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 323",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 323"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 43",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Eyton 1838, A monograph on the Anatidae, p. 101",
+     "u": "https://archive.org/details/monographonanati00eyto",
+     "v": true
+    },
+    {
+     "t": "Vieillot 1816, Nouveau dictionnaire d'histoire naturelle, nueva ed., tomo 23, p. 331",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1844",
+   "tipo": "genero",
+   "nombre": "Cygnus coscoroba",
+   "carril": "Cygnus",
+   "estado": "respaldo",
+   "autoridad": "George Robert Gray & David William Mitchell",
+   "decision": "1844",
+   "ebird": null,
+   "resumen": {
+    "es": "Pasa al género de los cisnes y conserva el nombre de Molina.",
+    "en": "It moves to the swan genus and keeps Molina's name.",
+    "pt": "Passa para o gênero dos cisnes e conserva o nome de Molina."
+   },
+   "detalle": {
+    "es": "Fue una combinación muy usada en el siglo XIX: aparece en Burmeister, en Sclater y Salvin y en los trabajos de Durnford sobre Buenos Aires y la Patagonia.",
+    "en": "It was a widely used combination in the 19th century: it appears in Burmeister, in Sclater and Salvin and in Durnford's papers on Buenos Aires and Patagonia.",
+    "pt": "Foi uma combinação muito usada no século XIX: aparece em Burmeister, em Sclater e Salvin e nos trabalhos de Durnford sobre Buenos Aires e a Patagônia."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la obra de Gray y Mitchell.",
+    "en": "We have not opened Gray and Mitchell's work.",
+    "pt": "Não abrimos a obra de Gray e Mitchell."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 43",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1873, Nomenclator avium neotropicalium, p. 129",
+     "u": "https://archive.org/details/Nomenclatoraviu00n",
+     "v": true
+    },
+    {
+     "t": "Sclater & Hudson 1889, Argentine Ornithology, vol. 2, p. 126",
+     "u": "https://archive.org/details/argentineornitho02sclarich",
+     "v": true
+    },
+    {
+     "t": "Gray & Mitchell 1844, The Genera of Birds, vol. 3, p. 610",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1853",
+   "tipo": "sinonimo",
+   "nombre": "Coscoroba candida",
+   "carril": "Coscoroba",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Ludwig Reichenbach",
+   "decision": "1853",
+   "ebird": null,
+   "resumen": {
+    "es": "Reichenbach crea el género *Coscoroba* solo para esta ave, pero la llama *candida*.",
+    "en": "Reichenbach creates the genus *Coscoroba* for this bird alone, but calls it *candida*.",
+    "pt": "Reichenbach cria o gênero *Coscoroba* só para esta ave, mas a chama de *candida*."
+   },
+   "detalle": {
+    "es": "Lo publicó en un libro fechado en 1852. Sclater y Hudson en 1889 y Salvadori en 1895 usaron *Coscoroba candida*. Hubo otros dos géneros propios que no quedaron: *Pseudolor*, de Gray, en 1855, y *Pseudocycnus*, de Sundevall, en 1872.",
+    "en": "He published it in a book dated 1852. Sclater and Hudson in 1889 and Salvadori in 1895 used *Coscoroba candida*. Two other separate genera did not last: *Pseudolor*, by Gray, in 1855, and *Pseudocycnus*, by Sundevall, in 1872.",
+    "pt": "Publicou-o em um livro datado de 1852. Sclater e Hudson em 1889 e Salvadori em 1895 usaram *Coscoroba candida*. Houve outros dois gêneros próprios que não permaneceram: *Pseudolor*, de Gray, em 1855, e *Pseudocycnus*, de Sundevall, em 1872."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el libro de Reichenbach.",
+    "en": "We have not opened Reichenbach's book.",
+    "pt": "Não abrimos o livro de Reichenbach."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 323",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 323",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 323"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 42-43",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Sclater & Hudson 1889, Argentine Ornithology, vol. 2, p. 126",
+     "u": "https://archive.org/details/argentineornitho02sclarich",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 155",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": "Reichenbach 1853, Handbuch der speciellen Ornithologie, p. x",
+     "u": "https://www.biodiversitylibrary.org/item/103886#page/78/mode/1up",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1885",
+   "tipo": "genero",
+   "nombre": "Coscoroba coscoroba",
+   "carril": "Coscoroba",
+   "estado": "respaldo",
+   "autoridad": "Leonhard Stejneger",
+   "decision": "1885",
+   "ebird": null,
+   "resumen": {
+    "es": "Se juntan el género de Reichenbach y el nombre de Molina. El resultado es el nombre actual, con la misma palabra dos veces.",
+    "en": "Reichenbach's genus and Molina's name are brought together. The result is the current name, with the same word twice.",
+    "pt": "Juntam-se o gênero de Reichenbach e o nome de Molina. O resultado é o nome atual, com a mesma palavra duas vezes."
+   },
+   "detalle": {
+    "es": "Es el uso más antiguo que registra Salvadori. En las listas sudamericanas se afirmó a principios del siglo XX. Si está más cerca de los cisnes o de los patos silbones se discutió mucho: Delacour y Mayr lo veían en 1945 como un intermedio, y Woolfenden sostuvo en 1961 que su pariente más cercano son los cisnes.",
+    "en": "It is the oldest use recorded by Salvadori. It became established in South American lists in the early 20th century. Whether it is closer to swans or to whistling ducks was long debated: in 1945 Delacour and Mayr saw it as an intermediate, and in 1961 Woolfenden argued that its closest relatives are the swans.",
+    "pt": "É o uso mais antigo registrado por Salvadori. Nas listas sul-americanas firmou-se no início do século XX. Se está mais perto dos cisnes ou das marrecas assobiadoras foi muito discutido: Delacour e Mayr o viam em 1945 como um intermediário, e Woolfenden sustentou em 1961 que seus parentes mais próximos são os cisnes."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el texto de Stejneger.",
+    "en": "We have not opened Stejneger's text.",
+    "pt": "Não abrimos o texto de Stejneger."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 43",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 323-324",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 323-324",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 323-324"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Ihering & Ihering 1907, Catalogos da fauna brazileira, vol. 1, p. 72",
+     "u": "https://archive.org/details/catalogosdafauna01muse",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 155-156",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": "Delacour & Mayr 1945, The Wilson Bulletin 57, p. 10",
+     "u": "https://archive.org/details/biostor-199532",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on waterfowl",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Stejneger 1885, The Standard Natural History, vol. 4, p. 147",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

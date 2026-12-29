@@ -1,0 +1,503 @@
+{
+ "slug": "chloephaga-melanoptera",
+ "nombre": "Chloephaga melanoptera",
+ "comunes": {
+  "en": "Andean Goose",
+  "es": "Cauquén guayata",
+  "es_AR": "Guayata",
+  "es_BO": "Ganso Andino",
+  "es_CL": "Piuquén",
+  "es_EC": "Cauquén Huallata",
+  "es_ES": "Cauquén guayata",
+  "es_MX": "Cauquén guayata",
+  "es_PE": "Cauquén Huallata",
+  "es_PY": "Cauquén guayata",
+  "es_UY": "Guayata",
+  "fr": "Ouette des Andes",
+  "de": "Andengans"
+ },
+ "familia": "Anatidae",
+ "imagen": "chloephaga-melanoptera.webp",
+ "aprobada": true,
+ "vigencia": "v2026",
+ "carriles": [
+  "Chloephaga",
+  "Oressochen",
+  "Bernicla",
+  "Anser"
+ ],
+ "cambios": [
+  {
+   "anio": "1838",
+   "tipo": "original",
+   "nombre": "Anser melanopterus",
+   "carril": "Anser",
+   "estado": "respaldo",
+   "autoridad": "Thomas Campbell Eyton",
+   "decision": "1838",
+   "ebird": null,
+   "resumen": {
+    "es": "Eyton la describe con un ave del lago Titicaca que había traído de su viaje el capitán King.",
+    "en": "Eyton describes it from a bird from Lake Titicaca that Captain King had brought home.",
+    "pt": "Eyton a descreve com uma ave do lago Titicaca que o capitão King havia trazido de sua viagem."
+   },
+   "detalle": {
+    "es": "Vio ejemplares en el museo de la Sociedad Zoológica, en el Museo Británico y en la colección de Lord Derby. La puso con los gansos, y no en *Chloephaga*, el género que creaba en el mismo libro.",
+    "en": "He saw specimens in the museum of the Zoological Society, in the British Museum and in Lord Derby's collection. He placed it with the geese, and not in *Chloephaga*, the genus he was creating in the same book.",
+    "pt": "Viu exemplares no museu da Sociedade Zoológica, no Museu Britânico e na coleção de Lord Derby. Colocou-a com os gansos, e não em *Chloephaga*, o gênero que criava no mesmo livro."
+   },
+   "motivo": {
+    "es": "Es blanca, con las plumas grandes de las alas negras. El nombre significa «de alas negras».",
+    "en": "It is white, with the large wing feathers black. The name means “black-winged”.",
+    "pt": "É branca, com as penas grandes das asas pretas. O nome significa “de asas pretas”."
+   },
+   "docs": [
+    {
+     "t": "Eyton 1838, A monograph on the Anatidae, p. 93",
+     "u": "https://archive.org/details/monographonanati00eyto",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 307",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 307",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 307"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1843",
+   "tipo": "sinonimo",
+   "nombre": "Anser montana",
+   "carril": "Anser",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Johann Jakob von Tschudi",
+   "decision": "1843",
+   "ebird": null,
+   "resumen": {
+    "es": "Tschudi la describe otra vez, con aves del Perú. No prosperó.",
+    "en": "Tschudi describes it again, from birds from Peru. It did not catch on.",
+    "pt": "Tschudi a descreve de novo, com aves do Peru. Não prosperou."
+   },
+   "detalle": {
+    "es": "Un año después le cambió el nombre a *Anser anticola*, porque *montana* ya lo había usado Gmelin.",
+    "en": "A year later he changed the name to *Anser anticola*, because Gmelin had already used *montana*.",
+    "pt": "Um ano depois mudou o nome para *Anser anticola*, porque Gmelin já havia usado *montana*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el trabajo de Tschudi.",
+    "en": "We have not opened Tschudi's paper.",
+    "pt": "Não abrimos o trabalho de Tschudi."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 307",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 307",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 307"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 129",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Tschudi 1843, Archiv für Naturgeschichte 9 (1), p. 390",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1848",
+   "tipo": "genero",
+   "nombre": "Bernicla melanoptera",
+   "carril": "Bernicla",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Marc Athanase Parfait Œillet des Murs",
+   "decision": "1848",
+   "ebird": null,
+   "resumen": {
+    "es": "Des Murs la pasa a *Bernicla* en su trabajo sobre las aves de Chile. El nombre se usó durante décadas, pero no quedó.",
+    "en": "Des Murs moves it to *Bernicla* in his work on the birds of Chile. The name was used for decades but did not last.",
+    "pt": "Des Murs a passa para *Bernicla* em seu trabalho sobre as aves do Chile. O nome foi usado durante décadas, mas não permaneceu."
+   },
+   "detalle": {
+    "es": "Es el uso más antiguo que registra Hellmayr. También la llamaron así Sclater y Salvin en 1873 y Sclater y Hudson en 1889, por aves de San Juan, en la Argentina. Hellmayr y Conover lo registran hasta 1929.",
+    "en": "It is the oldest use recorded by Hellmayr. Sclater and Salvin also called it that in 1873, and Sclater and Hudson in 1889, from birds from San Juan, in Argentina. Hellmayr and Conover record it until 1929.",
+    "pt": "É o uso mais antigo registrado por Hellmayr. Também a chamaram assim Sclater e Salvin em 1873 e Sclater e Hudson em 1889, por aves de San Juan, na Argentina. Hellmayr e Conover o registram até 1929."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la obra de Des Murs.",
+    "en": "We have not opened Des Murs's work.",
+    "pt": "Não abrimos a obra de Des Murs."
+   },
+   "docs": [
+    {
+     "t": "Hellmayr 1932, The Birds of Chile, p. 315",
+     "u": "https://archive.org/details/birdsofchile191hell",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1873, Nomenclator avium neotropicalium, p. 128",
+     "u": "https://archive.org/details/Nomenclatoraviu00n",
+     "v": true
+    },
+    {
+     "t": "Sclater & Hudson 1889, Argentine Ornithology, vol. 2, p. 122",
+     "u": "https://archive.org/details/argentineornitho02sclarich",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 307",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 307",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 307"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Des Murs 1848, en Gay, Historia física y política de Chile, Zoología, tomo 1, p. 443",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1854",
+   "tipo": "genero",
+   "nombre": "Chloephaga melanoptera",
+   "carril": "Chloephaga",
+   "estado": "respaldo",
+   "autoridad": "Martin Lichtenstein",
+   "decision": "1854",
+   "ebird": null,
+   "resumen": {
+    "es": "Pasa a *Chloephaga*, el género de los cauquenes.",
+    "en": "It moves to *Chloephaga*, the genus of the sheldgeese.",
+    "pt": "Passa para *Chloephaga*, o gênero dos gansos do sul da América do Sul."
+   },
+   "detalle": {
+    "es": "Es el uso más antiguo que registra Salvadori. Lo siguieron Salvadori en 1895, Brabourne y Chubb en 1912 y Peters en 1931.",
+    "en": "It is the oldest use recorded by Salvadori. It was followed by Salvadori in 1895, Brabourne and Chubb in 1912 and Peters in 1931.",
+    "pt": "É o uso mais antigo registrado por Salvadori. Seguiram-no Salvadori em 1895, Brabourne e Chubb em 1912 e Peters em 1931."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la lista de Lichtenstein.",
+    "en": "We have not opened Lichtenstein's list.",
+    "pt": "Não abrimos a lista de Lichtenstein."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 129",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 307",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 307",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 307"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Brabourne & Chubb 1912, The Birds of South America, vol. 1, p. 54",
+     "u": "https://archive.org/details/birdsofsouthamer01brab",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 151",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": "Lichtenstein 1854, Nomenclator avium musei zoologici berolinensis, p. 100",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1870",
+   "tipo": "genero",
+   "nombre": "Oressochen melanopterus",
+   "carril": "Oressochen",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Henry M. Bannister",
+   "decision": "1870",
+   "ebird": null,
+   "resumen": {
+    "es": "Bannister le crea un género propio, *Oressochen*. No prosperó en su momento, pero volvió en 2014.",
+    "en": "Bannister creates a genus of its own for it, *Oressochen*. It did not catch on at the time, but it returned in 2014.",
+    "pt": "Bannister cria para ela um gênero próprio, *Oressochen*. Não prosperou na época, mas voltou em 2014."
+   },
+   "detalle": {
+    "es": "Es la única especie que incluyó. Salvadori lo descartó en 1895 y lo puso como sinónimo de *Chloephaga*, igual que Hellmayr y Conover en 1948. En 1950, Boetticher propuso otro género para ella, *Andichenodes*, que tampoco quedó.",
+    "en": "It is the only species he included. Salvadori discarded it in 1895 and listed it as a synonym of *Chloephaga*, as did Hellmayr and Conover in 1948. In 1950 Boetticher proposed another genus for it, *Andichenodes*, which did not last either.",
+    "pt": "É a única espécie que incluiu. Salvadori o descartou em 1895 e o colocou como sinônimo de *Chloephaga*, assim como Hellmayr e Conover em 1948. Em 1950, Boetticher propôs outro gênero para ela, *Andichenodes*, que também não permaneceu."
+   },
+   "motivo": {
+    "es": "Bannister la separa por el pico y las patas muy robustos y claros, y porque el macho y la hembra son iguales.",
+    "en": "Bannister separates it by its very robust, light-colored bill and feet, and because male and female are alike.",
+    "pt": "Bannister a separa pelo bico e pelos pés muito robustos e claros, e porque o macho e a fêmea são iguais."
+   },
+   "docs": [
+    {
+     "t": "Bannister 1870, Proceedings of the Academy of Natural Sciences of Philadelphia 22, p. 131",
+     "u": "https://archive.org/details/jstor-4624119",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 129",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 307",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 307",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 307"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 447",
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2014",
+   "tipo": "genero",
+   "nombre": "Oressochen melanopterus",
+   "carril": "Oressochen",
+   "estado": "respaldo",
+   "autoridad": "SACC",
+   "decision": {
+    "es": "2 de diciembre de 2014",
+    "en": "December 2, 2014",
+    "pt": "2 de dezembro de 2014"
+   },
+   "ebird": {
+    "es": "v2015, agosto de 2015",
+    "en": "v2015, August 2015",
+    "pt": "v2015, agosto de 2015"
+   },
+   "resumen": {
+    "es": "El comité sudamericano la junta con el ganso de monte, de las tierras bajas tropicales, en un género para las dos, *Oressochen*.",
+    "en": "The South American committee groups it with the Orinoco Goose, from the tropical lowlands, in a genus for the two, *Oressochen*.",
+    "pt": "O comitê sul-americano a junta com o pato-corredor, das terras baixas tropicais, em um gênero para as duas, *Oressochen*."
+   },
+   "detalle": {
+    "es": "Es la propuesta 637, de Álvaro Jaramillo, que pensaba usar *Neochen* para las dos. Vitor Piacentini señaló que correspondía otro nombre: *Oressochen* es de 1870 y *Neochen*, de 1918. Por ser más antiguo, es el que corresponde si comparten un género propio. Es masculino, y por eso cambian las terminaciones: *jubatus* y *melanopterus*. Clements y eBird lo adoptaron en 2015 y citaron esa propuesta. El NACC votó un pase igual para *jubata* en 2019 y no lo aprobó: hubo cinco votos a favor y cuatro en contra.",
+    "en": "It is proposal 637, by Álvaro Jaramillo, who intended to use *Neochen* for both. Vitor Piacentini pointed out that another name applied: *Oressochen* dates from 1870 and *Neochen* from 1918. Being older, it is the one that applies if they share a genus of their own. It is masculine, so the endings change: *jubatus* and *melanopterus*. Clements and eBird adopted it in 2015 and cited that proposal. NACC voted on the same move for *jubata* in 2019 and did not pass it: there were five votes in favor and four against.",
+    "pt": "É a proposta 637, de Álvaro Jaramillo, que pensava usar *Neochen* para as duas. Vitor Piacentini assinalou que cabia outro nome: *Oressochen* é de 1870 e *Neochen*, de 1918. Por ser mais antigo, é o que cabe se compartilham um gênero próprio. É masculino, e por isso mudam as terminações: *jubatus* e *melanopterus*. O Clements e o eBird o adotaram em 2015 e citaram essa proposta. O NACC votou a mesma mudança para *jubata* em 2019 e não a aprovou: houve cinco votos a favor e quatro contra."
+   },
+   "motivo": {
+    "es": "Un estudio de ADN mitocondrial de 2014 mostró que las dos son parientes más cercanas entre sí que de los demás cauquenes. La propuesta suma parecidos en el cuello, los reflejos del plumaje, el dibujo de los pichones y el hábito de no anidar en el suelo llano.",
+    "en": "A 2014 mitochondrial DNA study showed that the two are more closely related to each other than to the other sheldgeese. The proposal adds similarities in the neck, the sheen of the plumage, the pattern of the chicks and the habit of not nesting on flat ground.",
+    "pt": "Um estudo de DNA mitocondrial de 2014 mostrou que as duas são mais aparentadas entre si do que com os demais gansos do gênero *Chloephaga*. A proposta soma semelhanças no pescoço, nos reflexos da plumagem, no desenho dos filhotes e no hábito de não nidificar no chão plano."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 637",
+      "en": "SACC, proposal 637",
+      "pt": "SACC, proposta 637"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop637.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista de propuestas",
+      "en": "SACC, proposal roster",
+      "pt": "SACC, lista de propostas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCproproster.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on waterfowl",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de agosto de 2015",
+      "en": "Clements, corrections of August 2015",
+      "pt": "Clements, correções de agosto de 2015"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/overview-august-2015/2015-updates-corrections/",
+     "v": true
+    },
+    {
+     "t": "Bannister 1870, Proceedings of the Academy of Natural Sciences of Philadelphia 22, p. 131",
+     "u": "https://archive.org/details/jstor-4624119",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "NACC, resultados de las propuestas de 2019",
+      "en": "NACC, results of the 2019 proposals",
+      "pt": "NACC, resultados das propostas de 2019"
+     },
+     "u": "https://americanornithology.org/nacc/current-prior-proposals/2019-proposals/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "NACC, comentarios sobre la propuesta 2019-B-1",
+      "en": "NACC, comments on proposal 2019-B-1",
+      "pt": "NACC, comentários sobre a proposta 2019-B-1"
+     },
+     "u": "https://americanornithology.org/nacc/current-prior-proposals/2019-proposals/comments-2019-b/",
+     "v": true
+    },
+    {
+     "t": "Bulgarella et al. 2014, Bird Conservation International 24: 59-71",
+     "u": "https://www.cambridge.org/core/product/000D3885CC8CE57B8CCB485603E4B814",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "2025",
+   "tipo": "genero",
+   "nombre": "Chloephaga melanoptera",
+   "carril": "Chloephaga",
+   "estado": "disputa",
+   "autoridad": "AviList",
+   "decision": {
+    "es": "Publicada en la v2025, de junio de 2025. Se había discutido entre 2020 y 2021",
+    "en": "Published in v2025, June 2025. It had been discussed between 2020 and 2021",
+    "pt": "Publicada na v2025, de junho de 2025. Havia sido discutida entre 2020 e 2021"
+   },
+   "ebird": {
+    "es": "Sin cambios: eBird v2026 usa Oressochen melanopterus",
+    "en": "No change: eBird v2026 uses Oressochen melanopterus",
+    "pt": "Sem mudanças: o eBird v2026 usa Oressochen melanopterus"
+   },
+   "resumen": {
+    "es": "AviList no acepta *Oressochen* y vuelve al nombre anterior, *Chloephaga melanoptera*. eBird y el comité sudamericano siguen con *Oressochen melanopterus*.",
+    "en": "AviList does not accept *Oressochen* and returns to the earlier name, *Chloephaga melanoptera*. eBird and the South American committee keep *Oressochen melanopterus*.",
+    "pt": "O AviList não aceita *Oressochen* e volta ao nome anterior, *Chloephaga melanoptera*. O eBird e o comitê sul-americano continuam com *Oressochen melanopterus*."
+   },
+   "detalle": {
+    "es": "Es la decisión 2025-0053. En el debate público hubo varias posturas: aceptar *Oressochen* para las dos, usarlo solo para *melanoptera*, dejar cada especie en su género anterior o unir a todas en *Chloephaga*. Otras listas mundiales, como las del IOC, Howard y Moore y BirdLife, seguían usando los nombres anteriores en 2020. AviList dejó a las dos donde estaban hasta que haya más datos. eBird v2026 mantiene *Oressochen*.",
+    "en": "It is decision 2025-0053. Several positions appeared in the public discussion: accept *Oressochen* for both, use it only for *melanoptera*, leave each species in its earlier genus, or unite them all in *Chloephaga*. Other world lists, such as those of the IOC, Howard and Moore and BirdLife, were still keeping the earlier names in 2020. AviList left the two where they had been until there are more data. eBird v2026 keeps *Oressochen*.",
+    "pt": "É a decisão 2025-0053. No debate público houve várias posições: aceitar *Oressochen* para as duas, usá-lo só para *melanoptera*, deixar cada espécie em seu gênero anterior ou unir todas em *Chloephaga*. Outras listas mundiais, como as do IOC, de Howard e Moore e da BirdLife, ainda mantinham os nomes anteriores em 2020. O AviList deixou as duas onde estavam até que haja mais dados. O eBird v2026 mantém *Oressochen*."
+   },
+   "motivo": {
+    "es": "AviList señala que las dos aves son muy distintas en su forma y que otro análisis, de 2009, no las encontró como parientes más cercanas. Los datos de ADN disponibles le parecen escasos y prefiere un nombre estable.",
+    "en": "AviList points out that the two birds are very different in form and that another analysis, from 2009, did not find them to be closest relatives. It considers the available DNA data limited and prefers a stable name.",
+    "pt": "O AviList assinala que as duas aves são muito diferentes na forma e que outra análise, de 2009, não as encontrou como parentes mais próximas. Considera escassos os dados de DNA disponíveis e prefere um nome estável."
+   },
+   "versiones": [
+    {
+     "q": {
+      "es": "*Chloephaga melanoptera* (AviList)",
+      "en": "*Chloephaga melanoptera* (AviList)",
+      "pt": "*Chloephaga melanoptera* (AviList)"
+     },
+     "t": {
+      "es": "Las pruebas de parentesco no alcanzan y las diferencias entre las dos aves son marcadas. Hasta tener más datos, cada una queda en su género anterior.",
+      "en": "The evidence of relationship is not enough and the differences between the two birds are marked. Until there are more data, each stays in its earlier genus.",
+      "pt": "As provas de parentesco não bastam e as diferenças entre as duas aves são marcadas. Até ter mais dados, cada uma fica em seu gênero anterior."
+     }
+    },
+    {
+     "q": {
+      "es": "*Oressochen melanopterus* (eBird y SACC)",
+      "en": "*Oressochen melanopterus* (eBird and SACC)",
+      "pt": "*Oressochen melanopterus* (eBird e SACC)"
+     },
+     "t": {
+      "es": "Según el SACC, el ADN mitocondrial, el plumaje, los pichones y las costumbres apuntan a que son especies hermanas y distintas del resto de los cauquenes.",
+      "en": "According to SACC, mitochondrial DNA, plumage, chicks and habits suggest that they are sister species, distinct from the other sheldgeese.",
+      "pt": "Segundo o SACC, o DNA mitocondrial, a plumagem, os filhotes e os costumes indicam que são espécies irmãs e distintas dos demais gansos do gênero *Chloephaga*."
+     }
+    }
+   ],
+   "docs": [
+    {
+     "t": {
+      "es": "AviList v2026, explorador: resumen de la decisión 2025-0053",
+      "en": "AviList v2026, explorer: summary of decision 2025-0053",
+      "pt": "AviList v2026, explorador: resumo da decisão 2025-0053"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList, caso 53 de 2025: género Oressochen",
+      "en": "AviList, 2025 case 53: genus Oressochen",
+      "pt": "AviList, caso 53 de 2025: gênero Oressochen"
+     },
+     "u": "https://github.com/aviantaxonomy/Proposals-Public/blob/main/v2025/taxonomic/issues/53.md",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "eBird, taxonomía v2026",
+      "en": "eBird, taxonomy v2026",
+      "pt": "eBird, taxonomia v2026"
+     },
+     "u": "https://api.ebird.org/v2/ref/taxonomy/ebird?fmt=json&species=origoo1,andgoo1",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 637",
+      "en": "SACC, proposal 637",
+      "pt": "SACC, proposta 637"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop637.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on waterfowl",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": "Eo, Bininda-Emonds & Carroll 2009, Zoologica Scripta 38: 465-481",
+     "u": "https://doi.org/10.1111/j.1463-6409.2008.00382.x",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

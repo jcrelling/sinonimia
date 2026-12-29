@@ -1,0 +1,270 @@
+{
+ "slug": "nothoprocta-ornata",
+ "nombre": "Nothoprocta ornata",
+ "comunes": {
+  "en": "Ornate Tinamou",
+  "es": "Tinamú pisacca",
+  "es_AR": "Inambú Serrano",
+  "es_BO": "Perdiz Cordillerana (Pisaka)",
+  "es_CL": "Perdiz cordillerana",
+  "es_CR": "Tinamú Montañes",
+  "es_EC": "Perdiz Cordillerana",
+  "es_ES": "Tinamú pisacca",
+  "es_MX": "Tinamú Montañes",
+  "es_PE": "Perdiz Cordillerana",
+  "es_PY": "Tinamú pisacca",
+  "es_UY": "Inambú Serrano",
+  "fr": "Tinamou orné",
+  "de": "Pisaccatinamu"
+ },
+ "familia": "Tinamidae",
+ "imagen": "nothoprocta-ornata.webp",
+ "aprobada": true,
+ "vigencia": "v2026",
+ "carriles": [
+  "Nothoprocta",
+  "Rhynchotus"
+ ],
+ "cambios": [
+  {
+   "anio": "1867",
+   "tipo": "original",
+   "nombre": "Rhynchotus ornatus",
+   "carril": "Rhynchotus",
+   "estado": "respaldo",
+   "autoridad": "George Robert Gray",
+   "decision": "1867",
+   "ebird": null,
+   "resumen": {
+    "es": "Gray la describe con aves de Bolivia y la pone en *Rhynchotus*, el género de la colorada.",
+    "en": "Gray describes it from birds from Bolivia and places it in *Rhynchotus*, the genus of the Red-winged Tinamou.",
+    "pt": "Gray a descreve a partir de aves da Bolívia e a coloca em *Rhynchotus*, o gênero da perdiz."
+   },
+   "detalle": {
+    "es": "Está en la lista de aves del Museo Británico, p. 102. Los dos ejemplares tipo del museo vinieron de T. Bridges. Las aves de la Argentina son la subespecie *rostrata*, que Berlepsch describió en 1907 con un ave de Tucumán.",
+    "en": "It is in the British Museum's list of birds, p. 102. The museum's two type specimens came from T. Bridges. The birds of Argentina are the subspecies *rostrata*, which Berlepsch described in 1907 from a bird from Tucumán.",
+    "pt": "Está na lista de aves do Museu Britânico, p. 102. Os dois exemplares-tipo do museu vieram de T. Bridges. As aves da Argentina são a subespécie *rostrata*, que Berlepsch descreveu em 1907 a partir de uma ave de Tucumán."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la descripción original, así que no sabemos si el autor explica su decisión.",
+    "en": "We have not opened the original description, so we do not know whether the author explains the decision.",
+    "pt": "Não abrimos a descrição original, por isso não sabemos se o autor explica sua decisão."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 87-88",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 87-88",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 87-88"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 557",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "G. R. Gray 1867, List of the specimens of birds in the collection of the British Museum, parte 5, p. 102",
+     "u": "https://www.biodiversitylibrary.org/item/62932#page/110/mode/1up",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1873",
+   "tipo": "genero",
+   "nombre": "Nothoprocta ornata",
+   "carril": "Nothoprocta",
+   "estado": "respaldo",
+   "autoridad": "Philip Sclater & Osbert Salvin",
+   "decision": "1873",
+   "ebird": null,
+   "resumen": {
+    "es": "Sclater y Salvin crean *Nothoprocta* y la incluyen desde el principio. Toma el nombre que lleva hoy.",
+    "en": "Sclater and Salvin create *Nothoprocta* and include it from the start. It takes the name it bears today.",
+    "pt": "Sclater e Salvin criam *Nothoprocta* e a incluem desde o início. Toma o nome que leva hoje."
+   },
+   "detalle": {
+    "es": "Es la segunda de las cuatro especies que listan en el género nuevo, en la p. 153. Eligieron como modelo a la de Chile, *Nothoprocta perdicaria*.",
+    "en": "It is the second of the four species they list in the new genus, on p. 153. They chose the Chilean one, *Nothoprocta perdicaria*, as its model.",
+    "pt": "É a segunda das quatro espécies que listam no gênero novo, na p. 153. Escolheram como modelo a do Chile, *Nothoprocta perdicaria*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Leímos la lista de la p. 153. Falta leer la p. 156, donde los autores definen el género.",
+    "en": "We read the list on p. 153. We have yet to read p. 156, where the authors define the genus.",
+    "pt": "Lemos a lista da p. 153. Falta ler a p. 156, onde os autores definem o gênero."
+   },
+   "docs": [
+    {
+     "t": "Sclater & Salvin 1873, Nomenclator avium neotropicalium, p. 153",
+     "u": "https://archive.org/details/Nomenclatoraviu00n",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 550, 557",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 24-25",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1939",
+   "tipo": "lump",
+   "nombre": "Nothoprocta ornata",
+   "carril": "Nothoprocta",
+   "estado": "respaldo",
+   "autoridad": "Alastair Morrison",
+   "decision": "1939",
+   "ebird": null,
+   "hermanas": [
+    "Nothoprocta branickii"
+   ],
+   "resumen": {
+    "es": "Un ave de la puna del centro de Perú deja de ser una especie aparte y queda como subespecie.",
+    "en": "A bird from the puna of central Peru stops being a separate species and becomes a subspecies.",
+    "pt": "Uma ave da puna do centro do Peru deixa de ser uma espécie à parte e fica como subespécie."
+   },
+   "detalle": {
+    "es": "Taczanowski había descrito a *Nothoprocta branickii* en la década de 1870. Salvadori en 1895 y Peters en 1931 la listaban como especie. El uso más antiguo de *N. ornata branickii* que registran Hellmayr y Conover es el de Morrison, y ellos lo siguieron en 1942: la describen como más chica, más oscura y sin las barras claras anchas del dorso.",
+    "en": "Taczanowski had described *Nothoprocta branickii* in the 1870s. Salvadori in 1895 and Peters in 1931 listed it as a species. The oldest use of *N. ornata branickii* recorded by Hellmayr and Conover is Morrison's, and they followed him in 1942: they describe it as smaller, darker and lacking the broad pale bars on the back.",
+    "pt": "Taczanowski havia descrito *Nothoprocta branickii* na década de 1870. Salvadori em 1895 e Peters em 1931 a listavam como espécie. O uso mais antigo de *N. ornata branickii* registrado por Hellmayr e Conover é o de Morrison, e eles o seguiram em 1942: descrevem-na como menor, mais escura e sem as barras claras largas do dorso."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el trabajo de Morrison.",
+    "en": "We have not opened Morrison's paper.",
+    "pt": "Não abrimos o trabalho de Morrison."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 87",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 87",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 87"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 25",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 558",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Morrison 1939, Ibis, p. 460",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "2007",
+   "tipo": "lump",
+   "nombre": "Nothoprocta ornata",
+   "carril": "Nothoprocta",
+   "estado": "respaldo",
+   "autoridad": {
+    "es": "SACC y Clements",
+    "en": "SACC and Clements",
+    "pt": "SACC e Clements"
+   },
+   "decision": {
+    "es": "SACC: 14 de febrero de 2007. Clements: octubre de 2007",
+    "en": "SACC: February 14, 2007. Clements: October 2007",
+    "pt": "SACC: 14 de fevereiro de 2007. Clements: outubro de 2007"
+   },
+   "ebird": null,
+   "hermanas": [
+    "Nothoprocta kalinowskii"
+   ],
+   "resumen": {
+    "es": "Una especie misteriosa de Perú, conocida por tres ejemplares, resulta ser esta misma ave.",
+    "en": "A mysterious species from Peru, known from three specimens, turns out to be this same bird.",
+    "pt": "Uma espécie misteriosa do Peru, conhecida por três exemplares, revela-se esta mesma ave."
+   },
+   "detalle": {
+    "es": "Es *Nothoprocta kalinowskii*, descrita en 1901. Hellmayr y Conover ya sospechaban en 1942 que era una forma de *ornata*. El SACC la sacó de su lista con la propuesta 246, de Tom Schulenberg. Clements la eliminó en sus correcciones de octubre de 2007 por la misma razón y no cita al SACC. Hoy no es ni siquiera una subespecie: es un sinónimo de *branickii*.",
+    "en": "It is *Nothoprocta kalinowskii*, described in 1901. Hellmayr and Conover already suspected in 1942 that it was a form of *ornata*. SACC removed it from its list with proposal 246, by Tom Schulenberg. Clements deleted it in its October 2007 corrections for the same reason and does not cite SACC. Today it is not even a subspecies: it is a synonym of *branickii*.",
+    "pt": "É *Nothoprocta kalinowskii*, descrita em 1901. Hellmayr e Conover já suspeitavam em 1942 que fosse uma forma de *ornata*. O SACC a retirou de sua lista com a proposta 246, de Tom Schulenberg. Clements a eliminou em suas correções de outubro de 2007 pela mesma razão e não cita o SACC. Hoje não é nem mesmo uma subespécie: é um sinônimo de *branickii*."
+   },
+   "motivo": {
+    "es": "Krabbe estudió el ejemplar tipo en Varsovia. Junto con Schulenberg concluyó que era un individuo extremo de *branickii*, dentro de la variación normal de esa subespecie.",
+    "en": "Krabbe studied the type specimen in Warsaw. Together with Schulenberg he concluded that it was an extreme individual of *branickii*, within the normal variation of that subspecies.",
+    "pt": "Krabbe estudou o exemplar-tipo em Varsóvia. Junto com Schulenberg, concluiu que era um indivíduo extremo de *branickii*, dentro da variação normal dessa subespécie."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 246",
+      "en": "SACC, proposal 246",
+      "pt": "SACC, proposta 246"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop246.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista de propuestas",
+      "en": "SACC, proposal roster",
+      "pt": "SACC, lista de propostas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCproproster.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 1, notas sobre los tinamúes",
+      "en": "SACC, baseline list, part 1, notes on tinamous",
+      "pt": "SACC, lista base, parte 1, notas sobre os tinamídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements: correcciones de octubre de 2007",
+      "en": "Clements: October 2007 corrections",
+      "pt": "Clements: correções de outubro de 2007"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/oct07overview/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 86-87",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 86-87",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 86-87"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": "Krabbe & Schulenberg 2005, Bulletin of the British Ornithologists' Club 125: 253-260",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

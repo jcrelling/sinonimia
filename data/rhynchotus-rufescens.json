@@ -19,7 +19,7 @@
  },
  "familia": "Tinamidae",
  "imagen": "rhynchotus-rufescens.webp",
- "aprobada": false,
+ "aprobada": true,
  "vigencia": "v2026",
  "carriles": [
   "Rhynchotus",

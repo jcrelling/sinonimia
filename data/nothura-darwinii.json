@@ -17,7 +17,7 @@
  },
  "familia": "Tinamidae",
  "imagen": "nothura-darwinii.webp",
- "aprobada": false,
+ "aprobada": true,
  "vigencia": "v2026",
  "carriles": [
   "N. darwinii",

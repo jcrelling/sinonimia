@@ -1,0 +1,199 @@
+{
+ "slug": "anhima-cornuta",
+ "nombre": "Anhima cornuta",
+ "comunes": {
+  "en": "Horned Screamer",
+  "es": "Chajá añuma",
+  "es_AR": "Aruco",
+  "es_BO": "Gritador Unicornio",
+  "es_CR": "Chajá Unicornio",
+  "es_EC": "Gritador Unicornio (Canclón)",
+  "es_ES": "Chajá añuma",
+  "es_MX": "Chajá Unicornio",
+  "es_PE": "Gritador Unicornio (Camungo)",
+  "es_PY": "Chajá real",
+  "es_UY": "Aruco",
+  "es_VE": "Aruco",
+  "pt_BR": "anhuma",
+  "pt_PT": "Anhuma",
+  "fr": "Kamichi cornu",
+  "de": "Hornwehrvogel"
+ },
+ "familia": "Anhimidae",
+ "imagen": "anhima-cornuta.webp",
+ "aprobada": true,
+ "vigencia": "v2026",
+ "carriles": [
+  "Anhima",
+  "Palamedea"
+ ],
+ "cambios": [
+  {
+   "anio": "1766",
+   "tipo": "original",
+   "nombre": "Palamedea cornuta",
+   "carril": "Palamedea",
+   "estado": "respaldo",
+   "autoridad": "Carl Linnaeus",
+   "decision": "1766",
+   "ebird": null,
+   "resumen": {
+    "es": "Linnaeus le da nombre científico al «Anhima» de Brasil, un ave grande con un cuerno en la frente.",
+    "en": "Linnaeus gives a scientific name to the “Anhima” of Brazil, a large bird with a horn on its forehead.",
+    "pt": "Lineu dá nome científico à “Anhima” do Brasil, uma ave grande com um chifre na testa."
+   },
+   "detalle": {
+    "es": "Está en la 12.ª edición del *Systema Naturae*, p. 232. Se basó en textos ajenos: el «Anhima» que Marcgrave había publicado en 1648 y el «Kamichy» de Brisson, de 1760. En *Palamedea* también incluyó a la chuña de patas rojas, que hoy está en otra familia.",
+    "en": "It is in the 12th edition of *Systema Naturae*, p. 232. He relied on other people's texts: the “Anhima” Marcgrave had published in 1648 and Brisson's “Kamichy”, from 1760. In *Palamedea* he also included the Red-legged Seriema, which is now in another family.",
+    "pt": "Está na 12.ª edição do *Systema Naturae*, p. 232. Baseou-se em textos alheios: a “Anhima” que Marcgrave havia publicado em 1648 e o “Kamichy” de Brisson, de 1760. Em *Palamedea* também incluiu a seriema, que hoje está em outra família."
+   },
+   "motivo": {
+    "es": "El nombre *cornuta*, «con cuerno», alude al cuerno curvo de la frente, que Linnaeus usa para distinguirla.",
+    "en": "The name *cornuta*, “horned”, alludes to the curved horn on the forehead, which Linnaeus uses to tell it apart.",
+    "pt": "O nome *cornuta*, “com chifre”, alude ao chifre curvo da testa, que Lineu usa para distingui-la."
+   },
+   "docs": [
+    {
+     "t": "Linnaeus 1766, Systema Naturae, 12.ª ed., tomo I, p. 232",
+     "u": "https://archive.org/details/carolialinnequit11linn",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 278-279",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 278-279",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 278-279"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 505",
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1805",
+   "tipo": "sinonimo",
+   "nombre": "Palamedea bispinosa",
+   "carril": "Palamedea",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Alexander von Humboldt",
+   "decision": "1805",
+   "ebird": null,
+   "resumen": {
+    "es": "Humboldt le pone otro nombre a la misma ave, para Colombia. No prosperó.",
+    "en": "Humboldt gives another name to the same bird, from Colombia. It did not catch on.",
+    "pt": "Humboldt dá outro nome à mesma ave, para a Colômbia. Não prosperou."
+   },
+   "detalle": {
+    "es": "La localidad son las orillas del río Cauca. Según Hellmayr y Conover, que lo citan como sinónimo, se basó en el «Kamichi» de Buffon.",
+    "en": "The locality is the banks of the Cauca River. According to Hellmayr and Conover, who list it as a synonym, he relied on Buffon's “Kamichi”.",
+    "pt": "A localidade são as margens do rio Cauca. Segundo Hellmayr e Conover, que o citam como sinônimo, baseou-se no “Kamichi” de Buffon."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el texto de Humboldt.",
+    "en": "We have not opened Humboldt's text.",
+    "pt": "Não abrimos o texto de Humboldt."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 279",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 279",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 279"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Humboldt 1805, Recueil d'observations de zoologie et d'anatomie comparée, tomo 1, p. 5",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1913",
+   "tipo": "genero",
+   "nombre": "Anhima cornuta",
+   "carril": "Anhima",
+   "estado": "respaldo",
+   "autoridad": "Witmer Stone",
+   "decision": "1913",
+   "ebird": null,
+   "resumen": {
+    "es": "Pasa a *Anhima*, un género más antiguo que el de Linnaeus. Es el nombre que lleva hoy.",
+    "en": "It moves to *Anhima*, a genus older than Linnaeus's. It is the name it bears today.",
+    "pt": "Passa para *Anhima*, um gênero mais antigo que o de Lineu. É o nome que leva hoje."
+   },
+   "detalle": {
+    "es": "Brisson había creado *Anhima* en 1760, seis años antes que *Palamedea*, pero los catálogos siguieron con el segundo: Salvadori en 1895 y Brabourne y Chubb en 1912 todavía escribían *Palamedea*. El uso más antiguo de *Anhima cornuta* que registran Hellmayr y Conover es el de Stone, para un ave de Venezuela. Peters lo adoptó en su lista mundial de 1931.",
+    "en": "Brisson had created *Anhima* in 1760, six years before *Palamedea*, but the catalogues kept the latter: Salvadori in 1895 and Brabourne and Chubb in 1912 still wrote *Palamedea*. The oldest use of *Anhima cornuta* recorded by Hellmayr and Conover is Stone's, for a bird from Venezuela. Peters adopted it in his 1931 world list.",
+    "pt": "Brisson havia criado *Anhima* em 1760, seis anos antes de *Palamedea*, mas os catálogos continuaram com o segundo: Salvadori em 1895 e Brabourne e Chubb em 1912 ainda escreviam *Palamedea*. O uso mais antigo de *Anhima cornuta* registrado por Hellmayr e Conover é o de Stone, para uma ave da Venezuela. Peters o adotou em sua lista mundial de 1931."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el trabajo de Stone. *Anhima* es más antiguo, pero no tenemos un texto que diga que ese fue el motivo.",
+    "en": "We have not opened Stone's paper. *Anhima* is older, but we have no text saying that this was the reason.",
+    "pt": "Não abrimos o trabalho de Stone. *Anhima* é mais antigo, mas não temos um texto que diga que esse foi o motivo."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 278-279",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 278-279",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 278-279"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 2-3",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Brabourne & Chubb 1912, The Birds of South America, vol. 1, p. 52",
+     "u": "https://archive.org/details/birdsofsouthamer01brab",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 142",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Stone 1913, Proceedings of the Academy of Natural Sciences of Philadelphia 65, p. 194",
+     "v": false
+    },
+    {
+     "t": "Brisson 1760, Ornithologia, tomo 5, p. 518",
+     "u": "https://www.biodiversitylibrary.org/item/111091#page/91/mode/1up",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

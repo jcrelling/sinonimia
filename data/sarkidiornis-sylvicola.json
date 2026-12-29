@@ -1,0 +1,414 @@
+{
+ "slug": "sarkidiornis-sylvicola",
+ "nombre": "Sarkidiornis sylvicola",
+ "comunes": {
+  "en": "Comb Duck",
+  "es": "Pato crestudo americano",
+  "es_AR": "Pato Crestudo",
+  "es_BO": "Pato Crestado",
+  "es_CL": "Pato crestudo",
+  "es_CR": "Pato Crestudo",
+  "es_EC": "Pato Crestudo",
+  "es_ES": "Pato crestudo americano",
+  "es_MX": "Pato crestudo americano",
+  "es_PA": "Pato Crestudo",
+  "es_PE": "Pato Crestudo Americano",
+  "es_PY": "Pato ganso",
+  "es_UY": "Pato Crestudo",
+  "es_VE": "Pato de Monte",
+  "pt_BR": "pato-de-crista",
+  "pt_PT": "Pato-de-crista",
+  "fr": "Canard sylvicole",
+  "de": "Höckerschnabelente"
+ },
+ "familia": "Anatidae",
+ "imagen": "sarkidiornis-sylvicola.webp",
+ "aprobada": true,
+ "vigencia": "v2026",
+ "carriles": [
+  "Sarkidiornis",
+  "S. melanotos",
+  "Anas"
+ ],
+ "cambios": [
+  {
+   "anio": "1819",
+   "tipo": "original",
+   "nombre": "Anas carunculata",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "autoridad": "Martin Lichtenstein",
+   "decision": "1819",
+   "ebird": null,
+   "resumen": {
+    "es": "Lichtenstein le pone nombre a un pato con cresta que ya habían descrito Marcgrave en Brasil y Azara en el Paraguay.",
+    "en": "Lichtenstein names a crested duck that Marcgrave had already described in Brazil and Azara in Paraguay.",
+    "pt": "Lichtenstein dá nome a um pato com crista que Marcgrave já havia descrito no Brasil e Azara no Paraguai."
+   },
+   "detalle": {
+    "es": "Marcgrave lo llamaba «Ipecati apoa» y Azara, «Pato crestudo». Es la primera descripción con nombre científico, pero ese nombre ya estaba ocupado: Vieillot había llamado *Anas carunculata* a otro pato en 1816.",
+    "en": "Marcgrave called it “Ipecati apoa” and Azara “Pato crestudo”. It is the first description with a scientific name, but that name was already taken: Vieillot had called another duck *Anas carunculata* in 1816.",
+    "pt": "Marcgrave o chamava de “Ipecati apoa” e Azara, de “Pato crestudo”. É a primeira descrição com nome científico, mas esse nome já estava ocupado: Vieillot havia chamado de *Anas carunculata* outro pato em 1816."
+   },
+   "motivo": {
+    "es": "Lichtenstein no estaba seguro. Le parecía casi igual al pato crestudo de la India, *Anas melanotos*, y propuso el nombre por si había que tratar al de América como otra especie. Dejó la decisión para más adelante.",
+    "en": "Lichtenstein was not sure. He found it almost identical to the comb duck of India, *Anas melanotos*, and proposed the name in case the American one had to be treated as another species. He left the decision for later.",
+    "pt": "Lichtenstein não tinha certeza. Parecia-lhe quase igual ao pato-de-crista da Índia, *Anas melanotos*, e propôs o nome para o caso de ser preciso tratar o da América como outra espécie. Deixou a decisão para mais adiante."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 320",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 320",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 320"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 455",
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": "Hellmayr 1929, A contribution to the ornithology of northeastern Brazil, p. 498-499",
+     "u": "https://archive.org/details/contributiontoor1218hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 59",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Lichtenstein 1819, Abhandlungen der Königlichen Akademie der Wissenschaften in Berlin, 1816-1817, p. 175-176",
+     "u": "https://archive.org/details/AbhandlungenDerKoniglichenAkademie1816",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1838",
+   "tipo": "sinonimo",
+   "nombre": "Sarkidiornis regius",
+   "carril": "Sarkidiornis",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Thomas Campbell Eyton",
+   "decision": "1838",
+   "ebird": null,
+   "resumen": {
+    "es": "Eyton crea el género *Sarkidiornis*, pero usa para esta ave un nombre que era de otro pato.",
+    "en": "Eyton creates the genus *Sarkidiornis*, but uses for this bird a name that belonged to another duck.",
+    "pt": "Eyton cria o gênero *Sarkidiornis*, mas usa para esta ave um nome que era de outro pato."
+   },
+   "detalle": {
+    "es": "Tomó *regius* de la *Anas regia* que Molina había descrito en Chile. Hellmayr y Conover la identifican con el pato criollo, *Cairina moschata*. Además, Eyton mezcló bajo ese nombre a las aves de Cayena y las de la India. Burmeister y Pelzeln siguieron usando *regia* para el ave sudamericana.",
+    "en": "He took *regius* from the *Anas regia* that Molina had described in Chile. Hellmayr and Conover identify it with the Muscovy Duck, *Cairina moschata*. Eyton also mixed under that name the birds of Cayenne and those of India. Burmeister and Pelzeln went on using *regia* for the South American bird.",
+    "pt": "Tomou *regius* da *Anas regia* que Molina havia descrito no Chile. Hellmayr e Conover a identificam com o pato-do-mato, *Cairina moschata*. Além disso, Eyton misturou sob esse nome as aves de Caiena e as da Índia. Burmeister e Pelzeln continuaram usando *regia* para a ave sul-americana."
+   },
+   "motivo": {
+    "es": "Según Eyton, el ave típica del género había pasado por varios grupos sin encajar en ninguno, y por eso propuso uno nuevo. La ubicó entre *Chenalopex* y *Anser*.",
+    "en": "According to Eyton, the typical bird of the genus had been placed in various groups without fitting any, so he proposed a new one. He placed it between *Chenalopex* and *Anser*.",
+    "pt": "Segundo Eyton, a ave típica do gênero havia passado por vários grupos sem se encaixar em nenhum, e por isso propôs um novo. Colocou-a entre *Chenalopex* e *Anser*."
+   },
+   "docs": [
+    {
+     "t": "Eyton 1838, A monograph on the Anatidae, p. 20-21, 102",
+     "u": "https://archive.org/details/monographonanati00eyto",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 320-322",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 320-322",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 320-322"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 59",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Sclater & Hudson 1889, Argentine Ornithology, vol. 2, p. 128",
+     "u": "https://archive.org/details/argentineornitho02sclarich",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1876",
+   "tipo": "genero",
+   "nombre": "Sarcidiornis carunculata",
+   "carril": "Sarkidiornis",
+   "estado": "respaldo",
+   "autoridad": "Philip Lutley Sclater & Osbert Salvin",
+   "decision": "1876",
+   "ebird": null,
+   "resumen": {
+    "es": "El ave sudamericana queda en *Sarkidiornis* con el nombre de Lichtenstein.",
+    "en": "The South American bird is placed in *Sarkidiornis* with Lichtenstein's name.",
+    "pt": "A ave sul-americana fica em *Sarkidiornis* com o nome de Lichtenstein."
+   },
+   "detalle": {
+    "es": "Es el uso más antiguo que registran Salvadori y Phillips. Tres años antes, los mismos autores la habían llamado como a la del Viejo Mundo. Escribían el género con «c», *Sarcidiornis*. En la Argentina, Sclater y Hudson la citaron así en 1889, para Tucumán.",
+    "en": "It is the oldest use recorded by Salvadori and Phillips. Three years earlier the same authors had given it the name of the Old World bird. They spelled the genus with a “c”, *Sarcidiornis*. In Argentina, Sclater and Hudson cited it that way in 1889, for Tucumán.",
+    "pt": "É o uso mais antigo registrado por Salvadori e Phillips. Três anos antes, os mesmos autores a haviam chamado como a do Velho Mundo. Escreviam o gênero com “c”, *Sarcidiornis*. Na Argentina, Sclater e Hudson a citaram assim em 1889, para Tucumán."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el trabajo de 1876.",
+    "en": "We have not opened the 1876 paper.",
+    "pt": "Não abrimos o trabalho de 1876."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 59",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Phillips 1922, A Natural History of the Ducks, vol. 1, p. 77",
+     "u": "https://archive.org/details/naturalhistoryof01phi",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1873, Nomenclator avium neotropicalium, p. 129",
+     "u": "https://archive.org/details/Nomenclatoraviu00n",
+     "v": true
+    },
+    {
+     "t": "Sclater & Hudson 1889, Argentine Ornithology, vol. 2, p. 128",
+     "u": "https://archive.org/details/argentineornitho02sclarich",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1876, Proceedings of the Zoological Society of London, p. 377",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1907",
+   "tipo": "sinonimo",
+   "nombre": "Sarkidiornis sylvicola",
+   "carril": "Sarkidiornis",
+   "estado": "respaldo",
+   "autoridad": "Hermann von Ihering & Rodolpho von Ihering",
+   "decision": "1907",
+   "ebird": null,
+   "resumen": {
+    "es": "Los Ihering le ponen un nombre nuevo, porque los anteriores ya se usaban para otras aves. Es el que lleva hoy.",
+    "en": "The Iherings give it a new name, because the earlier ones were already in use for other birds. It is the one it bears today.",
+    "pt": "Os Ihering lhe dão um nome novo, porque os anteriores já eram usados para outras aves. É o que leva hoje."
+   },
+   "detalle": {
+    "es": "Lo publicaron en su catálogo de las aves de Brasil. Lo usaron Dabbene en 1910, Hellmayr en 1929 y Naumburg en 1930, pero Phillips en 1922, Peters en 1931 y Casares en 1933 siguieron escribiendo *carunculata*.",
+    "en": "They published it in their catalog of the birds of Brazil. It was used by Dabbene in 1910, Hellmayr in 1929 and Naumburg in 1930, but Phillips in 1922, Peters in 1931 and Casares in 1933 went on writing *carunculata*.",
+    "pt": "Publicaram-no em seu catálogo das aves do Brasil. Usaram-no Dabbene em 1910, Hellmayr em 1929 e Naumburg em 1930, mas Phillips em 1922, Peters em 1931 e Casares em 1933 continuaram escrevendo *carunculata*."
+   },
+   "motivo": {
+    "es": "Los autores dicen que todos los nombres aplicados a la especie estaban ocupados. El de Lichtenstein lo había usado antes Vieillot.",
+    "en": "The authors say that all the names applied to the species were taken. Lichtenstein's had been used earlier by Vieillot.",
+    "pt": "Os autores dizem que todos os nomes aplicados à espécie estavam ocupados. O de Lichtenstein havia sido usado antes por Vieillot."
+   },
+   "docs": [
+    {
+     "t": "Ihering & Ihering 1907, Catalogos da fauna brazileira, vol. 1, p. 72, 408",
+     "u": "https://archive.org/details/catalogosdafauna01muse",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 320-321",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 320-321",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 320-321"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Phillips 1922, A Natural History of the Ducks, vol. 1, p. 77",
+     "u": "https://archive.org/details/naturalhistoryof01phi",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 155",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1945",
+   "tipo": "lump",
+   "nombre": "Sarkidiornis melanotos",
+   "carril": "S. melanotos",
+   "estado": "respaldo",
+   "autoridad": "Jean Delacour & Ernst Mayr",
+   "decision": "1945",
+   "ebird": null,
+   "hermanas": [
+    "Sarkidiornis sylvicola"
+   ],
+   "resumen": {
+    "es": "Se la une con el pato crestudo de África y Asia. Pasa a ser una subespecie de *Sarkidiornis melanotos*.",
+    "en": "It is united with the comb duck of Africa and Asia. It becomes a subspecies of *Sarkidiornis melanotos*.",
+    "pt": "É unida ao pato-de-crista da África e da Ásia. Passa a ser uma subespécie de *Sarkidiornis melanotos*."
+   },
+   "detalle": {
+    "es": "Hellmayr ya había escrito en 1929 que lo más probable era que fueran la misma especie. Siguieron la unión Meyer de Schauensee, Blake, la Check-list de 1979 y la AOU en 1998. No la aceptaron Hellmayr y Conover en 1948, Wetmore en 1965 ni Kear en 2005.",
+    "en": "Hellmayr had already written in 1929 that they were most probably the same species. The union was followed by Meyer de Schauensee, Blake, the 1979 Check-list and the AOU in 1998. It was not accepted by Hellmayr and Conover in 1948, Wetmore in 1965 or Kear in 2005.",
+    "pt": "Hellmayr já havia escrito em 1929 que o mais provável era que fossem a mesma espécie. Seguiram a união Meyer de Schauensee, Blake, a Check-list de 1979 e a AOU em 1998. Não a aceitaram Hellmayr e Conover em 1948, Wetmore em 1965 nem Kear em 2005."
+   },
+   "motivo": {
+    "es": "Lo único que mencionan es lo que vieron en cautiverio, en Clères, Francia: los híbridos no salían intermedios, sino parecidos a una forma o a la otra.",
+    "en": "The only thing they mention is what they saw in captivity, at Clères, France: the hybrids were not intermediate, but looked like one form or the other.",
+    "pt": "A única coisa que mencionam é o que viram em cativeiro, em Clères, na França: os híbridos não saíam intermediários, mas parecidos com uma forma ou com a outra."
+   },
+   "docs": [
+    {
+     "t": "Delacour & Mayr 1945, The Wilson Bulletin 57, p. 28",
+     "u": "https://archive.org/details/biostor-199532",
+     "v": true
+    },
+    {
+     "t": "Hellmayr 1929, A contribution to the ornithology of northeastern Brazil, p. 498",
+     "u": "https://archive.org/details/contributiontoor1218hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 320",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 320",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 320"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 455",
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on waterfowl",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 825",
+      "en": "SACC, proposal 825",
+      "pt": "SACC, proposta 825"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop825.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2018",
+   "tipo": "split",
+   "nombre": "Sarkidiornis sylvicola",
+   "carril": "Sarkidiornis",
+   "estado": "respaldo",
+   "autoridad": "Clements/eBird",
+   "decision": {
+    "es": "Agosto de 2018",
+    "en": "August 2018",
+    "pt": "Agosto de 2018"
+   },
+   "ebird": {
+    "es": "v2018, agosto de 2018",
+    "en": "v2018, August 2018",
+    "pt": "v2018, agosto de 2018"
+   },
+   "hermanas": [
+    "Sarkidiornis melanotos"
+   ],
+   "resumen": {
+    "es": "Vuelven a ser dos especies: *sylvicola* en Sudamérica y *melanotos* en África y Asia.",
+    "en": "They become two species again: *sylvicola* in South America and *melanotos* in Africa and Asia.",
+    "pt": "Voltam a ser duas espécies: *sylvicola* na América do Sul e *melanotos* na África e na Ásia."
+   },
+   "detalle": {
+    "es": "Clements citó el libro de Kear, de 2005, que ya las separaba. El SACC aprobó lo mismo el 2 de octubre de 2019, con la propuesta 825, de Fernando Pacheco. El NACC lo publicó el 30 de junio de 2020. AviList mantiene las dos especies.",
+    "en": "Clements cited Kear's 2005 book, which already separated them. SACC approved the same on October 2, 2019, with proposal 825, by Fernando Pacheco. NACC published it on June 30, 2020. AviList keeps the two species.",
+    "pt": "O Clements citou o livro de Kear, de 2005, que já as separava. O SACC aprovou o mesmo em 2 de outubro de 2019, com a proposta 825, de Fernando Pacheco. O NACC o publicou em 30 de junho de 2020. O AviList mantém as duas espécies."
+   },
+   "motivo": {
+    "es": "Clements no da el argumento, solo la cita. Los del SACC fueron dos: los cruces en cautiverio no prueban que sean la misma especie, y hay diferencias visibles, sobre todo los flancos, negros en *sylvicola* y grises en *melanotos*.",
+    "en": "Clements does not give the argument, only the citation. SACC's were two: crosses in captivity do not prove they are the same species, and there are visible differences, above all the flanks, black in *sylvicola* and gray in *melanotos*.",
+    "pt": "O Clements não dá o argumento, só a citação. Os do SACC foram dois: os cruzamentos em cativeiro não provam que sejam a mesma espécie, e há diferenças visíveis, sobretudo os flancos, pretos em *sylvicola* e cinza em *melanotos*."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Clements, correcciones de agosto de 2018",
+      "en": "Clements, corrections of August 2018",
+      "pt": "Clements, correções de agosto de 2018"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/august-2018/updates-corrections-2018/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 825",
+      "en": "SACC, proposal 825",
+      "pt": "SACC, proposta 825"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop825.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista de propuestas",
+      "en": "SACC, proposal roster",
+      "pt": "SACC, lista de propostas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCproproster.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Chesser et al. 2020, 61.º suplemento de la AOS",
+      "en": "Chesser et al. 2020, 61st AOS supplement",
+      "pt": "Chesser et al. 2020, 61.º suplemento da AOS"
+     },
+     "u": "https://par.nsf.gov/servlets/purl/10185091",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Kear (ed.) 2005, Ducks, Geese and Swans, Oxford University Press",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

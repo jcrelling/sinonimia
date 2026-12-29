@@ -1,0 +1,331 @@
+{
+ "slug": "cygnus-melancoryphus",
+ "nombre": "Cygnus melancoryphus",
+ "comunes": {
+  "en": "Black-necked Swan",
+  "es": "Cisne cuellinegro",
+  "es_AR": "Cisne Cuello Negro",
+  "es_BO": "Cisne Cuello Negro",
+  "es_CL": "Cisne de cuello negro",
+  "es_EC": "Cisne de cuello negro",
+  "es_ES": "Cisne cuellinegro",
+  "es_MX": "Cisne cuellinegro",
+  "es_PY": "Cisne cuellinegro",
+  "es_UY": "Cisne Cuello Negro",
+  "pt_BR": "cisne-de-pescoço-preto",
+  "pt_PT": "Cisne-de-pescoço-preto",
+  "fr": "Cygne à cou noir",
+  "de": "Schwarzhalsschwan",
+  "it": "Cigno collonero"
+ },
+ "familia": "Anatidae",
+ "imagen": "cygnus-melancoryphus.webp",
+ "aprobada": true,
+ "vigencia": "v2026",
+ "carriles": [
+  "Cygnus",
+  "Anas",
+  "Sthenelus"
+ ],
+ "cambios": [
+  {
+   "anio": "1782",
+   "tipo": "original",
+   "nombre": "Anas melancorypha",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "autoridad": "Juan Ignacio Molina",
+   "decision": "1782",
+   "ebird": null,
+   "resumen": {
+    "es": "Molina, un jesuita chileno, lo describe en su historia natural de Chile y lo llama «cisne chileno».",
+    "en": "Molina, a Chilean Jesuit, describes it in his natural history of Chile and calls it the “Chilean swan”.",
+    "pt": "Molina, um jesuíta chileno, o descreve em sua história natural do Chile e o chama de “cisne chileno”."
+   },
+   "detalle": {
+    "es": "El nombre aparece escrito de dos maneras en el mismo libro: *Melancoripha* en la p. 234 y *Melancorypha* en la p. 344. En 1948, Hellmayr y Conover eligieron la segunda.",
+    "en": "The name is spelled two ways in the same book: *Melancoripha* on p. 234 and *Melancorypha* on p. 344. In 1948 Hellmayr and Conover chose the second.",
+    "pt": "O nome aparece escrito de duas maneiras no mesmo livro: *Melancoripha* na p. 234 e *Melancorypha* na p. 344. Em 1948, Hellmayr e Conover escolheram a segunda."
+   },
+   "motivo": {
+    "es": "Dice que tiene el tamaño y la forma del cisne europeo, pero que la cabeza y la mitad del cuello son negras y el resto, blanco. El nombre significa «de cabeza negra».",
+    "en": "He says it has the size and shape of the European swan, but that the head and half the neck are black and the rest white. The name means “black-headed”.",
+    "pt": "Diz que tem o tamanho e a forma do cisne europeu, mas que a cabeça e metade do pescoço são pretas e o resto, branco. O nome significa “de cabeça preta”."
+   },
+   "docs": [
+    {
+     "t": "Molina 1782, Saggio sulla storia naturale del Chili, p. 234, 344",
+     "u": "https://archive.org/details/saggiosullastori01moli",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 286",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 286",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 286"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "David & Gosselin 2002, Bulletin of the British Ornithologists' Club 122, p. 27-28",
+     "u": "https://archive.org/details/biostor-141057",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1789",
+   "tipo": "sinonimo",
+   "nombre": "Anas nigricollis",
+   "carril": "Anas",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Johann Friedrich Gmelin",
+   "decision": "1789",
+   "ebird": null,
+   "resumen": {
+    "es": "Gmelin lo nombra de nuevo, y dos veces: *nigricollis* y *melanocephala*. El primero se usó durante casi todo el siglo XIX.",
+    "en": "Gmelin names it again, and twice: *nigricollis* and *melanocephala*. The first was used for most of the 19th century.",
+    "pt": "Gmelin o nomeia de novo, e duas vezes: *nigricollis* e *melanocephala*. O primeiro foi usado durante quase todo o século XIX."
+   },
+   "detalle": {
+    "es": "El segundo salió del libro de Molina. *Nigricollis*, «de cuello negro», se basó en aves de las Islas Malvinas, el Río de la Plata y el estrecho de Magallanes. Como *Cygnus nigricollis* figura en Eyton en 1838, en Sclater y Salvin en 1873 y en la *Argentine Ornithology* de Sclater y Hudson en 1889.",
+    "en": "The second came from Molina's book. *Nigricollis*, “black-necked”, was based on birds from the Falkland Islands (Malvinas), the Río de la Plata and the Strait of Magellan. As *Cygnus nigricollis* it appears in Eyton in 1838, in Sclater and Salvin in 1873 and in Sclater and Hudson's *Argentine Ornithology* in 1889.",
+    "pt": "O segundo saiu do livro de Molina. *Nigricollis*, “de pescoço preto”, baseou-se em aves das Ilhas Malvinas, do Rio da Prata e do estreito de Magalhães. Como *Cygnus nigricollis* consta em Eyton em 1838, em Sclater e Salvin em 1873 e na *Argentine Ornithology* de Sclater e Hudson em 1889."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No leímos la página de Gmelin, así que no sabemos si explica el nombre.",
+    "en": "We have not read Gmelin's page, so we do not know whether he explains the name.",
+    "pt": "Não lemos a página de Gmelin, por isso não sabemos se explica o nome."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 286",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 286",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 286"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 39-40",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Eyton 1838, A monograph on the Anatidae, p. 98",
+     "u": "https://archive.org/details/monographonanati00eyto",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1873, Nomenclator avium neotropicalium, p. 129",
+     "u": "https://archive.org/details/Nomenclatoraviu00n",
+     "v": true
+    },
+    {
+     "t": "Sclater & Hudson 1889, Argentine Ornithology, vol. 2, p. 124",
+     "u": "https://archive.org/details/argentineornitho02sclarich",
+     "v": true
+    },
+    {
+     "t": "Gmelin 1789, Systema naturae, 13.ª ed., tomo 1, parte 2, p. 502",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1882",
+   "tipo": "genero",
+   "nombre": "Sthenelus melancoryphus",
+   "carril": "Sthenelus",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Leonhard Stejneger",
+   "decision": "1882",
+   "ebird": null,
+   "resumen": {
+    "es": "Stejneger le arma un género propio. No prosperó, aunque reapareció un siglo después.",
+    "en": "Stejneger builds a genus of its own for it. It did not catch on, although it reappeared a century later.",
+    "pt": "Stejneger lhe cria um gênero próprio. Não prosperou, embora tenha reaparecido um século depois."
+   },
+   "detalle": {
+    "es": "Tres años después le cambió el nombre a *Sthenelides*. Salvadori lo dejó en *Cygnus* en 1895 y Peters hizo lo mismo en 1931. Wolters volvió a usar *Sthenelides* en 1982.",
+    "en": "Three years later he changed the name to *Sthenelides*. Salvadori kept it in *Cygnus* in 1895 and Peters did the same in 1931. Wolters used *Sthenelides* again in 1982.",
+    "pt": "Três anos depois mudou o nome para *Sthenelides*. Salvadori o deixou em *Cygnus* em 1895 e Peters fez o mesmo em 1931. Wolters voltou a usar *Sthenelides* em 1982."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos los trabajos de Stejneger.",
+    "en": "We have not opened Stejneger's papers.",
+    "pt": "Não abrimos os trabalhos de Stejneger."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 39-40",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 283",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 283",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 283"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 144",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": "David & Gosselin 2002, Bulletin of the British Ornithologists' Club 122, p. 27-28",
+     "u": "https://archive.org/details/biostor-141057",
+     "v": true
+    },
+    {
+     "t": "Stejneger 1882, Proceedings of the United States National Museum 5, p. 185",
+     "v": false
+    },
+    {
+     "t": "Stejneger 1885, The Standard Natural History, vol. 4, p. 143",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1895",
+   "tipo": "genero",
+   "nombre": "Cygnus melancoryphus",
+   "carril": "Cygnus",
+   "estado": "respaldo",
+   "autoridad": "Tommaso Salvadori",
+   "decision": "1895",
+   "ebird": null,
+   "resumen": {
+    "es": "Vuelve el nombre de Molina, más antiguo que el de Gmelin, dentro del género *Cygnus*. Es el que lleva hoy.",
+    "en": "Molina's name, older than Gmelin's, returns within the genus *Cygnus*. It is the one it bears today.",
+    "pt": "Volta o nome de Molina, mais antigo que o de Gmelin, dentro do gênero *Cygnus*. É o que leva hoje."
+   },
+   "detalle": {
+    "es": "Es el uso más antiguo de *Cygnus melancoryphus* que registran Hellmayr y Conover. El género *Cygnus* ya se le aplicaba desde 1817, pero con otros nombres de especie.",
+    "en": "It is the oldest use of *Cygnus melancoryphus* recorded by Hellmayr and Conover. The genus *Cygnus* had been applied to it since 1817, but with other species names.",
+    "pt": "É o uso mais antigo de *Cygnus melancoryphus* registrado por Hellmayr e Conover. O gênero *Cygnus* já lhe era aplicado desde 1817, mas com outros nomes de espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Salvadori no explica el cambio en la parte que leímos.",
+    "en": "Salvadori does not explain the change in the part we read.",
+    "pt": "Salvadori não explica a mudança na parte que lemos."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 39-40",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 286",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 286",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 286"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Brabourne & Chubb 1912, The Birds of South America, vol. 1, p. 53",
+     "u": "https://archive.org/details/birdsofsouthamer01brab",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 144",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2002",
+   "tipo": "revision",
+   "nombre": "Cygnus melancoryphus",
+   "carril": "Cygnus",
+   "estado": "respaldo",
+   "autoridad": "Normand David & Michel Gosselin",
+   "decision": "2002",
+   "ebird": null,
+   "resumen": {
+    "es": "Se aclara cómo se escribe: *melancoryphus*, y no *melanocoryphus*.",
+    "en": "The spelling is clarified: *melancoryphus*, not *melanocoryphus*.",
+    "pt": "Esclarece-se como se escreve: *melancoryphus*, e não *melanocoryphus*."
+   },
+   "detalle": {
+    "es": "Muchos autores le agregaban una «o», al menos desde 1837. Así figura en la Check-list de 1979, como *Cygnus melanocoryphus*, y en Sibley y Monroe en 1990, como *Cygnus melanocorypha*. Clements corrigió el nombre en julio de 2007. El SACC también usa la forma corregida, que es la de AviList.",
+    "en": "Many authors had been adding an “o”, at least since 1837. It appears that way in the 1979 Check-list, as *Cygnus melanocoryphus*, and in Sibley and Monroe in 1990, as *Cygnus melanocorypha*. Clements corrected the name in July 2007. SACC also uses the corrected form, which is AviList's.",
+    "pt": "Muitos autores lhe acrescentavam um “o”, pelo menos desde 1837. Assim consta na Check-list de 1979, como *Cygnus melanocoryphus*, e em Sibley e Monroe em 1990, como *Cygnus melanocorypha*. O Clements corrigiu o nome em julho de 2007. O SACC também usa a forma corrigida, que é a do AviList."
+   },
+   "motivo": {
+    "es": "Molina escribió *Melancorypha*, sin esa «o». Además, los autores muestran que es un adjetivo: por eso la terminación concuerda con *Cygnus*, que es masculino.",
+    "en": "Molina wrote *Melancorypha*, without that “o”. The authors also show that it is an adjective, so its ending agrees with *Cygnus*, which is masculine.",
+    "pt": "Molina escreveu *Melancorypha*, sem esse “o”. Além disso, os autores mostram que é um adjetivo: por isso a terminação concorda com *Cygnus*, que é masculino."
+   },
+   "docs": [
+    {
+     "t": "David & Gosselin 2002, Bulletin of the British Ornithologists' Club 122, p. 27-28",
+     "u": "https://archive.org/details/biostor-141057",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 40",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 432",
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de julio de 2007",
+      "en": "Clements, corrections of July 2007",
+      "pt": "Clements, correções de julho de 2007"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/july07/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on waterfowl",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

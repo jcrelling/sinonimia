@@ -16,7 +16,7 @@
  },
  "familia": "Tinamidae",
  "imagen": "rhynchotus-maculicollis.webp",
- "aprobada": false,
+ "aprobada": true,
  "vigencia": "v2026",
  "carriles": [
   "R. maculicollis",

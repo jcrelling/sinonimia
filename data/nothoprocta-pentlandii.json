@@ -1,0 +1,356 @@
+{
+ "slug": "nothoprocta-pentlandii",
+ "nombre": "Nothoprocta pentlandii",
+ "comunes": {
+  "en": "Andean Tinamou",
+  "es": "Tinamú andino",
+  "es_AR": "Inambú Silbón",
+  "es_BO": "Perdiz Andina",
+  "es_CL": "Perdiz andina",
+  "es_EC": "Tinamú Andino",
+  "es_ES": "Tinamú andino",
+  "es_MX": "Tinamú andino",
+  "es_PE": "Perdiz Andina",
+  "es_PY": "Tinamú andino",
+  "es_UY": "Inambú Silbón",
+  "fr": "Tinamou des Andes",
+  "de": "Andentinamu"
+ },
+ "familia": "Tinamidae",
+ "imagen": "nothoprocta-pentlandii.webp",
+ "aprobada": true,
+ "vigencia": "v2026",
+ "carriles": [
+  "Nothoprocta",
+  "Rhynchotus"
+ ],
+ "cambios": [
+  {
+   "anio": "1867",
+   "tipo": "original",
+   "nombre": "Rhynchotus pentlandii",
+   "carril": "Rhynchotus",
+   "estado": "respaldo",
+   "autoridad": "George Robert Gray",
+   "decision": "1867",
+   "ebird": null,
+   "resumen": {
+    "es": "Gray la describe con un ave de los Andes de Bolivia y la pone en *Rhynchotus*, el género de la colorada.",
+    "en": "Gray describes it from a bird from the Andes of Bolivia and places it in *Rhynchotus*, the genus of the Red-winged Tinamou.",
+    "pt": "Gray a descreve a partir de uma ave dos Andes da Bolívia e a coloca em *Rhynchotus*, o gênero da perdiz."
+   },
+   "detalle": {
+    "es": "Está en la lista de aves del Museo Británico, donde quedó el ejemplar tipo. El nombre recuerda al viajero Pentland, que consiguió el primer ejemplar. No hay que confundirla con la quiula puneña, *Tinamotis pentlandii*, que lleva el nombre de la misma persona. Muchos autores escribieron *pentlandi*, con una sola i.",
+    "en": "It is in the British Museum's list of birds, and the type specimen is kept there. The name honors the traveler Pentland, who obtained the first specimen. It should not be confused with the Puna Tinamou, *Tinamotis pentlandii*, named after the same person. Many authors wrote *pentlandi*, with a single i.",
+    "pt": "Está na lista de aves do Museu Britânico, onde ficou o exemplar-tipo. O nome lembra o viajante Pentland, que conseguiu o primeiro exemplar. Não se deve confundi-la com *Tinamotis pentlandii*, que leva o nome da mesma pessoa. Muitos autores escreveram *pentlandi*, com um só i."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la descripción original, así que no sabemos si el autor explica su decisión.",
+    "en": "We have not opened the original description, so we do not know whether the author explains the decision.",
+    "pt": "Não abrimos a descrição original, por isso não sabemos se o autor explica sua decisão."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 91-92",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 91-92",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 91-92"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": "Sclater & Hudson 1889, Argentine Ornithology, vol. 2, p. 210",
+     "u": "https://archive.org/details/argentineornitho02sclarich",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 555",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "G. R. Gray 1867, List of the specimens of birds in the collection of the British Museum, parte 5, p. 103",
+     "u": "https://www.biodiversitylibrary.org/item/62932#page/111/mode/1up",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1873",
+   "tipo": "genero",
+   "nombre": "Nothoprocta pentlandii",
+   "carril": "Nothoprocta",
+   "estado": "respaldo",
+   "autoridad": "Philip Sclater & Osbert Salvin",
+   "decision": "1873",
+   "ebird": null,
+   "resumen": {
+    "es": "Sclater y Salvin crean *Nothoprocta* y la incluyen desde el principio.",
+    "en": "Sclater and Salvin create *Nothoprocta* and include it from the start.",
+    "pt": "Sclater e Salvin criam *Nothoprocta* e a incluem desde o início."
+   },
+   "detalle": {
+    "es": "La lista de especies del género nuevo está en la p. 153: la de Chile, *ornata*, *pentlandi* y *curvirostris*. Eligieron como modelo a la de Chile.",
+    "en": "The list of species of the new genus is on p. 153: the Chilean one, *ornata*, *pentlandi* and *curvirostris*. They chose the Chilean one as its model.",
+    "pt": "A lista de espécies do gênero novo está na p. 153: a do Chile, *ornata*, *pentlandi* e *curvirostris*. Escolheram como modelo a do Chile."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Leímos la lista de la p. 153. Falta leer la p. 156, donde los autores definen el género.",
+    "en": "We read the list on p. 153. We have yet to read p. 156, where the authors define the genus.",
+    "pt": "Lemos a lista da p. 153. Falta ler a p. 156, onde os autores definem o gênero."
+   },
+   "docs": [
+    {
+     "t": "Sclater & Salvin 1873, Nomenclator avium neotropicalium, p. 153",
+     "u": "https://archive.org/details/Nomenclatoraviu00n",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 550, 555",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 24",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1878",
+   "tipo": "sinonimo",
+   "nombre": "Nothoprocta doeringi",
+   "carril": "Nothoprocta",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Jean Cabanis",
+   "decision": "1878",
+   "ebird": null,
+   "resumen": {
+    "es": "Cabanis describe como otra especie al ave de las sierras de Córdoba. Hoy es una subespecie.",
+    "en": "Cabanis describes the bird of the Córdoba hills as another species. Today it is a subspecies.",
+    "pt": "Cabanis descreve como outra espécie a ave das serras de Córdoba. Hoje é uma subespécie."
+   },
+   "detalle": {
+    "es": "El ejemplar venía de la Sierra Chica. En 1889, Sclater comparó un ejemplar enviado por Doering con los del Museo Británico y concluyó que era la misma ave que Gray ya había nombrado. En 1942, Hellmayr y Conover no la reconocían ni como subespecie. La Check-list de 1979 y AviList sí: es la de Córdoba y San Luis. En 1892, Berlepsch le dio otro nombre más, *Nothoprocta moebiusi*, a un ave de Bolivia que resultó ser un juvenil.",
+    "en": "The specimen came from the Sierra Chica. In 1889 Sclater compared a specimen sent by Doering with those in the British Museum and concluded that it was the same bird Gray had already named. In 1942 Hellmayr and Conover did not recognize it even as a subspecies. The 1979 Check-list and AviList do: it is the one from Córdoba and San Luis. In 1892 Berlepsch gave yet another name, *Nothoprocta moebiusi*, to a bird from Bolivia that turned out to be a juvenile.",
+    "pt": "O exemplar vinha da Sierra Chica. Em 1889, Sclater comparou um exemplar enviado por Doering com os do Museu Britânico e concluiu que era a mesma ave que Gray já havia nomeado. Em 1942, Hellmayr e Conover não a reconheciam nem como subespécie. A Check-list de 1979 e o AviList, sim: é a de Córdoba e San Luis. Em 1892, Berlepsch deu mais um nome, *Nothoprocta moebiusi*, a uma ave da Bolívia que era um juvenil."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el trabajo de Cabanis: falta ver por qué la consideró distinta.",
+    "en": "We have not opened Cabanis's paper: it remains to be seen why he considered it different.",
+    "pt": "Não abrimos o trabalho de Cabanis: falta ver por que a considerou diferente."
+   },
+   "docs": [
+    {
+     "t": "Sclater & Hudson 1889, Argentine Ornithology, vol. 2, p. 210",
+     "u": "https://archive.org/details/argentineornitho02sclarich",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 91-92",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 91-92",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 91-92"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 555-556",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 39",
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Cabanis 1878, Journal für Ornithologie 26, p. 198",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1931",
+   "tipo": "lump",
+   "nombre": "Nothoprocta pentlandii",
+   "carril": "Nothoprocta",
+   "estado": "respaldo",
+   "autoridad": "James L. Peters",
+   "decision": "1931",
+   "ebird": null,
+   "hermanas": [
+    "Nothoprocta ambigua"
+   ],
+   "resumen": {
+    "es": "Un ave del sur de Ecuador y el norte de Perú, descrita como especie en 1915, pasa a ser una subespecie de esta.",
+    "en": "A bird from southern Ecuador and northern Peru, described as a species in 1915, becomes a subspecies of this one.",
+    "pt": "Uma ave do sul do Equador e do norte do Peru, descrita como espécie em 1915, passa a ser uma subespécie desta."
+   },
+   "detalle": {
+    "es": "Cory la había descrito como *Nothoprocta ambigua*. En 1917, Chubb ya había nombrado a otra población del norte de Perú como subespecie, *N. pentlandii simonsi*. Peters las reunió bajo el nombre más antiguo, *N. pentlandii ambigua*.",
+    "en": "Cory had described it as *Nothoprocta ambigua*. In 1917 Chubb had already named another population from northern Peru as a subspecies, *N. pentlandii simonsi*. Peters brought them together under the older name, *N. pentlandii ambigua*.",
+    "pt": "Cory a havia descrito como *Nothoprocta ambigua*. Em 1917, Chubb já havia nomeado outra população do norte do Peru como subespécie, *N. pentlandii simonsi*. Peters as reuniu sob o nome mais antigo, *N. pentlandii ambigua*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La lista de Peters no da motivos.",
+    "en": "Peters's list gives no reasons.",
+    "pt": "A lista de Peters não dá motivos."
+   },
+   "docs": [
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 25",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 93",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 93",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 93"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1942",
+   "tipo": "lump",
+   "nombre": "Nothoprocta pentlandii",
+   "carril": "Nothoprocta",
+   "estado": "respaldo",
+   "autoridad": "Charles Hellmayr & Boardman Conover",
+   "decision": "1942",
+   "ebird": null,
+   "hermanas": [
+    "Nothoprocta oustaleti"
+   ],
+   "resumen": {
+    "es": "Otra ave de los Andes de Perú deja de ser una especie aparte y queda como subespecie.",
+    "en": "Another bird from the Andes of Peru stops being a separate species and becomes a subspecies.",
+    "pt": "Outra ave dos Andes do Peru deixa de ser uma espécie à parte e fica como subespécie."
+   },
+   "detalle": {
+    "es": "Es *Nothoprocta oustaleti*, descrita en 1901, que Peters todavía listaba como especie en 1931. Hellmayr y Conover incluyeron en ella también a las aves de Ecuador y del norte de Perú, las que Peters llamaba *ambigua*, porque las diferencias les parecieron individuales. Las listas actuales vuelven a separar las dos subespecies.",
+    "en": "It is *Nothoprocta oustaleti*, described in 1901, which Peters still listed as a species in 1931. Hellmayr and Conover also included in it the birds from Ecuador and northern Peru, those Peters called *ambigua*, because the differences seemed individual to them. Current lists separate the two subspecies again.",
+    "pt": "É *Nothoprocta oustaleti*, descrita em 1901, que Peters ainda listava como espécie em 1931. Hellmayr e Conover incluíram nela também as aves do Equador e do norte do Peru, as que Peters chamava de *ambigua*, porque as diferenças lhes pareceram individuais. As listas atuais voltam a separar as duas subespécies."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Hellmayr y Conover describen las diferencias entre las formas, pero no dicen por qué las unen.",
+    "en": "Hellmayr and Conover describe the differences between the forms but do not say why they lump them.",
+    "pt": "Hellmayr e Conover descrevem as diferenças entre as formas, mas não dizem por que as unem."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 92-93",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 92-93",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 92-93"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 25",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "antes de 1979",
+   "tipo": "lump",
+   "nombre": "Nothoprocta pentlandii",
+   "carril": "Nothoprocta",
+   "estado": "respaldo",
+   "autoridad": {
+    "es": "Sin identificar. La referencia más antigua que encontramos es la Check-list de Peters, 2.ª edición",
+    "en": "Not identified. The oldest reference we have found is Peters's Check-list, 2nd edition",
+    "pt": "Não identificada. A referência mais antiga que encontramos é a Check-list de Peters, 2.ª edição"
+   },
+   "decision": {
+    "es": "Entre 1942 y 1979",
+    "en": "Between 1942 and 1979",
+    "pt": "Entre 1942 e 1979"
+   },
+   "ebird": null,
+   "hermanas": [
+    "Nothoprocta fulvescens"
+   ],
+   "resumen": {
+    "es": "Se suma como subespecie un ave de la región de Cusco, en Perú.",
+    "en": "A bird from the Cusco region of Peru is added as a subspecies.",
+    "pt": "Soma-se como subespécie uma ave da região de Cusco, no Peru."
+   },
+   "detalle": {
+    "es": "Berlepsch había descrito a *Nothoprocta fulvescens* en 1902. En 1942, Hellmayr y Conover creían que pertenecía a este grupo, pero no habían visto el ejemplar y la dejaron con un signo de pregunta. En la Check-list de 1979 ya figura como *N. pentlandii fulvescens*.",
+    "en": "Berlepsch had described *Nothoprocta fulvescens* in 1902. In 1942 Hellmayr and Conover thought it belonged to this group, but they had not seen the specimen and left it with a question mark. In the 1979 Check-list it already appears as *N. pentlandii fulvescens*.",
+    "pt": "Berlepsch havia descrito *Nothoprocta fulvescens* em 1902. Em 1942, Hellmayr e Conover achavam que pertencia a este grupo, mas não haviam visto o exemplar e a deixaram com um ponto de interrogação. Na Check-list de 1979 já consta como *N. pentlandii fulvescens*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Falta saber quién la unió, cuándo y por qué.",
+    "en": "It remains to be known who lumped it, when and why.",
+    "pt": "Falta saber quem a uniu, quando e por quê."
+   },
+   "docs": [
+    {
+     "t": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 39",
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 93-94",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 93-94",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 93-94"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 25",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

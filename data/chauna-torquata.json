@@ -1,0 +1,354 @@
+{
+ "slug": "chauna-torquata",
+ "nombre": "Chauna torquata",
+ "comunes": {
+  "en": "Southern Screamer",
+  "es": "Chajá común",
+  "es_AR": "Chajá",
+  "es_BO": "Tapacaré (Chaja)",
+  "es_CL": "Chajá",
+  "es_CR": "Chajá Sureño",
+  "es_EC": "Gritador Chajá",
+  "es_ES": "Chajá común",
+  "es_MX": "Chajá Sureño",
+  "es_PE": "Gritador Chajá",
+  "es_PY": "Chajá",
+  "es_UY": "Chajá",
+  "pt_BR": "tachã",
+  "pt_PT": "Tachã",
+  "fr": "Kamichi à collier",
+  "de": "Halsband-Wehrvogel"
+ },
+ "familia": "Anhimidae",
+ "imagen": "chauna-torquata.webp",
+ "aprobada": true,
+ "vigencia": "v2026",
+ "carriles": [
+  "Chauna",
+  "Chaja",
+  "Palamedea"
+ ],
+ "cambios": [
+  {
+   "anio": "1816",
+   "tipo": "original",
+   "nombre": "Chaja torquata",
+   "carril": "Chaja",
+   "estado": "respaldo",
+   "autoridad": "Lorenz Oken",
+   "decision": "1816",
+   "ebird": null,
+   "resumen": {
+    "es": "Oken describe al chajá a partir de los textos de Azara y usa como género el nombre local que citaba Azara.",
+    "en": "Oken describes the chajá from Azara's texts and uses the local name quoted by Azara as the genus.",
+    "pt": "Oken descreve a tachã a partir dos textos de Azara e usa como gênero o nome local que Azara citava."
+   },
+   "detalle": {
+    "es": "Está en la p. 639 de su manual de historia natural, que por un error de imprenta lleva el número 939. *Torquata*, «con collar», coincide con el collar negro que describe. Oken dudaba: pensaba que quizá era la misma ave que *Chauna chavaria*, la del norte de Colombia. Illiger ya las había juntado en 1811, cuando creó *Chauna*.",
+    "en": "It is on p. 639 of his natural history handbook, which by a printing error bears the number 939. *Torquata*, “collared”, matches the black collar he describes. Oken had doubts: he thought it might be the same bird as *Chauna chavaria*, from northern Colombia. Illiger had already put them together in 1811, when he created *Chauna*.",
+    "pt": "Está na p. 639 de seu manual de história natural, que por um erro de impressão leva o número 939. *Torquata*, “com colar”, coincide com o colar preto que descreve. Oken tinha dúvidas: achava que talvez fosse a mesma ave que *Chauna chavaria*, do norte da Colômbia. Illiger já as havia juntado em 1811, quando criou *Chauna*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Oken no explica por qué elige esos nombres.",
+    "en": "Oken does not explain why he chooses those names.",
+    "pt": "Oken não explica por que escolhe esses nomes."
+   },
+   "docs": [
+    {
+     "t": "Oken 1816, Okens Lehrbuch der Naturgeschichte, parte 3, sección 2, p. 639",
+     "u": "https://archive.org/details/okenslehrbuchde321816oken",
+     "v": true
+    },
+    {
+     "t": "Illiger 1811, Prodromus systematis mammalium et avium, p. 253-254",
+     "u": "https://archive.org/details/caroliilligerida00illi",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 280-281",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 280-281",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 280-281"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 506",
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1823",
+   "tipo": "sinonimo",
+   "nombre": "Palamedea chavaria",
+   "carril": "Palamedea",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Coenraad Jacob Temminck",
+   "decision": "1823",
+   "ebird": null,
+   "resumen": {
+    "es": "Se la confunde con el chajá de Colombia y durante un siglo circula con el nombre de esa otra especie.",
+    "en": "It is confused with the screamer of Colombia, and for a century it goes by the name of that other species.",
+    "pt": "É confundida com uma ave parecida da Colômbia e durante um século circula com o nome dessa outra espécie."
+   },
+   "detalle": {
+    "es": "Linnaeus había descrito al ave de Colombia en 1766 como *Parra chavaria*. Temminck le aplicó ese nombre a un ave de Brasil, y después casi todos escribieron *Chauna chavaria* al hablar del chajá del sur: así figura en trabajos sobre Buenos Aires hasta 1920.",
+    "en": "Linnaeus had described the Colombian bird in 1766 as *Parra chavaria*. Temminck applied that name to a bird from Brazil, and afterwards almost everyone wrote *Chauna chavaria* when referring to the southern screamer: it appears that way in works on Buenos Aires until 1920.",
+    "pt": "Lineu havia descrito a ave da Colômbia em 1766 como *Parra chavaria*. Temminck aplicou esse nome a uma ave do Brasil, e depois quase todos escreveram *Chauna chavaria* ao falar da tachã: assim consta em trabalhos sobre Buenos Aires até 1920."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el texto de Temminck.",
+    "en": "We have not opened Temminck's text.",
+    "pt": "Não abrimos o texto de Temminck."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 280-282",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 280-282",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 280-282"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 4-6",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Linnaeus 1766, Systema Naturae, 12.ª ed., tomo I, p. 260",
+     "u": "https://archive.org/details/carolialinnequit11linn",
+     "v": true
+    },
+    {
+     "t": "Temminck 1823, Nouveau recueil de planches coloriées d'oiseaux, entrega 37, lám. 219",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1837",
+   "tipo": "sinonimo",
+   "nombre": "Palamedea cristata",
+   "carril": "Palamedea",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "William Swainson",
+   "decision": "1837",
+   "ebird": null,
+   "resumen": {
+    "es": "Swainson le pone un nombre propio, que ya estaba ocupado por la chuña.",
+    "en": "Swainson gives it a name of its own, one already taken by the seriema.",
+    "pt": "Swainson lhe dá um nome próprio, que já estava ocupado pela seriema."
+   },
+   "detalle": {
+    "es": "Se basó en la lámina de Temminck. Salvadori lo adoptó en 1895 como *Chauna cristata*, y así se la llamó en la Argentina a principios del siglo XX. El problema es que Linnaeus había usado *Palamedea cristata* en 1766 para la chuña de patas rojas.",
+    "en": "He relied on Temminck's plate. Salvadori adopted it in 1895 as *Chauna cristata*, and that is how it was called in Argentina in the early 20th century. The problem is that Linnaeus had used *Palamedea cristata* in 1766 for the Red-legged Seriema.",
+    "pt": "Baseou-se na lâmina de Temminck. Salvadori o adotou em 1895 como *Chauna cristata*, e assim foi chamada na Argentina no início do século XX. O problema é que Lineu havia usado *Palamedea cristata* em 1766 para a seriema."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Swainson solo da el nombre y remite a la lámina.",
+    "en": "Swainson only gives the name and refers to the plate.",
+    "pt": "Swainson só dá o nome e remete à lâmina."
+   },
+   "docs": [
+    {
+     "t": "Swainson 1837, On the natural history and classification of birds, vol. 2, p. 351",
+     "u": "https://archive.org/details/onnaturalhistor221836swai",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 6-7",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 281-282",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 281-282",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 281-282"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Linnaeus 1766, Systema Naturae, 12.ª ed., tomo I, p. 232",
+     "u": "https://archive.org/details/carolialinnequit11linn",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1912",
+   "tipo": "sinonimo",
+   "nombre": "Chauna salvadorii",
+   "carril": "Chauna",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Lord Brabourne & Charles Chubb",
+   "decision": {
+    "es": "Diciembre de 1912",
+    "en": "December 1912",
+    "pt": "Dezembro de 1912"
+   },
+   "ebird": null,
+   "resumen": {
+    "es": "Proponen un nombre nuevo para reemplazar al que estaba ocupado. Se usó unos pocos años.",
+    "en": "They propose a new name to replace the one already taken. It was used for only a few years.",
+    "pt": "Propõem um nome novo para substituir o que estava ocupado. Foi usado por poucos anos."
+   },
+   "detalle": {
+    "es": "Lo usaron varios autores argentinos en *El Hornero* entre 1918 y 1920. Peters lo puso como sinónimo en 1931; el nombre de Oken era casi un siglo más antiguo.",
+    "en": "Several Argentine authors used it in *El Hornero* between 1918 and 1920. Peters listed it as a synonym in 1931; Oken's name was almost a century older.",
+    "pt": "Vários autores argentinos o usaram em *El Hornero* entre 1918 e 1920. Peters o colocou como sinônimo em 1931; o nome de Oken era quase um século mais antigo."
+   },
+   "motivo": {
+    "es": "El nombre de Swainson no se podía usar: Linnaeus ya lo había aplicado a otra ave.",
+    "en": "Swainson's name could not be used: Linnaeus had already applied it to another bird.",
+    "pt": "O nome de Swainson não podia ser usado: Lineu já o havia aplicado a outra ave."
+   },
+   "docs": [
+    {
+     "t": "Brabourne & Chubb 1912, The Birds of South America, vol. 1, p. 53",
+     "u": "https://archive.org/details/birdsofsouthamer01brab",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 282",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 282",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 282"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 142",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1917",
+   "tipo": "genero",
+   "nombre": "Chauna torquata",
+   "carril": "Chauna",
+   "estado": "respaldo",
+   "autoridad": "Charles Hellmayr",
+   "decision": "1917",
+   "ebird": null,
+   "resumen": {
+    "es": "Se recupera el nombre que Oken le había puesto un siglo antes, dentro del género *Chauna*. Es el que lleva hoy.",
+    "en": "The name Oken had given it a century earlier is recovered, within the genus *Chauna*. It is the one it bears today.",
+    "pt": "Recupera-se o nome que Oken lhe havia dado um século antes, dentro do gênero *Chauna*. É o que leva hoje."
+   },
+   "detalle": {
+    "es": "El primer paso lo dio Richmond en 1908, cuando incluyó a *Chaja* de Oken en una lista de géneros olvidados. Hellmayr y Conover le atribuyen a él el primer uso de *Chauna torquata*, pero en el texto que pudimos leer solo aparece *Chaja torquata*. Después citan a Hellmayr, en 1917, en una nota de nomenclatura. Wetmore y Peters siguieron ese nombre.",
+    "en": "The first step was taken by Richmond in 1908, when he included Oken's *Chaja* in a list of overlooked genera. Hellmayr and Conover credit him with the first use of *Chauna torquata*, but in the text we could read only *Chaja torquata* appears. They then cite Hellmayr, in 1917, in a note on nomenclature. Wetmore and Peters followed that name.",
+    "pt": "O primeiro passo foi dado por Richmond em 1908, quando incluiu *Chaja*, de Oken, em uma lista de gêneros esquecidos. Hellmayr e Conover atribuem a ele o primeiro uso de *Chauna torquata*, mas no texto que pudemos ler só aparece *Chaja torquata*. Depois citam Hellmayr, em 1917, em uma nota de nomenclatura. Wetmore e Peters seguiram esse nome."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la nota de Hellmayr de 1917.",
+    "en": "We have not opened Hellmayr's 1917 note.",
+    "pt": "Não abrimos a nota de Hellmayr de 1917."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 280, 282",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 280, 282",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 280, 282"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Richmond 1908, Generic names applied to birds during the years 1901 to 1905, p. 597",
+     "u": "https://archive.org/details/biostor-79147",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 142",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": "Hellmayr 1917, Verhandlungen der Ornithologischen Gesellschaft in Bayern 13, p. 200",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1956",
+   "tipo": "revision",
+   "nombre": "Chauna torquata",
+   "carril": "Chauna",
+   "estado": "respaldo",
+   "autoridad": {
+    "es": "Comisión Internacional de Nomenclatura Zoológica",
+    "en": "International Commission on Zoological Nomenclature",
+    "pt": "Comissão Internacional de Nomenclatura Zoológica"
+   },
+   "decision": {
+    "es": "Votada: 27 de febrero de 1955. Publicada: 1 de septiembre de 1956",
+    "en": "Voted: February 27, 1955. Published: September 1, 1956",
+    "pt": "Votada: 27 de fevereiro de 1955. Publicada: 1.º de setembro de 1956"
+   },
+   "ebird": null,
+   "resumen": {
+    "es": "La comisión que regula los nombres invalida el libro de Oken. Aun así, las listas siguen usando el nombre que él le puso al chajá.",
+    "en": "The commission that regulates names invalidates Oken's book. Even so, the lists keep using the name he gave the screamer.",
+    "pt": "A comissão que regula os nomes invalida o livro de Oken. Mesmo assim, as listas continuam usando o nome que ele deu à tachã."
+   },
+   "detalle": {
+    "es": "La Opinión 417 declaró que ningún nombre queda disponible por haberse publicado en ese tomo, e invitó a pedir que se salvaran los que hiciera falta. No encontramos un pedido para *torquata*. AviList v2026 todavía cita a Oken, 1816, como autor del nombre.",
+    "en": "Opinion 417 ruled that no name published in that volume is available by virtue of having appeared there, and invited requests to save those that were needed. We have not found a request for *torquata*. AviList v2026 still cites Oken, 1816, as the author of the name.",
+    "pt": "A Opinião 417 declarou que nenhum nome fica disponível por ter sido publicado nesse tomo, e convidou a pedir que se salvassem os que fossem necessários. Não encontramos um pedido para *torquata*. O AviList v2026 ainda cita Oken, 1816, como autor do nome."
+   },
+   "motivo": {
+    "es": "La comisión consideró que Oken no aplicaba de forma correcta el sistema de dos nombres, género y especie, que exige el código.",
+    "en": "The commission considered that Oken did not properly apply the two-name system, genus and species, that the code requires.",
+    "pt": "A comissão considerou que Oken não aplicava corretamente o sistema de dois nomes, gênero e espécie, que o código exige."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Comisión Internacional de Nomenclatura Zoológica 1956, Opinión 417",
+      "en": "International Commission on Zoological Nomenclature 1956, Opinion 417",
+      "pt": "Comissão Internacional de Nomenclatura Zoológica 1956, Opinião 417"
+     },
+     "u": "https://archive.org/details/biostor-100192",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

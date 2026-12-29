@@ -1,0 +1,195 @@
+{
+ "slug": "dendrocygna-viduata",
+ "nombre": "Dendrocygna viduata",
+ "comunes": {
+  "en": "White-faced Whistling Duck",
+  "es": "Suirirí cariblanco",
+  "es_AR": "Sirirí Pampa",
+  "es_BO": "Pato Silbón Cara Blanca",
+  "es_CL": "Pato silbón pampa",
+  "es_CR": "Pijije Cariblanco",
+  "es_CU": "Yaguasa Cariblanca",
+  "es_DO": "Yaguaza Cara Blanca",
+  "es_EC": "Pato-Silbón de Cara Blanca",
+  "es_ES": "Suirirí cariblanco",
+  "es_MX": "Pijije Cariblanco",
+  "es_PA": "Pato Silbador Cariblanco",
+  "es_PE": "Pato-Silbón de Cara Blanca",
+  "es_PR": "Chiriría Cariblanca",
+  "es_PY": "Pato silbón cara blanca",
+  "es_UY": "Pato Cara Blanca",
+  "es_VE": "Yaguaso Cariblanco",
+  "pt_BR": "irerê",
+  "pt_PT": "Irerê",
+  "fr": "Dendrocygne veuf",
+  "de": "Witwenpfeifgans",
+  "it": "Dendrocigna facciabianca"
+ },
+ "familia": "Anatidae",
+ "imagen": "dendrocygna-viduata.webp",
+ "aprobada": true,
+ "vigencia": "v2026",
+ "carriles": [
+  "Dendrocygna",
+  "Anas"
+ ],
+ "cambios": [
+  {
+   "anio": "1766",
+   "tipo": "original",
+   "nombre": "Anas viduata",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "autoridad": {
+    "es": "Carlos Linneo",
+    "en": "Carl Linnaeus",
+    "pt": "Carlos Lineu"
+   },
+   "decision": "1766",
+   "ebird": null,
+   "resumen": {
+    "es": "Linneo la describe con datos de las lagunas de Cartagena, en Colombia. La ubica en *Anas*, donde ponía a todos los patos, gansos y cisnes.",
+    "en": "Linnaeus describes it with information from the lagoons of Cartagena, in Colombia. He places it in *Anas*, where he put all ducks, geese and swans.",
+    "pt": "Lineu a descreve com dados das lagoas de Cartagena, na Colômbia. Coloca-a em *Anas*, onde punha todos os patos, gansos e cisnes."
+   },
+   "detalle": {
+    "es": "La información venía de Nikolaus Jacquin, a quien cita. Linneo la publicó en la duodécima edición del *Systema naturae*.",
+    "en": "The information came from Nikolaus Jacquin, whom he cites. Linnaeus published it in the twelfth edition of the *Systema naturae*.",
+    "pt": "A informação vinha de Nikolaus Jacquin, a quem cita. Lineu a publicou na décima segunda edição do *Systema naturae*."
+   },
+   "motivo": {
+    "es": "La reconoce por la cabeza, blanca adelante y negra atrás. Dice que silba como *Anas arborea* y *Anas autumnalis*, y que es un poco más chica que esta última.",
+    "en": "He recognizes it by the head, white in front and black behind. He says it whistles like *Anas arborea* and *Anas autumnalis*, and that it is slightly smaller than the latter.",
+    "pt": "Reconhece-a pela cabeça, branca na frente e preta atrás. Diz que assobia como *Anas arborea* e *Anas autumnalis*, e que é um pouco menor que esta última."
+   },
+   "docs": [
+    {
+     "t": "Linnaeus 1766, Systema naturae, 12.ª ed., tomo 1, p. 205",
+     "u": "https://archive.org/details/carolialinnequit11linn",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 318",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 318",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 318"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1816",
+   "tipo": "sinonimo",
+   "nombre": "Anas leucopsis",
+   "carril": "Anas",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Louis Pierre Vieillot",
+   "decision": "1816",
+   "ebird": null,
+   "resumen": {
+    "es": "Vieillot le da otro nombre. No prosperó.",
+    "en": "Vieillot gives it another name. It did not catch on.",
+    "pt": "Vieillot lhe dá outro nome. Não prosperou."
+   },
+   "detalle": {
+    "es": "Salvadori lo puso como sinónimo de *viduata* en 1895. Aclara que Bechstein ya había usado *Anas leucopsis* para otra ave.",
+    "en": "Salvadori listed it as a synonym of *viduata* in 1895. He notes that Bechstein had already used *Anas leucopsis* for another bird.",
+    "pt": "Salvadori o colocou como sinônimo de *viduata* em 1895. Esclarece que Bechstein já havia usado *Anas leucopsis* para outra ave."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el texto de Vieillot.",
+    "en": "We have not opened Vieillot's text.",
+    "pt": "Não abrimos o texto de Vieillot."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 145",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Vieillot 1816, Nouveau dictionnaire d'histoire naturelle, nueva ed., tomo 5, p. 116",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1838",
+   "tipo": "genero",
+   "nombre": "Dendrocygna viduata",
+   "carril": "Dendrocygna",
+   "estado": "respaldo",
+   "autoridad": "Thomas Campbell Eyton",
+   "decision": "1838",
+   "ebird": null,
+   "resumen": {
+    "es": "Pasa a *Dendrocygna*, el género de los patos silbones. Es el nombre que tiene hoy.",
+    "en": "It moves to *Dendrocygna*, the genus of the whistling ducks. It is the name it has today.",
+    "pt": "Passa para *Dendrocygna*, o gênero das marrecas assobiadoras. É o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "Swainson había creado el género un año antes, pero solo nombró dos especies: *arcuata* y *arborea*. Eyton sumó a *viduata* y dijo que podía servir como especie típica. En 1880, Sclater propuso escribir *Dendrocycna*; Salvadori usó esa forma en 1895, pero no quedó.",
+    "en": "Swainson had created the genus a year earlier, but named only two species: *arcuata* and *arborea*. Eyton added *viduata* and said it could serve as a typical species. In 1880 Sclater proposed the spelling *Dendrocycna*; Salvadori used that form in 1895, but it did not last.",
+    "pt": "Swainson havia criado o gênero um ano antes, mas só nomeou duas espécies: *arcuata* e *arborea*. Eyton acrescentou *viduata* e disse que podia servir como espécie típica. Em 1880, Sclater propôs escrever *Dendrocycna*; Salvadori usou essa forma em 1895, mas ela não permaneceu."
+   },
+   "motivo": {
+    "es": "Según Eyton, el género se reconoce por las patas muy largas y la cola redondeada.",
+    "en": "According to Eyton, the genus is recognized by its very long legs and rounded tail.",
+    "pt": "Segundo Eyton, o gênero se reconhece pelas pernas muito longas e pela cauda arredondada."
+   },
+   "docs": [
+    {
+     "t": "Eyton 1838, A monograph on the Anatidae, p. 28, 110",
+     "u": "https://archive.org/details/monographonanati00eyto",
+     "v": true
+    },
+    {
+     "t": "Swainson 1837, On the natural history and classification of birds, vol. 2, p. 365",
+     "u": "https://archive.org/details/onnaturalhistor221836swai",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 312, 318",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 312, 318",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 312, 318"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 145-146",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 153",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

@@ -18,7 +18,7 @@
  },
  "familia": "Tinamidae",
  "imagen": "tinamotis-ingoufi.webp",
- "aprobada": false,
+ "aprobada": true,
  "vigencia": "v2026",
  "carriles": [
   "Tinamotis"

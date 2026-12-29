@@ -1,0 +1,441 @@
+{
+ "slug": "crypturellus-undulatus",
+ "nombre": "Crypturellus undulatus",
+ "comunes": {
+  "en": "Undulated Tinamou",
+  "es": "Tinamú ondeado",
+  "es_AR": "Tataupá Listado",
+  "es_BO": "Perdiz Ondulada (Fonfona)",
+  "es_EC": "Tinamú Ondulado",
+  "es_ES": "Tinamú ondeado",
+  "es_MX": "Tinamú ondeado",
+  "es_PE": "Perdiz Ondulada",
+  "es_PY": "Tataupá listado",
+  "es_UY": "Tataupá Listado",
+  "es_VE": "Gallineta Ondulada",
+  "pt_BR": "jaó",
+  "pt_PT": "Jaó",
+  "fr": "Tinamou vermiculé",
+  "de": "Wellentinamu"
+ },
+ "familia": "Tinamidae",
+ "imagen": "crypturellus-undulatus.webp",
+ "aprobada": true,
+ "vigencia": "v2026",
+ "carriles": [
+  "Crypturellus",
+  "Crypturornis",
+  "Crypturus",
+  "Tinamus",
+  "Cryptura"
+ ],
+ "cambios": [
+  {
+   "anio": "1815",
+   "tipo": "original",
+   "nombre": "Tinamus undulatus",
+   "carril": "Tinamus",
+   "estado": "respaldo",
+   "autoridad": "Coenraad Jacob Temminck",
+   "decision": "1815",
+   "ebird": null,
+   "resumen": {
+    "es": "Temminck le pone nombre al «Ynambú listado» que Azara había descrito en Paraguay.",
+    "en": "Temminck names the “Ynambú listado” that Azara had described in Paraguay.",
+    "pt": "Temminck dá nome ao “Ynambú listado” que Azara havia descrito no Paraguai."
+   },
+   "detalle": {
+    "es": "Se basó en el texto de Azara, n.º 331. En el mismo libro describió como especie aparte a un ave del norte de Brasil, *Tinamus adspersus*, que hoy es una subespecie de esta.",
+    "en": "He relied on Azara's text, no. 331. In the same book he described a bird from northern Brazil as a separate species, *Tinamus adspersus*, which is now a subspecies of this one.",
+    "pt": "Baseou-se no texto de Azara, n.º 331. No mesmo livro descreveu como espécie à parte uma ave do norte do Brasil, *Tinamus adspersus*, que hoje é uma subespécie desta."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la descripción original, así que no sabemos si el autor explica su decisión.",
+    "en": "We have not opened the original description, so we do not know whether the author explains the decision.",
+    "pt": "Não abrimos a descrição original, por isso não sabemos se o autor explica sua decisão."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 47, 51",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 47, 51",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 47, 51"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 527, 529",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Temminck 1815, Histoire naturelle générale des pigeons et des gallinacés, tomo 3, p. 582, 751",
+     "u": "https://www.biodiversitylibrary.org/item/148605#page/596/mode/1up",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1819",
+   "tipo": "sinonimo",
+   "nombre": "Cryptura sylvicola",
+   "carril": "Cryptura",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Louis Pierre Vieillot",
+   "decision": "1819",
+   "ebird": null,
+   "resumen": {
+    "es": "Vieillot le pone otro nombre a la misma ave de Azara. No prosperó.",
+    "en": "Vieillot gives Azara's same bird another name. It did not catch on.",
+    "pt": "Vieillot dá outro nome à mesma ave de Azara. Não prosperou."
+   },
+   "detalle": {
+    "es": "También se basó en el n.º 331 de Azara. Un año después la llamó *Tinamus sylvicola*.",
+    "en": "He also relied on Azara's no. 331. A year later he called it *Tinamus sylvicola*.",
+    "pt": "Também se baseou no n.º 331 de Azara. Um ano depois a chamou de *Tinamus sylvicola*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el texto de Vieillot.",
+    "en": "We have not opened Vieillot's text.",
+    "pt": "Não abrimos o texto de Vieillot."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 527-528",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 48",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 48",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 48"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": "Wagler 1827, Systema avium, género Crypturus, n.º 8",
+     "u": "https://archive.org/details/systemaavium01wagl",
+     "v": true
+    },
+    {
+     "t": "Vieillot 1819, Nouveau dictionnaire d'histoire naturelle, nueva ed., tomo 34, p. 107",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1827",
+   "tipo": "genero",
+   "nombre": "Crypturus undulatus",
+   "carril": "Crypturus",
+   "estado": "respaldo",
+   "autoridad": "Johann Georg Wagler",
+   "decision": "1827",
+   "ebird": null,
+   "resumen": {
+    "es": "Pasa a *Crypturus*, el nombre que Illiger había elegido para el grupo de los tinamúes.",
+    "en": "It moves to *Crypturus*, the name Illiger had chosen for the tinamou group.",
+    "pt": "Passa para *Crypturus*, o nome que Illiger havia escolhido para o grupo dos tinamídeos."
+   },
+   "detalle": {
+    "es": "Es la especie n.º 8 de Wagler, que la conocía por Azara. Illiger había propuesto *Crypturus* en 1811 en lugar de *Tinamus*; el nombre alude a la cola escondida.",
+    "en": "It is Wagler's species no. 8, which he knew through Azara. Illiger had proposed *Crypturus* in 1811 in place of *Tinamus*; the name alludes to the hidden tail.",
+    "pt": "É a espécie n.º 8 de Wagler, que a conhecia por Azara. Illiger havia proposto *Crypturus* em 1811 no lugar de *Tinamus*; o nome alude à cauda escondida."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "En la parte que leímos, Wagler no explica por qué usa ese género.",
+    "en": "In the part we read, Wagler does not explain why he uses that genus.",
+    "pt": "Na parte que lemos, Wagler não explica por que usa esse gênero."
+   },
+   "docs": [
+    {
+     "t": "Wagler 1827, Systema avium, género Crypturus, n.º 8",
+     "u": "https://archive.org/details/systemaavium01wagl",
+     "v": true
+    },
+    {
+     "t": "Illiger 1811, Prodromus systematis mammalium et avium, p. 244",
+     "u": "https://archive.org/details/caroliilligerida00illi",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 48",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 48",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 48"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 514, 528",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1914",
+   "tipo": "lump",
+   "nombre": "Crypturus undulatus",
+   "carril": "Crypturus",
+   "estado": "respaldo",
+   "autoridad": "Lord Brabourne & Charles Chubb",
+   "decision": "1914",
+   "ebird": null,
+   "hermanas": [
+    "Crypturus scolopax"
+   ],
+   "resumen": {
+    "es": "El ave de Bolivia y Mato Grosso, que figuraba como otra especie, pasa a ser una subespecie de esta.",
+    "en": "The bird of Bolivia and Mato Grosso, listed until then as another species, becomes a subspecies of this one.",
+    "pt": "A ave da Bolívia e de Mato Grosso, que constava como outra espécie, passa a ser uma subespécie desta."
+   },
+   "detalle": {
+    "es": "Bonaparte la había descrito en 1856 como *Nothocercus scolopax*, y Gray, en 1867, como *Tinamus radiatus*. Salvadori la mantuvo aparte en 1895 porque la única ave del Pilcomayo que pudo ver le pareció más oscura y con barras más anchas. En 1929, Hellmayr no pudo distinguir a las aves de Bolivia de las de Paraguay. Peters puso a *scolopax* como sinónimo en 1931 y hoy no es ni siquiera una subespecie.",
+    "en": "Bonaparte had described it in 1856 as *Nothocercus scolopax*, and Gray, in 1867, as *Tinamus radiatus*. Salvadori kept it separate in 1895 because the only bird from the Pilcomayo he could see looked darker to him and more broadly barred. In 1929 Hellmayr could not tell the birds of Bolivia from those of Paraguay. Peters listed *scolopax* as a synonym in 1931 and today it is not even a subspecies.",
+    "pt": "Bonaparte a havia descrito em 1856 como *Nothocercus scolopax*, e Gray, em 1867, como *Tinamus radiatus*. Salvadori a manteve à parte em 1895 porque a única ave do Pilcomayo que pôde ver lhe pareceu mais escura e com barras mais largas. Em 1929, Hellmayr não conseguiu distinguir as aves da Bolívia das do Paraguai. Peters colocou *scolopax* como sinônimo em 1931 e hoje não é nem mesmo uma subespécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el trabajo de 1914.",
+    "en": "We have not opened the 1914 paper.",
+    "pt": "Não abrimos o trabalho de 1914."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 48",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 48",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 48"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 528-529",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Brabourne & Chubb 1912, The Birds of South America, vol. 1, p. 3-4",
+     "u": "https://archive.org/details/birdsofsouthamer01brab",
+     "v": true
+    },
+    {
+     "t": "Hellmayr 1929, A contribution to the ornithology of northeastern Brazil, p. 477",
+     "u": "https://archive.org/details/contributiontoor1218hell",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 19",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": "Brabourne & Chubb 1914, Annals and Magazine of Natural History, serie 8, tomo 14, p. 319-322",
+     "u": "https://www.biodiversitylibrary.org/item/61720#page/334/mode/1up",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1929",
+   "tipo": "lump",
+   "nombre": "Crypturornis undulatus",
+   "carril": "Crypturornis",
+   "estado": "respaldo",
+   "autoridad": "Charles Hellmayr",
+   "decision": "1929",
+   "ebird": null,
+   "hermanas": [
+    "Crypturus adspersus"
+   ],
+   "resumen": {
+    "es": "Las aves de Brasil y la Amazonia dejan de ser otra especie y quedan como subespecies.",
+    "en": "The birds of Brazil and the Amazon stop being another species and become subspecies.",
+    "pt": "As aves do Brasil e da Amazônia deixam de ser outra espécie e ficam como subespécies."
+   },
+   "detalle": {
+    "es": "En 1906, el propio Hellmayr reunía en *Crypturus adspersus* a *vermiculatus* y a *yapura*. Brabourne y Chubb, en 1914, todavía separaban a *yapura* como especie. En 1929, Hellmayr pasó todo a *undulatus* y usó *Crypturornis*, un género que Oberholser había creado en 1922 y que duró poco: en 1942 él mismo ya escribía *Crypturellus*.",
+    "en": "In 1906 Hellmayr himself included *vermiculatus* and *yapura* in *Crypturus adspersus*. Brabourne and Chubb, in 1914, still separated *yapura* as a species. In 1929 Hellmayr moved everything to *undulatus* and used *Crypturornis*, a genus Oberholser had created in 1922 that did not last: by 1942 he himself was writing *Crypturellus*.",
+    "pt": "Em 1906, o próprio Hellmayr reunia em *Crypturus adspersus* *vermiculatus* e *yapura*. Brabourne e Chubb, em 1914, ainda separavam *yapura* como espécie. Em 1929, Hellmayr passou tudo para *undulatus* e usou *Crypturornis*, um gênero que Oberholser havia criado em 1922 e que durou pouco: em 1942 ele mesmo já escrevia *Crypturellus*."
+   },
+   "motivo": {
+    "es": "Al ver más ejemplares, Hellmayr concluyó que las aves de Paraguay, Bolivia y Mato Grosso son solo una forma muy marcada. Las del río Madeira, *confusus*, acortan la distancia entre ellas y las demás.",
+    "en": "After seeing more specimens, Hellmayr concluded that the birds of Paraguay, Bolivia and Mato Grosso are only a strongly marked form. Those of the Madeira River, *confusus*, narrow the gap between them and the others.",
+    "pt": "Ao ver mais exemplares, Hellmayr concluiu que as aves do Paraguai, da Bolívia e de Mato Grosso são apenas uma forma muito marcada. As do rio Madeira, *confusus*, encurtam a distância entre elas e as demais."
+   },
+   "docs": [
+    {
+     "t": "Hellmayr 1929, A contribution to the ornithology of northeastern Brazil, p. 476-477",
+     "u": "https://archive.org/details/contributiontoor1218hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 28, 49-53",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 28, 49-53",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 28, 49-53"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": "Brabourne & Chubb 1912, The Birds of South America, vol. 1, p. 4",
+     "u": "https://archive.org/details/birdsofsouthamer01brab",
+     "v": true
+    },
+    {
+     "t": "Brabourne & Chubb 1914, Annals and Magazine of Natural History, serie 8, tomo 14, p. 319-322",
+     "u": "https://www.biodiversitylibrary.org/item/61720#page/334/mode/1up",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1930",
+   "tipo": "genero",
+   "nombre": "Crypturellus undulatus",
+   "carril": "Crypturellus",
+   "estado": "respaldo",
+   "autoridad": "Elsie Naumburg & Alfred Laubmann",
+   "decision": "1930",
+   "ebird": null,
+   "resumen": {
+    "es": "Pasa a *Crypturellus*, el género que tiene hoy.",
+    "en": "It moves to *Crypturellus*, the genus it has today.",
+    "pt": "Passa para *Crypturellus*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Los dos lo usaron el mismo año: Naumburg para aves de Mato Grosso y Laubmann para aves de Bolivia y Formosa. No sabemos cuál se publicó antes. Peters lo adoptó en su lista mundial de 1931. Brabourne y Chubb habían creado el género en 1914 para el tataupá.",
+    "en": "Both used it in the same year: Naumburg for birds from Mato Grosso and Laubmann for birds from Bolivia and Formosa. We do not know which was published first. Peters adopted it in his 1931 world list. Brabourne and Chubb had created the genus in 1914 for the Tataupa Tinamou.",
+    "pt": "Os dois o usaram no mesmo ano: Naumburg para aves de Mato Grosso e Laubmann para aves da Bolívia e de Formosa. Não sabemos qual foi publicado antes. Peters o adotou em sua lista mundial de 1931. Brabourne e Chubb haviam criado o gênero em 1914 para o inhambu-chintã."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Naumburg no explica por qué usa ese género. No abrimos a Laubmann.",
+    "en": "Naumburg does not explain why she uses that genus. We have not opened Laubmann.",
+    "pt": "Naumburg não explica por que usa esse gênero. Não abrimos Laubmann."
+   },
+   "docs": [
+    {
+     "t": "Naumburg 1930, The Birds of Matto Grosso, Brazil, p. 59",
+     "u": "https://archive.org/details/bulletin-american-museum-natural-history-60-001-432",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 28, 48",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 28, 48",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 28, 48"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 19",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": "Laubmann 1930, Wissenschaftliche Ergebnisse der Deutschen Gran Chaco-Expedition, Vögel, p. 80",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "2025",
+   "tipo": "propuesta",
+   "nombre": "Tinamus undulatus",
+   "carril": "Tinamus",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Sara Bertelli, Francisca Almeida & Norberto Giannini",
+   "decision": {
+    "es": "Publicado en 2025. El SACC lo rechazó entre diciembre de 2025 y el 2 de marzo de 2026",
+    "en": "Published in 2025. SACC rejected it between December 2025 and March 2, 2026",
+    "pt": "Publicado em 2025. O SACC o rejeitou entre dezembro de 2025 e 2 de março de 2026"
+   },
+   "ebird": {
+    "es": "Sin cambios: eBird v2026 usa Crypturellus undulatus",
+    "en": "No change: eBird v2026 uses Crypturellus undulatus",
+    "pt": "Sem mudanças: o eBird v2026 usa Crypturellus undulatus"
+   },
+   "resumen": {
+    "es": "Un estudio propone que todas las especies de *Crypturellus* pasen a llamarse *Tinamus*. El comité sudamericano lo rechazó y las listas siguen igual.",
+    "en": "A study proposes that all species of *Crypturellus* be renamed *Tinamus*. The South American committee rejected it and the lists remain unchanged.",
+    "pt": "Um estudo propõe que todas as espécies de *Crypturellus* passem a se chamar *Tinamus*. O comitê sul-americano o rejeitou e as listas continuam iguais."
+   },
+   "detalle": {
+    "es": "El SACC votó la propuesta 1070, de Santiago Claramunt y Van Remsen: 9 votos en contra y ninguno a favor. Varios miembros quieren llevar el caso a la comisión internacional de nomenclatura. AviList mantuvo *Crypturellus* en 2026, cuando incorporó *Crypturellus resonans*, una especie que sus autores habían descrito como *Tinamus*.",
+    "en": "SACC voted on proposal 1070, by Santiago Claramunt and Van Remsen: 9 votes against and none in favor. Several members want to take the case to the international commission on nomenclature. AviList kept *Crypturellus* in 2026, when it added *Crypturellus resonans*, a species its authors had described as a *Tinamus*.",
+    "pt": "O SACC votou a proposta 1070, de Santiago Claramunt e Van Remsen: 9 votos contra e nenhum a favor. Vários membros querem levar o caso à comissão internacional de nomenclatura. O AviList manteve *Crypturellus* em 2026, quando incorporou *Crypturellus resonans*, uma espécie que seus autores haviam descrito como *Tinamus*."
+   },
+   "motivo": {
+    "es": "Es una cuestión de prioridad, no de parentesco. Según los autores, cuando Hermann creó *Tinamus* en 1783 la única especie que nombró fue *soui*, que hoy está en *Crypturellus*. Los miembros del SACC respondieron que el cambio confundiría más de un siglo de bibliografía.",
+    "en": "It is a matter of priority, not of relationships. According to the authors, when Hermann created *Tinamus* in 1783 the only species he named was *soui*, which is now in *Crypturellus*. SACC members replied that the change would confuse more than a century of literature.",
+    "pt": "É uma questão de prioridade, não de parentesco. Segundo os autores, quando Hermann criou *Tinamus* em 1783, a única espécie que nomeou foi *soui*, que hoje está em *Crypturellus*. Os membros do SACC responderam que a mudança confundiria mais de um século de bibliografia."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 1070",
+      "en": "SACC, proposal 1070",
+      "pt": "SACC, proposta 1070"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop1070.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, tabla de votos",
+      "en": "SACC, vote tracking chart",
+      "pt": "SACC, tabela de votos"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccpropchart1044.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 1, notas sobre los tinamúes",
+      "en": "SACC, baseline list, part 1, notes on tinamous",
+      "pt": "SACC, lista base, parte 1, notas sobre os tinamídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList, caso 59 de 2026: Crypturellus resonans",
+      "en": "AviList, 2026 case 59: Crypturellus resonans",
+      "pt": "AviList, caso 59 de 2026: Crypturellus resonans"
+     },
+     "u": "https://github.com/aviantaxonomy/Proposals-Public/blob/main/v2026/taxonomic/issues/59.md",
+     "v": true
+    },
+    {
+     "t": "Bertelli, Almeida & Giannini 2025, Cladistics 41: 239-263",
+     "u": "https://doi.org/10.1111/cla.12605",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

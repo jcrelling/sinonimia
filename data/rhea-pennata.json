@@ -19,7 +19,7 @@
  },
  "familia": "Rheidae",
  "imagen": "rhea-pennata.webp",
- "aprobada": false,
+ "aprobada": true,
  "vigencia": "v2026",
  "carriles": [
   "R. pennata",

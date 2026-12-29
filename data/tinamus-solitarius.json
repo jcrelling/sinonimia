@@ -1,0 +1,325 @@
+{
+ "slug": "tinamus-solitarius",
+ "nombre": "Tinamus solitarius",
+ "comunes": {
+  "en": "Solitary Tinamou",
+  "es": "Tinamú macuco",
+  "es_AR": "Macuco",
+  "es_BO": "Macuco",
+  "es_EC": "Macuco",
+  "es_ES": "Tinamú macuco",
+  "es_MX": "Tinamú macuco",
+  "es_PY": "Macuco",
+  "es_UY": "Macuco",
+  "pt_BR": "macuco",
+  "pt_PT": "Macuco",
+  "fr": "Tinamou solitaire",
+  "de": "Zimttinamu"
+ },
+ "familia": "Tinamidae",
+ "imagen": "tinamus-solitarius.webp",
+ "aprobada": true,
+ "vigencia": "v2026",
+ "carriles": [
+  "Tinamus",
+  "Cryptura",
+  "Pezus"
+ ],
+ "cambios": [
+  {
+   "anio": "1819",
+   "tipo": "original",
+   "nombre": "Cryptura solitaria",
+   "carril": "Cryptura",
+   "estado": "respaldo",
+   "autoridad": "Louis Pierre Vieillot",
+   "decision": "1819",
+   "ebird": null,
+   "resumen": {
+    "es": "Vieillot le pone nombre al «Mocoicogoé» que Azara había descrito en Paraguay.",
+    "en": "Vieillot names the “Mocoicogoé” that Azara had described in Paraguay.",
+    "pt": "Vieillot dá nome ao “Mocoicogoé” que Azara havia descrito no Paraguai."
+   },
+   "detalle": {
+    "es": "Se basó en el texto de Azara, n.º 332, y no en un ejemplar propio. Según Salvadori, Temminck ya había incluido a esta ave en 1815, pero dentro de otra especie, *Tinamus tao*. Esa confusión siguió durante décadas: Lichtenstein en 1823 y Burmeister en 1856 todavía la llamaban *tao*.",
+    "en": "He relied on Azara's text, no. 332, not on a specimen of his own. According to Salvadori, Temminck had already included this bird in 1815, but within another species, *Tinamus tao*. That confusion lasted for decades: Lichtenstein in 1823 and Burmeister in 1856 still called it *tao*.",
+    "pt": "Baseou-se no texto de Azara, n.º 332, e não em um exemplar próprio. Segundo Salvadori, Temminck já havia incluído esta ave em 1815, mas dentro de outra espécie, *Tinamus tao*. Essa confusão durou décadas: Lichtenstein em 1823 e Burmeister em 1856 ainda a chamavam de *tao*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la descripción original, así que no sabemos si el autor explica su decisión.",
+    "en": "We have not opened the original description, so we do not know whether the author explains the decision.",
+    "pt": "Não abrimos a descrição original, por isso não sabemos se o autor explica sua decisão."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 10-11",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 10-11",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 10-11"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 501",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Vieillot 1819, Nouveau dictionnaire d'histoire naturelle, nueva ed., tomo 34, p. 105",
+     "u": "https://www.biodiversitylibrary.org/item/64021#page/115/mode/1up",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1820",
+   "tipo": "genero",
+   "nombre": "Tinamus solitarius",
+   "carril": "Tinamus",
+   "estado": "respaldo",
+   "autoridad": "Louis Pierre Vieillot",
+   "decision": "1820",
+   "ebird": null,
+   "resumen": {
+    "es": "El propio Vieillot la pasa a *Tinamus* un año después. Es el nombre que lleva hoy.",
+    "en": "Vieillot himself moves it to *Tinamus* a year later. It is the name it bears today.",
+    "pt": "O próprio Vieillot a passa para *Tinamus* um ano depois. É o nome que leva hoje."
+   },
+   "detalle": {
+    "es": "Lo sabemos por el catálogo de Salvadori, que cita la *Encyclopédie méthodique*, p. 373. El nombre tardó en imponerse: después de Vieillot, el siguiente uso que registran Hellmayr y Conover es el de Pelzeln, en 1870.",
+    "en": "We know this from Salvadori's catalogue, which cites the *Encyclopédie méthodique*, p. 373. The name took time to prevail: after Vieillot, the next use Hellmayr and Conover record is Pelzeln's, in 1870.",
+    "pt": "Sabemos disso pelo catálogo de Salvadori, que cita a *Encyclopédie méthodique*, p. 373. O nome demorou a se impor: depois de Vieillot, o uso seguinte que Hellmayr e Conover registram é o de Pelzeln, em 1870."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el texto de Vieillot de 1820.",
+    "en": "We have not opened Vieillot's 1820 text.",
+    "pt": "Não abrimos o texto de Vieillot de 1820."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 501",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 10",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 10",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 10"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": "Vieillot 1820, Tableau encyclopédique et méthodique, Ornithologie, tomo 1, p. 373",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1867",
+   "tipo": "sinonimo",
+   "nombre": "Tinamus guttulatus",
+   "carril": "Tinamus",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "George Robert Gray",
+   "decision": "1867",
+   "ebird": null,
+   "resumen": {
+    "es": "Gray describe la misma ave con otro nombre, a partir de ejemplares de Brasil. No prosperó.",
+    "en": "Gray describes the same bird under another name, from specimens from Brazil. It did not catch on.",
+    "pt": "Gray descreve a mesma ave com outro nome, a partir de exemplares do Brasil. Não prosperou."
+   },
+   "detalle": {
+    "es": "Los ejemplares están en el Museo Británico. Salvadori vio que eran aves inmaduras y puso el nombre como sinónimo en 1895.",
+    "en": "The specimens are in the British Museum. Salvadori saw that they were immature birds and listed the name as a synonym in 1895.",
+    "pt": "Os exemplares estão no Museu Britânico. Salvadori viu que eram aves imaturas e colocou o nome como sinônimo em 1895."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la lista de Gray.",
+    "en": "We have not opened Gray's list.",
+    "pt": "Não abrimos a lista de Gray."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 501",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 11",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 11",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 11"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": "G. R. Gray 1867, List of the specimens of birds in the collection of the British Museum, parte 5, p. 97",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1942",
+   "tipo": "revision",
+   "nombre": "Tinamus solitarius",
+   "carril": "Tinamus",
+   "estado": "respaldo",
+   "autoridad": "Charles Hellmayr & Boardman Conover",
+   "decision": "1942",
+   "ebird": null,
+   "resumen": {
+    "es": "Dos especialistas sospechan que es la misma especie que *Tinamus major*, pero no las unen.",
+    "en": "Two specialists suspect it is the same species as *Tinamus major*, but they do not lump them.",
+    "pt": "Dois especialistas suspeitam que seja a mesma espécie que *Tinamus major*, mas não as unem."
+   },
+   "detalle": {
+    "es": "Lo dicen en una nota al pie. La Check-list de 1979 la mantuvo como especie. En 2004, un estudio de Bertelli y Porzecanski propuso que su pariente más cercano es *Tinamus tao*, según cuenta el SACC.",
+    "en": "They say so in a footnote. The 1979 Check-list kept it as a species. In 2004 a study by Bertelli and Porzecanski proposed that its closest relative is *Tinamus tao*, as SACC reports.",
+    "pt": "Dizem isso em uma nota de rodapé. A Check-list de 1979 a manteve como espécie. Em 2004, um estudo de Bertelli e Porzecanski propôs que seu parente mais próximo é *Tinamus tao*, segundo relata o SACC."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La nota de Hellmayr y Conover no explica en qué se basan.",
+    "en": "Hellmayr and Conover's note does not explain what they rely on.",
+    "pt": "A nota de Hellmayr e Conover não explica em que se baseiam."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 10",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 10",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 10"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 1, notas sobre los tinamúes",
+      "en": "SACC, baseline list, part 1, notes on tinamous",
+      "pt": "SACC, lista base, parte 1, notas sobre os tinamídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 14",
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": "Bertelli & Porzecanski 2004, Ornitología Neotropical 15 (supl.): 33-39",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "2025",
+   "tipo": "propuesta",
+   "nombre": "Pezus solitarius",
+   "carril": "Pezus",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Sara Bertelli, Francisca Almeida & Norberto Giannini",
+   "decision": {
+    "es": "Publicado en 2025. El SACC lo rechazó entre diciembre de 2025 y el 2 de marzo de 2026",
+    "en": "Published in 2025. SACC rejected it between December 2025 and March 2, 2026",
+    "pt": "Publicado em 2025. O SACC o rejeitou entre dezembro de 2025 e 2 de março de 2026"
+   },
+   "ebird": {
+    "es": "Sin cambios: eBird v2026 usa Tinamus solitarius",
+    "en": "No change: eBird v2026 uses Tinamus solitarius",
+    "pt": "Sem mudanças: o eBird v2026 usa Tinamus solitarius"
+   },
+   "resumen": {
+    "es": "Un estudio propone cambiarle el género al macuco y a los demás tinamúes grandes de selva. El comité sudamericano lo rechazó y las listas siguen igual.",
+    "en": "A study proposes changing the genus of this and the other large forest tinamous. The South American committee rejected it and the lists remain unchanged.",
+    "pt": "Um estudo propõe mudar o gênero do macuco e dos demais tinamídeos grandes de mata. O comitê sul-americano o rejeitou e as listas continuam iguais."
+   },
+   "detalle": {
+    "es": "Es la otra mitad del mismo cambio: *Tinamus* pasaría a las especies que hoy están en *Crypturellus*, y estas quedarían en *Pezus*, un género que Spix creó en 1825. Salvadori creía que un ave de Spix, *Pezus serratus*, era justamente un macuco; hoy ese nombre se usa para una forma de *Tinamus major*. El SACC votó la propuesta 1070, de Santiago Claramunt y Van Remsen: 9 votos en contra y ninguno a favor. AviList v2026 y eBird v2026 mantienen *Tinamus solitarius*.",
+    "en": "It is the other half of the same change: *Tinamus* would go to the species now in *Crypturellus*, and these would be placed in *Pezus*, a genus Spix created in 1825. Salvadori thought that one of Spix's birds, *Pezus serratus*, was in fact this species; today that name is used for a form of *Tinamus major*. SACC voted on proposal 1070, by Santiago Claramunt and Van Remsen: 9 votes against and none in favor. AviList v2026 and eBird v2026 keep *Tinamus solitarius*.",
+    "pt": "É a outra metade da mesma mudança: *Tinamus* passaria para as espécies que hoje estão em *Crypturellus*, e estas ficariam em *Pezus*, um gênero que Spix criou em 1825. Salvadori achava que uma ave de Spix, *Pezus serratus*, era justamente um macuco; hoje esse nome é usado para uma forma de *Tinamus major*. O SACC votou a proposta 1070, de Santiago Claramunt e Van Remsen: 9 votos contra e nenhum a favor. O AviList v2026 e o eBird v2026 mantêm *Tinamus solitarius*."
+   },
+   "motivo": {
+    "es": "Es una cuestión de prioridad, no de parentesco. Según los autores, *Tinamus* nació en 1783 con una especie chica, *soui*, como única integrante, así que el nombre no les corresponde a las grandes. Los miembros del SACC respondieron que el cambio confundiría más de un siglo de bibliografía.",
+    "en": "It is a matter of priority, not of relationships. According to the authors, *Tinamus* was born in 1783 with a small species, *soui*, as its only member, so the name does not belong to the large ones. SACC members replied that the change would confuse more than a century of literature.",
+    "pt": "É uma questão de prioridade, não de parentesco. Segundo os autores, *Tinamus* nasceu em 1783 com uma espécie pequena, *soui*, como única integrante, por isso o nome não caberia às grandes. Os membros do SACC responderam que a mudança confundiria mais de um século de bibliografia."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 1070",
+      "en": "SACC, proposal 1070",
+      "pt": "SACC, proposta 1070"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop1070.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, tabla de votos",
+      "en": "SACC, vote tracking chart",
+      "pt": "SACC, tabela de votos"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccpropchart1044.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 1, notas sobre los tinamúes",
+      "en": "SACC, baseline list, part 1, notes on tinamous",
+      "pt": "SACC, lista base, parte 1, notas sobre os tinamídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList, caso 59 de 2026: Crypturellus resonans",
+      "en": "AviList, 2026 case 59: Crypturellus resonans",
+      "pt": "AviList, caso 59 de 2026: Crypturellus resonans"
+     },
+     "u": "https://github.com/aviantaxonomy/Proposals-Public/blob/main/v2026/taxonomic/issues/59.md",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 501, 503",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Bertelli, Almeida & Giannini 2025, Cladistics 41: 239-263",
+     "u": "https://doi.org/10.1111/cla.12605",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

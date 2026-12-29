@@ -1,0 +1,393 @@
+{
+ "slug": "dendrocygna-autumnalis",
+ "nombre": "Dendrocygna autumnalis",
+ "comunes": {
+  "en": "Black-bellied Whistling Duck",
+  "es": "Suirirí piquirrojo",
+  "es_AR": "Sirirí Vientre Negro",
+  "es_BO": "Pato Silbón Vientre Negro (Pato Putiri)",
+  "es_CL": "Pato silbón de ala blanca",
+  "es_CR": "Pijije Común",
+  "es_CU": "Yaguasa Barriguiprieta",
+  "es_DO": "Yaguaza Barriga Prieta",
+  "es_EC": "Pato Silbador (María) Ventrinegro",
+  "es_ES": "Suirirí piquirrojo",
+  "es_HN": "Pichiche Común",
+  "es_MX": "Pijije Alas Blancas",
+  "es_PA": "Pato Silbador Aliblanco",
+  "es_PE": "Pato-Silbón de Vientre Negro",
+  "es_PR": "Chiriría Pinta",
+  "es_PY": "Pato silbón ala blanca",
+  "es_UY": "Pato Vientre Negro",
+  "es_VE": "Güirirí",
+  "pt_BR": "marreca-cabocla",
+  "pt_PT": "Marreca-d'asa-branca",
+  "fr": "Dendrocygne à ventre noir",
+  "de": "Rotschnabel-Pfeifgans",
+  "it": "Dendrocigna beccorosso"
+ },
+ "familia": "Anatidae",
+ "imagen": "dendrocygna-autumnalis.webp",
+ "aprobada": true,
+ "vigencia": "v2026",
+ "carriles": [
+  "Dendrocygna",
+  "Anas",
+  "Dendronessa"
+ ],
+ "cambios": [
+  {
+   "anio": "1758",
+   "tipo": "original",
+   "nombre": "Anas autumnalis",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "autoridad": {
+    "es": "Carlos Linneo",
+    "en": "Carl Linnaeus",
+    "pt": "Carlos Lineu"
+   },
+   "decision": "1758",
+   "ebird": null,
+   "resumen": {
+    "es": "Linneo la nombra a partir del dibujo de un ave de las Antillas que había publicado George Edwards.",
+    "en": "Linnaeus names it from a picture of a West Indian bird that George Edwards had published.",
+    "pt": "Lineu a nomeia a partir do desenho de uma ave das Antilhas que George Edwards havia publicado."
+   },
+   "detalle": {
+    "es": "La describe en una línea: alas, cola y vientre negros, con una zona blanca en el ala. Solo dice que vive en América. De qué región venía el ave dibujada fue motivo de discusión en el siglo XX.",
+    "en": "He describes it in one line: wings, tail and belly black, with a white area on the wing. He says only that it lives in America. Which region the depicted bird came from was debated in the 20th century.",
+    "pt": "Descreve-a em uma linha: asas, cauda e ventre pretos, com uma área branca na asa. Só diz que vive na América. De que região vinha a ave desenhada foi motivo de discussão no século XX."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Linneo no explica el nombre, que significa «del otoño».",
+    "en": "Linnaeus does not explain the name, which means “of autumn”.",
+    "pt": "Lineu não explica o nome, que significa “do outono”."
+   },
+   "docs": [
+    {
+     "t": "Linnaeus 1758, Systema naturae, 10.ª ed., tomo 1, p. 127",
+     "u": "https://archive.org/details/mobot31753000798865",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 314-315",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 314-315",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 314-315"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1832",
+   "tipo": "genero",
+   "nombre": "Dendronessa autumnalis",
+   "carril": "Dendronessa",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Johann Georg Wagler",
+   "decision": "1832",
+   "ebird": null,
+   "resumen": {
+    "es": "Wagler la pasa a otro género de patos. No prosperó.",
+    "en": "Wagler moves it to another genus of ducks. It did not catch on.",
+    "pt": "Wagler a passa para outro gênero de patos. Não prosperou."
+   },
+   "detalle": {
+    "es": "Salvadori lo registra entre los sinónimos. Wagler hizo lo mismo con el sirirí colorado, al que llamó *Dendronessa fulva*.",
+    "en": "Salvadori records it among the synonyms. Wagler did the same with the Fulvous Whistling Duck, which he called *Dendronessa fulva*.",
+    "pt": "Salvadori o registra entre os sinônimos. Wagler fez o mesmo com a marreca-caneleira, que chamou de *Dendronessa fulva*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el trabajo de Wagler.",
+    "en": "We have not opened Wagler's paper.",
+    "pt": "Não abrimos o trabalho de Wagler."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 150, 159",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Wagler 1832, Isis, p. 282",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1838",
+   "tipo": "genero",
+   "nombre": "Dendrocygna autumnalis",
+   "carril": "Dendrocygna",
+   "estado": "respaldo",
+   "autoridad": "Thomas Campbell Eyton",
+   "decision": "1838",
+   "ebird": null,
+   "resumen": {
+    "es": "Pasa a *Dendrocygna*, el género de los patos silbones. Es el nombre que tiene hoy.",
+    "en": "It moves to *Dendrocygna*, the genus of the whistling ducks. It is the name it has today.",
+    "pt": "Passa para *Dendrocygna*, o gênero das marrecas assobiadoras. É o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "Swainson había creado el género un año antes, pero solo nombró dos especies: *arcuata* y *arborea*. Eyton sumó a *autumnalis* y dijo que era común en las Antillas y en Sudamérica.",
+    "en": "Swainson had created the genus a year earlier, but named only two species: *arcuata* and *arborea*. Eyton added *autumnalis* and said it was common in the West Indies and South America.",
+    "pt": "Swainson havia criado o gênero um ano antes, mas só nomeou duas espécies: *arcuata* e *arborea*. Eyton acrescentou *autumnalis* e disse que era comum nas Antilhas e na América do Sul."
+   },
+   "motivo": {
+    "es": "Según Eyton, el género se reconoce por las patas muy largas y la cola redondeada.",
+    "en": "According to Eyton, the genus is recognized by its very long legs and rounded tail.",
+    "pt": "Segundo Eyton, o gênero se reconhece pelas pernas muito longas e pela cauda arredondada."
+   },
+   "docs": [
+    {
+     "t": "Eyton 1838, A monograph on the Anatidae, p. 28, 109",
+     "u": "https://archive.org/details/monographonanati00eyto",
+     "v": true
+    },
+    {
+     "t": "Swainson 1837, On the natural history and classification of birds, vol. 2, p. 365",
+     "u": "https://archive.org/details/onnaturalhistor221836swai",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 312",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 312",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 312"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Phillips 1922, A Natural History of the Ducks, vol. 1, p. 157",
+     "u": "https://archive.org/details/naturalhistoryof01phi",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1873",
+   "tipo": "split",
+   "nombre": "Dendrocygna autumnalis",
+   "carril": "Dendrocygna",
+   "estado": "respaldo",
+   "autoridad": "Philip Lutley Sclater & Osbert Salvin",
+   "decision": "1873",
+   "ebird": null,
+   "hermanas": [
+    "Dendrocygna discolor"
+   ],
+   "resumen": {
+    "es": "Las aves de Sudamérica se separan como otra especie, *Dendrocygna discolor*.",
+    "en": "The South American birds are separated as another species, *Dendrocygna discolor*.",
+    "pt": "As aves da América do Sul são separadas como outra espécie, *Dendrocygna discolor*."
+   },
+   "detalle": {
+    "es": "El nombre *autumnalis* quedó para las de México y América Central. Salvadori en 1895, Brabourne y Chubb en 1912 y Phillips en 1922 siguieron ese criterio. En la Argentina, Dabbene la citó como *discolor* en 1915, para Salta.",
+    "en": "The name *autumnalis* was kept for those of Mexico and Central America. Salvadori in 1895, Brabourne and Chubb in 1912 and Phillips in 1922 followed that view. In Argentina, Dabbene cited it as *discolor* in 1915, for Salta.",
+    "pt": "O nome *autumnalis* ficou para as do México e da América Central. Salvadori em 1895, Brabourne e Chubb em 1912 e Phillips em 1922 seguiram esse critério. Na Argentina, Dabbene a citou como *discolor* em 1915, para Salta."
+   },
+   "motivo": {
+    "es": "Las del sur tienen gris la parte alta del lomo, distinta del resto de la espalda.",
+    "en": "The southern birds have a gray upper back, different from the rest of the back.",
+    "pt": "As do sul têm cinza a parte alta do dorso, diferente do restante das costas."
+   },
+   "docs": [
+    {
+     "t": "Sclater & Salvin 1873, Nomenclator avium neotropicalium, p. 129, 161",
+     "u": "https://archive.org/details/Nomenclatoraviu00n",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 159, 161",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Brabourne & Chubb 1912, The Birds of South America, vol. 1, p. 55",
+     "u": "https://archive.org/details/birdsofsouthamer01brab",
+     "v": true
+    },
+    {
+     "t": "Phillips 1922, A Natural History of the Ducks, vol. 1, p. vii",
+     "u": "https://archive.org/details/naturalhistoryof01phi",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 316-317",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 316-317",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 316-317"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1929",
+   "tipo": "lump",
+   "nombre": "Dendrocygna autumnalis",
+   "carril": "Dendrocygna",
+   "estado": "respaldo",
+   "autoridad": "Charles Hellmayr",
+   "decision": "1929",
+   "ebird": null,
+   "hermanas": [
+    "Dendrocygna discolor"
+   ],
+   "resumen": {
+    "es": "Las dos vuelven a ser una sola especie. *Discolor* queda como el nombre de la subespecie del sur.",
+    "en": "The two become a single species again. *Discolor* remains as the name of the southern subspecies.",
+    "pt": "As duas voltam a ser uma só espécie. *Discolor* fica como o nome da subespécie do sul."
+   },
+   "detalle": {
+    "es": "Es el uso más antiguo de *Dendrocygna autumnalis discolor* que registran Hellmayr y Conover. Naumburg lo siguió en 1930 y Peters en 1931. En 1948, Hellmayr y Conover señalaron que las dos formas se mezclan en el este de Panamá.",
+    "en": "It is the oldest use of *Dendrocygna autumnalis discolor* recorded by Hellmayr and Conover. Naumburg followed it in 1930 and Peters in 1931. In 1948 Hellmayr and Conover noted that the two forms intergrade in eastern Panama.",
+    "pt": "É o uso mais antigo de *Dendrocygna autumnalis discolor* registrado por Hellmayr e Conover. Naumburg o seguiu em 1930 e Peters em 1931. Em 1948, Hellmayr e Conover assinalaram que as duas formas se misturam no leste do Panamá."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Hellmayr usa el nombre sin explicar por qué las une.",
+    "en": "Hellmayr uses the name without explaining why he unites them.",
+    "pt": "Hellmayr usa o nome sem explicar por que as une."
+   },
+   "docs": [
+    {
+     "t": "Hellmayr 1929, A contribution to the ornithology of northeastern Brazil, p. 499",
+     "u": "https://archive.org/details/contributiontoor1218hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 316-317",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 316-317",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 316-317"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Naumburg 1930, The Birds of Matto Grosso, Brazil, p. 98-99",
+     "u": "https://archive.org/details/bulletin-american-museum-natural-history-60-001-432",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 153",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1978",
+   "tipo": "revision",
+   "nombre": "Dendrocygna autumnalis",
+   "carril": "Dendrocygna",
+   "estado": "respaldo",
+   "autoridad": "Richard C. Banks",
+   "decision": "1978",
+   "ebird": {
+    "es": "Septiembre de 2013 (Clements: agosto de 2013)",
+    "en": "September 2013 (Clements: August 2013)",
+    "pt": "Setembro de 2013 (Clements: agosto de 2013)"
+   },
+   "resumen": {
+    "es": "La especie no cambia, pero sí el reparto de los nombres: *autumnalis* pasa a ser la subespecie del sur y la del norte se llama *fulgens*.",
+    "en": "The species does not change, but the names are reassigned: *autumnalis* becomes the southern subspecies and the northern one is called *fulgens*.",
+    "pt": "A espécie não muda, mas os nomes são redistribuídos: *autumnalis* passa a ser a subespécie do sul e a do norte se chama *fulgens*."
+   },
+   "detalle": {
+    "es": "Friedmann ya lo había propuesto en 1947, cuando nombró *fulgens* a las aves de Texas. Hellmayr y Conover lo rechazaron un año después: para ellos, el dibujo de Edwards podía ser de un ave del norte. Banks coincidió con Friedmann en el uso de *autumnalis*, y *discolor* quedó como sinónimo. También descartó *lucida*, otra subespecie que Friedmann había nombrado en México. eBird agregó las subespecies en 2012 con los nombres viejos y las corrigió en 2013. El SACC anota que, en 2023, Dyer y Howell sugirieron que *fulgens* podría ser otra especie; ninguna de las listas consultadas la separa.",
+    "en": "Friedmann had already proposed it in 1947, when he named the Texas birds *fulgens*. Hellmayr and Conover rejected it a year later: in their view, Edwards's picture could be of a northern bird. Banks agreed with Friedmann on the use of *autumnalis*, and *discolor* became a synonym. He also discarded *lucida*, another subspecies Friedmann had named in Mexico. eBird added the subspecies in 2012 with the old names and corrected them in 2013. SACC notes that in 2023 Dyer and Howell suggested that *fulgens* might be another species; none of the lists consulted separates it.",
+    "pt": "Friedmann já o havia proposto em 1947, quando chamou de *fulgens* as aves do Texas. Hellmayr e Conover o rejeitaram um ano depois: para eles, o desenho de Edwards podia ser de uma ave do norte. Banks concordou com Friedmann no uso de *autumnalis*, e *discolor* ficou como sinônimo. Também descartou *lucida*, outra subespécie que Friedmann havia nomeado no México. O eBird acrescentou as subespécies em 2012 com os nomes antigos e as corrigiu em 2013. O SACC anota que, em 2023, Dyer e Howell sugeriram que *fulgens* poderia ser outra espécie; nenhuma das listas consultadas a separa."
+   },
+   "motivo": {
+    "es": "Según Banks, las aves de las Antillas son vagabundas o llevadas desde Sudamérica, y la descripción original corresponde a la forma del sur.",
+    "en": "According to Banks, the West Indian birds are vagrants or were brought from South America, and the original description matches the southern form.",
+    "pt": "Segundo Banks, as aves das Antilhas são errantes ou levadas da América do Sul, e a descrição original corresponde à forma do sul."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Banks 1978, The Auk 95, p. 348-352 (resumen)",
+      "en": "Banks 1978, The Auk 95, pp. 348-352 (abstract)",
+      "pt": "Banks 1978, The Auk 95, p. 348-352 (resumo)"
+     },
+     "u": "https://pubs.usgs.gov/publication/5223484",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 314-316",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 314-316",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 314-316"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 430",
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de septiembre de 2012",
+      "en": "Clements, corrections of September 2012",
+      "pt": "Clements, correções de setembro de 2012"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/sep12overview/sept12/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de agosto de 2013",
+      "en": "Clements, corrections of August 2013",
+      "pt": "Clements, correções de agosto de 2013"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/overview-august-2013/updates-and-corrections-august-2013/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on waterfowl",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Friedmann 1947, The Condor 49, p. 189-195",
+     "u": "https://digitalcommons.usf.edu/condor/vol49/iss5/2/",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

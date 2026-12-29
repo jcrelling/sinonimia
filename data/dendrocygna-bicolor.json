@@ -1,0 +1,288 @@
+{
+ "slug": "dendrocygna-bicolor",
+ "nombre": "Dendrocygna bicolor",
+ "comunes": {
+  "en": "Fulvous Whistling Duck",
+  "es": "Suirirí bicolor",
+  "es_AR": "Sirirí Colorado",
+  "es_BO": "Pato Silbón Canela",
+  "es_CL": "Pato silbón colorado",
+  "es_CR": "Pijije Canelo",
+  "es_CU": "Yaguasín",
+  "es_DO": "Yaguasín",
+  "es_EC": "Pato Silbador (María) Canelo",
+  "es_ES": "Suirirí bicolor",
+  "es_HN": "Pichiche Canelo",
+  "es_MX": "Pijije Canelo",
+  "es_PA": "Pato Silbador Canelo",
+  "es_PE": "Pato-Silbón Canelo",
+  "es_PR": "Chiriría Bicolor",
+  "es_PY": "Pato silbón colorado",
+  "es_UY": "Pato Canela",
+  "es_VE": "Yaguaso Colorado",
+  "pt_BR": "marreca-caneleira",
+  "pt_PT": "Marreca-caneleira",
+  "fr": "Dendrocygne fauve",
+  "de": "Gelbbrust-Pfeifgans",
+  "it": "Dendrocigna fulva"
+ },
+ "familia": "Anatidae",
+ "imagen": "dendrocygna-bicolor.webp",
+ "aprobada": true,
+ "vigencia": "v2026",
+ "carriles": [
+  "Dendrocygna",
+  "Anas"
+ ],
+ "cambios": [
+  {
+   "anio": "1816",
+   "tipo": "original",
+   "nombre": "Anas bicolor",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "autoridad": "Louis Pierre Vieillot",
+   "decision": "1816",
+   "ebird": null,
+   "resumen": {
+    "es": "Vieillot le pone nombre científico al «Pato roxo y negro» que Azara había descrito en el Paraguay.",
+    "en": "Vieillot gives a scientific name to the “Pato roxo y negro” that Azara had described in Paraguay.",
+    "pt": "Vieillot dá nome científico ao “Pato roxo y negro” que Azara havia descrito no Paraguai."
+   },
+   "detalle": {
+    "es": "Es el n.º 436 de Azara. No fue el primer nombre: en 1789, Gmelin había llamado *Anas fulva* a un ave de México. Ese nombre no se puede usar porque Meuschen ya lo había empleado en 1787.",
+    "en": "It is Azara's no. 436. It was not the first name: in 1789 Gmelin had called a bird from Mexico *Anas fulva*. That name cannot be used because Meuschen had already employed it in 1787.",
+    "pt": "É o n.º 436 de Azara. Não foi o primeiro nome: em 1789, Gmelin havia chamado de *Anas fulva* uma ave do México. Esse nome não pode ser usado porque Meuschen já o havia empregado em 1787."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la descripción original, así que no sabemos si el autor explica su decisión.",
+    "en": "We have not opened the original description, so we do not know whether the author explains the decision.",
+    "pt": "Não abrimos a descrição original, por isso não sabemos se o autor explica sua decisão."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 312",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 312",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 312"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Phillips 1922, A Natural History of the Ducks, vol. 1, p. 128",
+     "u": "https://archive.org/details/naturalhistoryof01phi",
+     "v": true
+    },
+    {
+     "t": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 428",
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Vieillot 1816, Nouveau dictionnaire d'histoire naturelle, nueva ed., tomo 5, p. 136",
+     "u": "https://www.biodiversitylibrary.org/item/60103#page/156/mode/1up",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1820",
+   "tipo": "sinonimo",
+   "nombre": "Anas virgata",
+   "carril": "Anas",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Maximilian zu Wied-Neuwied",
+   "decision": "1820",
+   "ebird": null,
+   "resumen": {
+    "es": "El príncipe de Wied nombra a un ave de Brasil como si fuera otra especie. No prosperó.",
+    "en": "The Prince of Wied names a Brazilian bird as if it were another species. It did not catch on.",
+    "pt": "O príncipe de Wied nomeia uma ave do Brasil como se fosse outra espécie. Não prosperou."
+   },
+   "detalle": {
+    "es": "Lo publicó en una nota al pie de su libro de viajes. En la India pasó algo parecido: en 1840, Jerdon llamó *Dendrocygna major* a las aves de allá. Hoy son la misma especie, que vive en América, África y Asia.",
+    "en": "He published it in a footnote to his travel book. Something similar happened in India: in 1840 Jerdon called the birds there *Dendrocygna major*. Today they are the same species, which lives in the Americas, Africa and Asia.",
+    "pt": "Publicou-o em uma nota de rodapé de seu livro de viagens. Na Índia aconteceu algo parecido: em 1840, Jerdon chamou de *Dendrocygna major* as aves de lá. Hoje são a mesma espécie, que vive na América, na África e na Ásia."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el libro de Wied.",
+    "en": "We have not opened Wied's book.",
+    "pt": "Não abrimos o livro de Wied."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 312",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 312",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 312"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 149",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Phillips 1922, A Natural History of the Ducks, vol. 1, p. 128",
+     "u": "https://archive.org/details/naturalhistoryof01phi",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Wied 1820, Reise nach Brasilien, vol. 1, p. 322",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1844",
+   "tipo": "sinonimo",
+   "nombre": "Dendrocygna fulva",
+   "carril": "Dendrocygna",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Gustav Hartlaub",
+   "decision": "1844",
+   "ebird": null,
+   "resumen": {
+    "es": "Pasa al género de los patos silbones con el nombre de Gmelin, *fulva*. Así se la llamó durante más de setenta años.",
+    "en": "It moves to the genus of the whistling ducks with Gmelin's name, *fulva*. That is what it was called for more than seventy years.",
+    "pt": "Passa para o gênero das marrecas assobiadoras com o nome de Gmelin, *fulva*. Assim foi chamada por mais de setenta anos."
+   },
+   "detalle": {
+    "es": "Antes hubo intentos con otros géneros: *Fuligula*, de Stephens, en 1824, y *Dendronessa*, de Wagler, en 1832. *Dendrocygna fulva* fue el nombre que usaron Sclater y Salvin en 1873, Sclater y Hudson en 1889, Salvadori en 1895 y Brabourne y Chubb en 1912. En la Argentina todavía aparece en un trabajo de 1918 sobre Corrientes.",
+    "en": "There had been earlier attempts with other genera: *Fuligula*, by Stephens, in 1824, and *Dendronessa*, by Wagler, in 1832. *Dendrocygna fulva* was the name used by Sclater and Salvin in 1873, Sclater and Hudson in 1889, Salvadori in 1895 and Brabourne and Chubb in 1912. In Argentina it still appears in a 1918 paper on Corrientes.",
+    "pt": "Antes houve tentativas com outros gêneros: *Fuligula*, de Stephens, em 1824, e *Dendronessa*, de Wagler, em 1832. *Dendrocygna fulva* foi o nome que usaram Sclater e Salvin em 1873, Sclater e Hudson em 1889, Salvadori em 1895 e Brabourne e Chubb em 1912. Na Argentina ainda aparece em um trabalho de 1918 sobre Corrientes."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el trabajo de Hartlaub.",
+    "en": "We have not opened Hartlaub's work.",
+    "pt": "Não abrimos o trabalho de Hartlaub."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 149",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Phillips 1922, A Natural History of the Ducks, vol. 1, p. 128",
+     "u": "https://archive.org/details/naturalhistoryof01phi",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1873, Nomenclator avium neotropicalium, p. 129",
+     "u": "https://archive.org/details/Nomenclatoraviu00n",
+     "v": true
+    },
+    {
+     "t": "Sclater & Hudson 1889, Argentine Ornithology, vol. 2, p. 126",
+     "u": "https://archive.org/details/argentineornitho02sclarich",
+     "v": true
+    },
+    {
+     "t": "Brabourne & Chubb 1912, The Birds of South America, vol. 1, p. 55",
+     "u": "https://archive.org/details/birdsofsouthamer01brab",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 312-313",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 312-313",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 312-313"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Hartlaub 1844, Systematisches Verzeichniss der naturhistorischen Sammlung, p. 118",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1917",
+   "tipo": "genero",
+   "nombre": "Dendrocygna bicolor",
+   "carril": "Dendrocygna",
+   "estado": "respaldo",
+   "autoridad": "Frank M. Chapman",
+   "decision": "1917",
+   "ebird": null,
+   "resumen": {
+    "es": "Vuelve el nombre de Vieillot, *bicolor*, ya dentro del género *Dendrocygna*. Es el que lleva hoy.",
+    "en": "Vieillot's name, *bicolor*, returns, now within the genus *Dendrocygna*. It is the one it bears today.",
+    "pt": "Volta o nome de Vieillot, *bicolor*, já dentro do gênero *Dendrocygna*. É o que leva hoje."
+   },
+   "detalle": {
+    "es": "Es el uso más antiguo que registran Hellmayr y Conover, para aves de Colombia. En 1922, Wetmore y Peters separaron a las de California como subespecie, *helva*. Phillips no la aceptó: no veía diferencias entre aves de California, la Argentina, África y la India. Hellmayr y Conover tampoco, y AviList no reconoce subespecies.",
+    "en": "It is the oldest use recorded by Hellmayr and Conover, for birds from Colombia. In 1922 Wetmore and Peters separated those of California as a subspecies, *helva*. Phillips did not accept it: he saw no differences among birds from California, Argentina, Africa and India. Neither did Hellmayr and Conover, and AviList recognizes no subspecies.",
+    "pt": "É o uso mais antigo registrado por Hellmayr e Conover, para aves da Colômbia. Em 1922, Wetmore e Peters separaram as da Califórnia como subespécie, *helva*. Phillips não a aceitou: não via diferenças entre aves da Califórnia, da Argentina, da África e da Índia. Hellmayr e Conover também não, e o AviList não reconhece subespécies."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el trabajo de Chapman. El nombre de Gmelin no era válido, pero no sabemos si esa fue su razón.",
+    "en": "We have not opened Chapman's paper. Gmelin's name was not valid, but we do not know whether that was his reason.",
+    "pt": "Não abrimos o trabalho de Chapman. O nome de Gmelin não era válido, mas não sabemos se essa foi sua razão."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 312-314",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 312-314",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 312-314"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Phillips 1922, A Natural History of the Ducks, vol. 1, p. 128-130",
+     "u": "https://archive.org/details/naturalhistoryof01phi",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 153",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Chapman 1917, Bulletin of the American Museum of Natural History 36, p. 233",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

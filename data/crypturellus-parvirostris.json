@@ -1,0 +1,277 @@
+{
+ "slug": "crypturellus-parvirostris",
+ "nombre": "Crypturellus parvirostris",
+ "comunes": {
+  "en": "Small-billed Tinamou",
+  "es": "Tinamú piquicorto",
+  "es_AR": "Tataupá Chico",
+  "es_BO": "Perdiz Pico Corto",
+  "es_EC": "Perdiz de Pico Corto",
+  "es_ES": "Tinamú piquicorto",
+  "es_MX": "Tinamú piquicorto",
+  "es_PE": "Perdiz de Pico Corto",
+  "es_PY": "Tataupá chico",
+  "es_UY": "Tataupá Chico",
+  "pt_BR": "inhambu-chororó",
+  "pt_PT": "Inhambu-chororó",
+  "fr": "Tinamou à petit bec",
+  "de": "Kleinschnabeltinamu"
+ },
+ "familia": "Tinamidae",
+ "imagen": "crypturellus-parvirostris.webp",
+ "aprobada": true,
+ "vigencia": "v2026",
+ "carriles": [
+  "Crypturellus",
+  "Crypturus",
+  "Microcrypturus",
+  "Tinamus"
+ ],
+ "cambios": [
+  {
+   "anio": "1827",
+   "tipo": "original",
+   "nombre": "Crypturus parvirostris",
+   "carril": "Crypturus",
+   "estado": "respaldo",
+   "autoridad": "Johann Georg Wagler",
+   "decision": "1827",
+   "ebird": null,
+   "resumen": {
+    "es": "Wagler la separa del tataupá, con el que se la confundía.",
+    "en": "Wagler separates it from the Tataupa Tinamou, with which it was confused.",
+    "pt": "Wagler a separa do inhambu-chintã, com o qual era confundida."
+   },
+   "detalle": {
+    "es": "La describió con un ave de Brasil del museo de Múnich, de la colección de Spix. Dos años antes, el propio Spix la había tomado por la hembra de su *Pezus niambu*, un nombre que mezcla dos especies. Hellmayr y Conover prefirieron no usarlo: el ejemplar tipo se perdió y no se puede saber a cuál corresponde.",
+    "en": "He described it from a Brazilian bird in the Munich museum, from Spix's collection. Two years earlier Spix himself had taken it for the female of his *Pezus niambu*, a name that mixes two species. Hellmayr and Conover preferred not to use it: the type specimen is lost and it cannot be known which one it belongs to.",
+    "pt": "Descreveu-a a partir de uma ave do Brasil do museu de Munique, da coleção de Spix. Dois anos antes, o próprio Spix a havia tomado pela fêmea de seu *Pezus niambu*, um nome que mistura duas espécies. Hellmayr e Conover preferiram não usá-lo: o exemplar-tipo se perdeu e não se pode saber a qual corresponde."
+   },
+   "motivo": {
+    "es": "Tiene el pico y las patas más finos y más cortos que el tataupá, y todo rojo, mientras que las patas del tataupá son violáceas. De ahí viene el nombre, que significa «de pico pequeño».",
+    "en": "Its bill and legs are thinner and shorter than those of the Tataupa Tinamou, and entirely red, while the Tataupa's legs are purplish. Hence the name, which means “small-billed”.",
+    "pt": "Tem o bico e as pernas mais finos e mais curtos que os do inhambu-chintã, e tudo vermelho, enquanto as pernas do inhambu-chintã são arroxeadas. Daí vem o nome, que significa “de bico pequeno”."
+   },
+   "docs": [
+    {
+     "t": "Wagler 1827, Systema avium, género Crypturus, n.º 13",
+     "u": "https://archive.org/details/systemaavium01wagl",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 75-77",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 75-77",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 75-77"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": "Hellmayr 1929, A contribution to the ornithology of northeastern Brazil, p. 478",
+     "u": "https://archive.org/details/contributiontoor1218hell",
+     "v": true
+    },
+    {
+     "t": "Spix 1825, Avium species novae, tomo 2, p. 63",
+     "u": "https://archive.org/details/AviumspeciesnovIISpix",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1919",
+   "tipo": "genero",
+   "nombre": "Crypturellus parvirostris",
+   "carril": "Crypturellus",
+   "estado": "respaldo",
+   "autoridad": "Charles Chubb",
+   "decision": "1919",
+   "ebird": null,
+   "resumen": {
+    "es": "Pasa a *Crypturellus*, un género creado en 1914.",
+    "en": "It moves to *Crypturellus*, a genus created in 1914.",
+    "pt": "Passa para *Crypturellus*, um gênero criado em 1914."
+   },
+   "detalle": {
+    "es": "Brabourne y Chubb habían creado el género en 1914, con el tataupá como modelo. El uso más antiguo de *Crypturellus parvirostris* que registran Hellmayr y Conover es el de Chubb, para un ave de Bolivia. Ese mismo año, Dabbene lo usó para un ave de Misiones.",
+    "en": "Brabourne and Chubb had created the genus in 1914, with the Tataupa Tinamou as its model. The oldest use of *Crypturellus parvirostris* recorded by Hellmayr and Conover is Chubb's, for a bird from Bolivia. That same year Dabbene used it for a bird from Misiones.",
+    "pt": "Brabourne e Chubb haviam criado o gênero em 1914, com o inhambu-chintã como modelo. O uso mais antigo de *Crypturellus parvirostris* registrado por Hellmayr e Conover é o de Chubb, para uma ave da Bolívia. No mesmo ano, Dabbene o usou para uma ave de Misiones."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos ni a Chubb 1919 ni la descripción del género, de 1914.",
+    "en": "We have opened neither Chubb 1919 nor the 1914 description of the genus.",
+    "pt": "Não abrimos nem Chubb 1919 nem a descrição do gênero, de 1914."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 28, 76",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 28, 76",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 28, 76"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 23",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": "Chubb 1919, Ibis, p. 10",
+     "v": false
+    },
+    {
+     "t": "Brabourne & Chubb 1914, Annals and Magazine of Natural History, serie 8, tomo 14, p. 319-322",
+     "u": "https://www.biodiversitylibrary.org/item/61720#page/334/mode/1up",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1929",
+   "tipo": "genero",
+   "nombre": "Microcrypturus parvirostris",
+   "carril": "Microcrypturus",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Charles Hellmayr",
+   "decision": "1929",
+   "ebird": null,
+   "resumen": {
+    "es": "Algunos autores usan por un tiempo otro nombre de género. No prosperó.",
+    "en": "Some authors use another genus name for a while. It did not catch on.",
+    "pt": "Alguns autores usam por um tempo outro nome de gênero. Não prosperou."
+   },
+   "detalle": {
+    "es": "*Microcrypturus* era un reemplazo que Chubb había propuesto en 1917 para *Crypturellus*. Hellmayr y Naumburg lo aplicaron a esta especie en 1929 y 1930. Peters volvió a *Crypturellus* en 1931 y el propio Hellmayr hizo lo mismo en 1942. En 1938, Miranda-Ribeiro probó con otro género más, *Orthocrypturus*.",
+    "en": "*Microcrypturus* was a replacement Chubb had proposed in 1917 for *Crypturellus*. Hellmayr and Naumburg applied it to this species in 1929 and 1930. Peters went back to *Crypturellus* in 1931 and Hellmayr himself did the same in 1942. In 1938 Miranda-Ribeiro tried yet another genus, *Orthocrypturus*.",
+    "pt": "*Microcrypturus* era um substituto que Chubb havia proposto em 1917 para *Crypturellus*. Hellmayr e Naumburg o aplicaram a esta espécie em 1929 e 1930. Peters voltou a *Crypturellus* em 1931 e o próprio Hellmayr fez o mesmo em 1942. Em 1938, Miranda-Ribeiro tentou mais um gênero, *Orthocrypturus*."
+   },
+   "motivo": {
+    "es": "Según Hellmayr y Conover, Chubb creía que *Crypturellus* ya no estaba disponible porque existía un nombre parecido, *Crypturella*.",
+    "en": "According to Hellmayr and Conover, Chubb believed that *Crypturellus* was no longer available because a similar name, *Crypturella*, already existed.",
+    "pt": "Segundo Hellmayr e Conover, Chubb acreditava que *Crypturellus* já não estava disponível porque existia um nome parecido, *Crypturella*."
+   },
+   "docs": [
+    {
+     "t": "Hellmayr 1929, A contribution to the ornithology of northeastern Brazil, p. 477-478",
+     "u": "https://archive.org/details/contributiontoor1218hell",
+     "v": true
+    },
+    {
+     "t": "Naumburg 1930, The Birds of Matto Grosso, Brazil, p. 58",
+     "u": "https://archive.org/details/bulletin-american-museum-natural-history-60-001-432",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 28, 75-76",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 28, 75-76",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 28, 75-76"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 23",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 34",
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2025",
+   "tipo": "propuesta",
+   "nombre": "Tinamus parvirostris",
+   "carril": "Tinamus",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Sara Bertelli, Francisca Almeida & Norberto Giannini",
+   "decision": {
+    "es": "Publicado en 2025. El SACC lo rechazó entre diciembre de 2025 y el 2 de marzo de 2026",
+    "en": "Published in 2025. SACC rejected it between December 2025 and March 2, 2026",
+    "pt": "Publicado em 2025. O SACC o rejeitou entre dezembro de 2025 e 2 de março de 2026"
+   },
+   "ebird": {
+    "es": "Sin cambios: eBird v2026 usa Crypturellus parvirostris",
+    "en": "No change: eBird v2026 uses Crypturellus parvirostris",
+    "pt": "Sem mudanças: o eBird v2026 usa Crypturellus parvirostris"
+   },
+   "resumen": {
+    "es": "Un estudio propone que todas las especies de *Crypturellus* pasen a llamarse *Tinamus*. El comité sudamericano lo rechazó y las listas siguen igual.",
+    "en": "A study proposes that all species of *Crypturellus* be renamed *Tinamus*. The South American committee rejected it and the lists remain unchanged.",
+    "pt": "Um estudo propõe que todas as espécies de *Crypturellus* passem a se chamar *Tinamus*. O comitê sul-americano o rejeitou e as listas continuam iguais."
+   },
+   "detalle": {
+    "es": "El SACC votó la propuesta 1070, de Santiago Claramunt y Van Remsen: 9 votos en contra y ninguno a favor. Varios miembros quieren llevar el caso a la comisión internacional de nomenclatura. AviList mantuvo *Crypturellus* en 2026, cuando incorporó *Crypturellus resonans*, una especie que sus autores habían descrito como *Tinamus*.",
+    "en": "SACC voted on proposal 1070, by Santiago Claramunt and Van Remsen: 9 votes against and none in favor. Several members want to take the case to the international commission on nomenclature. AviList kept *Crypturellus* in 2026, when it added *Crypturellus resonans*, a species its authors had described as a *Tinamus*.",
+    "pt": "O SACC votou a proposta 1070, de Santiago Claramunt e Van Remsen: 9 votos contra e nenhum a favor. Vários membros querem levar o caso à comissão internacional de nomenclatura. O AviList manteve *Crypturellus* em 2026, quando incorporou *Crypturellus resonans*, uma espécie que seus autores haviam descrito como *Tinamus*."
+   },
+   "motivo": {
+    "es": "Es una cuestión de prioridad, no de parentesco. Según los autores, cuando Hermann creó *Tinamus* en 1783 la única especie que nombró fue *soui*, que hoy está en *Crypturellus*. Los miembros del SACC respondieron que el cambio confundiría más de un siglo de bibliografía.",
+    "en": "It is a matter of priority, not of relationships. According to the authors, when Hermann created *Tinamus* in 1783 the only species he named was *soui*, which is now in *Crypturellus*. SACC members replied that the change would confuse more than a century of literature.",
+    "pt": "É uma questão de prioridade, não de parentesco. Segundo os autores, quando Hermann criou *Tinamus* em 1783, a única espécie que nomeou foi *soui*, que hoje está em *Crypturellus*. Os membros do SACC responderam que a mudança confundiria mais de um século de bibliografia."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 1070",
+      "en": "SACC, proposal 1070",
+      "pt": "SACC, proposta 1070"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop1070.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, tabla de votos",
+      "en": "SACC, vote tracking chart",
+      "pt": "SACC, tabela de votos"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccpropchart1044.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 1, notas sobre los tinamúes",
+      "en": "SACC, baseline list, part 1, notes on tinamous",
+      "pt": "SACC, lista base, parte 1, notas sobre os tinamídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList, caso 59 de 2026: Crypturellus resonans",
+      "en": "AviList, 2026 case 59: Crypturellus resonans",
+      "pt": "AviList, caso 59 de 2026: Crypturellus resonans"
+     },
+     "u": "https://github.com/aviantaxonomy/Proposals-Public/blob/main/v2026/taxonomic/issues/59.md",
+     "v": true
+    },
+    {
+     "t": "Bertelli, Almeida & Giannini 2025, Cladistics 41: 239-263",
+     "u": "https://doi.org/10.1111/cla.12605",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

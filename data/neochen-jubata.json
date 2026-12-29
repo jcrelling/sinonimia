@@ -1,0 +1,473 @@
+{
+ "slug": "neochen-jubata",
+ "nombre": "Neochen jubata",
+ "comunes": {
+  "en": "Orinoco Goose",
+  "es": "Ganso del Orinoco",
+  "es_AR": "Ganso de Monte",
+  "es_BO": "Ganso del Orinoco (Pato Roncador)",
+  "es_CR": "Ganso del Orinoco",
+  "es_EC": "Ganso del Orinoco",
+  "es_ES": "Ganso del Orinoco",
+  "es_MX": "Ganso del Orinoco",
+  "es_PE": "Ganso del Orinoco",
+  "es_PY": "Ganso de monte",
+  "es_UY": "Ganso de Monte",
+  "es_VE": "Pato Carretero",
+  "pt_BR": "pato-corredor",
+  "pt_PT": "Pato-corredor",
+  "fr": "Ouette de l'Orénoque",
+  "de": "Orinokogans",
+  "it": "Oca dell'Orinoco"
+ },
+ "familia": "Anatidae",
+ "imagen": "neochen-jubata.webp",
+ "aprobada": true,
+ "vigencia": "v2026",
+ "carriles": [
+  "Neochen",
+  "Oressochen",
+  "Alopochen",
+  "Chenalopex",
+  "Anser"
+ ],
+ "cambios": [
+  {
+   "anio": "1825",
+   "tipo": "original",
+   "nombre": "Anser jubatus",
+   "carril": "Anser",
+   "estado": "respaldo",
+   "autoridad": "Johann Baptist von Spix",
+   "decision": "1825",
+   "ebird": null,
+   "resumen": {
+    "es": "Spix lo describe con aves de una isla del río Solimões, en la Amazonia brasileña. Lo toma por un ganso.",
+    "en": "Spix describes it from birds from an island in the Solimões river, in the Brazilian Amazon. He takes it for a goose.",
+    "pt": "Spix o descreve com aves de uma ilha do rio Solimões, na Amazônia brasileira. Toma-o por um ganso."
+   },
+   "detalle": {
+    "es": "El lugar era la isla «Praya das Onças». Los ejemplares quedaron en el museo de Múnich. *Jubatus*, «con melena», alude a las plumas de la nuca. Lesson lo describió otra vez en 1831, como *Anser polycomos*, por un ave de Cayena.",
+    "en": "The place was the island “Praya das Onças”. The specimens went to the Munich museum. *Jubatus*, “maned”, alludes to the feathers of the nape. Lesson described it again in 1831, as *Anser polycomos*, from a bird from Cayenne.",
+    "pt": "O lugar era a ilha “Praya das Onças”. Os exemplares ficaram no museu de Munique. *Jubatus*, “com juba”, alude às penas da nuca. Lesson o descreveu de novo em 1831, como *Anser polycomos*, por uma ave de Caiena."
+   },
+   "motivo": {
+    "es": "Spix destaca la melena de la nuca, el espolón de las alas, el lomo y el vientre rojizos y las alas y la cola de un negro violáceo.",
+    "en": "Spix highlights the mane on the nape, the spur on the wings, the reddish back and belly, and the violet-black wings and tail.",
+    "pt": "Spix destaca a juba da nuca, o esporão das asas, o dorso e o ventre avermelhados e as asas e a cauda de um preto violáceo."
+   },
+   "docs": [
+    {
+     "t": "Spix 1825, Avium species novae, tomo 2, p. 84",
+     "u": "https://archive.org/details/AviumspeciesnovIISpix",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 319",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 319",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 319"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 169-170",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1832",
+   "tipo": "genero",
+   "nombre": "Chenalopex jubatus",
+   "carril": "Chenalopex",
+   "estado": "respaldo",
+   "autoridad": "Johann Georg Wagler",
+   "decision": "1832",
+   "ebird": null,
+   "resumen": {
+    "es": "Pasa a compartir género con el ganso del Nilo, de África.",
+    "en": "It comes to share a genus with the Egyptian Goose, from Africa.",
+    "pt": "Passa a compartilhar gênero com o ganso-do-egito, da África."
+   },
+   "detalle": {
+    "es": "Fue el nombre habitual en el siglo XIX: lo usaron Pelzeln, Taczanowski y Salvadori, a veces como *Chenalopex jubata*. En 1871, Gray la puso en otro género, *Chenonetta*, que no quedó.",
+    "en": "It was the usual name in the 19th century: Pelzeln, Taczanowski and Salvadori used it, sometimes as *Chenalopex jubata*. In 1871 Gray placed it in another genus, *Chenonetta*, which did not last.",
+    "pt": "Foi o nome habitual no século XIX: usaram-no Pelzeln, Taczanowski e Salvadori, às vezes como *Chenalopex jubata*. Em 1871, Gray a colocou em outro gênero, *Chenonetta*, que não permaneceu."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el trabajo de Wagler.",
+    "en": "We have not opened Wagler's paper.",
+    "pt": "Não abrimos o trabalho de Wagler."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 169-170",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 319-320",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 319-320",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 319-320"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1873, Nomenclator avium neotropicalium, p. 128",
+     "u": "https://archive.org/details/Nomenclatoraviu00n",
+     "v": true
+    },
+    {
+     "t": "Oberholser 1918, Journal of the Washington Academy of Sciences 8, p. 571-572",
+     "u": "https://archive.org/details/biostor-103216",
+     "v": true
+    },
+    {
+     "t": "Wagler 1832, Isis, col. 1235",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1885",
+   "tipo": "genero",
+   "nombre": "Alopochen jubata",
+   "carril": "Alopochen",
+   "estado": "respaldo",
+   "autoridad": "Leonhard Stejneger",
+   "decision": "1885",
+   "ebird": null,
+   "resumen": {
+    "es": "Cambia el nombre del género que comparte con el ganso del Nilo.",
+    "en": "The genus it shares with the Egyptian Goose changes its name.",
+    "pt": "Muda o nome do gênero que compartilha com o ganso-do-egito."
+   },
+   "detalle": {
+    "es": "Stejneger usó *Alopochen* en un libro de divulgación, sin explicarlo. Ihering, Dabbene, Brabourne y Chubb y Phillips lo siguieron a principios del siglo XX, y Naumburg todavía en 1930.",
+    "en": "Stejneger used *Alopochen* in a popular book, without explaining it. Ihering, Dabbene, Brabourne and Chubb, and Phillips followed him in the early 20th century, and Naumburg as late as 1930.",
+    "pt": "Stejneger usou *Alopochen* em um livro de divulgação, sem explicá-lo. Ihering, Dabbene, Brabourne e Chubb e Phillips o seguiram no início do século XX, e Naumburg ainda em 1930."
+   },
+   "motivo": {
+    "es": "Stejneger no dio la razón. Oberholser supone que lo hizo porque *Chenalopex* ya se había usado antes para el alca gigante.",
+    "en": "Stejneger gave no reason. Oberholser assumes he did it because *Chenalopex* had already been used for the Great Auk.",
+    "pt": "Stejneger não deu a razão. Oberholser supõe que o fez porque *Chenalopex* já havia sido usado antes para o arau-gigante."
+   },
+   "docs": [
+    {
+     "t": "Oberholser 1918, Journal of the Washington Academy of Sciences 8, p. 571-572",
+     "u": "https://archive.org/details/biostor-103216",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 320",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 320",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 320"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Ihering & Ihering 1907, Catalogos da fauna brazileira, vol. 1, p. 73",
+     "u": "https://archive.org/details/catalogosdafauna01muse",
+     "v": true
+    },
+    {
+     "t": "Brabourne & Chubb 1912, The Birds of South America, vol. 1, p. 55",
+     "u": "https://archive.org/details/birdsofsouthamer01brab",
+     "v": true
+    },
+    {
+     "t": "Phillips 1922, A Natural History of the Ducks, vol. 1, p. viii",
+     "u": "https://archive.org/details/naturalhistoryof01phi",
+     "v": true
+    },
+    {
+     "t": "Naumburg 1930, The Birds of Matto Grosso, Brazil, p. 99",
+     "u": "https://archive.org/details/bulletin-american-museum-natural-history-60-001-432",
+     "v": true
+    },
+    {
+     "t": "Stejneger 1885, The Standard Natural History, vol. 4, p. 141",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1918",
+   "tipo": "genero",
+   "nombre": "Neochen jubata",
+   "carril": "Neochen",
+   "estado": "respaldo",
+   "autoridad": "Harry C. Oberholser",
+   "decision": "1918",
+   "ebird": null,
+   "resumen": {
+    "es": "Oberholser lo separa del ganso africano y crea para él un género propio, *Neochen*, «ganso nuevo».",
+    "en": "Oberholser separates it from the African goose and creates a genus of its own for it, *Neochen*, “new goose”.",
+    "pt": "Oberholser o separa do ganso africano e cria para ele um gênero próprio, *Neochen*, “ganso novo”."
+   },
+   "detalle": {
+    "es": "Es la única especie que incluyó. Peters lo adoptó en 1931 y la Check-list de 1979 lo mantuvo.",
+    "en": "It is the only species he included. Peters adopted it in 1931 and the 1979 Check-list kept it.",
+    "pt": "É a única espécie que incluiu. Peters o adotou em 1931 e a Check-list de 1979 o manteve."
+   },
+   "motivo": {
+    "es": "La distancia entre las dos aves, una en África y la otra en Sudamérica, lo hizo dudar. Al compararlas vio que la sudamericana tiene el pico más chico y cónico, y las plumas internas del ala más angostas y puntiagudas.",
+    "en": "The distance between the two birds, one in Africa and the other in South America, made him doubt. On comparing them he saw that the South American one has a smaller, more conical bill, and narrower, more pointed inner wing feathers.",
+    "pt": "A distância entre as duas aves, uma na África e a outra na América do Sul, o fez duvidar. Ao compará-las, viu que a sul-americana tem o bico menor e mais cônico, e as penas internas da asa mais estreitas e pontiagudas."
+   },
+   "docs": [
+    {
+     "t": "Oberholser 1918, Journal of the Washington Academy of Sciences 8, p. 571-572",
+     "u": "https://archive.org/details/biostor-103216",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 319-320",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 319-320",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 319-320"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 154",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 449",
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2014",
+   "tipo": "genero",
+   "nombre": "Oressochen jubatus",
+   "carril": "Oressochen",
+   "estado": "respaldo",
+   "autoridad": "SACC",
+   "decision": {
+    "es": "2 de diciembre de 2014",
+    "en": "December 2, 2014",
+    "pt": "2 de dezembro de 2014"
+   },
+   "ebird": {
+    "es": "v2015, agosto de 2015",
+    "en": "v2015, August 2015",
+    "pt": "v2015, agosto de 2015"
+   },
+   "resumen": {
+    "es": "El comité sudamericano la junta con la guayata, de los Andes, en un género para las dos, *Oressochen*.",
+    "en": "The South American committee groups it with the Andean Goose, in a genus for the two, *Oressochen*.",
+    "pt": "O comitê sul-americano a junta com o ganso-andino, em um gênero para as duas, *Oressochen*."
+   },
+   "detalle": {
+    "es": "Es la propuesta 637, de Álvaro Jaramillo, que pensaba usar *Neochen* para las dos. Vitor Piacentini señaló que correspondía otro nombre: *Oressochen* es de 1870 y *Neochen*, de 1918. Por ser más antiguo, es el que corresponde si comparten un género propio. Es masculino, y por eso cambian las terminaciones: *jubatus* y *melanopterus*. Clements y eBird lo adoptaron en 2015 y citaron esa propuesta. El NACC votó un pase igual para *jubata* en 2019 y no lo aprobó: hubo cinco votos a favor y cuatro en contra.",
+    "en": "It is proposal 637, by Álvaro Jaramillo, who intended to use *Neochen* for both. Vitor Piacentini pointed out that another name applied: *Oressochen* dates from 1870 and *Neochen* from 1918. Being older, it is the one that applies if they share a genus of their own. It is masculine, so the endings change: *jubatus* and *melanopterus*. Clements and eBird adopted it in 2015 and cited that proposal. NACC voted on the same move for *jubata* in 2019 and did not pass it: there were five votes in favor and four against.",
+    "pt": "É a proposta 637, de Álvaro Jaramillo, que pensava usar *Neochen* para as duas. Vitor Piacentini assinalou que cabia outro nome: *Oressochen* é de 1870 e *Neochen*, de 1918. Por ser mais antigo, é o que cabe se compartilham um gênero próprio. É masculino, e por isso mudam as terminações: *jubatus* e *melanopterus*. O Clements e o eBird o adotaram em 2015 e citaram essa proposta. O NACC votou a mesma mudança para *jubata* em 2019 e não a aprovou: houve cinco votos a favor e quatro contra."
+   },
+   "motivo": {
+    "es": "Un estudio de ADN mitocondrial de 2014 mostró que las dos son parientes más cercanas entre sí que de los demás cauquenes. La propuesta suma parecidos en el cuello, los reflejos del plumaje, el dibujo de los pichones y el hábito de no anidar en el suelo llano.",
+    "en": "A 2014 mitochondrial DNA study showed that the two are more closely related to each other than to the other sheldgeese. The proposal adds similarities in the neck, the sheen of the plumage, the pattern of the chicks and the habit of not nesting on flat ground.",
+    "pt": "Um estudo de DNA mitocondrial de 2014 mostrou que as duas são mais aparentadas entre si do que com os demais gansos do gênero *Chloephaga*. A proposta soma semelhanças no pescoço, nos reflexos da plumagem, no desenho dos filhotes e no hábito de não nidificar no chão plano."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 637",
+      "en": "SACC, proposal 637",
+      "pt": "SACC, proposta 637"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop637.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista de propuestas",
+      "en": "SACC, proposal roster",
+      "pt": "SACC, lista de propostas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCproproster.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on waterfowl",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de agosto de 2015",
+      "en": "Clements, corrections of August 2015",
+      "pt": "Clements, correções de agosto de 2015"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/overview-august-2015/2015-updates-corrections/",
+     "v": true
+    },
+    {
+     "t": "Bannister 1870, Proceedings of the Academy of Natural Sciences of Philadelphia 22, p. 131",
+     "u": "https://archive.org/details/jstor-4624119",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "NACC, resultados de las propuestas de 2019",
+      "en": "NACC, results of the 2019 proposals",
+      "pt": "NACC, resultados das propostas de 2019"
+     },
+     "u": "https://americanornithology.org/nacc/current-prior-proposals/2019-proposals/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "NACC, comentarios sobre la propuesta 2019-B-1",
+      "en": "NACC, comments on proposal 2019-B-1",
+      "pt": "NACC, comentários sobre a proposta 2019-B-1"
+     },
+     "u": "https://americanornithology.org/nacc/current-prior-proposals/2019-proposals/comments-2019-b/",
+     "v": true
+    },
+    {
+     "t": "Bulgarella et al. 2014, Bird Conservation International 24: 59-71",
+     "u": "https://www.cambridge.org/core/product/000D3885CC8CE57B8CCB485603E4B814",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "2025",
+   "tipo": "genero",
+   "nombre": "Neochen jubata",
+   "carril": "Neochen",
+   "estado": "disputa",
+   "autoridad": "AviList",
+   "decision": {
+    "es": "Publicada en la v2025, de junio de 2025. Se había discutido entre 2020 y 2021",
+    "en": "Published in v2025, June 2025. It had been discussed between 2020 and 2021",
+    "pt": "Publicada na v2025, de junho de 2025. Havia sido discutida entre 2020 e 2021"
+   },
+   "ebird": {
+    "es": "Sin cambios: eBird v2026 usa Oressochen jubatus",
+    "en": "No change: eBird v2026 uses Oressochen jubatus",
+    "pt": "Sem mudanças: o eBird v2026 usa Oressochen jubatus"
+   },
+   "resumen": {
+    "es": "AviList no acepta *Oressochen* y vuelve al nombre anterior, *Neochen jubata*. eBird y el comité sudamericano siguen con *Oressochen jubatus*.",
+    "en": "AviList does not accept *Oressochen* and returns to the earlier name, *Neochen jubata*. eBird and the South American committee keep *Oressochen jubatus*.",
+    "pt": "O AviList não aceita *Oressochen* e volta ao nome anterior, *Neochen jubata*. O eBird e o comitê sul-americano continuam com *Oressochen jubatus*."
+   },
+   "detalle": {
+    "es": "Es la decisión 2025-0053. En el debate público hubo varias posturas: aceptar *Oressochen* para las dos, usarlo solo para *melanoptera*, dejar cada especie en su género anterior o unir a todas en *Chloephaga*. Otras listas mundiales, como las del IOC, Howard y Moore y BirdLife, seguían usando los nombres anteriores en 2020. AviList dejó a las dos donde estaban hasta que haya más datos. eBird v2026 mantiene *Oressochen*.",
+    "en": "It is decision 2025-0053. Several positions appeared in the public discussion: accept *Oressochen* for both, use it only for *melanoptera*, leave each species in its earlier genus, or unite them all in *Chloephaga*. Other world lists, such as those of the IOC, Howard and Moore and BirdLife, were still keeping the earlier names in 2020. AviList left the two where they had been until there are more data. eBird v2026 keeps *Oressochen*.",
+    "pt": "É a decisão 2025-0053. No debate público houve várias posições: aceitar *Oressochen* para as duas, usá-lo só para *melanoptera*, deixar cada espécie em seu gênero anterior ou unir todas em *Chloephaga*. Outras listas mundiais, como as do IOC, de Howard e Moore e da BirdLife, ainda mantinham os nomes anteriores em 2020. O AviList deixou as duas onde estavam até que haja mais dados. O eBird v2026 mantém *Oressochen*."
+   },
+   "motivo": {
+    "es": "AviList señala que las dos aves son muy distintas en su forma y que otro análisis, de 2009, no las encontró como parientes más cercanas. Los datos de ADN disponibles le parecen escasos y prefiere un nombre estable.",
+    "en": "AviList points out that the two birds are very different in form and that another analysis, from 2009, did not find them to be closest relatives. It considers the available DNA data limited and prefers a stable name.",
+    "pt": "O AviList assinala que as duas aves são muito diferentes na forma e que outra análise, de 2009, não as encontrou como parentes mais próximas. Considera escassos os dados de DNA disponíveis e prefere um nome estável."
+   },
+   "versiones": [
+    {
+     "q": {
+      "es": "*Neochen jubata* (AviList)",
+      "en": "*Neochen jubata* (AviList)",
+      "pt": "*Neochen jubata* (AviList)"
+     },
+     "t": {
+      "es": "Las pruebas de parentesco no alcanzan y las diferencias entre las dos aves son marcadas. Hasta tener más datos, cada una queda en su género anterior.",
+      "en": "The evidence of relationship is not enough and the differences between the two birds are marked. Until there are more data, each stays in its earlier genus.",
+      "pt": "As provas de parentesco não bastam e as diferenças entre as duas aves são marcadas. Até ter mais dados, cada uma fica em seu gênero anterior."
+     }
+    },
+    {
+     "q": {
+      "es": "*Oressochen jubatus* (eBird y SACC)",
+      "en": "*Oressochen jubatus* (eBird and SACC)",
+      "pt": "*Oressochen jubatus* (eBird e SACC)"
+     },
+     "t": {
+      "es": "Según el SACC, el ADN mitocondrial, el plumaje, los pichones y las costumbres apuntan a que son especies hermanas y distintas del resto de los cauquenes.",
+      "en": "According to SACC, mitochondrial DNA, plumage, chicks and habits suggest that they are sister species, distinct from the other sheldgeese.",
+      "pt": "Segundo o SACC, o DNA mitocondrial, a plumagem, os filhotes e os costumes indicam que são espécies irmãs e distintas dos demais gansos do gênero *Chloephaga*."
+     }
+    }
+   ],
+   "docs": [
+    {
+     "t": {
+      "es": "AviList v2026, explorador: resumen de la decisión 2025-0053",
+      "en": "AviList v2026, explorer: summary of decision 2025-0053",
+      "pt": "AviList v2026, explorador: resumo da decisão 2025-0053"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList, caso 53 de 2025: género Oressochen",
+      "en": "AviList, 2025 case 53: genus Oressochen",
+      "pt": "AviList, caso 53 de 2025: gênero Oressochen"
+     },
+     "u": "https://github.com/aviantaxonomy/Proposals-Public/blob/main/v2025/taxonomic/issues/53.md",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "eBird, taxonomía v2026",
+      "en": "eBird, taxonomy v2026",
+      "pt": "eBird, taxonomia v2026"
+     },
+     "u": "https://api.ebird.org/v2/ref/taxonomy/ebird?fmt=json&species=origoo1,andgoo1",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 637",
+      "en": "SACC, proposal 637",
+      "pt": "SACC, proposta 637"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop637.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on waterfowl",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": "Eo, Bininda-Emonds & Carroll 2009, Zoologica Scripta 38: 465-481",
+     "u": "https://doi.org/10.1111/j.1463-6409.2008.00382.x",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

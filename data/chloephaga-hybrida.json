@@ -1,0 +1,295 @@
+{
+ "slug": "chloephaga-hybrida",
+ "nombre": "Chloephaga hybrida",
+ "comunes": {
+  "en": "Kelp Goose",
+  "es": "Cauquén caranca",
+  "es_AR": "Caranca",
+  "es_BO": "Caranca",
+  "es_CL": "Caranca",
+  "es_EC": "Caranca",
+  "es_ES": "Cauquén caranca",
+  "es_MX": "Cauquén caranca",
+  "es_PY": "Cauquén caranca",
+  "es_UY": "Caranca",
+  "fr": "Ouette marine",
+  "de": "Kelpgans"
+ },
+ "familia": "Anatidae",
+ "imagen": "chloephaga-hybrida.webp",
+ "aprobada": true,
+ "vigencia": "v2026",
+ "carriles": [
+  "Chloephaga",
+  "Bernicla",
+  "Anas"
+ ],
+ "cambios": [
+  {
+   "anio": "1782",
+   "tipo": "original",
+   "nombre": "Anas hybrida",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "autoridad": "Juan Ignacio Molina",
+   "decision": "1782",
+   "ebird": null,
+   "resumen": {
+    "es": "Molina la describe con aves del mar de Chiloé. El macho es blanco y la hembra, negra.",
+    "en": "Molina describes it from birds of the sea around Chiloé. The male is white and the female black.",
+    "pt": "Molina a descreve com aves do mar de Chiloé. O macho é branco e a fêmea, preta."
+   },
+   "detalle": {
+    "es": "La llama «cage». Dice que el macho es todo blanco, con pico y patas amarillos, y la hembra negra, con un filete blanco en algunas plumas y el pico y las patas rojos.",
+    "en": "He calls it “cage”. He says the male is all white, with yellow bill and feet, and the female black, with a white edge on some feathers and red bill and feet.",
+    "pt": "Chama-a de “cage”. Diz que o macho é todo branco, com bico e pés amarelos, e a fêmea preta, com um filete branco em algumas penas e o bico e os pés vermelhos."
+   },
+   "motivo": {
+    "es": "Molina explica el nombre: el macho y la hembra son tan distintos que la llamó *hybrida*, como si fuera una mezcla.",
+    "en": "Molina explains the name: male and female are so different that he called it *hybrida*, as if it were a mixture.",
+    "pt": "Molina explica o nome: o macho e a fêmea são tão diferentes que a chamou de *hybrida*, como se fosse uma mistura."
+   },
+   "docs": [
+    {
+     "t": "Molina 1782, Saggio sulla storia naturale del Chili, p. 241, 344",
+     "u": "https://archive.org/details/saggiosullastori01moli",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 308",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 308",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 308"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1789",
+   "tipo": "sinonimo",
+   "nombre": "Anas antarctica",
+   "carril": "Anas",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Johann Friedrich Gmelin",
+   "decision": "1789",
+   "ebird": null,
+   "resumen": {
+    "es": "Gmelin la nombra de nuevo a partir de aves de Tierra del Fuego. Ese nombre se usó durante todo el siglo XIX.",
+    "en": "Gmelin names it again from birds from Tierra del Fuego. That name was used throughout the 19th century.",
+    "pt": "Gmelin a nomeia de novo a partir de aves da Terra do Fogo. Esse nome foi usado durante todo o século XIX."
+   },
+   "detalle": {
+    "es": "Dos años antes, Sparrman había descrito a la hembra como *Anas magellanica*. Como *Bernicla antarctica* figura en Eyton en 1838, en Darwin en 1841 y en Sclater y Salvin en 1873. Desde 1854 también se escribió *Chloephaga antarctica*, y Crawshay seguía usándolo en 1907. Reichenbach le creó un género propio, *Taenidiestes*, que no quedó.",
+    "en": "Two years earlier Sparrman had described the female as *Anas magellanica*. As *Bernicla antarctica* it appears in Eyton in 1838, in Darwin in 1841 and in Sclater and Salvin in 1873. From 1854 it was also written *Chloephaga antarctica*, and Crawshay was still using it in 1907. Reichenbach created a genus of its own for it, *Taenidiestes*, which did not last.",
+    "pt": "Dois anos antes, Sparrman havia descrito a fêmea como *Anas magellanica*. Como *Bernicla antarctica* consta em Eyton em 1838, em Darwin em 1841 e em Sclater e Salvin em 1873. A partir de 1854 também se escreveu *Chloephaga antarctica*, e Crawshay ainda o usava em 1907. Reichenbach criou para ela um gênero próprio, *Taenidiestes*, que não permaneceu."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Gmelin da la descripción, pero no explica el nombre.",
+    "en": "Gmelin gives the description but does not explain the name.",
+    "pt": "Gmelin dá a descrição, mas não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "Gmelin 1789, Systema naturae, 13.ª ed., tomo 1, parte 2, p. 505",
+     "u": "https://archive.org/details/mobot31753002832563",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 307-308",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 307-308",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 307-308"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 130-131",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Eyton 1838, A monograph on the Anatidae, p. 84",
+     "u": "https://archive.org/details/monographonanati00eyto",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1873, Nomenclator avium neotropicalium, p. 128",
+     "u": "https://archive.org/details/Nomenclatoraviu00n",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1824",
+   "tipo": "genero",
+   "nombre": "Bernicla antarctica",
+   "carril": "Bernicla",
+   "estado": "respaldo",
+   "autoridad": "James Francis Stephens",
+   "decision": "1824",
+   "ebird": null,
+   "resumen": {
+    "es": "Pasa a *Bernicla*, un género de gansos, con el nombre de Gmelin.",
+    "en": "It moves to *Bernicla*, a genus of geese, with Gmelin's name.",
+    "pt": "Passa para *Bernicla*, um gênero de gansos, com o nome de Gmelin."
+   },
+   "detalle": {
+    "es": "Eyton la dejó en *Bernicla* en 1838, en el mismo libro en que creó *Chloephaga*. Philippi y Landbeck mencionaron *Bernicla hybrida* en una nota de 1863.",
+    "en": "Eyton left it in *Bernicla* in 1838, in the same book in which he created *Chloephaga*. Philippi and Landbeck mentioned *Bernicla hybrida* in a note of 1863.",
+    "pt": "Eyton a deixou em *Bernicla* em 1838, no mesmo livro em que criou *Chloephaga*. Philippi e Landbeck mencionaram *Bernicla hybrida* em uma nota de 1863."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el libro de Stephens.",
+    "en": "We have not opened Stephens's book.",
+    "pt": "Não abrimos o livro de Stephens."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 131",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Eyton 1838, A monograph on the Anatidae, p. 84",
+     "u": "https://archive.org/details/monographonanati00eyto",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 308",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 308",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 308"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Stephens 1824, General Zoology, vol. 12, parte 1, p. 59",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1895",
+   "tipo": "genero",
+   "nombre": "Chloephaga hybrida",
+   "carril": "Chloephaga",
+   "estado": "respaldo",
+   "autoridad": "Tommaso Salvadori",
+   "decision": "1895",
+   "ebird": null,
+   "resumen": {
+    "es": "Vuelve el nombre de Molina, dentro del género de los cauquenes. Es el que lleva hoy.",
+    "en": "Molina's name returns, within the genus of the sheldgeese. It is the one it bears today.",
+    "pt": "Volta o nome de Molina, dentro do gênero *Chloephaga*. É o que leva hoje."
+   },
+   "detalle": {
+    "es": "Es el uso más antiguo de *Chloephaga hybrida* que registran Hellmayr y Conover. Brabourne y Chubb lo siguieron en 1912 y Peters en 1931.",
+    "en": "It is the oldest use of *Chloephaga hybrida* recorded by Hellmayr and Conover. Brabourne and Chubb followed it in 1912 and Peters in 1931.",
+    "pt": "É o uso mais antigo de *Chloephaga hybrida* registrado por Hellmayr e Conover. Brabourne e Chubb o seguiram em 1912 e Peters em 1931."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Salvadori no explica el cambio en la parte que leímos.",
+    "en": "Salvadori does not explain the change in the part we read.",
+    "pt": "Salvadori não explica a mudança na parte que lemos."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 130-131",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 308",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 308",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 308"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Brabourne & Chubb 1912, The Birds of South America, vol. 1, p. 54",
+     "u": "https://archive.org/details/birdsofsouthamer01brab",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 152",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1916",
+   "tipo": "revision",
+   "nombre": "Chloephaga hybrida",
+   "carril": "Chloephaga",
+   "estado": "respaldo",
+   "autoridad": "John C. Phillips",
+   "decision": "1916",
+   "ebird": null,
+   "resumen": {
+    "es": "Las aves de las Islas Malvinas se separan como subespecie, *malvinarum*.",
+    "en": "The birds of the Falkland Islands (Malvinas) are separated as a subspecies, *malvinarum*.",
+    "pt": "As aves das Ilhas Malvinas são separadas como subespécie, *malvinarum*."
+   },
+   "detalle": {
+    "es": "El propio Phillips dudaba de una de las diferencias, el color de la cabeza de las hembras: podía deberse a la edad. AviList mantiene las dos subespecies.",
+    "en": "Phillips himself doubted one of the differences, the head color of the females: it might be due to age. AviList keeps the two subspecies.",
+    "pt": "O próprio Phillips duvidava de uma das diferenças, a cor da cabeça das fêmeas: podia dever-se à idade. O AviList mantém as duas subespécies."
+   },
+   "motivo": {
+    "es": "Son más grandes que las del estrecho de Magallanes, sobre todo el pico.",
+    "en": "They are larger than those of the Strait of Magellan, especially the bill.",
+    "pt": "São maiores que as do estreito de Magalhães, sobretudo o bico."
+   },
+   "docs": [
+    {
+     "t": "Phillips 1916, The Auk 33, p. 423-424",
+     "u": "https://archive.org/details/jstor-4072638",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 308-309",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 308-309",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 308-309"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 152",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

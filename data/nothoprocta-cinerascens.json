@@ -1,0 +1,208 @@
+{
+ "slug": "nothoprocta-cinerascens",
+ "nombre": "Nothoprocta cinerascens",
+ "comunes": {
+  "en": "Brushland Tinamou",
+  "es": "Tinamú montaraz",
+  "es_AR": "Inambú Montaraz",
+  "es_BO": "Perdiz Matorralera",
+  "es_EC": "Inambú Montaraz",
+  "es_ES": "Tinamú montaraz",
+  "es_MX": "Tinamú montaraz",
+  "es_PY": "Perdiz de monte",
+  "es_UY": "Inambú Montaraz",
+  "fr": "Tinamou sauvageon",
+  "de": "Cordobatinamu"
+ },
+ "familia": "Tinamidae",
+ "imagen": "nothoprocta-cinerascens.webp",
+ "aprobada": true,
+ "vigencia": "v2026",
+ "carriles": [
+  "Nothoprocta",
+  "Nothura",
+  "Paranothoprocta"
+ ],
+ "cambios": [
+  {
+   "anio": "1860",
+   "tipo": "original",
+   "nombre": "Nothura cinerascens",
+   "carril": "Nothura",
+   "estado": "respaldo",
+   "autoridad": "Hermann Burmeister",
+   "decision": "1860",
+   "ebird": null,
+   "resumen": {
+    "es": "Burmeister la describe con aves de Tucumán y la ubica en *Nothura*, el género del inambú campestre.",
+    "en": "Burmeister describes it from birds from Tucumán and places it in *Nothura*, the genus of the Spotted Nothura.",
+    "pt": "Burmeister a descreve a partir de aves de Tucumán e a coloca em *Nothura*, o gênero da codorna-amarela."
+   },
+   "detalle": {
+    "es": "Está en una lista de las aves que observó en los países del Plata. El ejemplar tipo quedó en el museo de Halle, en Alemania. En 1867, Gray y Sclater usaron el nombre *Rhynchotus cinerascens* para aves de Coquimbo, Chile, que en realidad eran de otra especie, *Nothoprocta perdicaria*.",
+    "en": "It is in a list of the birds he observed in the countries of the Río de la Plata. The type specimen went to the museum in Halle, Germany. In 1867 Gray and Sclater used the name *Rhynchotus cinerascens* for birds from Coquimbo, Chile, that actually belonged to another species, *Nothoprocta perdicaria*.",
+    "pt": "Está em uma lista das aves que observou nos países do Prata. O exemplar-tipo ficou no museu de Halle, na Alemanha. Em 1867, Gray e Sclater usaram o nome *Rhynchotus cinerascens* para aves de Coquimbo, Chile, que na verdade eram de outra espécie, *Nothoprocta perdicaria*."
+   },
+   "motivo": {
+    "es": "La compara con la especie de Chile, que entonces se llamaba *Nothura perdicaria*: tiene el mismo tamaño y la misma forma, pero su gris tira a pardo y lleva finas ondas en el cuello y el pecho.",
+    "en": "He compares it with the Chilean species, then called *Nothura perdicaria*: it has the same size and shape, but its gray is brownish and it has fine wavy lines on the neck and breast.",
+    "pt": "Ele a compara com a espécie do Chile, então chamada *Nothura perdicaria*: tem o mesmo tamanho e a mesma forma, mas seu cinza puxa para o pardo e tem finas ondulações no pescoço e no peito."
+   },
+   "docs": [
+    {
+     "t": "Burmeister 1860, Journal für Ornithologie 8, p. 259",
+     "u": "https://archive.org/details/biostor-142059",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 89-91",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 89-91",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 89-91"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1878",
+   "tipo": "genero",
+   "nombre": "Nothoprocta cinerascens",
+   "carril": "Nothoprocta",
+   "estado": "respaldo",
+   "autoridad": "Jean Cabanis",
+   "decision": "1878",
+   "ebird": null,
+   "resumen": {
+    "es": "Pasa a *Nothoprocta* y toma el nombre que lleva hoy.",
+    "en": "It moves to *Nothoprocta* and takes the name it bears today.",
+    "pt": "Passa para *Nothoprocta* e toma o nome que leva hoje."
+   },
+   "detalle": {
+    "es": "Sclater y Salvin habían creado el género en 1873, con la especie de Chile como modelo. El uso más antiguo de *Nothoprocta cinerascens* que registran los catálogos es el de Cabanis, para aves de la sierra de Córdoba. El cambio no fue inmediato: otros autores siguieron con *Nothura* hasta 1890. En 1942, Hellmayr y Conover sospechaban que podía ser la misma especie que la de Chile, pero no las unieron.",
+    "en": "Sclater and Salvin had created the genus in 1873, with the Chilean species as its model. The oldest use of *Nothoprocta cinerascens* recorded in the catalogues is by Cabanis, for birds from the Sierra de Córdoba. The change was not immediate: other authors kept using *Nothura* until 1890. In 1942 Hellmayr and Conover suspected it might be the same species as the Chilean one, but they did not lump them.",
+    "pt": "Sclater e Salvin haviam criado o gênero em 1873, com a espécie do Chile como modelo. O uso mais antigo de *Nothoprocta cinerascens* registrado nos catálogos é o de Cabanis, para aves da serra de Córdoba. A mudança não foi imediata: outros autores continuaram com *Nothura* até 1890. Em 1942, Hellmayr e Conover suspeitavam que pudesse ser a mesma espécie que a do Chile, mas não as uniram."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el trabajo de Cabanis: no sabemos si explica el cambio.",
+    "en": "We have not opened Cabanis's paper: we do not know whether he explains the change.",
+    "pt": "Não abrimos o trabalho de Cabanis: não sabemos se ele explica a mudança."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 90-91",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 90-91",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 90-91"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 550-552",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Sclater & Hudson 1889, Argentine Ornithology, vol. 2, p. 210",
+     "u": "https://archive.org/details/argentineornitho02sclarich",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1873, Nomenclator avium neotropicalium, p. 153",
+     "u": "https://archive.org/details/Nomenclatoraviu00n",
+     "v": true
+    },
+    {
+     "t": "Cabanis 1878, Journal für Ornithologie 26, p. 198",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "2025",
+   "tipo": "propuesta",
+   "nombre": "Paranothoprocta cinerascens",
+   "carril": "Paranothoprocta",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Sara Bertelli, Francisca Almeida & Norberto Giannini",
+   "decision": "2025",
+   "ebird": {
+    "es": "Sin cambios: eBird v2026 usa Nothoprocta cinerascens",
+    "en": "No change: eBird v2026 uses Nothoprocta cinerascens",
+    "pt": "Sem mudanças: o eBird v2026 usa Nothoprocta cinerascens"
+   },
+   "resumen": {
+    "es": "Un estudio de parentesco propone un género nuevo solo para esta especie. AviList, eBird y el SACC no lo adoptaron hasta ahora.",
+    "en": "A study of relationships proposes a new genus for this species alone. AviList, eBird and SACC have not adopted it so far.",
+    "pt": "Um estudo de parentesco propõe um gênero novo só para esta espécie. O AviList, o eBird e o SACC não o adotaram até agora."
+   },
+   "detalle": {
+    "es": "AviList v2026 y eBird v2026 mantienen *Nothoprocta*. El SACC reconoce el problema en una nota y pide que alguien presente una propuesta, pero todavía no la votó. Schulenberg también lo señaló en 2026 dentro de un caso de AviList sobre otra especie. La lista personal de John Boyd sí lo adoptó, en mayo de 2025; antes la ponía en *Rhynchotus*.",
+    "en": "AviList v2026 and eBird v2026 keep *Nothoprocta*. SACC acknowledges the problem in a note and asks for someone to submit a proposal, but it has not voted on one yet. Schulenberg also pointed it out in 2026, in an AviList case about another species. John Boyd's personal list did adopt it, in May 2025; before that it placed the species in *Rhynchotus*.",
+    "pt": "O AviList v2026 e o eBird v2026 mantêm *Nothoprocta*. O SACC reconhece o problema em uma nota e pede que alguém apresente uma proposta, mas ainda não a votou. Schulenberg também o apontou em 2026, em um caso do AviList sobre outra espécie. A lista pessoal de John Boyd o adotou, em maio de 2025; antes a colocava em *Rhynchotus*."
+   },
+   "motivo": {
+    "es": "Los estudios de 2022 y 2025 encontraron que su pariente más cercano es *Rhynchotus*, el género de la colorada, y no las otras especies de *Nothoprocta*.",
+    "en": "The 2022 and 2025 studies found that its closest relative is *Rhynchotus*, the genus of the Red-winged Tinamou, and not the other species of *Nothoprocta*.",
+    "pt": "Os estudos de 2022 e 2025 encontraram que seu parente mais próximo é *Rhynchotus*, o gênero da perdiz, e não as outras espécies de *Nothoprocta*."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, lista base, parte 1, notas sobre los tinamúes",
+      "en": "SACC, baseline list, part 1, notes on tinamous",
+      "pt": "SACC, lista base, parte 1, notas sobre os tinamídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList, caso 59 de 2026: Crypturellus resonans",
+      "en": "AviList, 2026 case 59: Crypturellus resonans",
+      "pt": "AviList, caso 59 de 2026: Crypturellus resonans"
+     },
+     "u": "https://github.com/aviantaxonomy/Proposals-Public/blob/main/v2026/taxonomic/issues/59.md",
+     "v": true
+    },
+    {
+     "t": "Boyd, Aves: A Taxonomy in Flux, cambios de mayo de 2025",
+     "u": "http://jboyd.net/Taxo/changes.html",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Bertelli, Almeida & Giannini 2025, Cladistics 41: 239-263",
+     "u": "https://doi.org/10.1111/cla.12605",
+     "v": false
+    },
+    {
+     "t": "Almeida et al. 2022, Zoological Journal of the Linnean Society 195: 106-124",
+     "u": "https://doi.org/10.1093/zoolinnean/zlab080",
+     "v": false
+    }
+   ]
+  }
+ ]
+}
