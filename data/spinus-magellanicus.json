@@ -36,6 +36,7 @@
    "nombre": "Fringilla magellanica",
    "carril": "Fringilla",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Louis Pierre Vieillot",
    "decision": "1805",
    "resumen": {
@@ -86,6 +87,7 @@
    "nombre": "Chrysomitris magellanica",
    "carril": "Chrysomitris",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Charles Lucien Bonaparte",
    "decision": "1838",
    "resumen": {
@@ -167,6 +169,7 @@
    "nombre": "Chrysomitris icterica",
    "carril": "Chrysomitris",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Richard Bowdler Sharpe",
    "decision": "1888",
    "resumen": {
@@ -208,6 +211,7 @@
    "nombre": "Spinus ictericus",
    "carril": "Spinus",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Hans von Berlepsch y Jan Sztolcman",
    "decision": "1894",
    "resumen": {
@@ -255,6 +259,7 @@
    "nombre": "Spinus magellanicus",
    "carril": "Spinus",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "W. E. Clyde Todd",
    "decision": "1926",
    "resumen": {
@@ -291,6 +296,7 @@
    "nombre": "Carduelis magellanica",
    "carril": "Carduelis",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": {
     "es": "Thomas Howell, Raymond Paynter y Austin Rand",
     "en": "Thomas Howell, Raymond Paynter and Austin Rand",
@@ -354,6 +360,7 @@
    "nombre": "Spinus magellanicus",
    "carril": "Spinus",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": {
     "es": "Clements, de acuerdo con el NACC",
     "en": "Clements, in accord with NACC",
@@ -418,7 +425,7 @@
       "en": "eBird, taxonomy v2026",
       "pt": "eBird, taxonomia v2026"
      },
-     "u": "https://api.ebird.org/v2/ref/taxonomy/ebird?fmt=json&species=hoosis1",
+     "u": "https://ebird.org/species/hoosis1",
      "v": true
     },
     {
@@ -435,6 +442,7 @@
    "carril": "Sporagra",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "SACC",
    "decision": {
     "es": "1 de agosto de 2011",
@@ -502,6 +510,7 @@
    "nombre": "Spinus magellanicus",
    "carril": "Spinus",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "SACC",
    "decision": {
     "es": "9 de enero de 2016",

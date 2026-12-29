@@ -31,6 +31,7 @@
    "nombre": "Anas pteneres",
    "carril": "Anas",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Johann Reinhold Forster",
    "decision": {
     "es": "Escrita durante el viaje de 1772-1775, publicada en 1844",
@@ -91,6 +92,7 @@
    "carril": "Micropterus",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Marc Des Murs",
    "decision": "1847",
    "resumen": {
@@ -151,6 +153,7 @@
    "nombre": "Micropterus cinereus",
    "carril": "Micropterus",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Robert O. Cunningham",
    "decision": "1871",
    "hermanas": [
@@ -199,6 +202,7 @@
    "nombre": "Tachyeres cinereus",
    "carril": "Tachyeres",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Richard Owen",
    "decision": "1875",
    "resumen": {
@@ -254,6 +258,7 @@
    "carril": "Tachyeres",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "James Lee Peters",
    "decision": "1931",
    "resumen": {
@@ -305,6 +310,7 @@
    "nombre": "Tachyeres pteneres",
    "carril": "Tachyeres",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Robert Cushman Murphy",
    "decision": "1936",
    "hermanas": [
@@ -367,6 +373,7 @@
    "nombre": "Tachyeres pteneres",
    "carril": "Tachyeres",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": {
     "es": "Comisión Internacional de Nomenclatura Zoológica",
     "en": "International Commission on Zoological Nomenclature",

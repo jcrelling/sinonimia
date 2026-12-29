@@ -31,6 +31,7 @@
    "nombre": "Anas specularioides",
    "carril": "Anas",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Phillip Parker King",
    "decision": "1828",
    "resumen": {
@@ -86,6 +87,7 @@
    "carril": "Anas",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Franz Meyen",
    "decision": "1834",
    "resumen": {
@@ -132,6 +134,7 @@
    "carril": "Anas",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "George Robert Gray",
    "decision": "1844",
    "resumen": {
@@ -198,6 +201,7 @@
    "carril": "Lophonetta",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Joseph Harvey Riley",
    "decision": "1914",
    "resumen": {
@@ -253,6 +257,7 @@
    "nombre": "Anas specularioides",
    "carril": "Anas",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "James Lee Peters",
    "decision": "1931",
    "resumen": {
@@ -298,6 +303,7 @@
    "nombre": "Lophonetta specularioides",
    "carril": "Lophonetta",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Jean Delacour & Ernst Mayr",
    "decision": "1945",
    "resumen": {
@@ -338,6 +344,7 @@
    "nombre": "Anas specularioides",
    "carril": "Anas",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Paul A. Johnsgard",
    "decision": "1979",
    "resumen": {
@@ -379,6 +386,7 @@
    "nombre": "Lophonetta specularioides",
    "carril": "Lophonetta",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Clements",
    "decision": {
     "es": "Diciembre de 2008",

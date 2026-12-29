@@ -32,6 +32,7 @@
    "nombre": "Calopezus formosus",
    "carril": "C. formosus",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Miguel Lillo",
    "decision": {
     "es": "Julio de 1905",
@@ -95,6 +96,7 @@
    "nombre": "Calopezus elegans",
    "carril": "C. elegans",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Charles Chubb",
    "decision": "1919",
    "hermanas": [
@@ -164,6 +166,7 @@
    "nombre": "Eudromia elegans",
    "carril": "E. elegans",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "James L. Peters",
    "decision": "1931",
    "resumen": {
@@ -209,6 +212,7 @@
    "nombre": "Eudromia formosa",
    "carril": "E. formosa",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Claës Christian Olrog",
    "decision": "1959",
    "hermanas": [
@@ -284,6 +288,7 @@
    "nombre": "Eudromia formosa",
    "carril": "E. formosa",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Claës Christian Olrog",
    "decision": "1959",
    "hermanas": [

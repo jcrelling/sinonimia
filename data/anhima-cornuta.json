@@ -34,6 +34,7 @@
    "nombre": "Palamedea cornuta",
    "carril": "Palamedea",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Carl Linnaeus",
    "decision": "1766",
    "resumen": {
@@ -89,6 +90,7 @@
    "carril": "Palamedea",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Alexander von Humboldt",
    "decision": "1805",
    "resumen": {
@@ -129,6 +131,7 @@
    "nombre": "Anhima cornuta",
    "carril": "Anhima",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Witmer Stone",
    "decision": "1913",
    "resumen": {

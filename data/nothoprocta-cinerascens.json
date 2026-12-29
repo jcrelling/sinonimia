@@ -30,6 +30,7 @@
    "nombre": "Nothura cinerascens",
    "carril": "Nothura",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Hermann Burmeister",
    "decision": "1860",
    "resumen": {
@@ -79,6 +80,7 @@
    "nombre": "Nothoprocta cinerascens",
    "carril": "Nothoprocta",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Jean Cabanis",
    "decision": "1878",
    "resumen": {
@@ -136,6 +138,7 @@
    "carril": "Paranothoprocta",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Sara Bertelli, Francisca Almeida & Norberto Giannini",
    "decision": "2025",
    "entrada": {

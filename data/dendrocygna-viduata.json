@@ -40,6 +40,7 @@
    "nombre": "Anas viduata",
    "carril": "Anas",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": {
     "es": "Carlos Linneo",
     "en": "Carl Linnaeus",
@@ -94,6 +95,7 @@
    "carril": "Anas",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Louis Pierre Vieillot",
    "decision": "1816",
    "resumen": {
@@ -130,6 +132,7 @@
    "nombre": "Dendrocygna viduata",
    "carril": "Dendrocygna",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Thomas Campbell Eyton",
    "decision": "1838",
    "resumen": {

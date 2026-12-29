@@ -42,6 +42,7 @@
    "nombre": "Anas autumnalis",
    "carril": "Anas",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": {
     "es": "Carlos Linneo",
     "en": "Carl Linnaeus",
@@ -97,6 +98,7 @@
    "carril": "Dendronessa",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Johann Georg Wagler",
    "decision": "1832",
    "resumen": {
@@ -133,6 +135,7 @@
    "nombre": "Dendrocygna autumnalis",
    "carril": "Dendrocygna",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Thomas Campbell Eyton",
    "decision": "1838",
    "resumen": {
@@ -183,6 +186,7 @@
    "nombre": "Dendrocygna autumnalis",
    "carril": "Dendrocygna",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Philip Lutley Sclater & Osbert Salvin",
    "decision": "1873",
    "hermanas": [
@@ -241,6 +245,7 @@
    "nombre": "Dendrocygna autumnalis",
    "carril": "Dendrocygna",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Charles Hellmayr",
    "decision": "1929",
    "hermanas": [
@@ -295,6 +300,7 @@
    "nombre": "Dendrocygna autumnalis",
    "carril": "Dendrocygna",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Richard C. Banks",
    "decision": "1978",
    "entrada": {

@@ -30,6 +30,7 @@
    "nombre": "Anas specularis",
    "carril": "Anas",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Phillip Parker King",
    "decision": "1828",
    "resumen": {
@@ -86,6 +87,7 @@
    "carril": "Anas",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Heinrich von Kittlitz",
    "decision": "1835",
    "resumen": {
@@ -141,6 +143,7 @@
    "nombre": "Speculanas specularis",
    "carril": "Speculanas",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Hans von Boetticher",
    "decision": "1929",
    "resumen": {
@@ -186,6 +189,7 @@
    "nombre": "Anas specularis",
    "carril": "Anas",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "James Lee Peters",
    "decision": "1931",
    "resumen": {
@@ -236,6 +240,7 @@
    "nombre": "Speculanas specularis",
    "carril": "Speculanas",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Clements",
    "decision": {
     "es": "Diciembre de 2009",

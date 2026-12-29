@@ -43,6 +43,7 @@
    "nombre": "Ardea ibis",
    "carril": "Ardea",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Carl Linnaeus",
    "decision": "1758",
    "resumen": {
@@ -94,6 +95,7 @@
    "nombre": "Bubulcus ibis",
    "carril": "Bubulcus",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Charles Lucien Bonaparte",
    "decision": "1855",
    "resumen": {
@@ -150,6 +152,7 @@
    "carril": "B. lucidus",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Richard Bowdler Sharpe",
    "decision": "1898",
    "resumen": {
@@ -187,6 +190,7 @@
    "nombre": "Bubulcus ibis",
    "carril": "Bubulcus",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Ernst Hartert",
    "decision": "1920",
    "hermanas": [
@@ -233,6 +237,7 @@
    "carril": "Ardeola",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Walter Bock",
    "decision": "1956",
    "resumen": {
@@ -279,6 +284,7 @@
    "carril": "Egretta",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": {
     "es": "Robert Payne y Christopher Risley",
     "en": "Robert Payne and Christopher Risley",
@@ -470,6 +476,7 @@
    "nombre": "Ardea ibis",
    "carril": "Ardea",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": {
     "es": "NACC, WGAC y eBird/Clements",
     "en": "NACC, WGAC and eBird/Clements",

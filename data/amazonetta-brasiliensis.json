@@ -37,6 +37,7 @@
    "nombre": "Anas brasiliensis",
    "carril": "Anas",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Johann Friedrich Gmelin",
    "decision": "1789",
    "resumen": {
@@ -93,6 +94,7 @@
    "carril": "Anas",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Louis Pierre Vieillot",
    "decision": "1816",
    "resumen": {
@@ -153,6 +155,7 @@
    "carril": "Mareca",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "James Francis Stephens",
    "decision": "1824",
    "resumen": {
@@ -189,6 +192,7 @@
    "nombre": "Querquedula brasiliensis",
    "carril": "Querquedula",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Hinrich Lichtenstein",
    "decision": "1854",
    "resumen": {
@@ -240,6 +244,7 @@
    "nombre": "Nettion brasiliense",
    "carril": "Nettion",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Tommaso Salvadori",
    "decision": "1895",
    "resumen": {
@@ -291,6 +296,7 @@
    "nombre": "Amazonetta brasiliensis",
    "carril": "Amazonetta",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Hans von Boetticher",
    "decision": "1929",
    "resumen": {
@@ -336,6 +342,7 @@
    "nombre": "Anas brasiliensis",
    "carril": "Anas",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "James Lee Peters",
    "decision": "1931",
    "resumen": {
@@ -382,6 +389,7 @@
    "carril": "Amazonetta",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Jean-Marie Derscheid",
    "decision": "1938",
    "resumen": {
@@ -432,6 +440,7 @@
    "nombre": "Amazonetta brasiliensis",
    "carril": "Amazonetta",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Jean Delacour & Ernst Mayr",
    "decision": "1945",
    "resumen": {

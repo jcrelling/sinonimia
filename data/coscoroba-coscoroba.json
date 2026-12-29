@@ -34,6 +34,7 @@
    "nombre": "Anas coscoroba",
    "carril": "Anas",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Juan Ignacio Molina",
    "decision": "1782",
    "resumen": {
@@ -89,6 +90,7 @@
    "carril": "Anser",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Louis Pierre Vieillot",
    "decision": "1816",
    "resumen": {
@@ -139,6 +141,7 @@
    "nombre": "Cygnus coscoroba",
    "carril": "Cygnus",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "George Robert Gray & David William Mitchell",
    "decision": "1844",
    "resumen": {
@@ -186,6 +189,7 @@
    "carril": "Coscoroba",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Ludwig Reichenbach",
    "decision": "1853",
    "resumen": {
@@ -242,6 +246,7 @@
    "nombre": "Coscoroba coscoroba",
    "carril": "Coscoroba",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Leonhard Stejneger",
    "decision": "1885",
    "resumen": {

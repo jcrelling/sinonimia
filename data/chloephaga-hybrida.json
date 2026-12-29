@@ -31,6 +31,7 @@
    "nombre": "Anas hybrida",
    "carril": "Anas",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Juan Ignacio Molina",
    "decision": "1782",
    "resumen": {
@@ -81,6 +82,7 @@
    "carril": "Anas",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Johann Friedrich Gmelin",
    "decision": "1789",
    "resumen": {
@@ -137,6 +139,7 @@
    "nombre": "Bernicla antarctica",
    "carril": "Bernicla",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "James Francis Stephens",
    "decision": "1824",
    "resumen": {
@@ -187,6 +190,7 @@
    "nombre": "Chloephaga hybrida",
    "carril": "Chloephaga",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Tommaso Salvadori",
    "decision": "1895",
    "resumen": {
@@ -238,6 +242,7 @@
    "nombre": "Chloephaga hybrida",
    "carril": "Chloephaga",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "John C. Phillips",
    "decision": "1916",
    "resumen": {

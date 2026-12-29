@@ -33,6 +33,7 @@
    "nombre": "Anser melanopterus",
    "carril": "Anser",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Thomas Campbell Eyton",
    "decision": "1838",
    "resumen": {
@@ -83,6 +84,7 @@
    "carril": "Anser",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Johann Jakob von Tschudi",
    "decision": "1843",
    "resumen": {
@@ -129,6 +131,7 @@
    "carril": "Bernicla",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Marc Athanase Parfait Œillet des Murs",
    "decision": "1848",
    "resumen": {
@@ -184,6 +187,7 @@
    "nombre": "Chloephaga melanoptera",
    "carril": "Chloephaga",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Martin Lichtenstein",
    "decision": "1854",
    "resumen": {
@@ -240,6 +244,7 @@
    "carril": "Oressochen",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Henry M. Bannister",
    "decision": "1870",
    "resumen": {
@@ -290,6 +295,7 @@
    "nombre": "Oressochen melanopterus",
    "carril": "Oressochen",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "SACC",
    "decision": {
     "es": "2 de diciembre de 2014",
@@ -364,7 +370,7 @@
       "en": "NACC, results of the 2019 proposals",
       "pt": "NACC, resultados das propostas de 2019"
      },
-     "u": "https://americanornithology.org/nacc/current-prior-proposals/2019-proposals/",
+     "u": "https://americanornithology.org/about/committees/nacc/current-prior-proposals/2019-proposals/",
      "v": true
     },
     {
@@ -373,7 +379,7 @@
       "en": "NACC, comments on proposal 2019-B-1",
       "pt": "NACC, comentários sobre a proposta 2019-B-1"
      },
-     "u": "https://americanornithology.org/nacc/current-prior-proposals/2019-proposals/comments-2019-b/",
+     "u": "https://americanornithology.org/about/committees/nacc/current-prior-proposals/2019-proposals/comments-2019-b/",
      "v": true
     },
     {
@@ -466,7 +472,7 @@
       "en": "eBird, taxonomy v2026",
       "pt": "eBird, taxonomia v2026"
      },
-     "u": "https://api.ebird.org/v2/ref/taxonomy/ebird?fmt=json&species=origoo1,andgoo1",
+     "u": "https://ebird.org/species/andgoo1",
      "v": true
     },
     {

@@ -32,6 +32,7 @@
    "nombre": "Chloephaga poliocephala",
    "carril": "Chloephaga",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Philip Lutley Sclater",
    "decision": "1857",
    "resumen": {
@@ -87,6 +88,7 @@
    "carril": "Bernicla",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Philip Lutley Sclater",
    "decision": "1859",
    "resumen": {
@@ -157,6 +159,7 @@
    "carril": "Bernicla",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Rudolph Philippi & Ludwig Landbeck",
    "decision": "1862",
    "resumen": {
@@ -198,6 +201,7 @@
    "carril": "Chloetrophus",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Henry M. Bannister",
    "decision": "1870",
    "resumen": {
@@ -243,6 +247,7 @@
    "nombre": "Chloephaga poliocephala",
    "carril": "Chloephaga",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Tommaso Salvadori",
    "decision": "1895",
    "resumen": {

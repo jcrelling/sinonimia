@@ -35,6 +35,7 @@
    "nombre": "Strix nacurutu",
    "carril": "Strix",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Louis Pierre Vieillot",
    "decision": "1817",
    "resumen": {
@@ -91,6 +92,7 @@
    "nombre": "Bubo virginianus",
    "carril": "B. virginianus",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": {
     "es": "Philip Sclater y Osbert Salvin",
     "en": "Philip Sclater and Osbert Salvin",
@@ -145,6 +147,7 @@
    "carril": "B. magellanicus",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Richard Bowdler Sharpe",
    "decision": "1875",
    "resumen": {
@@ -192,6 +195,7 @@
    "nombre": "Bubo virginianus",
    "carril": "B. virginianus",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Melvin Traylor",
    "decision": "1958",
    "resumen": {
@@ -237,6 +241,7 @@
    "nombre": "Bubo virginianus",
    "carril": "B. virginianus",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": {
     "es": "Clements, de acuerdo con el SACC",
     "en": "Clements, in accord with SACC",
@@ -333,6 +338,7 @@
    "nombre": "Bubo virginianus",
    "carril": "B. virginianus",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": {
     "es": "WGAC, el grupo de trabajo internacional sobre listas de aves, y eBird/Clements",
     "en": "WGAC, the international working group on bird checklists, and eBird/Clements",
@@ -434,6 +440,7 @@
    "nombre": "Bubo nacurutu",
    "carril": "B. nacurutu",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": {
     "es": "SACC, AviList y NACC",
     "en": "SACC, AviList and NACC",

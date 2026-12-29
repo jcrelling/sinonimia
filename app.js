@@ -3,7 +3,7 @@ const $=s=>document.querySelector(s), raiz=document.documentElement;
 const traer=u=>fetch(u,{cache:'no-cache'}); // pregunta siempre si el archivo cambió, para no mezclar fichas viejas y nuevas
 const quieto=matchMedia('(prefers-reduced-motion:reduce)');
 let T; // textos del portal en el idioma elegido (textos.js)
-let idioma='es',nombres='en',familias={},sitio=null,indice=[],esp=null,paso=0,reloj=0,trazos=[],ramas=[],activa=null; // activa: {i: rama elegida, hoy: si está en su nombre actual}
+let idioma='es',nombres='en',familias={},sitio=null,indice=[],esp=null,paso=0,reloj=0,trazos=[],ramas=[],activa=null,enLista=false; // enLista: se ve "Todas las especies" y no una ficha. activa: {i: rama elegida, hoy: si está en su nombre actual}
 
 // Los datos entran siempre como texto; *así* se pone en cursiva.
 const el=(t,c,...h)=>{const e=document.createElement(t);if(c)e.className=c;e.append(...h.filter(x=>x!=null));return e};
@@ -73,10 +73,15 @@ function tocable(s,ri,linea,d,caja){const r=ramas[ri],C=esp.cambios,toca=svg('pa
 function esfumar(s,lineas,id,x1,x2){const g=svg('linearGradient',{id,gradientUnits:'userSpaceOnUse',x1,x2,y1:0,y2:0});
   g.append(svg('stop',{offset:0,'stop-color':'currentColor','stop-opacity':0}),svg('stop',{offset:1,'stop-color':'currentColor'}));
   s.append(g);lineas.forEach(l=>l.style.stroke=`url(#${id})`)}
+// Un cambio con respaldo se rotula según qué tan directa es la evidencia (campo "evidencia"); los demás, por su estado
+const rotuloEstado=c=>c.estado==='respaldo'&&T.evidencia[c.evidencia]||T.estado[c.estado];
+const claseEstado=c=>c.estado+(porOtras(c)?' posteriores':'');
+const porOtras=c=>c.estado==='respaldo'&&c.evidencia==='posteriores';
+const avisoEstado=c=>c.estado!=='respaldo'||porOtras(c)?'. '+rotuloEstado(c):''; // en la escena solo se nombra lo que no es un original consultado
 // Punto de un cambio; yAnio: altura del año, igual para todos
-function nodo(c,i,x,y,yAnio){const b=el('button','nodo '+c.estado),t=el('span','',...(/^antes de /.test(c.anio)?[el('small','',T.antesDe),c.anio.slice(9)]:[fecha(c.anio)]));b.type='button';
+function nodo(c,i,x,y,yAnio){const b=el('button','nodo '+claseEstado(c)),t=el('span','',...(/^antes de /.test(c.anio)?[el('small','',T.antesDe),c.anio.slice(9)]:[fecha(c.anio)]));b.type='button';
   b.style.left=x+'px';b.style.top=y+'px';t.style.top=(yAnio-y)+'px';
-  b.setAttribute('aria-label',`${fecha(c.anio)}, ${c.nombre}. ${T.tipo[c.tipo]}. ${T.estado[c.estado]}`+(c.hermanas?`. ${T.hermanas[c.tipo]}: ${c.hermanas.map(n=>n+(c.hermanasHoy?.[n]?`, ${T.hoy} ${c.hermanasHoy[n]}`:'')).join(', ')}`:''));
+  b.setAttribute('aria-label',`${fecha(c.anio)}, ${c.nombre}. ${T.tipo[c.tipo]}. ${rotuloEstado(c)}`+(c.hermanas?`. ${T.hermanas[c.tipo]}: ${c.hermanas.map(n=>n+(c.hermanasHoy?.[n]?`, ${T.hoy} ${c.hermanasHoy[n]}`:'')).join(', ')}`:''));
   b.onclick=()=>{parar();ir(i)};b.append(t);return b}
 function dibujarMapa(){
   if(!esp)return;
@@ -245,7 +250,7 @@ function ponerHoy(nombre,alTocar){
   if(nombre)a.href='#'+esp.slug;else a.removeAttribute('href');
   a.onclick=nombre?e=>{if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();parar();alTocar()}:null;
   if(foco&&!nombre)requestAnimationFrame(()=>$('#nodos [aria-current]')?.focus({preventScroll:true}))} // el enlace dejó de serlo: el foco pasa al punto actual
-const rotulo=c=>T.tipo[c.tipo]+(c.estado==='respaldo'?'':'. '+T.estado[c.estado]);
+const rotulo=c=>T.tipo[c.tipo]+avisoEstado(c);
 // "antes de 1940" → "antes de" chico, 1940 grande
 function ponerAnio(t){const m=t.match(/^(.+) (\d{4})$/);$('#anio').replaceChildren(...(m?[el('small','',m[1]+' '),m[2]]:[t]));$('#anio').classList.toggle('largo',!m&&t.length>5)}
 // Encabezado: la especie de la ficha o, en una rama, de dónde sale
@@ -256,7 +261,7 @@ function irRama(i,hoy=false,animar=!quieto.matches){
   const r=ramas[i],C=esp.cambios,sale=r.desde!=null,c=C[r.desde??r.hasta],nombre=hoy?r.hoy:r.nombre;
   activa={i,hoy};paso=hoy?C.length-1:r.desde??r.hasta;presentar(true);
   ponerAnio(hoy?T.Hoy:sale||/^antes/.test(c.anio)?fecha(c.anio):T.hasta(fecha(c.anio)));
-  $('#tipo').textContent=(sale?T.surge:T.entra)+(hoy||c.estado==='respaldo'?'':'. '+T.estado[c.estado]);
+  $('#tipo').textContent=(sale?T.surge:T.entra)+(hoy?'':avisoEstado(c));
   const ficha=fichaDe(r);
   const texto=hoy?T.fueSplit(r.nombre,fecha(c.anio))
     :!sale?T.eraAparte(C[r.hasta-1].nombre)
@@ -316,8 +321,9 @@ function detallar(){
     return el('li','',t,d.v?null:el('small','',T.citado))}))));
   const pasar=(i,t,clase)=>{if(!C[i])return el('span');const b=el('button',clase,el('small','',t),`${fecha(C[i].anio)}, `,el('span','nom',C[i].nombre));b.type='button';
     b.onclick=()=>{parar();ir(i);verDetalle()};return b};
-  $('#detalle').replaceChildren(el('div','titular',h,el('span','estado '+c.estado,T.estado[c.estado])),nombresDe,el('div','ficha',izq,der),
-    el('div','pasar',pasar(paso-1,T.anterior,''),pasar(paso+1,T.siguiente,'sigue')))}
+  $('#detalle').replaceChildren(el('div','titular',h,el('span','estado '+claseEstado(c),rotuloEstado(c))),nombresDe,el('div','ficha',izq,der),
+    el('div','pasar',pasar(paso-1,T.anterior,''),pasar(paso+1,T.siguiente,'sigue')));
+  avisoDe()}
 function verDetalle(){$('#cambios').scrollIntoView({behavior:quieto.matches?'auto':'smooth',block:'start'});$('#detalle h2').focus({preventScroll:true})}
 // Si alguien baja a leer, la reproducción se detiene para no cambiarle el texto
 new IntersectionObserver(([e])=>{if(e.isIntersecting&&reloj)parar()},{rootMargin:'0px 0px -55% 0px'}).observe($('#cambios'));
@@ -334,16 +340,21 @@ function otras(){
   const l=indice.filter(x=>x.slug!==esp?.slug).sort((a,b)=>(b.familia===esp?.familia)-(a.familia===esp?.familia)).slice(0,5);
   $('#otras').hidden=!l.length;
   $('#otras div').replaceChildren(...l.map(x=>{const a=el('a','',el('span','nom',x.nombre),comunDe(x)),i=el('img');a.href='#'+x.slug;pintarFondo(x,a.style);
-    i.alt='';i.loading='lazy';i.onerror=()=>i.remove();i.src=`img/${x.slug}.webp`;a.append(i);return a}))}
+    if(x.dibujo){i.alt='';i.loading='lazy';i.onerror=()=>i.remove();i.src='img/'+dibujoDe(x);a.append(i)}return a}))}
 
-/* ---------- Imagen: img/<archivo de la ficha>; si no existe, la silueta genérica ---------- */
-const GENERICA='generica.webp',foto=$('#ave img');
-function ponerImagen(archivo){foto.hidden=true;foto.dataset.archivo=archivo;foto.src='img/'+encodeURIComponent(archivo)}
-foto.onerror=()=>{if(foto.dataset.archivo!==GENERICA)ponerImagen(GENERICA)};
+/* ---------- Imagen: el dibujo de la especie; si no tiene, la silueta de su familia; si tampoco, la genérica ----------
+   "dibujo" en data/indice.json dice si el archivo existe: así no se pide uno que falta. Las otras quedan de reserva por si una carga falla. */
+const GENERICA='generica.webp',foto=$('#ave img');let reservas=[];
+const siluetaDe=f=>familias[f]?.silueta?`silueta-${familias[f].silueta}.svg`:GENERICA;
+const dibujoDe=(x,archivo)=>x?.dibujo?archivo||x.slug+'.webp':null;
+function ponerImagen(...archivos){foto.hidden=true;reservas=[...new Set(archivos.filter(Boolean))];foto.src='img/'+encodeURIComponent(reservas.shift())}
+foto.onerror=()=>{if(reservas.length)ponerImagen(...reservas)};
 foto.onload=()=>{foto.hidden=false;
   if(!quieto.matches)foto.animate([{transform:'translateX(60px)',opacity:0},{transform:'none',opacity:1}],{duration:700,easing:'cubic-bezier(.2,.7,.2,1)'})};
 
 /* ---------- Color: el de la ficha, si no el de la familia, si no uno calculado con el nombre de la familia ---------- */
+// Una familia es "#rrggbb" o {color, silueta}, con los dos opcionales
+const colorDe=f=>hex(familias[f]?.color??familias[f]);
 const hex=c=>/^#[0-9a-f]{6}$/i.test(c||'')?c:null;
 function oscuro(c){const [r,g,b]=[1,3,5].map(i=>{const v=parseInt(c.slice(i,i+2),16)/255;return v<=.04045?v/12.92:((v+.055)/1.055)**2.4}),l=.2126*r+.7152*g+.0722*b;
   return 1.05/(l+.05)>=(l+.05)/.06} // ¿se lee mejor el texto claro que el oscuro?
@@ -351,7 +362,7 @@ function calculado(familia){ // mismo nombre, mismo color; siempre oscuro para q
   let n=0;for(const l of familia||'')n=(n*31+l.charCodeAt(0))>>>0;
   return familia?`hsl(${n%360} 42% 27%)`:'#45463b'}
 function pintarFondo(e,s=raiz.style){
-  const c=hex(e.color)||hex(familias[e.familia]),noche=!c||oscuro(c);
+  const c=hex(e.color)||colorDe(e.familia),noche=!c||oscuro(c);
   s.setProperty('--campo',c||calculado(e.familia));s.setProperty('--tinta',noche?'#fff':'#1b1c12');s.setProperty('--punto',noche?'#ffc67e':'#fff');s.setProperty('--contra',noche?'#000':'#fff')}
 
 /* ---------- Cita: autor, versión y dirección salen de data/sitio.json ----------
@@ -361,14 +372,26 @@ function armarCita(e){ // e: la ficha; sin ella, la cita es del sitio completo
   const obra=`Sinonimia: historia de un nombre, ${sitio.version}. `,doi=sitio.doi?`https://doi.org/${sitio.doi}. `:'';
   return [`${sitio.autor} ${sitio.anio}. `,...(e?[el('i','',e.nombre),`. ${T.enObra}: `]:[]),`${obra}${doi}${base}${e?'#'+e.slug:''}. ${T.consultado} ${dia}.`]}
 function bloqueCita(e){
-  const texto=el('p','referencia',...armarCita(e)),b=el('button','',T.copiar),aviso=el('span','');b.type='button';aviso.setAttribute('role','status');
-  b.onclick=async()=>{try{await navigator.clipboard.writeText(texto.textContent);aviso.textContent=T.copiada}
+  const texto=el('p','referencia',...armarCita(e));return [texto,el('div','copia',...botonCopiar(texto,T.copiar,T.copiada))]}
+function botonCopiar(texto,rotulo,hecho){ // texto: el elemento que se copia
+  const b=el('button','',rotulo),aviso=el('span','');b.type='button';aviso.setAttribute('role','status');
+  b.onclick=async()=>{try{await navigator.clipboard.writeText(texto.textContent);aviso.textContent=hecho}
     catch{getSelection().selectAllChildren(texto);aviso.textContent=T.noCopiada}};
-  return [texto,el('div','copia',b,aviso)]}
+  return [b,aviso]}
 function citar(){
   if(!sitio)return;
   $('#cita-sitio').replaceChildren(...bloqueCita());
   if(esp)$('#cita-ficha').replaceChildren(el('h3','',T.citarFicha),...(esp.aprobada===true?[...bloqueCita(esp),el('p','',T.fijo?.dCitaQue??$('[data-t=dCitaQue]').textContent)]:[el('p','',T.citaBorrador)]))}
+
+/* ---------- Avisar de un error: abre el correo del visitante, con el cambio que está viendo ----------
+   La dirección es "correo" en data/sitio.json; si está vacía, no se muestra nada. */
+function ponerAviso(){ // la dirección y el botón: una vez por idioma
+  const correo=sitio?.correo?.trim();$('#avisar').hidden=!correo;if(!correo)return;
+  const d=el('span','referencia',correo);$('#avisar .copia').replaceChildren(d,...botonCopiar(d,T.copiarCorreo,T.correoCopiado));avisoDe()}
+function avisoDe(){ // el enlace: en cada paso
+  const correo=sitio?.correo?.trim();if(!correo||!esp)return;
+  const base=sitio.direccion||location.href.split('#')[0],cuerpo=T.cuerpoError(fecha(esp.cambios[paso].anio),base+'#'+esp.slug).join('\r\n');
+  $('#avisar a').href=`mailto:${encodeURIComponent(correo).replace('%40','@')}?subject=${encodeURIComponent(esp.nombre)}&body=${encodeURIComponent(cuerpo)}`}
 
 /* ---------- Carga y rutas ---------- */
 const fichas=new Map(); // cada ficha se pide una sola vez
@@ -379,12 +402,13 @@ function pedir(slug){
 const letras=Promise.race([Promise.allSettled(['400 18px "Alegreya Sans"','500 18px "Alegreya Sans"','700 18px "Alegreya Sans"','italic 500 18px Alegreya'].map(f=>document.fonts?.load(f))),new Promise(r=>setTimeout(r,1500))]);
 let pedido=0; // número del último pedido: una respuesta anterior, buena o mala, se descarta
 async function abrir(slug,uso,sola){ // sola: en la portada, la historia arranca sin que la pidan
-  const este=++pedido;let ficha;parar();
+  const este=++pedido,deLista=enLista;let ficha;parar();
+  if(deLista){salirDeLista();$('main').classList.add('cargando')}
   try{ficha=await pedir(slug);await letras}
   catch{if(este===pedido){$('#resumen').textContent=T.errorFicha;listo()}return}
   if(este!==pedido)return;
   parar();esp=ficha;falta=null;vaciar(false);listo();
-  pintarFondo(esp);ponerImagen(esp.imagen||slug+'.webp');
+  pintarFondo(esp);ponerImagen(dibujoDe(indice.find(x=>x.slug===slug),esp.imagen),siluetaDe(esp.familia),GENERICA);
   $('#borrador').hidden=$('#aviso-borrador').hidden=esp.aprobada===true;
   $('#nota-paralelo').hidden=!esp.cambios.some(c=>c.paralelo);
   $('#nota-ramas').hidden=!esp.cambios.some(c=>c.hermanas);
@@ -392,6 +416,7 @@ async function abrir(slug,uso,sola){ // sola: en la portada, la historia arranca
   // la palabra más larga de toda la historia fija el tamaño del nombre, para que no salte de un paso a otro
   $('#nombre').style.setProperty('--largo',Math.max(...esp.cambios.flatMap(c=>[c.nombre,...c.hermanas??[],...Object.values(c.hermanasHoy??{})]).flatMap(n=>n.split(' ')).map(p=>p.length)));
   paso=0;activa=null;$('#play').disabled=esp.cambios.length<2;textosFicha();dibujarMapa();
+  if(deLista)$('#nombre').focus({preventScroll:true}); // el enlace que tenía el foco ya no se ve
   if(uso&&irUso(uso))return;
   if(sola&&!quieto.matches&&esp.cambios.length>1){ir(0,false);reproducir()}else ir(vigente(),false)}
 function listo(){$('main').classList.remove('cargando')} // hasta acá, estilo.css reserva el espacio de la escena
@@ -399,7 +424,7 @@ function listo(){$('main').classList.remove('cargando')} // hasta acá, estilo.c
 let falta=null; // el nombre pedido, mientras se muestra el aviso
 function vaciar(si){for(const s of['#anio','#ver','#hoy','.mandos','#mapa','#notas','#cambios'])$(s).hidden=si;$('#a-buscar').hidden=!si}
 function faltar(h){
-  pedido++;parar();esp=activa=null;ramas=[];trazos=[];
+  pedido++;parar();salirDeLista();esp=activa=null;ramas=[];trazos=[];
   try{h=decodeURIComponent(h)}catch{}
   falta=h.replace(/[-*\s]+/g,' ').trim().slice(0,60);
   vaciar(true);listo();$('#escena').classList.remove('en-rama');$('#aviso-borrador').hidden=true;$('#comun').replaceChildren();$('#tipo').textContent='';
@@ -417,13 +442,14 @@ function irUso(uso){
 function textosFicha(){ // lo que depende de la ficha y del idioma del portal
   $('#vigencia').textContent=T.vigente(esp.vigencia);
   $('#sin-traducir').textContent=T.sinTraducir;$('#sin-traducir').hidden=idioma==='es'||esp.cambios.every(c=>c.resumen?.[idioma]);
+  $('#sin-revisar').textContent=T.sinRevisar;$('#sin-revisar').hidden=idioma==='es'||!esp.cambios.some(c=>c.resumen?.[idioma]);
   ramas=armarRamas(esp.cambios);casos();otras();citar()}
 // Sin una especie en la dirección (la raíz o el nombre del sitio), se muestra una al azar
 function azar(){const l=indice.filter(x=>x.slug!==esp?.slug);return(l[Math.floor(Math.random()*l.length)]??indice[0]).slug}
-const SECCIONES=['cambios','glosario','citar'];
+const SECCIONES=['cambios','glosario','citar'],hayVista=()=>!!esp||falta!=null||enLista;
 function ruta(){ // la especie de la dirección; null si es una sección de esta página; '' si no hay ficha con ese nombre
   const h=location.hash.slice(1).split('/')[0];if(indice.some(x=>x.slug===h))return h;
-  if((esp||falta!=null)&&SECCIONES.includes(h))return null;
+  if(hayVista()&&SECCIONES.includes(h))return null;
   if(h&&h!=='inicio'&&!SECCIONES.includes(h))return'';
   // se recuerda en el historial: con el botón Atrás vuelve la misma; al recargar, sale otra
   const previa=(esp||falta!=null)&&history.state?.azar,s=indice.some(x=>x.slug===previa)?previa:azar();
@@ -431,11 +457,58 @@ function ruta(){ // la especie de la dirección; null si es una sección de esta
   return s}
 $('.marca').onclick=e=>{if(!esp||location.hash!=='#inicio')return;e.preventDefault();history.replaceState(null,'');dispatchEvent(new Event('hashchange'))};
 const usoRuta=()=>location.hash.split('/')[1];
-const irRuta=()=>{const r=ruta();if(r==='')return faltar(location.hash.slice(1).split('/')[0]);return abrir(r,usoRuta(),['','#inicio'].includes(location.hash))};
+const irRuta=()=>{if(rutaDeLista())return abrirLista();const r=ruta();if(r==='')return faltar(location.hash.slice(1).split('/')[0]);return abrir(r,usoRuta(),['','#inicio'].includes(location.hash))};
 addEventListener('hashchange',()=>{if(!indice.length)return; // todavía no cargó el listado: al terminar se lee la dirección
+  if(rutaDeLista())return abrirLista(true);
   const r=ruta(),u=usoRuta();if(r===null)return;
   if(!r||r!==esp?.slug)irRuta();else{pedido++;if(!u||!irUso(u)){parar();ir(vigente())}} // sigue en la misma: lo que estuviera en camino ya no va
   scrollTo({top:0,behavior:'instant'})});
+
+/* ---------- Todas las especies ----------
+   #especies, #especies/Anatidae, #especies/split o #especies/Anatidae/split. Los renglones se arman una vez por idioma;
+   filtrar solo los oculta, y estilo.css evita dibujar los grupos que no están en pantalla: así aguanta miles. */
+const TIPOS=['split','lump','genero'],lista=$('#lista'),selFamilia=$('#filtro-familia'),radios=[...document.querySelectorAll('[name=tipo]')];
+let grupos=[],hecha=''; // hecha: con qué idiomas se armó
+const rutaDeLista=()=>location.hash.slice(1).split('/')[0]==='especies';
+const porNombre=(a,b)=>a<b?-1:a>b?1:0;
+// La descripción original es el punto de partida, no un cambio. Sin el dato en el índice, null
+const cuantos=x=>x.cambios?Object.entries(x.cambios).reduce((n,[t,k])=>t==='original'?n:n+k,0):null;
+function armarLista(){
+  if(hecha===idioma+nombres)return;hecha=idioma+nombres;
+  const por=new Map();for(const x of indice)por.set(x.familia,[...por.get(x.familia)??[],x]);
+  grupos=[...por].sort(([a],[b])=>porNombre(a,b)).map(([familia,l],k)=>{
+    const total=el('span',''),h=el('h2','',el('span','',familia),total),ul=el('ul','');h.id='familia-'+k;ul.setAttribute('aria-labelledby',h.id);
+    const filas=l.sort((a,b)=>porNombre(a.nombre,b.nombre)).map(x=>{const n=cuantos(x),a=el('a','',el('span','nom',x.nombre),' ',comunDe(x),' ',el('span','cuantos',n==null?'':T.cambios(n)));
+      a.href='#'+x.slug;a.dataset.slug=x.slug;const li=el('li','',a);ul.append(li);return{x,li}});
+    const e=el('section','grupo-familia',h,ul);pintarFondo({familia},h.style);return{familia,filas,e,total}});
+  lista.replaceChildren(...grupos.map(g=>g.e));
+  llenar(selFamilia,[['',T.todasFamilias],...grupos.map(g=>[g.familia,`${g.familia} (${g.filas.length})`])],selFamilia.value)}
+function filtrar(){
+  const f=selFamilia.value,t=radios.find(r=>r.checked).value;let especies=0,familiasVistas=0;
+  for(const g of grupos){let n=0;
+    if(!f||g.familia===f)for(const {x,li} of g.filas){const si=!t||x.cambios?.[t]>0;li.hidden=!si;n+=si}
+    g.e.hidden=!n;g.e.style.setProperty('--n',n);g.total.textContent=T.especies(n);especies+=n;familiasVistas+=n>0}
+  $('#cuantas').textContent=especies?T.enFamilias(especies,familiasVistas):T.ninguna;$('#quitar').hidden=!f&&!t;
+  return['#especies',f,t].filter(Boolean).join('/')}
+function abrirLista(mover){ // mover: se llegó desde otra parte del sitio, así que el foco va a la lista
+  pedido++;parar();esp=activa=falta=null;ramas=[];trazos=[];enLista=true;$('main').classList.add('listado');listo();
+  pintarFondo({color:'#f5cf24'});casos();armarLista();
+  const partes=location.hash.split('/').slice(1).map(p=>{try{return decodeURIComponent(p)}catch{return p}});
+  selFamilia.value=grupos.find(g=>partes.some(p=>p.toLowerCase()===g.familia.toLowerCase()))?.familia??'';
+  const t=TIPOS.find(t=>partes.includes(t))??'';radios.forEach(r=>r.checked=r.value===t);filtrar();
+  // al volver con el botón Atrás, se retoma en la especie que se había abierto
+  const previo=history.state?.vista&&lista.querySelector(`[data-slug="${CSS.escape(history.state.vista)}"]`);
+  if(previo&&mover){previo.scrollIntoView({block:'center',behavior:'instant'});previo.focus({preventScroll:true})}
+  else if(mover){scrollTo({top:0,behavior:'instant'});$('#titulo-especies').focus({preventScroll:true})}}
+function salirDeLista(){enLista=false;$('main').classList.remove('listado')}
+const alFiltrar=()=>{const u=filtrar();try{history.replaceState(null,'',u)}catch{}};
+selFamilia.onchange=alFiltrar;radios.forEach(r=>r.onchange=alFiltrar);
+$('#quitar').onclick=()=>{selFamilia.value='';radios[0].checked=true;alFiltrar();selFamilia.focus()}; // el botón desaparece: el foco pasa al filtro
+lista.addEventListener('click',e=>{const a=e.target.closest('a');if(a&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey)try{history.replaceState({vista:a.dataset.slug},'')}catch{}});
+// Con el teclado: Tab como en cualquier lista de enlaces y, además, flechas, Inicio y Fin
+lista.addEventListener('keydown',e=>{if(!['ArrowDown','ArrowUp','Home','End'].includes(e.key)||e.altKey||e.ctrlKey||e.metaKey)return;
+  const l=[...lista.querySelectorAll('section:not([hidden]) li:not([hidden]) a')],i=l.indexOf(document.activeElement);if(i<0)return;e.preventDefault();
+  l[e.key==='Home'?0:e.key==='End'?l.length-1:Math.max(0,Math.min(l.length-1,i+(e.key==='ArrowDown'?1:-1)))].focus()});
 
 /* ---------- Búsqueda ----------
    Un mismo nombre puede ser el actual de una especie y el anterior de otras. Primero van las que se llaman así hoy
@@ -524,16 +597,17 @@ function listarNombres(){
 function ponerIdioma(k){
   idioma=k;T=TEXTOS[k];raiz.lang=LOCAL[k];
   fijos.forEach((e,i)=>e.innerHTML=T.fijo?.[e.dataset.t]??enEspanol[i]); // textos propios, no entra nada de afuera
-  inp.placeholder=T.ejemplo;for(const [id,t] of[['#escena',T.evolucion],['#mapa',T.linea],['#anterior',T.anterior],['#siguiente',T.siguiente]])$(id).setAttribute('aria-label',t);
+  inp.placeholder=T.ejemplo;for(const [id,t] of[['#escena',T.evolucion],['.filtros',T.filtros],['#mapa',T.linea],['#anterior',T.anterior],['#siguiente',T.siguiente]])$(id).setAttribute('aria-label',t);
   $('#play').textContent=reloj?T.pausar:T.reproducir;
   if(indice.length)listarNombres();
-  citar();
+  citar();ponerAviso();
+  if(enLista){armarLista();filtrar()}
   if(!esp){if(falta!=null)avisarFalta();return}
   const a=activa;textosFicha();
   dibujarMapa();a?irRama(a.i,a.hoy,false):ir(paso,false)}
 llenar($('#idioma-portal'),Object.entries(TEXTOS).map(([k,t])=>[k,t.idioma]),idiomaInicial());
 $('#idioma-portal').onchange=e=>{ponerIdioma(e.target.value);guardar('portal',idioma)};
-$('#idioma-nombres').onchange=e=>{nombres=e.target.value;guardar('nombres',nombres);if(esp)presentar(!!activa);if(esp||falta!=null)otras()};
+$('#idioma-nombres').onchange=e=>{nombres=e.target.value;guardar('nombres',nombres);if(enLista){armarLista();filtrar()}if(esp)presentar(!!activa);if(esp||falta!=null)otras()};
 const menu=$('.idiomas'); // se cierra al tocar afuera o con Escape
 document.addEventListener('pointerdown',e=>{if(!menu.contains(e.target))menu.open=false});
 menu.addEventListener('keydown',e=>{if(e.key==='Escape'){menu.open=false;menu.firstElementChild.focus()}});
@@ -549,10 +623,11 @@ document.addEventListener('click',e=>{const a=e.target.closest?.('a[href^="#"]')
 addEventListener('hashchange',()=>desplegar(location.hash));
 
 const ro=new ResizeObserver(dibujarMapa);ro.observe($('#mapa'));
+if(rutaDeLista())$('main').classList.add('listado'); // sin mostrar antes la escena vacía
 (async()=>{
   try{familias=await(await traer('data/familias.json')).json()}catch{} // sin este archivo, los colores se calculan
-  try{sitio=await(await traer('data/sitio.json')).json();citar()}catch{$('#cita-sitio').hidden=true} // sin este archivo no hay cita
-  try{indice=await(await traer('data/indice.json')).json()}catch{$('#resumen').textContent=T.errorLista;listo();return}
+  try{sitio=await(await traer('data/sitio.json')).json();citar();ponerAviso()}catch{$('#cita-sitio').hidden=true} // sin este archivo no hay cita
+  try{indice=await(await traer('data/indice.json')).json()}catch{$('#resumen').textContent=$('#cuantas').textContent=T.errorLista;listo();return}
   nombres=nombresIniciales();listarNombres();await irRuta();
   if(['#citar','#glosario'].includes(location.hash))$(location.hash).scrollIntoView({behavior:'instant'})})(); // la escena recién ahora tiene su altura
 }

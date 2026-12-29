@@ -40,6 +40,7 @@
    "nombre": "Anas moschata",
    "carril": "Anas",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": {
     "es": "Carlos Linneo",
     "en": "Carl Linnaeus",
@@ -95,6 +96,7 @@
    "carril": "Anas",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Juan Ignacio Molina",
    "decision": "1782",
    "resumen": {
@@ -141,6 +143,7 @@
    "nombre": "Cairina moschata",
    "carril": "Cairina",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "John Fleming",
    "decision": "1822",
    "resumen": {
@@ -215,6 +218,7 @@
    "carril": "Cairina",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "James Francis Stephens",
    "decision": "1824",
    "resumen": {
@@ -260,6 +264,7 @@
    "nombre": "Cairina moschata",
    "carril": "Cairina",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Hans von Berlepsch & Ernst Hartert",
    "decision": "1902",
    "resumen": {

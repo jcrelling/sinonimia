@@ -32,6 +32,7 @@
    "nombre": "Eudromia elegans",
    "carril": "Eudromia",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Isidore Geoffroy Saint-Hilaire",
    "decision": "1832",
    "resumen": {
@@ -91,6 +92,7 @@
    "nombre": "Calodromas elegans",
    "carril": "Calodromas",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Philip Lutley Sclater & Osbert Salvin",
    "decision": "1873",
    "resumen": {
@@ -131,6 +133,7 @@
    "nombre": "Calopezus elegans",
    "carril": "Calopezus",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Robert Ridgway",
    "decision": "1884",
    "resumen": {
@@ -176,6 +179,7 @@
    "nombre": "Calopezus elegans",
    "carril": "Calopezus",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Charles Chubb",
    "decision": "1919",
    "hermanas": [
@@ -245,6 +249,7 @@
    "nombre": "Eudromia elegans",
    "carril": "Eudromia",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "James L. Peters",
    "decision": "1931",
    "resumen": {
@@ -290,6 +295,7 @@
    "nombre": "Eudromia elegans",
    "carril": "Eudromia",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Claës Christian Olrog",
    "decision": "1959",
    "hermanas": [

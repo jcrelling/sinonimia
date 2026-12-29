@@ -36,6 +36,7 @@
    "nombre": "Tinamus undulatus",
    "carril": "Tinamus",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Coenraad Jacob Temminck",
    "decision": "1815",
    "resumen": {
@@ -92,6 +93,7 @@
    "carril": "Cryptura",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Louis Pierre Vieillot",
    "decision": "1819",
    "resumen": {
@@ -142,6 +144,7 @@
    "nombre": "Crypturus undulatus",
    "carril": "Crypturus",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Johann Georg Wagler",
    "decision": "1827",
    "resumen": {
@@ -193,6 +196,7 @@
    "nombre": "Crypturus undulatus",
    "carril": "Crypturus",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Lord Brabourne & Charles Chubb",
    "decision": "1914",
    "hermanas": [
@@ -257,6 +261,7 @@
    "nombre": "Crypturornis undulatus",
    "carril": "Crypturornis",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Charles Hellmayr",
    "decision": "1929",
    "hermanas": [
@@ -310,6 +315,7 @@
    "nombre": "Crypturellus undulatus",
    "carril": "Crypturellus",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Elsie Naumburg & Alfred Laubmann",
    "decision": "1930",
    "resumen": {
@@ -361,6 +367,7 @@
    "carril": "Tinamus",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Sara Bertelli, Francisca Almeida & Norberto Giannini",
    "decision": {
     "es": "Publicado en 2025. El SACC lo rechazó entre diciembre de 2025 y el 2 de marzo de 2026",

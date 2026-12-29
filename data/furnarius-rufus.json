@@ -32,6 +32,7 @@
    "nombre": "Merops rufus",
    "carril": "Merops",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Johann Friedrich Gmelin",
    "decision": "1788",
    "resumen": {
@@ -87,6 +88,7 @@
    "nombre": "Furnarius rufus",
    "carril": "Furnarius",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Louis Pierre Vieillot",
    "decision": {
     "es": "1816 (género) y 1817 (nombre completo)",
@@ -156,6 +158,7 @@
    "carril": "Opetiorhynchus",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Coenraad Jacob Temminck",
    "decision": {
     "es": "1820 (género)",
@@ -224,6 +227,7 @@
    "nombre": "Furnarius rufus",
    "carril": "Furnarius",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": {
     "es": "Charles Hellmayr, solo y con Auguste Ménégaux",
     "en": "Charles Hellmayr, alone and with Auguste Ménégaux",

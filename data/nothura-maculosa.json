@@ -31,6 +31,7 @@
    "nombre": "Tinamus maculosus",
    "carril": "Tinamus",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Coenraad Jacob Temminck",
    "decision": "1815",
    "resumen": {
@@ -86,6 +87,7 @@
    "nombre": "Nothura maculosa",
    "carril": "Nothura",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "George Robert Gray",
    "decision": "1844",
    "resumen": {
@@ -140,6 +142,7 @@
    "nombre": "Nothura maculosa",
    "carril": "Nothura",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Alfred Laubmann",
    "decision": "1934",
    "hermanas": [
@@ -192,6 +195,7 @@
    "nombre": "Nothura maculosa",
    "carril": "Nothura",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Boardman Conover",
    "decision": "1950",
    "hermanas": [
@@ -245,6 +249,7 @@
    "nombre": "Nothura maculosa",
    "carril": "Nothura",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": {
     "es": "SACC, y luego eBird/Clements",
     "en": "SACC, then eBird/Clements",

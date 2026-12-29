@@ -35,6 +35,7 @@
    "nombre": "Tinamus obsoletus",
    "carril": "Tinamus",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Coenraad Jacob Temminck",
    "decision": "1815",
    "resumen": {
@@ -96,6 +97,7 @@
    "carril": "Cryptura",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Louis Pierre Vieillot",
    "decision": "1819",
    "resumen": {
@@ -141,6 +143,7 @@
    "nombre": "Crypturus obsoletus",
    "carril": "Crypturus",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Martin Lichtenstein",
    "decision": "1823",
    "resumen": {
@@ -192,6 +195,7 @@
    "nombre": "Crypturus obsoletus",
    "carril": "Crypturus",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Lord Brabourne & Charles Chubb",
    "decision": "1914",
    "hermanas": [
@@ -246,6 +250,7 @@
    "nombre": "Crypturellus obsoletus",
    "carril": "Crypturellus",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "John T. Zimmer",
    "decision": "1930",
    "resumen": {
@@ -292,6 +297,7 @@
    "nombre": "Crypturellus obsoletus",
    "carril": "Crypturellus",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "James L. Peters",
    "decision": "1931",
    "hermanas": [
@@ -341,6 +347,7 @@
    "nombre": "Crypturellus obsoletus",
    "carril": "Crypturellus",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Charles Hellmayr & Boardman Conover",
    "decision": "1942",
    "hermanas": [
@@ -391,6 +398,7 @@
    "carril": "Tinamus",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Sara Bertelli, Francisca Almeida & Norberto Giannini",
    "decision": {
     "es": "Publicado en 2025. El SACC lo rechazó entre diciembre de 2025 y el 2 de marzo de 2026",

@@ -37,6 +37,7 @@
    "nombre": "Anas carunculata",
    "carril": "Anas",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Martin Lichtenstein",
    "decision": "1819",
    "resumen": {
@@ -93,6 +94,7 @@
    "carril": "Sarkidiornis",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Thomas Campbell Eyton",
    "decision": "1838",
    "resumen": {
@@ -143,6 +145,7 @@
    "nombre": "Sarcidiornis carunculata",
    "carril": "Sarkidiornis",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Philip Lutley Sclater & Osbert Salvin",
    "decision": "1876",
    "resumen": {
@@ -194,6 +197,7 @@
    "nombre": "Sarkidiornis sylvicola",
    "carril": "Sarkidiornis",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Hermann von Ihering & Rodolpho von Ihering",
    "decision": "1907",
    "resumen": {
@@ -253,6 +257,7 @@
    "nombre": "Sarkidiornis melanotos",
    "carril": "S. melanotos",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Jean Delacour & Ernst Mayr",
    "decision": "1945",
    "hermanas": [
@@ -324,6 +329,7 @@
    "nombre": "Sarkidiornis sylvicola",
    "carril": "Sarkidiornis",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Clements/eBird",
    "decision": {
     "es": "Agosto de 2018",

@@ -32,6 +32,7 @@
    "nombre": "Rhynchotus ornatus",
    "carril": "Rhynchotus",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "George Robert Gray",
    "decision": "1867",
    "resumen": {
@@ -87,6 +88,7 @@
    "nombre": "Nothoprocta ornata",
    "carril": "Nothoprocta",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Philip Sclater & Osbert Salvin",
    "decision": "1873",
    "resumen": {
@@ -128,6 +130,7 @@
    "nombre": "Nothoprocta ornata",
    "carril": "Nothoprocta",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Alastair Morrison",
    "decision": "1939",
    "hermanas": [
@@ -181,6 +184,7 @@
    "nombre": "Nothoprocta ornata",
    "carril": "Nothoprocta",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": {
     "es": "SACC y Clements",
     "en": "SACC and Clements",

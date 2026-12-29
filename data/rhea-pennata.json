@@ -33,6 +33,7 @@
    "nombre": "Rhea pennata",
    "carril": "R. pennata",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Alcide d'Orbigny",
    "decision": {
     "es": "A más tardar el 27 de febrero de 1837",
@@ -101,6 +102,7 @@
    "carril": "R. darwinii",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "John Gould",
    "decision": "1837",
    "resumen": {
@@ -164,6 +166,7 @@
    "nombre": "Pterocnemia pennata",
    "carril": "P. pennata",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Charles Chubb",
    "decision": "1913",
    "resumen": {
@@ -224,6 +227,7 @@
    "nombre": "Pterocnemia pennata",
    "carril": "P. pennata",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "James L. Peters",
    "decision": "1931",
    "hermanas": [
@@ -273,6 +277,7 @@
    "nombre": "Rhea pennata",
    "carril": "R. pennata",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Charles Sibley, Jon Ahlquist & Burt Monroe",
    "decision": "1990",
    "resumen": {
@@ -364,6 +369,7 @@
    "carril": "R. pennata",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": {
     "es": "Josep del Hoyo y Nigel Collar, con BirdLife International",
     "en": "Josep del Hoyo and Nigel Collar, with BirdLife International",

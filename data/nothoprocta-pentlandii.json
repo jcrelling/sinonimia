@@ -31,6 +31,7 @@
    "nombre": "Rhynchotus pentlandii",
    "carril": "Rhynchotus",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "George Robert Gray",
    "decision": "1867",
    "resumen": {
@@ -90,6 +91,7 @@
    "nombre": "Nothoprocta pentlandii",
    "carril": "Nothoprocta",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Philip Sclater & Osbert Salvin",
    "decision": "1873",
    "resumen": {
@@ -132,6 +134,7 @@
    "carril": "Nothoprocta",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Jean Cabanis",
    "decision": "1878",
    "resumen": {
@@ -197,6 +200,7 @@
    "nombre": "Nothoprocta pentlandii",
    "carril": "Nothoprocta",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "James L. Peters",
    "decision": "1931",
    "hermanas": [
@@ -241,6 +245,7 @@
    "nombre": "Nothoprocta pentlandii",
    "carril": "Nothoprocta",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Charles Hellmayr & Boardman Conover",
    "decision": "1942",
    "hermanas": [
@@ -304,6 +309,7 @@
    "nombre": "Nothoprocta pentlandii",
    "carril": "Nothoprocta",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": {
     "es": "Sin identificar. La referencia más antigua que encontramos es Koepcke 1968",
     "en": "Not identified. The oldest reference we have found is Koepcke 1968",

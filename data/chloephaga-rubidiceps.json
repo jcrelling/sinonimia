@@ -31,6 +31,7 @@
    "nombre": "Chloephaga rubidiceps",
    "carril": "Chloephaga",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Philip Lutley Sclater",
    "decision": {
     "es": "Tomo de 1860, publicado en 1861 según AviList",
@@ -85,6 +86,7 @@
    "carril": "Chloetrophus",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Henry M. Bannister",
    "decision": "1870",
    "resumen": {
@@ -131,6 +133,7 @@
    "carril": "Bernicla",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Philip Lutley Sclater & Osbert Salvin",
    "decision": "1876",
    "resumen": {
@@ -178,6 +181,7 @@
    "carril": "Chloephaga",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Mariana Bulgarella et al.",
    "decision": {
     "es": "En línea en abril de 2013, en la revista en 2014",

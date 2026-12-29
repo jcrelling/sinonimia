@@ -34,6 +34,7 @@
    "nombre": "Anas melancorypha",
    "carril": "Anas",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Juan Ignacio Molina",
    "decision": "1782",
    "resumen": {
@@ -89,6 +90,7 @@
    "carril": "Anas",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Johann Friedrich Gmelin",
    "decision": "1789",
    "resumen": {
@@ -150,6 +152,7 @@
    "carril": "Sthenelus",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Leonhard Stejneger",
    "decision": "1882",
    "resumen": {
@@ -209,6 +212,7 @@
    "nombre": "Cygnus melancoryphus",
    "carril": "Cygnus",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Tommaso Salvadori",
    "decision": "1895",
    "resumen": {
@@ -260,6 +264,7 @@
    "nombre": "Cygnus melancoryphus",
    "carril": "Cygnus",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Normand David & Michel Gosselin",
    "decision": "2002",
    "resumen": {

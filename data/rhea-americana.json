@@ -31,6 +31,7 @@
    "nombre": "Struthio americanus",
    "carril": "Struthio",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Carl Linnaeus",
    "decision": "1758",
    "resumen": {
@@ -82,6 +83,7 @@
    "carril": "Struthio",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Carl Linnaeus",
    "decision": "1766",
    "resumen": {
@@ -127,6 +129,7 @@
    "nombre": "Rhea americana",
    "carril": "Rhea",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "John Latham",
    "decision": "1790",
    "resumen": {
@@ -182,6 +185,7 @@
    "nombre": "Rhea americana",
    "carril": "Rhea",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Othmar Reiser",
    "decision": "1925",
    "hermanas": [

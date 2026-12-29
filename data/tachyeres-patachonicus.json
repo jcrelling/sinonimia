@@ -30,6 +30,7 @@
    "nombre": "Micropterus patachonicus",
    "carril": "Micropterus",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Phillip Parker King",
    "decision": {
     "es": "Presentada en diciembre de 1830, publicada en 1831",
@@ -98,6 +99,7 @@
    "nombre": "Micropterus cinereus",
    "carril": "Micropterus",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Robert O. Cunningham",
    "decision": "1871",
    "hermanas": [
@@ -146,6 +148,7 @@
    "nombre": "Tachyeres cinereus",
    "carril": "Tachyeres",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Richard Owen",
    "decision": "1875",
    "resumen": {
@@ -201,6 +204,7 @@
    "nombre": "Tachyeres patachonicus",
    "carril": "Tachyeres",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Frans Ernst Blaauw",
    "decision": {
     "es": "1916. Lo había adelantado en 1912",
@@ -267,6 +271,7 @@
    "nombre": "Tachyeres patachonicus",
    "carril": "Tachyeres",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": {
     "es": "Comisión Internacional de Nomenclatura Zoológica",
     "en": "International Commission on Zoological Nomenclature",

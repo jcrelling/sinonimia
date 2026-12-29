@@ -29,6 +29,7 @@
    "nombre": "Rhynchotus maculicollis",
    "carril": "R. maculicollis",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "George Robert Gray",
    "decision": "1867",
    "resumen": {
@@ -83,6 +84,7 @@
    "nombre": "Rhynchotus rufescens",
    "carril": "R. rufescens",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Alfred Laubmann",
    "decision": "1930",
    "hermanas": [
@@ -140,6 +142,7 @@
    "nombre": "Rhynchotus maculicollis",
    "carril": "R. maculicollis",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": {
     "es": "SACC, y luego Clements",
     "en": "SACC, then Clements",

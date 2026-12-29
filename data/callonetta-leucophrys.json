@@ -36,6 +36,7 @@
    "nombre": "Anas leucophrys",
    "carril": "Anas",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Louis Pierre Vieillot",
    "decision": "1816",
    "resumen": {
@@ -97,6 +98,7 @@
    "carril": "Anas",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Louis Pierre Vieillot",
    "decision": "1816",
    "resumen": {
@@ -143,6 +145,7 @@
    "carril": "Querquedula",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "George Robert Gray",
    "decision": "1844",
    "resumen": {
@@ -195,6 +198,7 @@
    "carril": "Nettion",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Tommaso Salvadori",
    "decision": "1895",
    "resumen": {
@@ -241,6 +245,7 @@
    "nombre": "Anas leucophrys",
    "carril": "Anas",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "John C. Phillips",
    "decision": "1923",
    "resumen": {
@@ -286,6 +291,7 @@
    "nombre": "Callonetta leucophrys",
    "carril": "Callonetta",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Paul A. Johnsgard",
    "decision": "1979",
    "resumen": {

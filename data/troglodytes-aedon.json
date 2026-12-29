@@ -30,7 +30,8 @@
 "tipo":"original",
 "nombre":"Troglodytes aedon",
 "carril":"T. aedon",
-"estado":"respaldo",
+"estado": "respaldo",
+"evidencia": "original",
 "autoridad":"Louis Pierre Vieillot",
 "decision":"1809",
 "resumen":{
@@ -51,7 +52,8 @@
 "tipo":"revision",
 "nombre":"Troglodytes aedon",
 "carril":"T. aedon",
-"estado":"respaldo",
+"estado": "respaldo",
+"evidencia": "original",
 "autoridad":"Harry C. Oberholser",
 "decision":"1904",
 "resumen":{
@@ -71,7 +73,8 @@
 "tipo":"lump",
 "nombre":"Troglodytes aedon",
 "carril":"T. aedon",
-"estado":"respaldo",
+"estado": "respaldo",
+"evidencia": "original",
 "autoridad":"Raymond A. Paynter Jr.",
 "decision":{
  "es":"29 de marzo de 1957",
@@ -95,7 +98,8 @@
 "tipo":"revision",
 "nombre":"Troglodytes aedon",
 "carril":"T. aedon",
-"estado":"respaldo",
+"estado": "respaldo",
+"evidencia": "original",
 "autoridad":{
  "es":"ICZN, la comisión que regula los nombres de los animales",
  "en":"ICZN, the commission that regulates animal names",
@@ -121,7 +125,8 @@
 "tipo":"split",
 "nombre":"Troglodytes aedon",
 "carril":"T. aedon",
-"estado":"respaldo",
+"estado": "respaldo",
+"evidencia": "original",
 "autoridad":"SACC",
 "decision":{
  "es":"19 de noviembre de 2012",
@@ -149,7 +154,8 @@
 "tipo":"split",
 "nombre":"Troglodytes aedon",
 "carril":"T. aedon",
-"estado":"respaldo",
+"estado": "respaldo",
+"evidencia": "original",
 "autoridad":{
  "es":"NACC, el comité de Norteamérica, y eBird/Clements",
  "en":"NACC, the North American committee, and eBird/Clements",

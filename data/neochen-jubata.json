@@ -38,6 +38,7 @@
    "nombre": "Anser jubatus",
    "carril": "Anser",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Johann Baptist von Spix",
    "decision": "1825",
    "resumen": {
@@ -92,6 +93,7 @@
    "nombre": "Chenalopex jubatus",
    "carril": "Chenalopex",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Johann Georg Wagler",
    "decision": "1832",
    "resumen": {
@@ -147,6 +149,7 @@
    "nombre": "Alopochen jubata",
    "carril": "Alopochen",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Leonhard Stejneger",
    "decision": "1885",
    "resumen": {
@@ -211,6 +214,7 @@
    "nombre": "Neochen jubata",
    "carril": "Neochen",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Harry C. Oberholser",
    "decision": "1918",
    "resumen": {
@@ -261,6 +265,7 @@
    "nombre": "Oressochen jubatus",
    "carril": "Oressochen",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "SACC",
    "decision": {
     "es": "2 de diciembre de 2014",
@@ -335,7 +340,7 @@
       "en": "NACC, results of the 2019 proposals",
       "pt": "NACC, resultados das propostas de 2019"
      },
-     "u": "https://americanornithology.org/nacc/current-prior-proposals/2019-proposals/",
+     "u": "https://americanornithology.org/about/committees/nacc/current-prior-proposals/2019-proposals/",
      "v": true
     },
     {
@@ -344,7 +349,7 @@
       "en": "NACC, comments on proposal 2019-B-1",
       "pt": "NACC, comentários sobre a proposta 2019-B-1"
      },
-     "u": "https://americanornithology.org/nacc/current-prior-proposals/2019-proposals/comments-2019-b/",
+     "u": "https://americanornithology.org/about/committees/nacc/current-prior-proposals/2019-proposals/comments-2019-b/",
      "v": true
     },
     {
@@ -437,7 +442,7 @@
       "en": "eBird, taxonomy v2026",
       "pt": "eBird, taxonomia v2026"
      },
-     "u": "https://api.ebird.org/v2/ref/taxonomy/ebird?fmt=json&species=origoo1,andgoo1",
+     "u": "https://ebird.org/species/origoo1",
      "v": true
     },
     {

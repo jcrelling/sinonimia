@@ -33,6 +33,7 @@
    "nombre": "Anas picta",
    "carril": "Anas",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Johann Friedrich Gmelin",
    "decision": "1789",
    "resumen": {
@@ -94,6 +95,7 @@
    "carril": "Chloephaga",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Thomas Campbell Eyton",
    "decision": "1838",
    "resumen": {
@@ -155,6 +157,7 @@
    "carril": "Bernicla",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Rudolph Amandus Philippi & Luis Landbeck",
    "decision": "1862",
    "resumen": {
@@ -214,6 +217,7 @@
    "nombre": "Chloephaga picta",
    "carril": "Chloephaga",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Charles Hellmayr",
    "decision": "1932",
    "hermanas": [
@@ -267,6 +271,7 @@
    "nombre": "Chloephaga picta",
    "carril": "Chloephaga",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Check-list of Birds of the World",
    "decision": "1979",
    "resumen": {

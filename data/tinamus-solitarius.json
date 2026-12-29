@@ -32,6 +32,7 @@
    "nombre": "Cryptura solitaria",
    "carril": "Cryptura",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Louis Pierre Vieillot",
    "decision": "1819",
    "resumen": {
@@ -87,6 +88,7 @@
    "nombre": "Tinamus solitarius",
    "carril": "Tinamus",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Louis Pierre Vieillot",
    "decision": "1820",
    "resumen": {
@@ -133,6 +135,7 @@
    "carril": "Tinamus",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "George Robert Gray",
    "decision": "1867",
    "resumen": {
@@ -178,6 +181,7 @@
    "nombre": "Tinamus solitarius",
    "carril": "Tinamus",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Charles Hellmayr & Boardman Conover",
    "decision": "1942",
    "resumen": {
@@ -233,6 +237,7 @@
    "carril": "Pezus",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Sara Bertelli, Francisca Almeida & Norberto Giannini",
    "decision": {
     "es": "Publicado en 2025. El SACC lo rechazó entre diciembre de 2025 y el 2 de marzo de 2026",

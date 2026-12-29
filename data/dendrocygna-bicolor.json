@@ -41,6 +41,7 @@
    "nombre": "Anas bicolor",
    "carril": "Anas",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Louis Pierre Vieillot",
    "decision": "1816",
    "resumen": {
@@ -102,6 +103,7 @@
    "carril": "Anas",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Maximilian zu Wied-Neuwied",
    "decision": "1820",
    "resumen": {
@@ -162,6 +164,7 @@
    "carril": "Dendrocygna",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Gustav Hartlaub",
    "decision": "1844",
    "resumen": {
@@ -227,6 +230,7 @@
    "nombre": "Dendrocygna bicolor",
    "carril": "Dendrocygna",
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Frank M. Chapman",
    "decision": "1917",
    "resumen": {

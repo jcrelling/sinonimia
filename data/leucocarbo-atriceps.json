@@ -32,6 +32,7 @@
    "nombre": "Phalacrocorax atriceps",
    "carril": "Phalacrocorax",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Phillip Parker King",
    "decision": "1828",
    "resumen": {
@@ -78,6 +79,7 @@
    "carril": "P. imperialis",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Phillip Parker King",
    "decision": "1831",
    "resumen": {
@@ -115,6 +117,7 @@
    "nombre": "Phalacrocorax atriceps",
    "carril": "Phalacrocorax",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": {
     "es": "Charles Hellmayr y Boardman Conover",
     "en": "Charles Hellmayr and Boardman Conover",
@@ -158,6 +161,7 @@
    "nombre": "Phalacrocorax atriceps",
    "carril": "Phalacrocorax",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": {
     "es": "Jean Dorst y Jean-Louis Mougin",
     "en": "Jean Dorst and Jean-Louis Mougin",
@@ -207,6 +211,7 @@
    "carril": "Notocarbo",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Douglas Siegel-Causey",
    "decision": "1988",
    "resumen": {
@@ -564,6 +569,7 @@
    "nombre": "Leucocarbo atriceps",
    "carril": "Leucocarbo",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "AviList",
    "decision": {
     "es": "Debate entre mayo y junio de 2023. Publicada en junio de 2025",

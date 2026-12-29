@@ -32,6 +32,7 @@
    "nombre": "Tinamotis pentlandii",
    "carril": "Tinamotis",
    "estado": "respaldo",
+   "evidencia": "original",
    "autoridad": "Nicholas Aylward Vigors",
    "decision": {
     "es": "16 de enero de 1837",
@@ -91,6 +92,7 @@
    "carril": "Eudromia",
    "paralelo": true,
    "estado": "respaldo",
+   "evidencia": "posteriores",
    "autoridad": "Alcide d'Orbigny",
    "decision": {
     "es": "1839 o después",
