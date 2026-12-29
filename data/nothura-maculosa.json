@@ -1,0 +1,339 @@
+{
+ "slug": "nothura-maculosa",
+ "nombre": "Nothura maculosa",
+ "comunes": {
+  "en": "Spotted Nothura",
+  "es": "Tinamú manchado",
+  "es_AR": "Inambú Campestre",
+  "es_BO": "Inambú Campestre",
+  "es_EC": "Inambú Campestre",
+  "es_ES": "Tinamú manchado",
+  "es_MX": "Tinamú manchado",
+  "es_PY": "Perdiz chica",
+  "es_UY": "Perdiz",
+  "pt_BR": "codorna-amarela",
+  "pt_PT": "Codorna-amarela",
+  "fr": "Tinamou tacheté",
+  "de": "Fleckentinamu"
+ },
+ "familia": "Tinamidae",
+ "imagen": "nothura-maculosa.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Nothura",
+  "Tinamus"
+ ],
+ "cambios": [
+  {
+   "anio": "1815",
+   "tipo": "original",
+   "nombre": "Tinamus maculosus",
+   "carril": "Tinamus",
+   "estado": "respaldo",
+   "autoridad": "Coenraad Jacob Temminck",
+   "decision": "1815",
+   "ebird": null,
+   "resumen": {
+    "es": "Temminck la describe a partir del «Ynambuí» que Azara había observado en Paraguay.",
+    "en": "Temminck describes it from the “Ynambuí” that Azara had observed in Paraguay.",
+    "pt": "Temminck a descreve a partir do “Ynambuí” que Azara havia observado no Paraguai."
+   },
+   "detalle": {
+    "es": "También tuvo a la vista dos ejemplares del museo de París, sin procedencia. La localidad tipo quedó restringida después a Bernalcué, cerca de Asunción. Vieillot describió la misma ave en 1819 como *Cryptura fasciata*, también a partir de Azara, y Lichtenstein la llamó *Crypturus maculosus* en 1823.",
+    "en": "He also had two specimens from the Paris museum in view, without provenance. The type locality was later restricted to Bernalcué, near Asunción. Vieillot described the same bird in 1819 as *Cryptura fasciata*, also from Azara, and Lichtenstein called it *Crypturus maculosus* in 1823.",
+    "pt": "Também teve em vista dois exemplares do museu de Paris, sem procedência. A localidade-tipo foi depois restrita a Bernalcué, perto de Assunção. Vieillot descreveu a mesma ave em 1819 como *Cryptura fasciata*, também a partir de Azara, e Lichtenstein a chamou de *Crypturus maculosus* em 1823."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Leímos la página donde Temminck presenta el nombre, no el resto de la descripción. Ahí no explica por qué lo eligió.",
+    "en": "We read the page where Temminck introduces the name, not the rest of the description. There he does not explain why he chose it.",
+    "pt": "Lemos a página em que Temminck apresenta o nome, não o resto da descrição. Ali ele não explica por que o escolheu."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 102",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 102",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 102"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 559",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Temminck 1815, Histoire naturelle générale des pigeons et des gallinacés, tomo 3, p. 557",
+     "u": "https://www.biodiversitylibrary.org/item/148605#page/571/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1844",
+   "tipo": "genero",
+   "nombre": "Nothura maculosa",
+   "carril": "Nothura",
+   "estado": "respaldo",
+   "autoridad": "George Robert Gray",
+   "decision": "1844",
+   "ebird": null,
+   "resumen": {
+    "es": "Pasa al género *Nothura* y toma el nombre que lleva hoy.",
+    "en": "It moves to the genus *Nothura* and takes the name it bears today.",
+    "pt": "Passa para o gênero *Nothura* e toma o nome que leva hoje."
+   },
+   "detalle": {
+    "es": "El género lo había creado Wagler en 1827, para tinamúes sin cola visible. Wagler puso ahí a esta ave, pero con un nombre de Spix, *medius*, aunque reconocía que era la misma que la de Temminck. En la descripción de otra especie, en la p. 300, la menciona al pasar como *Nothura maculosa*. Swainson la llamó *Nothurus maculosus* en 1837. Como nombre propio de la especie, el uso más antiguo que registra Salvadori es el de Gray, en 1844.",
+    "en": "Wagler had created the genus in 1827, for tinamous without a visible tail. Wagler placed this bird there, but under a name by Spix, *medius*, although he recognized it was the same as Temminck's. In the account of another species, on p. 300, he mentions it in passing as *Nothura maculosa*. Swainson called it *Nothurus maculosus* in 1837. As the species' own name, the oldest use Salvadori records is Gray's, in 1844.",
+    "pt": "O gênero havia sido criado por Wagler em 1827, para inambus sem cauda visível. Wagler colocou ali esta ave, mas com um nome de Spix, *medius*, embora reconhecesse que era a mesma de Temminck. Na descrição de outra espécie, na p. 300, a menciona de passagem como *Nothura maculosa*. Swainson a chamou de *Nothurus maculosus* em 1837. Como nome próprio da espécie, o uso mais antigo que Salvadori registra é o de Gray, em 1844."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos los trabajos de Gray.",
+    "en": "We have not opened Gray's works.",
+    "pt": "Não abrimos os trabalhos de Gray."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 558-560",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Wagler 1827, Systema avium, género Nothura, p. 299-300",
+     "u": "https://www.biodiversitylibrary.org/page/54130817",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 95",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 95",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 95"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": "G. R. Gray 1844, List of the specimens of birds in the collection of the British Museum, parte 3, p. 53",
+     "v": false
+    },
+    {
+     "t": "Swainson 1837, On the natural history and classification of birds, vol. 2, p. 345",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1934",
+   "tipo": "lump",
+   "nombre": "Nothura maculosa",
+   "carril": "Nothura",
+   "estado": "respaldo",
+   "autoridad": "Alfred Laubmann",
+   "decision": "1934",
+   "ebird": null,
+   "hermanas": [
+    "Nothura darwinii"
+   ],
+   "resumen": {
+    "es": "El inambú pálido pasa a considerarse una forma del inambú campestre.",
+    "en": "Darwin's Nothura comes to be considered a form of the Spotted Nothura.",
+    "pt": "A codorna de Darwin passa a ser considerada uma forma da codorna-amarela."
+   },
+   "detalle": {
+    "es": "Lo sabemos por Hellmayr y Conover, que en 1942 siguieron a Laubmann. Peters todavía las había tratado como dos especies en 1931, aunque ya ponía en *maculosa* a las formas de Perú y Bolivia que hoy se incluyen en *darwinii*.",
+    "en": "We know this through Hellmayr and Conover, who followed Laubmann in 1942. Peters had still treated them as two species in 1931, although he already placed in *maculosa* the forms from Peru and Bolivia that are now included in *darwinii*.",
+    "pt": "Sabemos disso por Hellmayr e Conover, que em 1942 seguiram Laubmann. Peters ainda as havia tratado como duas espécies em 1931, embora já colocasse em *maculosa* as formas do Peru e da Bolívia que hoje se incluem em *darwinii*."
+   },
+   "motivo": {
+    "es": "Hellmayr y Conover explican que las aves del oeste argentino, *salvadorii*, son intermedias y conectan a las del este con las patagónicas.",
+    "en": "Hellmayr and Conover explain that the birds of western Argentina, *salvadorii*, are intermediate and link the eastern birds with the Patagonian ones.",
+    "pt": "Hellmayr e Conover explicam que as aves do oeste argentino, *salvadorii*, são intermediárias e ligam as do leste às patagônicas."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 95-104",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 95-104",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 95-104"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 26-27",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": "Conover 1950, A study of the spotted tinamous, Fieldiana Zoology 31, p. 343-344",
+     "u": "https://archive.org/details/studyofspottedti3137cono",
+     "v": true
+    },
+    {
+     "t": "Laubmann 1934, Verhandlungen der Ornithologischen Gesellschaft in Bayern 20, p. 280-282",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1950",
+   "tipo": "split",
+   "nombre": "Nothura maculosa",
+   "carril": "Nothura",
+   "estado": "respaldo",
+   "autoridad": "Boardman Conover",
+   "decision": "1950",
+   "ebird": null,
+   "hermanas": [
+    "Nothura darwinii",
+    "Nothura chacoensis"
+   ],
+   "resumen": {
+    "es": "Conover separa dos aves que estaban unidas a esta: el inambú pálido y una forma del Chaco paraguayo.",
+    "en": "Conover splits two birds that were lumped with this one: Darwin's Nothura and a form from the Paraguayan Chaco.",
+    "pt": "Conover separa duas aves que estavam unidas a esta: a codorna de Darwin e uma forma do Chaco paraguaio."
+   },
+   "detalle": {
+    "es": "La del Chaco la había descrito él mismo en 1937 como subespecie, *Nothura maculosa chacoensis*. En 1950 la pasó a especie con dudas: la consideraba, por lo menos, una especie en formación. Admitía que las dos áreas quizá se superponen un poco y que dos ejemplares podrían ser híbridos.",
+    "en": "He had described the Chaco form himself in 1937 as a subspecies, *Nothura maculosa chacoensis*. In 1950 he raised it to species with doubts: he considered it, at the least, a species in the making. He admitted that the two ranges may overlap slightly and that two specimens could be hybrids.",
+    "pt": "A do Chaco ele mesmo havia descrito em 1937 como subespécie, *Nothura maculosa chacoensis*. Em 1950 a elevou a espécie com dúvidas: considerava-a, no mínimo, uma espécie em formação. Admitia que as duas áreas talvez se sobreponham um pouco e que dois exemplares poderiam ser híbridos."
+   },
+   "motivo": {
+    "es": "Al inambú pálido lo separó porque convive con este en el valle del Río Negro y tiene patas más cortas y otro color. A la forma del Chaco, porque su área se encuentra de golpe con la de este y no vio una zona de transición.",
+    "en": "He separated Darwin's Nothura because it lives alongside this one in the Río Negro valley and has shorter legs and a different color. He separated the Chaco form because its range meets this one's abruptly and he saw no zone of transition.",
+    "pt": "Separou a codorna de Darwin porque convive com esta no vale do Río Negro e tem pernas mais curtas e outra cor. A forma do Chaco, porque sua área se encontra bruscamente com a desta e ele não viu uma zona de transição."
+   },
+   "docs": [
+    {
+     "t": "Conover 1950, A study of the spotted tinamous, Fieldiana Zoology 31, p. 339-344, 361-362",
+     "u": "https://archive.org/details/studyofspottedti3137cono",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 98-99",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 98-99",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 98-99"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 782",
+      "en": "SACC, proposal 782",
+      "pt": "SACC, proposta 782"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop782.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2019",
+   "tipo": "lump",
+   "nombre": "Nothura maculosa",
+   "carril": "Nothura",
+   "estado": "respaldo",
+   "autoridad": {
+    "es": "SACC, y luego eBird/Clements",
+    "en": "SACC, then eBird/Clements",
+    "pt": "SACC, e depois eBird/Clements"
+   },
+   "decision": {
+    "es": "SACC: 1 de julio de 2018",
+    "en": "SACC: July 1, 2018",
+    "pt": "SACC: 1.º de julho de 2018"
+   },
+   "ebird": {
+    "es": "v2019, agosto de 2019",
+    "en": "v2019, August 2019",
+    "pt": "v2019, agosto de 2019"
+   },
+   "hermanas": [
+    "Nothura chacoensis"
+   ],
+   "resumen": {
+    "es": "La forma del Chaco paraguayo vuelve a ser una subespecie.",
+    "en": "The form from the Paraguayan Chaco becomes a subspecies again.",
+    "pt": "A forma do Chaco paraguaio volta a ser uma subespécie."
+   },
+   "detalle": {
+    "es": "No todos la habían aceptado como especie: Short ya la trataba como subespecie en 1975. El SACC aprobó unirla con la propuesta 782, de Floyd Hayes. Clements dice que la unió de acuerdo con el SACC. AviList mantuvo la decisión desde su primera versión, en 2025.",
+    "en": "Not everyone had accepted it as a species: Short already treated it as a subspecies in 1975. SACC approved the lump with proposal 782, by Floyd Hayes. Clements says it lumped it in accord with SACC. AviList has kept the decision since its first version, in 2025.",
+    "pt": "Nem todos a haviam aceitado como espécie: Short já a tratava como subespécie em 1975. O SACC aprovou uni-la com a proposta 782, de Floyd Hayes. Clements diz que a uniu de acordo com o SACC. O AviList manteve a decisão desde sua primeira versão, em 2025."
+   },
+   "motivo": {
+    "es": "Hayes y sus colegas no encontraron ningún lugar donde vivan las dos formas. Tampoco hallaron diferencias de tamaño, y el canto es casi igual.",
+    "en": "Hayes and his colleagues found no place where both forms live. They found no differences in size either, and the song is almost the same.",
+    "pt": "Hayes e seus colegas não encontraram nenhum lugar onde vivam as duas formas. Também não acharam diferenças de tamanho, e o canto é quase igual."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 782",
+      "en": "SACC, proposal 782",
+      "pt": "SACC, proposta 782"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop782.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista de propuestas",
+      "en": "SACC, proposal roster",
+      "pt": "SACC, lista de propostas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCproproster.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements: correcciones de agosto de 2019",
+      "en": "Clements: August 2019 corrections",
+      "pt": "Clements: correções de agosto de 2019"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/overview-august-2019/updates-corrections-august-2019/",
+     "v": true
+    },
+    {
+     "t": "Hayes et al. 2018, Zootaxa 4392: 347-360",
+     "u": "https://doi.org/10.11646/zootaxa.4392.2.7",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList, caso 103 de 2025: unir Nothura chacoensis",
+      "en": "AviList, 2025 case 103: lump Nothura chacoensis",
+      "pt": "AviList, caso 103 de 2025: unir Nothura chacoensis"
+     },
+     "u": "https://github.com/aviantaxonomy/Proposals-Public/blob/main/v2025/taxonomic/issues/103.md",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: resumen de la decisión 2025-0103",
+      "en": "AviList v2026, explorer: summary of decision 2025-0103",
+      "pt": "AviList v2026, explorador: resumo da decisão 2025-0103"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

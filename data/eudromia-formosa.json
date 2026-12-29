@@ -1,0 +1,354 @@
+{
+ "slug": "eudromia-formosa",
+ "nombre": "Eudromia formosa",
+ "comunes": {
+  "en": "Quebracho Crested Tinamou",
+  "es": "Martineta chaqueña",
+  "es_AR": "Martineta Chaqueña",
+  "es_BO": "Perdiz Chaqueña",
+  "es_CR": "Tinamú Crestado Chaqueño",
+  "es_EC": "Martineta Chaqueña",
+  "es_ES": "Martineta chaqueña",
+  "es_MX": "Tinamú Crestado Chaqueño",
+  "es_PY": "Copetona",
+  "es_UY": "Martineta Chaqueña",
+  "fr": "Tinamou superbe",
+  "de": "Schmucktinamu"
+ },
+ "familia": "Tinamidae",
+ "imagen": "eudromia-formosa.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "E. formosa",
+  "E. elegans",
+  "C. elegans",
+  "C. formosus"
+ ],
+ "cambios": [
+  {
+   "anio": "1905",
+   "tipo": "original",
+   "nombre": "Calopezus formosus",
+   "carril": "C. formosus",
+   "estado": "respaldo",
+   "autoridad": "Miguel Lillo",
+   "decision": {
+    "es": "Julio de 1905",
+    "en": "July 1905",
+    "pt": "Julho de 1905"
+   },
+   "ebird": null,
+   "resumen": {
+    "es": "Lillo la describe en Tucumán como especie nueva, en el género que se usaba entonces para las martinetas.",
+    "en": "Lillo describes it in Tucumán as a new species, in the genus then used for the crested tinamous.",
+    "pt": "Lillo a descreve em Tucumán como espécie nova, no gênero que se usava então para as martinetas."
+   },
+   "detalle": {
+    "es": "Lillo la dio a conocer en una lista de aves de Tucumán, con ejemplares del este de esa provincia y del límite con Santiago del Estero. En 1913, Dabbene y Lillo señalaron como tipo una hembra de Isca Yacu, ya en Santiago del Estero. *Calopezus* era un reemplazo de *Eudromia* que más tarde resultó innecesario. Según Capllonch y Lobo Allende, la primera descripción no alcanzaba para distinguirla de la martineta común; Dabbene y Lillo la volvieron a describir en 1913, con una lámina. Ahí la distinguen por ser más grande, por tener las partes inferiores casi uniformes y por las manchas negras grandes en alas, pecho y parte delantera del cuello. También admiten que podría ser solo una forma geográfica de *elegans*.",
+    "en": "Lillo made it known in a list of the birds of Tucumán, with specimens from the east of that province and the border with Santiago del Estero. In 1913 Dabbene and Lillo gave as the type a female from Isca Yacu, already in Santiago del Estero. *Calopezus* was a replacement for *Eudromia* that later proved unnecessary. According to Capllonch and Lobo Allende, the first description was not enough to tell it apart from the elegant crested tinamou; Dabbene and Lillo described it again in 1913, with a plate. There they tell it apart by its larger size, its almost uniform underparts and the large black spots on wings, breast and front of the neck. They also admit it might be only a geographic form of *elegans*.",
+    "pt": "Lillo a deu a conhecer em uma lista de aves de Tucumán, com exemplares do leste dessa província e do limite com Santiago del Estero. Em 1913, Dabbene e Lillo apontaram como tipo uma fêmea de Isca Yacu, já em Santiago del Estero. *Calopezus* era um substituto de *Eudromia* que mais tarde se mostrou desnecessário. Segundo Capllonch e Lobo Allende, a primeira descrição não bastava para distingui-la da martineta comum; Dabbene e Lillo voltaram a descrevê-la em 1913, com uma lâmina. Ali a distinguem por ser maior, por ter as partes inferiores quase uniformes e pelas manchas pretas grandes nas asas, no peito e na frente do pescoço. Também admitem que poderia ser apenas uma forma geográfica de *elegans*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la descripción original, así que no sabemos si el autor explica su decisión.",
+    "en": "We have not opened the original description, so we do not know whether the author explains the decision.",
+    "pt": "Não abrimos a descrição original, por isso não sabemos se o autor explica sua decisão."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 108, 112",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 108, 112",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 108, 112"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": "Capllonch & Lobo Allende 2013, Nótulas Faunísticas (2.ª serie) 113",
+     "u": "https://www.fundacionazara.org.ar/img/notulas-faunisticas/tomo04/notulas-tomo-4.pdf",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Lillo 1905, Revista de Letras y Ciencias Sociales (Tucumán) 3, p. 72",
+     "v": false
+    },
+    {
+     "t": "Dabbene & Lillo 1913, Anales del Museo Nacional de Historia Natural de Buenos Aires 24, p. 190-194",
+     "u": "https://www.biodiversitylibrary.org/item/51062#page/206/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1919",
+   "tipo": "lump",
+   "nombre": "Calopezus elegans",
+   "carril": "C. elegans",
+   "estado": "respaldo",
+   "autoridad": "Charles Chubb",
+   "decision": "1919",
+   "ebird": null,
+   "hermanas": [
+    "Calopezus formosus"
+   ],
+   "resumen": {
+    "es": "La martineta chaqueña, descrita en 1905 como otra especie, pasa a ser una forma de la martineta común.",
+    "en": "The crested tinamou of the Chaco, described in 1905 as another species, becomes a form of the elegant crested tinamou.",
+    "pt": "A martineta do Chaco, descrita em 1905 como outra espécie, passa a ser uma forma da martineta comum."
+   },
+   "detalle": {
+    "es": "Chubb la nombra *Calopezus elegans formosus* al publicar un ave de Laguna Alsina. Hellmayr y Conover sostienen que esa ave estaba mal identificada, y en 1950 Conover la ubicó en otra subespecie de la martineta común. El cambio de rango, igual, quedó: Wetmore usó el mismo nombre en 1921, al compararla con un ave de San Juan, y Peters siguió la unión en su lista mundial de 1931. Steullet y Deautier, en cambio, la mantuvieron como especie en 1935. En 1913, Dabbene y Lillo habían descrito como especie otra ave de Tucumán, *Calopezus intermedius*, con rasgos de transición, y habían planteado que las dos quizá fueran formas geográficas de *elegans*. *Intermedius* también quedó como subespecie, y así sigue.",
+    "en": "Chubb names it *Calopezus elegans formosus* when publishing a bird from Laguna Alsina. Hellmayr and Conover hold that the bird was misidentified, and in 1950 Conover placed it in another subspecies of the elegant crested tinamou. The change of rank stayed all the same: Wetmore used the same name in 1921, when comparing it with a bird from San Juan, and Peters followed the lump in his 1931 world list. Steullet and Deautier, by contrast, kept it as a species in 1935. In 1913 Dabbene and Lillo had described another bird from Tucumán as a species, *Calopezus intermedius*, with transitional traits, and had suggested that both might be geographic forms of *elegans*. *Intermedius* also became a subspecies, and remains so.",
+    "pt": "Chubb a nomeia *Calopezus elegans formosus* ao publicar uma ave de Laguna Alsina. Hellmayr e Conover sustentam que essa ave estava mal identificada, e em 1950 Conover a colocou em outra subespécie da martineta comum. A mudança de nível, mesmo assim, ficou: Wetmore usou o mesmo nome em 1921, ao compará-la com uma ave de San Juan, e Peters seguiu a união em sua lista mundial de 1931. Steullet e Deautier, por outro lado, a mantiveram como espécie em 1935. Em 1913, Dabbene e Lillo haviam descrito como espécie outra ave de Tucumán, *Calopezus intermedius*, com traços de transição, e haviam sugerido que as duas talvez fossem formas geográficas de *elegans*. *Intermedius* também ficou como subespécie, e assim continua."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Ni Chubb ni Wetmore dicen por qué la tratan como subespecie. Las listas posteriores tampoco lo explican.",
+    "en": "Neither Chubb nor Wetmore says why they treat it as a subspecies. Later lists do not explain it either.",
+    "pt": "Nem Chubb nem Wetmore dizem por que a tratam como subespécie. As listas posteriores também não explicam."
+   },
+   "docs": [
+    {
+     "t": "Chubb 1919, Ibis, serie 11, vol. 1, p. 14",
+     "u": "https://www.biodiversitylibrary.org/page/16342239",
+     "v": true
+    },
+    {
+     "t": "Wetmore 1921, Three new birds of the family Tinamidae from South America, J. Washington Acad. Sci. 11: 437",
+     "u": "https://archive.org/details/biostor-144586",
+     "v": true
+    },
+    {
+     "t": "Dabbene & Lillo 1913, Anales del Museo Nacional de Historia Natural de Buenos Aires 24, p. 190-194",
+     "u": "https://www.biodiversitylibrary.org/item/51062#page/206/mode/1up",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 110-112",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 110-112",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 110-112"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": "Conover 1950, A study of the elegant tinamous, Fieldiana Zoology 31, p. 369",
+     "u": "https://archive.org/details/studyofelegantti3138cono",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 28",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": "Capllonch & Lobo Allende 2013, Nótulas Faunísticas (2.ª serie) 113",
+     "u": "https://www.fundacionazara.org.ar/img/notulas-faunisticas/tomo04/notulas-tomo-4.pdf",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1931",
+   "tipo": "genero",
+   "nombre": "Eudromia elegans",
+   "carril": "E. elegans",
+   "estado": "respaldo",
+   "autoridad": "James L. Peters",
+   "decision": "1931",
+   "ebird": null,
+   "resumen": {
+    "es": "El género vuelve a su nombre original, *Eudromia*.",
+    "en": "The genus returns to its original name, *Eudromia*.",
+    "pt": "O gênero volta ao seu nome original, *Eudromia*."
+   },
+   "detalle": {
+    "es": "Nunca se había abandonado del todo: Burmeister lo usó a fines de la década de 1880. El propio Peters había escrito *Calopezus* en 1923. En su lista mundial adoptó *Eudromia*, y desde entonces no cambió.",
+    "en": "It had never been fully abandoned: Burmeister used it in the late 1880s. Peters himself had written *Calopezus* in 1923. In his world list he adopted *Eudromia*, and it has not changed since.",
+    "pt": "Nunca havia sido totalmente abandonado: Burmeister o usou no fim da década de 1880. O próprio Peters havia escrito *Calopezus* em 1923. Em sua lista mundial adotou *Eudromia*, e desde então não mudou."
+   },
+   "motivo": {
+    "es": "Para el código internacional, *Eudromia* y *Eudromias* son nombres distintos. El original es válido y tiene prioridad sobre *Calodromas* y *Calopezus*.",
+    "en": "Under the international code, *Eudromia* and *Eudromias* are different names. The original is valid and takes precedence over *Calodromas* and *Calopezus*.",
+    "pt": "Para o código internacional, *Eudromia* e *Eudromias* são nomes diferentes. O original é válido e tem prioridade sobre *Calodromas* e *Calopezus*."
+   },
+   "docs": [
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 28",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 108-110",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 108-110",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 108-110"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 566",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1959",
+   "tipo": "split",
+   "nombre": "Eudromia formosa",
+   "carril": "E. formosa",
+   "estado": "respaldo",
+   "autoridad": "Claës Christian Olrog",
+   "decision": "1959",
+   "ebird": null,
+   "hermanas": [
+    "Eudromia elegans"
+   ],
+   "resumen": {
+    "es": "Olrog la vuelve a separar como especie.",
+    "en": "Olrog splits it as a species again.",
+    "pt": "Olrog volta a separá-la como espécie."
+   },
+   "detalle": {
+    "es": "Steullet y Deautier ya habían usado *Eudromia formosa* en 1935, pero Hellmayr y Conover (1942) y Conover (1950) la mantuvieron dentro de *elegans*. Desde Olrog se impuso la separación: la siguen Short (1975), Banks (1977) y la segunda edición de la lista de Peters (1979). Olrog también pasó a *formosa* el ave del Chaco paraguayo, *mira*, que Brodkorb había descrito como especie en 1938. Banks advirtió que las dos especies casi conviven, o conviven, en Tucumán y Santiago del Estero, y que no se sabe qué pasa ahí.",
+    "en": "Steullet and Deautier had already used *Eudromia formosa* in 1935, but Hellmayr and Conover (1942) and Conover (1950) kept it within *elegans*. After Olrog the split prevailed: Short (1975), Banks (1977) and the second edition of Peters's list (1979) follow it. Olrog also moved to *formosa* the bird of the Paraguayan Chaco, *mira*, which Brodkorb had described as a species in 1938. Banks warned that the two species nearly live together, or do, in Tucumán and Santiago del Estero, and that what happens there is unknown.",
+    "pt": "Steullet e Deautier já haviam usado *Eudromia formosa* em 1935, mas Hellmayr e Conover (1942) e Conover (1950) a mantiveram dentro de *elegans*. A partir de Olrog a separação se impôs: seguem-na Short (1975), Banks (1977) e a segunda edição da lista de Peters (1979). Olrog também passou para *formosa* a ave do Chaco paraguaio, *mira*, que Brodkorb havia descrito como espécie em 1938. Banks advertiu que as duas espécies quase convivem, ou convivem, em Tucumán e Santiago del Estero, e que não se sabe o que acontece ali."
+   },
+   "motivo": {
+    "es": "Según Capllonch y Lobo Allende (2013), Olrog la consideró distinta por rasgos propios de las plumas y las patas.",
+    "en": "According to Capllonch and Lobo Allende (2013), Olrog considered it distinct because of unique traits of the feathers and legs.",
+    "pt": "Segundo Capllonch e Lobo Allende (2013), Olrog a considerou distinta por traços próprios das penas e das pernas."
+   },
+   "docs": [
+    {
+     "t": "Banks 1977, A review of the crested tinamous, Proc. Biol. Soc. Washington 89, p. 529-531",
+     "u": "https://archive.org/details/biostor-74163",
+     "v": true
+    },
+    {
+     "t": "Capllonch & Lobo Allende 2013, Nótulas Faunísticas (2.ª serie) 113",
+     "u": "https://www.fundacionazara.org.ar/img/notulas-faunisticas/tomo04/notulas-tomo-4.pdf",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 1 (notas)",
+      "en": "SACC, baseline list, part 1 (notes)",
+      "pt": "SACC, lista base, parte 1 (notas)"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 109, 112",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 109, 112",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 109, 112"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": "Conover 1950, A study of the elegant tinamous, Fieldiana Zoology 31, p. 363, 371-372",
+     "u": "https://archive.org/details/studyofelegantti3138cono",
+     "v": true
+    },
+    {
+     "t": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 44-47",
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": "Olrog 1959, Eudromia formosa (Lillo) y Eudromia elegans Is. Geoffroy, Neotropica 5: 13-21",
+     "v": false
+    },
+    {
+     "t": "Steullet & Deautier 1935, Obra del Cincuentenario del Museo de La Plata 1, p. 156",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1959",
+   "tipo": "lump",
+   "nombre": "Eudromia formosa",
+   "carril": "E. formosa",
+   "estado": "respaldo",
+   "autoridad": "Claës Christian Olrog",
+   "decision": "1959",
+   "ebird": null,
+   "hermanas": [
+    "Eudromia mira"
+   ],
+   "resumen": {
+    "es": "Una martineta del Chaco paraguayo, que figuraba como otra especie, pasa a ser parte de esta.",
+    "en": "A crested tinamou from the Paraguayan Chaco, listed as another species, becomes part of this one.",
+    "pt": "Uma martineta do Chaco paraguaio, que constava como outra espécie, passa a fazer parte desta."
+   },
+   "detalle": {
+    "es": "Brodkorb la había descrito en 1938 como *Eudromia mira*, y Conover la mantuvo como especie en 1950. AviList todavía la reconoce como subespecie. Navas y Bó no la aceptaron ni en ese rango en 1981: consideraron que las diferencias son variación individual.",
+    "en": "Brodkorb had described it in 1938 as *Eudromia mira*, and Conover kept it as a species in 1950. AviList still recognizes it as a subspecies. In 1981 Navas and Bó did not accept it even at that rank: they considered the differences to be individual variation.",
+    "pt": "Brodkorb a havia descrito em 1938 como *Eudromia mira*, e Conover a manteve como espécie em 1950. O AviList ainda a reconhece como subespécie. Navas e Bó não a aceitaram nem nesse nível em 1981: consideraram que as diferenças são variação individual."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el trabajo de Olrog.",
+    "en": "We have not opened Olrog's paper.",
+    "pt": "Não abrimos o trabalho de Olrog."
+   },
+   "docs": [
+    {
+     "t": "Banks 1977, A review of the crested tinamous, Proc. Biol. Soc. Washington 89, p. 529-531",
+     "u": "https://archive.org/details/biostor-74163",
+     "v": true
+    },
+    {
+     "t": "Conover 1950, A study of the elegant tinamous, Fieldiana Zoology 31, p. 363, 373",
+     "u": "https://archive.org/details/studyofelegantti3138cono",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 109",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 109",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 109"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": "Capllonch & Lobo Allende 2013, Nótulas Faunísticas (2.ª serie) 113",
+     "u": "https://www.fundacionazara.org.ar/img/notulas-faunisticas/tomo04/notulas-tomo-4.pdf",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Olrog 1959, Eudromia formosa (Lillo) y Eudromia elegans Is. Geoffroy, Neotropica 5: 13-21",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

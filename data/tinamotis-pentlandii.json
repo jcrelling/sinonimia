@@ -1,0 +1,139 @@
+{
+ "slug": "tinamotis-pentlandii",
+ "nombre": "Tinamotis pentlandii",
+ "comunes": {
+  "en": "Puna Tinamou",
+  "es": "Kiula andina",
+  "es_AR": "Quiula Puneña",
+  "es_BO": "Perdiz Puneña",
+  "es_CL": "Perdiz de la puna",
+  "es_CR": "Tinamú de la Puna",
+  "es_EC": "Perdiz de la Puna",
+  "es_ES": "Kiula andina",
+  "es_MX": "Tinamú de la Puna",
+  "es_PE": "Perdiz de la Puna",
+  "es_PY": "Kiula andina",
+  "es_UY": "Quiula Puneña",
+  "fr": "Tinamou quioula",
+  "de": "Punatinamu"
+ },
+ "familia": "Tinamidae",
+ "imagen": "tinamotis-pentlandii.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Tinamotis",
+  "Eudromia"
+ ],
+ "cambios": [
+  {
+   "anio": "1837",
+   "tipo": "original",
+   "nombre": "Tinamotis pentlandii",
+   "carril": "Tinamotis",
+   "estado": "respaldo",
+   "autoridad": "Nicholas Aylward Vigors",
+   "decision": {
+    "es": "16 de enero de 1837",
+    "en": "January 16, 1837",
+    "pt": "16 de janeiro de 1837"
+   },
+   "ebird": null,
+   "resumen": {
+    "es": "Vigors crea un género nuevo para esta ave de los Andes. Conserva el mismo nombre desde entonces.",
+    "en": "Vigors creates a new genus for this Andean bird. It has kept the same name ever since.",
+    "pt": "Vigors cria um gênero novo para esta ave dos Andes. Conserva o mesmo nome desde então."
+   },
+   "detalle": {
+    "es": "El trabajo figura en el volumen de 1836 de la Zoological Society de Londres, pero se publicó en enero de 1837. La localidad es imprecisa, «a gran altura en los Andes»; probablemente sea Bolivia. Algunos autores, como Peters en 1931, escribieron *pentlandi*, con una sola i.",
+    "en": "The paper is in the 1836 volume of the Zoological Society of London, but it was published in January 1837. The locality is vague, “on a high elevation in the Andes”; it is probably Bolivia. Some authors, such as Peters in 1931, wrote *pentlandi*, with a single i.",
+    "pt": "O trabalho consta no volume de 1836 da Zoological Society de Londres, mas foi publicado em janeiro de 1837. A localidade é imprecisa, “a grande altitude nos Andes”; provavelmente é a Bolívia. Alguns autores, como Peters em 1931, escreveram *pentlandi*, com um só i."
+   },
+   "motivo": {
+    "es": "El nombre recuerda al viajero que encontró el ave por primera vez, Pentland. Vigors define el género por las patas de tres dedos con escamas y por el pico, que compara con el de las avutardas.",
+    "en": "The name honors the traveler who first found the bird, Pentland. Vigors defines the genus by its scaled, three-toed feet and by its bill, which he compares to that of bustards.",
+    "pt": "O nome lembra o viajante que encontrou a ave pela primeira vez, Pentland. Vigors define o gênero pelos pés de três dedos com escamas e pelo bico, que compara ao das abetardas."
+   },
+   "docs": [
+    {
+     "t": "Vigors 1837, Proceedings of the Zoological Society of London, parte 4, p. 79",
+     "u": "https://archive.org/details/in.ernet.dli.2015.26591",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 112-113",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 112-113",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 112-113"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 29",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1839",
+   "tipo": "sinonimo",
+   "nombre": "Eudromia andecola",
+   "carril": "Eudromia",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Alcide d'Orbigny",
+   "decision": {
+    "es": "1839 o después",
+    "en": "1839 or later",
+    "pt": "1839 ou depois"
+   },
+   "ebird": null,
+   "resumen": {
+    "es": "D'Orbigny describe la misma ave con otro nombre, en el género de las martinetas. No prosperó.",
+    "en": "D'Orbigny describes the same bird under another name, in the genus of the crested tinamous. It did not catch on.",
+    "pt": "D'Orbigny descreve a mesma ave com outro nome, no gênero das martinetas. Não prosperou."
+   },
+   "detalle": {
+    "es": "Se basó en aves de los alrededores de La Paz, Bolivia. El ejemplar está en el museo de París. Hellmayr y Conover lo citan como sinónimo. En 1880, Schlegel también la puso en *Eudromia*, pero con el nombre de Vigors: *Eudromia pentlandii*.",
+    "en": "He relied on birds from around La Paz, Bolivia. The specimen is in the Paris museum. Hellmayr and Conover list it as a synonym. In 1880 Schlegel also placed the bird in *Eudromia*, but under Vigors's name: *Eudromia pentlandii*.",
+    "pt": "Baseou-se em aves dos arredores de La Paz, Bolívia. O exemplar está no museu de Paris. Hellmayr e Conover o citam como sinônimo. Em 1880, Schlegel também a colocou em *Eudromia*, mas com o nome de Vigors: *Eudromia pentlandii*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos ni a d'Orbigny ni a Schlegel.",
+    "en": "We have opened neither d'Orbigny nor Schlegel.",
+    "pt": "Não abrimos nem d'Orbigny nem Schlegel."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 113",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 113",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 113"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": "d'Orbigny 1839, Voyage dans l'Amérique méridionale, tomo 2, p. 68",
+     "v": false
+    },
+    {
+     "t": "Schlegel 1880, Muséum d'Histoire Naturelle des Pays-Bas, tomo 8, Tinami, p. 47",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

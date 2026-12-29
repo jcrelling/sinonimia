@@ -1,0 +1,185 @@
+{
+ "slug": "nothura-darwinii",
+ "nombre": "Nothura darwinii",
+ "comunes": {
+  "en": "Darwin's Nothura",
+  "es": "Tinamú de Darwin",
+  "es_AR": "Inambú Pálido",
+  "es_BO": "Perdiz de Darwin",
+  "es_EC": "Perdiz de Darwin",
+  "es_ES": "Tinamú de Darwin",
+  "es_MX": "Tinamú de Darwin",
+  "es_PE": "Perdiz de Darwin",
+  "es_PY": "Tinamú de Darwin",
+  "es_UY": "Inambú Pálido",
+  "fr": "Tinamou de Darwin",
+  "de": "Darwintinamu"
+ },
+ "familia": "Tinamidae",
+ "imagen": "nothura-darwinii.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "N. darwinii",
+  "N. maculosa"
+ ],
+ "cambios": [
+  {
+   "anio": "1867",
+   "tipo": "original",
+   "nombre": "Nothura darwinii",
+   "carril": "N. darwinii",
+   "estado": "respaldo",
+   "autoridad": "George Robert Gray",
+   "decision": "1867",
+   "ebird": null,
+   "resumen": {
+    "es": "Gray la nombra en el catálogo del Museo Británico, con un ejemplar que Darwin había cazado en Bahía Blanca.",
+    "en": "Gray names it in the British Museum's catalogue, from a specimen Darwin had collected at Bahía Blanca.",
+    "pt": "Gray a nomeia no catálogo do Museu Britânico, com um exemplar que Darwin havia coletado em Bahía Blanca."
+   },
+   "detalle": {
+    "es": "Antes, en los resultados del viaje del *Beagle* (1841), el ave de Bahía Blanca había figurado como *Nothura minor*, que es otra especie, de Brasil. Darwin la encontró en unos médanos. Hellmayr y Conover sospechaban que era un ave fuera de su área habitual, porque no conocían otra de la zona.",
+    "en": "Earlier, in the results of the *Beagle* voyage (1841), the Bahía Blanca bird had been listed as *Nothura minor*, which is another species, from Brazil. Darwin found it in some sand dunes. Hellmayr and Conover suspected it was a bird outside its usual range, because they knew of no other from the area.",
+    "pt": "Antes, nos resultados da viagem do *Beagle* (1841), a ave de Bahía Blanca havia constado como *Nothura minor*, que é outra espécie, do Brasil. Darwin a encontrou em umas dunas. Hellmayr e Conover suspeitavam que fosse uma ave fora de sua área habitual, porque não conheciam outra da região."
+   },
+   "motivo": {
+    "es": "Gray la compara con la que él llama *Nothura media*: es del mismo tamaño, pero gris, con menos marcas rojizas y negras en el dorso y con barras muy angostas en los flancos.",
+    "en": "Gray compares it with the one he calls *Nothura media*: it is the same size, but gray, with fewer reddish and black marks on the back and very narrow bars on the flanks.",
+    "pt": "Gray a compara com a que ele chama de *Nothura media*: é do mesmo tamanho, porém cinza, com menos marcas avermelhadas e pretas no dorso e com barras muito estreitas nos flancos."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 99-100",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 99-100",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 99-100"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": "Conover 1950, A study of the spotted tinamous, Fieldiana Zoology 31, p. 343-344",
+     "u": "https://archive.org/details/studyofspottedti3137cono",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "G. R. Gray 1867, List of the specimens of birds in the collection of the British Museum, parte 5, p. 104-105",
+     "u": "https://www.biodiversitylibrary.org/item/62932#page/112/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1934",
+   "tipo": "lump",
+   "nombre": "Nothura maculosa",
+   "carril": "N. maculosa",
+   "estado": "respaldo",
+   "autoridad": "Alfred Laubmann",
+   "decision": "1934",
+   "ebird": null,
+   "hermanas": [
+    "Nothura darwinii"
+   ],
+   "resumen": {
+    "es": "El inambú pálido pasa a considerarse una forma del inambú campestre.",
+    "en": "Darwin's Nothura comes to be considered a form of the Spotted Nothura.",
+    "pt": "A codorna de Darwin passa a ser considerada uma forma da codorna-amarela."
+   },
+   "detalle": {
+    "es": "Lo sabemos por Hellmayr y Conover, que en 1942 siguieron a Laubmann. Peters todavía las había tratado como dos especies en 1931, aunque ya ponía en *maculosa* a las formas de Perú y Bolivia que hoy se incluyen en *darwinii*.",
+    "en": "We know this through Hellmayr and Conover, who followed Laubmann in 1942. Peters had still treated them as two species in 1931, although he already placed in *maculosa* the forms from Peru and Bolivia that are now included in *darwinii*.",
+    "pt": "Sabemos disso por Hellmayr e Conover, que em 1942 seguiram Laubmann. Peters ainda as havia tratado como duas espécies em 1931, embora já colocasse em *maculosa* as formas do Peru e da Bolívia que hoje se incluem em *darwinii*."
+   },
+   "motivo": {
+    "es": "Hellmayr y Conover explican que las aves del oeste argentino, *salvadorii*, son intermedias y conectan a las del este con las patagónicas.",
+    "en": "Hellmayr and Conover explain that the birds of western Argentina, *salvadorii*, are intermediate and link the eastern birds with the Patagonian ones.",
+    "pt": "Hellmayr e Conover explicam que as aves do oeste argentino, *salvadorii*, são intermediárias e ligam as do leste às patagônicas."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 95-104",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 95-104",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 95-104"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 26-27",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": "Conover 1950, A study of the spotted tinamous, Fieldiana Zoology 31, p. 343-344",
+     "u": "https://archive.org/details/studyofspottedti3137cono",
+     "v": true
+    },
+    {
+     "t": "Laubmann 1934, Verhandlungen der Ornithologischen Gesellschaft in Bayern 20, p. 280-282",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1950",
+   "tipo": "split",
+   "nombre": "Nothura darwinii",
+   "carril": "N. darwinii",
+   "estado": "respaldo",
+   "autoridad": "Boardman Conover",
+   "decision": "1950",
+   "ebird": null,
+   "hermanas": [
+    "Nothura maculosa"
+   ],
+   "resumen": {
+    "es": "Conover la vuelve a separar: las dos aves viven en la misma zona y son claramente distintas.",
+    "en": "Conover splits it again: the two birds live in the same area and are clearly distinct.",
+    "pt": "Conover volta a separá-la: as duas aves vivem na mesma região e são claramente distintas."
+   },
+   "detalle": {
+    "es": "Revisó más de cuatrocientos ejemplares de todo el género. También pasó a *darwinii* las formas de los Andes de Perú y Bolivia: *peruviana*, *agassizii* y *boliviana*. Dos de ellas, igual que *salvadorii*, se habían descrito al principio como especies. La segunda edición de la lista de Peters (1979) lo sigue, y AviList reconoce hoy las mismas cinco subespecies.",
+    "en": "He reviewed more than four hundred specimens of the whole genus. He also moved to *darwinii* the forms of the Andes of Peru and Bolivia: *peruviana*, *agassizii* and *boliviana*. Two of them, like *salvadorii*, had first been described as species. The second edition of Peters's list (1979) follows him, and AviList today recognizes the same five subspecies.",
+    "pt": "Revisou mais de quatrocentos exemplares de todo o gênero. Também passou para *darwinii* as formas dos Andes do Peru e da Bolívia: *peruviana*, *agassizii* e *boliviana*. Duas delas, assim como *salvadorii*, haviam sido descritas a princípio como espécies. A segunda edição da lista de Peters (1979) o segue, e o AviList reconhece hoje as mesmas cinco subespécies."
+   },
+   "motivo": {
+    "es": "Hudson ya había contado en 1872 que en el valle del Río Negro conviven las dos: una en los pastos húmedos junto al río y la otra en la meseta seca con arbustos. Conover comparó aves de esa zona y halló diferencias claras de color y de largo y grosor de las patas.",
+    "en": "Hudson had already reported in 1872 that both live in the Río Negro valley: one in the moist grassland by the river, the other on the dry, shrubby plateau. Conover compared birds from that area and found clear differences in color and in the length and thickness of the legs.",
+    "pt": "Hudson já havia contado em 1872 que no vale do Río Negro convivem as duas: uma nos campos úmidos junto ao rio e a outra no planalto seco com arbustos. Conover comparou aves dessa região e achou diferenças claras de cor e de comprimento e espessura das pernas."
+   },
+   "docs": [
+    {
+     "t": "Conover 1950, A study of the spotted tinamous, Fieldiana Zoology 31, p. 339-344",
+     "u": "https://archive.org/details/studyofspottedti3137cono",
+     "v": true
+    },
+    {
+     "t": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 41-42",
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

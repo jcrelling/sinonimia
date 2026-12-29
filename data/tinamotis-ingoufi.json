@@ -1,0 +1,97 @@
+{
+ "slug": "tinamotis-ingoufi",
+ "nombre": "Tinamotis ingoufi",
+ "comunes": {
+  "en": "Patagonian Tinamou",
+  "es": "Kiula patagona",
+  "es_AR": "Quiula Patagónica",
+  "es_BO": "Quiula Patagónica",
+  "es_CL": "Perdiz austral",
+  "es_CR": "Tinamú Patagónico",
+  "es_EC": "Perdiz austral",
+  "es_ES": "Kiula patagona",
+  "es_MX": "Tinamú Patagónico",
+  "es_PY": "Kiula patagona",
+  "es_UY": "Quiula Patagónica",
+  "fr": "Tinamou de Patagonie",
+  "de": "Patagonientinamu"
+ },
+ "familia": "Tinamidae",
+ "imagen": "tinamotis-ingoufi.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Tinamotis"
+ ],
+ "cambios": [
+  {
+   "anio": "1890",
+   "tipo": "original",
+   "nombre": "Tinamotis ingoufi",
+   "carril": "Tinamotis",
+   "estado": "respaldo",
+   "autoridad": "Émile Oustalet",
+   "decision": "1890",
+   "ebird": null,
+   "resumen": {
+    "es": "Oustalet la describe a partir de aves de Santa Cruz, en la Patagonia. Nunca cambió de nombre.",
+    "en": "Oustalet describes it from birds of Santa Cruz, in Patagonia. It has never changed its name.",
+    "pt": "Oustalet a descreve a partir de aves de Santa Cruz, na Patagônia. Nunca mudou de nome."
+   },
+   "detalle": {
+    "es": "La puso en el género que Vigors había creado para la quiula de la puna. El ejemplar tipo está en el museo de París. No encontramos sinónimos ni propuestas de unirla con otra especie en Salvadori (1895), Peters (1931) ni Hellmayr y Conover (1942). Sibley y Monroe consideraron en 1990 que las dos especies de *Tinamotis* forman una superespecie: parientes cercanas que se reemplazan en el mapa.",
+    "en": "He placed it in the genus Vigors had created for the tinamou of the puna. The type specimen is in the Paris museum. We found no synonyms or proposals to lump it with another species in Salvadori (1895), Peters (1931) or Hellmayr and Conover (1942). In 1990 Sibley and Monroe considered that the two species of *Tinamotis* form a superspecies: close relatives that replace each other on the map.",
+    "pt": "Colocou-a no gênero que Vigors havia criado para a espécie da puna. O exemplar-tipo está no museu de Paris. Não encontramos sinônimos nem propostas de uni-la a outra espécie em Salvadori (1895), Peters (1931) nem Hellmayr e Conover (1942). Sibley e Monroe consideraram em 1990 que as duas espécies de *Tinamotis* formam uma superespécie: parentes próximas que se substituem no mapa."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la descripción original, así que no sabemos si el autor explica su decisión.",
+    "en": "We have not opened the original description, so we do not know whether the author explains the decision.",
+    "pt": "Não abrimos a descrição original, por isso não sabemos se o autor explica sua decisão."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 114",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 114",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 114"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 29",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 567-569",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 1 (notas)",
+      "en": "SACC, baseline list, part 1 (notes)",
+      "pt": "SACC, lista base, parte 1 (notas)"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Oustalet 1890, Annales des Sciences Naturelles, Zoologie, serie 7, tomo 9, p. 18",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,539 @@
+{
+ "slug": "rhea-pennata",
+ "nombre": "Rhea pennata",
+ "comunes": {
+  "en": "Lesser Rhea",
+  "es": "Ñandú petiso",
+  "es_AR": "Choique",
+  "es_BO": "Ñandú Petizo (Suri)",
+  "es_CL": "Suri/Ñandú",
+  "es_CR": "Ñandú Menor",
+  "es_EC": "Ñandú Petizo",
+  "es_ES": "Ñandú petiso",
+  "es_MX": "Ñandú Menor",
+  "es_PE": "Ñandú Petizo",
+  "es_PY": "Ñandú petiso",
+  "es_UY": "Choique",
+  "fr": "Nandou de Darwin",
+  "de": "Darwinnandu"
+ },
+ "familia": "Rheidae",
+ "imagen": "rhea-pennata.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "R. pennata",
+  "P. pennata",
+  "R. darwinii"
+ ],
+ "cambios": [
+  {
+   "anio": "1834",
+   "tipo": "original",
+   "nombre": "Rhea pennata",
+   "carril": "R. pennata",
+   "estado": "respaldo",
+   "autoridad": "Alcide d'Orbigny",
+   "decision": "1834",
+   "ebird": null,
+   "resumen": {
+    "es": "D'Orbigny le da nombre al ñandú de la Patagonia, en el mismo género que el ñandú grande.",
+    "en": "D'Orbigny names the rhea of Patagonia, in the same genus as the larger rhea.",
+    "pt": "D'Orbigny dá nome à ema da Patagônia, no mesmo gênero da ema."
+   },
+   "detalle": {
+    "es": "El nombre está en una nota al pie de su *Voyage dans l'Amérique méridionale*, tomo 2, p. 67. La localidad es el bajo Río Negro. En julio de 1829, en la ensenada del Agua de los Loros, al sur de Carmen de Patagones, d'Orbigny examinó los restos de una comida por zorros y comprobó que tenía plumas hasta la mitad del tarso. No existe un ejemplar tipo.",
+    "en": "The name is in a footnote of his *Voyage dans l'Amérique méridionale*, vol. 2, p. 67. The locality is the lower Río Negro. In July 1829, at the Agua de los Loros cove, south of Carmen de Patagones, d'Orbigny examined the remains of one eaten by foxes and confirmed that its tarsus was feathered halfway down. No type specimen exists.",
+    "pt": "O nome está em uma nota de rodapé de seu *Voyage dans l'Amérique méridionale*, tomo 2, p. 67. A localidade é o baixo Río Negro. Em julho de 1829, na enseada do Agua de los Loros, ao sul de Carmen de Patagones, d'Orbigny examinou os restos de uma comida por raposas e comprovou que tinha penas até a metade do tarso. Não existe um exemplar-tipo."
+   },
+   "motivo": {
+    "es": "D'Orbigny eligió el nombre por las plumitas que cubren parte de las patas y para distinguirla del ñandú grande. Cuenta que la gente del lugar ya las reconocía como dos aves distintas.",
+    "en": "D'Orbigny chose the name for the small feathers covering part of the legs, and to tell it apart from the larger rhea. He reports that local people already recognized them as two different birds.",
+    "pt": "D'Orbigny escolheu o nome pelas peninhas que cobrem parte das pernas e para distingui-la da ema. Conta que as pessoas do lugar já as reconheciam como duas aves diferentes."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 6",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 6",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 6"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 348",
+      "en": "SACC, proposal 348",
+      "pt": "SACC, proposta 348"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop348.htm",
+     "v": true
+    },
+    {
+     "t": "d'Orbigny 1834, Voyage dans l'Amérique méridionale, tomo 2, p. 67 (nota 2) y 212",
+     "u": "https://www.biodiversitylibrary.org/item/163114#page/79/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1837",
+   "tipo": "sinonimo",
+   "nombre": "Rhea darwinii",
+   "carril": "R. darwinii",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "John Gould",
+   "decision": "1837",
+   "ebird": null,
+   "resumen": {
+    "es": "Gould describe la misma ave como si fuera nueva y se la dedica a Charles Darwin, que había llevado el ejemplar.",
+    "en": "Gould describes the same bird as if it were new and names it after Charles Darwin, who had brought the specimen.",
+    "pt": "Gould descreve a mesma ave como se fosse nova e a dedica a Charles Darwin, que havia levado o exemplar."
+   },
+   "detalle": {
+    "es": "El ejemplar venía de Puerto Deseado. Gould lo distinguió del ñandú grande por ser un quinto más chico, por el pico más corto y por los tarsos con plumas debajo de la rodilla. El nombre de d'Orbigny era tres años anterior, pero *darwinii* siguió en uso mucho tiempo: es el que figura en el catálogo de Salvadori de 1895.",
+    "en": "The specimen came from Puerto Deseado. Gould told it apart from the larger rhea because it was one-fifth smaller, had a shorter bill and had feathered tarsi below the knee. D'Orbigny's name was three years older, but *darwinii* stayed in use for a long time: it is the one in Salvadori's 1895 catalogue.",
+    "pt": "O exemplar vinha de Puerto Deseado. Gould o distinguiu da ema por ser um quinto menor, pelo bico mais curto e pelos tarsos com penas abaixo do joelho. O nome de d'Orbigny era três anos anterior, mas *darwinii* continuou em uso por muito tempo: é o que consta no catálogo de Salvadori de 1895."
+   },
+   "motivo": {
+    "es": "Gould creía que era una especie todavía sin nombre y eligió este para reconocer el aporte de Darwin a la ciencia.",
+    "en": "Gould believed it was a species still without a name and chose this one to acknowledge Darwin's contribution to science.",
+    "pt": "Gould acreditava que era uma espécie ainda sem nome e escolheu este para reconhecer a contribuição de Darwin à ciência."
+   },
+   "docs": [
+    {
+     "t": "Gould 1837, Proceedings of the Zoological Society of London, parte 5, p. 35",
+     "u": "https://archive.org/details/per_proceedings-of-the-zoological-society-of-londo_proceedings-of-the-zoological-society-o_1837",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 6",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 6",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 6"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 577-582",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1913",
+   "tipo": "genero",
+   "nombre": "Pterocnemia pennata",
+   "carril": "P. pennata",
+   "estado": "respaldo",
+   "autoridad": "Charles Chubb",
+   "decision": "1913",
+   "ebird": null,
+   "resumen": {
+    "es": "Pasa a un género propio, *Pterocnemia*, separado del ñandú grande.",
+    "en": "It moves to a genus of its own, *Pterocnemia*, separate from the larger rhea.",
+    "pt": "Passa para um gênero próprio, *Pterocnemia*, separado da ema."
+   },
+   "detalle": {
+    "es": "George Robert Gray había creado *Pterocnemia* en 1871 como subdivisión de *Rhea*, y Sclater y Salvin lo usaron como género en 1873, escrito *Pterocnemis* y todavía con el nombre *darwini*. Chubb distingue los dos géneros por las patas y los pichones: en *Pterocnemia* el tarso tiene plumas arriba y escudos solo en la parte de abajo, y el pichón está cubierto de plumón suave. Chubb es el primero que encontramos usando *Pterocnemia pennata*. En la reunión en que lo presentó, también separó a las aves de la puna como *Pterocnemia tarapacensis*. La historia que hace el SACC en su propuesta 348 no menciona a Chubb y da como primer uso del género el de Dabbene, en 1919.",
+    "en": "George Robert Gray had created *Pterocnemia* in 1871 as a subdivision of *Rhea*, and Sclater and Salvin used it as a genus in 1873, spelled *Pterocnemis* and still with the name *darwini*. Chubb tells the two genera apart by legs and chicks: in *Pterocnemia* the tarsus is feathered above and has scutes only on the lower part, and the chick is covered in soft down. Chubb is the first we have found using *Pterocnemia pennata*. At the meeting where he presented it, he also separated the puna birds as *Pterocnemia tarapacensis*. The history given in SACC proposal 348 does not mention Chubb and gives Dabbene, in 1919, as the first to use the genus.",
+    "pt": "George Robert Gray havia criado *Pterocnemia* em 1871 como subdivisão de *Rhea*, e Sclater e Salvin o usaram como gênero em 1873, escrito *Pterocnemis* e ainda com o nome *darwini*. Chubb distingue os dois gêneros pelas pernas e pelos filhotes: em *Pterocnemia* o tarso tem penas em cima e escudos só na parte de baixo, e o filhote é coberto de penugem macia. Chubb é o primeiro que encontramos usando *Pterocnemia pennata*. Na reunião em que o apresentou, também separou as aves da puna como *Pterocnemia tarapacensis*. A história feita pelo SACC em sua proposta 348 não menciona Chubb e dá como primeiro uso do gênero o de Dabbene, em 1919."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Chubb da una clave para distinguir los dos géneros, pero no explica por qué los separa.",
+    "en": "Chubb gives a key to tell the two genera apart but does not explain why he separates them.",
+    "pt": "Chubb dá uma chave para distinguir os dois gêneros, mas não explica por que os separa."
+   },
+   "docs": [
+    {
+     "t": "Chubb 1913, Bulletin of the British Ornithologists' Club 33, p. 79-81",
+     "u": "https://archive.org/details/bulletinofb3334191314brit",
+     "v": true
+    },
+    {
+     "t": "G. R. Gray 1871, Hand-list of genera and species of birds, parte III, p. 1-2",
+     "u": "https://archive.org/details/handlistofgenera03brit",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1873, Nomenclator avium neotropicalium, p. 154",
+     "u": "https://archive.org/details/Nomenclatoraviu00n",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 5-6",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 5-6",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 5-6"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 348",
+      "en": "SACC, proposal 348",
+      "pt": "SACC, proposta 348"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop348.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1931",
+   "tipo": "lump",
+   "nombre": "Pterocnemia pennata",
+   "carril": "P. pennata",
+   "estado": "respaldo",
+   "autoridad": "James L. Peters",
+   "decision": "1931",
+   "ebird": null,
+   "hermanas": [
+    "Pterocnemia tarapacensis"
+   ],
+   "resumen": {
+    "es": "El suri de la puna deja de ser una especie aparte y queda como subespecie.",
+    "en": "The rhea of the puna stops being a separate species and becomes a subspecies.",
+    "pt": "A ema da puna deixa de ser uma espécie à parte e fica como subespécie."
+   },
+   "detalle": {
+    "es": "Chubb la había separado en 1913 por tener entre ocho y diez escudos en el tarso, contra dieciséis a dieciocho en las aves patagónicas, y por el dorso más pardo. Peters la incluyó en *Pterocnemia pennata* en su lista mundial. Hellmayr volvió a tratarla como especie en 1932, pero en 1942 la dejó como subespecie. La discusión reapareció después: ver 2014.",
+    "en": "Chubb had separated it in 1913 because it has eight to ten scutes on the tarsus, against sixteen to eighteen in Patagonian birds, and a browner back. Peters included it in *Pterocnemia pennata* in his world list. Hellmayr treated it as a species again in 1932 but left it as a subspecies in 1942. The debate came back later: see 2014.",
+    "pt": "Chubb a havia separado em 1913 por ter de oito a dez escudos no tarso, contra dezesseis a dezoito nas aves patagônicas, e pelo dorso mais pardo. Peters a incluiu em *Pterocnemia pennata* em sua lista mundial. Hellmayr voltou a tratá-la como espécie em 1932, mas em 1942 a deixou como subespécie. A discussão reapareceu depois: ver 2014."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La lista de Peters no da motivos.",
+    "en": "Peters's list gives no reasons.",
+    "pt": "A lista de Peters não dá motivos."
+   },
+   "docs": [
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 5",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 5-6",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 5-6",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 5-6"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": "Chubb 1913, Bulletin of the British Ornithologists' Club 33, p. 79-81",
+     "u": "https://archive.org/details/bulletinofb3334191314brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1990",
+   "tipo": "genero",
+   "nombre": "Rhea pennata",
+   "carril": "R. pennata",
+   "estado": "respaldo",
+   "autoridad": "Charles Sibley, Jon Ahlquist & Burt Monroe",
+   "decision": "1990",
+   "ebird": null,
+   "resumen": {
+    "es": "Vuelve al género *Rhea*, junto al ñandú grande.",
+    "en": "It returns to the genus *Rhea*, together with the larger rhea.",
+    "pt": "Volta ao gênero *Rhea*, junto com a ema."
+   },
+   "detalle": {
+    "es": "Lo propusieron Sibley y Ahlquist en 1990 y lo adoptó ese mismo año la lista mundial de Sibley y Monroe. Según Avibase, Clements usaba *Pterocnemia* en su tercera edición y *Rhea* desde la cuarta. El SACC mantuvo *Pterocnemia* hasta el 7 de agosto de 2008, cuando aprobó por 7 votos contra 3 la propuesta 348, de Manuel Nores. Ese es el resultado de su tabla de votos; la propuesta 1046 recuerda 6 contra 2. Nores sostenía que las plumas del tarso y la cantidad de escudos son diferencias menores. Pacheco agregó un estudio de 2007 sobre pichones híbridos de las dos especies.",
+    "en": "Sibley and Ahlquist proposed it in 1990, and Sibley and Monroe's world list adopted it that same year. According to Avibase, Clements used *Pterocnemia* in its third edition and *Rhea* from the fourth on. SACC kept *Pterocnemia* until August 7, 2008, when it passed proposal 348, by Manuel Nores, by 7 votes to 3. That is the result in its voting chart; proposal 1046 recalls 6 to 2. Nores argued that the feathered tarsus and the number of scutes are minor differences. Pacheco added a 2007 study on hybrid chicks of the two species.",
+    "pt": "Sibley e Ahlquist o propuseram em 1990, e a lista mundial de Sibley e Monroe o adotou nesse mesmo ano. Segundo a Avibase, Clements usava *Pterocnemia* em sua terceira edição e *Rhea* a partir da quarta. O SACC manteve *Pterocnemia* até 7 de agosto de 2008, quando aprovou por 7 votos a 3 a proposta 348, de Manuel Nores. Esse é o resultado de sua tabela de votos; a proposta 1046 lembra 6 a 2. Nores sustentava que as penas do tarso e a quantidade de escudos são diferenças menores. Pacheco acrescentou um estudo de 2007 sobre filhotes híbridos das duas espécies."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La propuesta 348 del SACC dice que Sibley y Ahlquist se basaron en un estudio de ADN. En la misma página, Remsen aclara que no encontró que hubieran analizado a esta ave ni que justificaran la unión. No abrimos el libro.",
+    "en": "SACC proposal 348 says Sibley and Ahlquist relied on a DNA study. On the same page, Remsen notes that he could not find that they had sampled this bird or justified the merger. We have not opened the book.",
+    "pt": "A proposta 348 do SACC diz que Sibley e Ahlquist se basearam em um estudo de DNA. Na mesma página, Remsen esclarece que não encontrou que tivessem analisado esta ave nem que justificassem a união. Não abrimos o livro."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 348",
+      "en": "SACC, proposal 348",
+      "pt": "SACC, proposta 348"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop348.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 1046",
+      "en": "SACC, proposal 1046",
+      "pt": "SACC, proposta 1046"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop1046.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, tabla de votos 300-426",
+      "en": "SACC, voting chart 300-426",
+      "pt": "SACC, tabela de votos 300-426"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccpropchart300-426.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 1 (notas)",
+      "en": "SACC, baseline list, part 1 (notes)",
+      "pt": "SACC, lista base, parte 1 (notas)"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista de propuestas",
+      "en": "SACC, proposal roster",
+      "pt": "SACC, lista de propostas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCproproster.htm",
+     "v": true
+    },
+    {
+     "t": "Avibase: Rhea pennata",
+     "u": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=590ADF928DB63885",
+     "v": true
+    },
+    {
+     "t": "Sibley & Monroe 1990, Distribution and Taxonomy of Birds of the World",
+     "u": "https://archive.org/details/distributiontaxo0000sibl",
+     "v": false
+    },
+    {
+     "t": "Sibley & Ahlquist 1990, Phylogeny and Classification of Birds",
+     "v": false
+    },
+    {
+     "t": "Delsuc et al. 2007, Conservation Genetics 8: 503-507",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "2014",
+   "tipo": "split",
+   "nombre": "Rhea pennata",
+   "carril": "R. pennata",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": {
+    "es": "Josep del Hoyo y Nigel Collar, con BirdLife International",
+    "en": "Josep del Hoyo and Nigel Collar, with BirdLife International",
+    "pt": "Josep del Hoyo e Nigel Collar, com a BirdLife International"
+   },
+   "decision": "2014",
+   "ebird": {
+    "es": "No entró: eBird mantuvo una sola especie",
+    "en": "Not adopted: eBird kept a single species",
+    "pt": "Não entrou: o eBird manteve uma só espécie"
+   },
+   "hermanas": [
+    "Rhea tarapacensis"
+   ],
+   "resumen": {
+    "es": "BirdLife separa al suri de la puna como otra especie. Las demás listas no la siguieron y después la propia BirdLife volvió atrás.",
+    "en": "BirdLife splits the rhea of the puna as another species. The other lists did not follow, and BirdLife itself later reversed it.",
+    "pt": "A BirdLife separa a ema da puna como outra espécie. As demais listas não a seguiram e depois a própria BirdLife voltou atrás."
+   },
+   "detalle": {
+    "es": "La especie separada era *Rhea tarapacensis*, con *garleppi*. Según el SACC, Jaramillo ya las había tratado como dos especies en 2003; la nota de BirdLife, en cambio, lo cita entre quienes las unen. AviList lo discutió entre 2020 y 2021 y mantuvo una sola especie, porque faltan datos genéticos y no se sabe qué pasa donde las dos formas podrían encontrarse, en Mendoza. AviList v2026 ya muestra el mismo nombre para BirdLife, eBird y AviList, y, según Avibase, la lista de BirdLife la reunió en su versión 7, de diciembre de 2022.",
+    "en": "The split species was *Rhea tarapacensis*, with *garleppi*. According to SACC, Jaramillo had already treated them as two species in 2003; BirdLife's note, by contrast, cites him among those who lump them. AviList discussed it in 2020 and 2021 and kept a single species, because genetic data are lacking and it is not known what happens where the two forms might meet, in Mendoza. AviList v2026 already shows the same name for BirdLife, eBird and AviList, and, according to Avibase, BirdLife's list lumped it again in its version 7, from December 2022.",
+    "pt": "A espécie separada era *Rhea tarapacensis*, com *garleppi*. Segundo o SACC, Jaramillo já as havia tratado como duas espécies em 2003; a nota da BirdLife, por outro lado, o cita entre os que as unem. O AviList discutiu o assunto entre 2020 e 2021 e manteve uma só espécie, porque faltam dados genéticos e não se sabe o que acontece onde as duas formas poderiam se encontrar, em Mendoza. O AviList v2026 já mostra o mesmo nome para BirdLife, eBird e AviList, e, segundo a Avibase, a lista da BirdLife a reuniu em sua versão 7, de dezembro de 2022."
+   },
+   "motivo": {
+    "es": "BirdLife citaba la menor cantidad de escudos del tarso, las patas más cortas, el dorso más pardo y las manchas blancas más densas en un borde del plumaje.",
+    "en": "BirdLife cited fewer scutes on the tarsus, shorter legs, a browner back and denser white spots along one edge of the plumage.",
+    "pt": "A BirdLife citava a menor quantidade de escudos no tarso, as pernas mais curtas, o dorso mais pardo e as manchas brancas mais densas em uma borda da plumagem."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "AviList, caso 56 de 2025: separar Rhea tarapacensis",
+      "en": "AviList, 2025 case 56: split Rhea tarapacensis",
+      "pt": "AviList, caso 56 de 2025: separar Rhea tarapacensis"
+     },
+     "u": "https://github.com/aviantaxonomy/Proposals-Public/blob/main/v2025/taxonomic/issues/56.md",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 1 (notas)",
+      "en": "SACC, baseline list, part 1 (notes)",
+      "pt": "SACC, lista base, parte 1 (notas)"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: resumen de la decisión 2025-0056",
+      "en": "AviList v2026, explorer: summary of decision 2025-0056",
+      "pt": "AviList v2026, explorador: resumo da decisão 2025-0056"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "BirdLife DataZone: Rhea pennata",
+     "u": "https://datazone.birdlife.org/species/factsheet/lesser-rhea-rhea-pennata",
+     "v": false
+    },
+    {
+     "t": "Avibase: Rhea pennata",
+     "u": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=590ADF928DB63885",
+     "v": true
+    },
+    {
+     "t": "Avibase: Rhea pennata [garleppi or tarapacensis]",
+     "u": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=499B75D1E9F67391",
+     "v": true
+    },
+    {
+     "t": "del Hoyo & Collar 2014, HBW and BirdLife International Illustrated Checklist, vol. 1",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "2025",
+   "tipo": "propuesta",
+   "nombre": "Pterocnemia pennata",
+   "carril": "P. pennata",
+   "paralelo": true,
+   "estado": "disputa",
+   "autoridad": "SACC",
+   "decision": {
+    "es": "SACC: 29 de septiembre de 2025. AviList decidió lo contrario el 19 de enero de 2026",
+    "en": "SACC: September 29, 2025. AviList decided the opposite on January 19, 2026",
+    "pt": "SACC: 29 de setembro de 2025. O AviList decidiu o contrário em 19 de janeiro de 2026"
+   },
+   "ebird": {
+    "es": "Sin cambios: eBird v2026 usa Rhea pennata",
+    "en": "No change: eBird v2026 uses Rhea pennata",
+    "pt": "Sem mudanças: o eBird v2026 usa Rhea pennata"
+   },
+   "resumen": {
+    "es": "El comité sudamericano vuelve a ponerlo en un género propio. AviList y eBird lo dejan en *Rhea*.",
+    "en": "The South American committee puts it back in a genus of its own. AviList and eBird leave it in *Rhea*.",
+    "pt": "O comitê sul-americano volta a colocá-lo em um gênero próprio. O AviList e o eBird o deixam em *Rhea*."
+   },
+   "detalle": {
+    "es": "El SACC aprobó la propuesta 1046, de James Mountjoy, por 6 votos contra 3. AviList la trató enseguida y votó 4 a 2 por mantener *Rhea*. Quedó publicado en la v2026, de octubre de 2026.",
+    "en": "SACC passed proposal 1046, by James Mountjoy, by 6 votes to 3. AviList took it up right away and voted 4 to 2 to keep *Rhea*. It was published in v2026, in October 2026.",
+    "pt": "O SACC aprovou a proposta 1046, de James Mountjoy, por 6 votos a 3. O AviList tratou do assunto em seguida e votou 4 a 2 por manter *Rhea*. Foi publicado na v2026, de outubro de 2026."
+   },
+   "motivo": {
+    "es": "La propuesta sostiene que los dos linajes se separaron hace mucho: entre 13,7 y 20 millones de años, según el estudio. También cita un trabajo que acerca al choique a un género extinto, *Opisthodactylus*, y no al ñandú grande.",
+    "en": "The proposal argues that the two lineages separated long ago: between 13.7 and 20 million years, depending on the study. It also cites a paper that places the lesser rhea closer to an extinct genus, *Opisthodactylus*, than to the greater rhea.",
+    "pt": "A proposta sustenta que as duas linhagens se separaram há muito tempo: entre 13,7 e 20 milhões de anos, conforme o estudo. Também cita um trabalho que aproxima esta ave de um gênero extinto, *Opisthodactylus*, e não da ema."
+   },
+   "versiones": [
+    {
+     "q": {
+      "es": "*Pterocnemia pennata* (SACC)",
+      "en": "*Pterocnemia pennata* (SACC)",
+      "pt": "*Pterocnemia pennata* (SACC)"
+     },
+     "t": {
+      "es": "La separación es más antigua que la de la mayoría de las aves que comparten género, y las patas y los huesos de las dos especies son distintos.",
+      "en": "The split is older than that of most birds sharing a genus, and the legs and bones of the two species differ.",
+      "pt": "A separação é mais antiga que a da maioria das aves que compartilham gênero, e as pernas e os ossos das duas espécies são diferentes."
+     }
+    },
+    {
+     "q": {
+      "es": "*Rhea pennata* (AviList)",
+      "en": "*Rhea pennata* (AviList)",
+      "pt": "*Rhea pennata* (AviList)"
+     },
+     "t": {
+      "es": "Las estimaciones de antigüedad varían mucho y el parentesco con los fósiles no está resuelto. Hasta que haya pruebas firmes, prefiere no cambiar. eBird usa el mismo nombre.",
+      "en": "Age estimates vary widely and the relationship with the fossils is unresolved. Until there is firm evidence, it prefers not to change. eBird uses the same name.",
+      "pt": "As estimativas de antiguidade variam muito e o parentesco com os fósseis não está resolvido. Até que haja provas firmes, prefere não mudar. O eBird usa o mesmo nome."
+     }
+    }
+   ],
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 1046",
+      "en": "SACC, proposal 1046",
+      "pt": "SACC, proposta 1046"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop1046.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, tabla de votos 1044+",
+      "en": "SACC, voting chart 1044+",
+      "pt": "SACC, tabela de votos 1044+"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccpropchart1044.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista de propuestas",
+      "en": "SACC, proposal roster",
+      "pt": "SACC, lista de propostas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCproproster.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList, caso 52 de 2026: género de Rhea pennata",
+      "en": "AviList, 2026 case 52: genus of Rhea pennata",
+      "pt": "AviList, caso 52 de 2026: gênero de Rhea pennata"
+     },
+     "u": "https://github.com/aviantaxonomy/Proposals-Public/blob/main/v2026/taxonomic/issues/52.md",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: resumen de la decisión 2026-052",
+      "en": "AviList v2026, explorer: summary of decision 2026-052",
+      "pt": "AviList v2026, explorador: resumo da decisão 2026-052"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Stiller et al. 2024, Nature 629: 851-860",
+     "v": false
+    },
+    {
+     "t": "Noriega et al. 2017, Journal of Vertebrate Paleontology 37: e1278005",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

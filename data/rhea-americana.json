@@ -1,0 +1,242 @@
+{
+ "slug": "rhea-americana",
+ "nombre": "Rhea americana",
+ "comunes": {
+  "en": "Greater Rhea",
+  "es": "Ñandú común",
+  "es_AR": "Ñandú",
+  "es_BO": "Ñandu (Piyo)",
+  "es_EC": "Ñandú",
+  "es_ES": "Ñandú común",
+  "es_MX": "Ñandú común",
+  "es_PY": "Ñandu",
+  "es_UY": "Ñandú",
+  "pt_BR": "ema",
+  "pt_PT": "Nandu-grande",
+  "fr": "Nandou d'Amérique",
+  "de": "Nandu"
+ },
+ "familia": "Rheidae",
+ "imagen": "rhea-americana.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Rhea",
+  "Struthio"
+ ],
+ "cambios": [
+  {
+   "anio": "1758",
+   "tipo": "original",
+   "nombre": "Struthio americanus",
+   "carril": "Struthio",
+   "estado": "respaldo",
+   "autoridad": "Carl Linnaeus",
+   "decision": "1758",
+   "ebird": null,
+   "resumen": {
+    "es": "Linnaeus le da su primer nombre científico y lo ubica en *Struthio*, el género del avestruz.",
+    "en": "Linnaeus gives it its first scientific name and places it in *Struthio*, the genus of the ostrich.",
+    "pt": "Lineu lhe dá o primeiro nome científico e o coloca em *Struthio*, o gênero do avestruz."
+   },
+   "detalle": {
+    "es": "Está en la 10.ª edición del *Systema Naturae*, p. 155. En ese mismo género, Linnaeus reunió al avestruz, al casuario, al ñandú y al dodo. No describió un ejemplar propio: se basó en el «Nhanduguaçu» que Marcgrave había publicado en 1648. Por eso la localidad tipo es el nordeste de Brasil: Sergipe y Rio Grande do Norte.",
+    "en": "It is in the 10th edition of *Systema Naturae*, p. 155. In that same genus Linnaeus grouped the ostrich, the cassowary, the rhea and the dodo. He did not describe a specimen of his own: he relied on the “Nhanduguaçu” that Marcgrave had published in 1648. That is why the type locality is northeastern Brazil: Sergipe and Rio Grande do Norte.",
+    "pt": "Está na 10.ª edição do *Systema Naturae*, p. 155. Nesse mesmo gênero, Lineu reuniu o avestruz, o casuar, a ema e o dodô. Não descreveu um exemplar próprio: baseou-se no “Nhanduguaçu” que Marcgrave havia publicado em 1648. Por isso a localidade-tipo é o nordeste do Brasil: Sergipe e Rio Grande do Norte."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Linnaeus no explica por qué lo puso junto al avestruz.",
+    "en": "Linnaeus does not explain why he placed it with the ostrich.",
+    "pt": "Lineu não explica por que o colocou junto ao avestruz."
+   },
+   "docs": [
+    {
+     "t": "Linnaeus 1758, Systema Naturae, 10.ª ed., tomo I, p. 155",
+     "u": "https://archive.org/details/mobot31753000798865",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 1",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 1",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 1"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1766",
+   "tipo": "sinonimo",
+   "nombre": "Struthio rhea",
+   "carril": "Struthio",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Carl Linnaeus",
+   "decision": "1766",
+   "ebird": null,
+   "resumen": {
+    "es": "Linnaeus le cambia el nombre a su propia especie. El primero, *americanus*, terminó imponiéndose.",
+    "en": "Linnaeus renames his own species. The first name, *americanus*, ended up prevailing.",
+    "pt": "Lineu troca o nome de sua própria espécie. O primeiro, *americanus*, acabou prevalecendo."
+   },
+   "detalle": {
+    "es": "Aparece en la 12.ª edición del *Systema Naturae*, p. 266, y se apoya sobre todo en el mismo texto de Marcgrave. Otros autores usaron *Struthio rhea* durante décadas: el catálogo de Salvadori registra ejemplos hasta 1868.",
+    "en": "It appears in the 12th edition of *Systema Naturae*, p. 266, and rests mainly on the same text by Marcgrave. Other authors used *Struthio rhea* for decades: Salvadori's catalogue records examples until 1868.",
+    "pt": "Aparece na 12.ª edição do *Systema Naturae*, p. 266, e se apoia sobretudo no mesmo texto de Marcgrave. Outros autores usaram *Struthio rhea* durante décadas: o catálogo de Salvadori registra exemplos até 1868."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la edición de 1766: falta ver si Linnaeus explica el cambio.",
+    "en": "We have not opened the 1766 edition: it remains to be seen whether Linnaeus explains the change.",
+    "pt": "Não abrimos a edição de 1766: falta ver se Lineu explica a mudança."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 1",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 1",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 1"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 578",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Linnaeus 1766, Systema Naturae, 12.ª ed., tomo I, p. 266",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1790",
+   "tipo": "genero",
+   "nombre": "Rhea americana",
+   "carril": "Rhea",
+   "estado": "respaldo",
+   "autoridad": "John Latham",
+   "decision": "1790",
+   "ebird": null,
+   "resumen": {
+    "es": "Latham lo separa del avestruz y usa el nombre completo que lleva hasta hoy.",
+    "en": "Latham separates it from the ostrich and uses the full name it still bears today.",
+    "pt": "Latham o separa do avestruz e usa o nome completo que leva até hoje."
+   },
+   "detalle": {
+    "es": "El género *Rhea* lo había creado Brisson en 1760, que lo distinguió del avestruz, entre otros rasgos, por los dedos: tres adelante en *Rhea*, dos en *Struthio*. Latham lo adoptó en el *Index ornithologicus*, p. 665, donde da como carácter las patas con tres dedos adelante y un callo redondeado atrás. Es el uso más antiguo de *Rhea americana* que encontramos.",
+    "en": "Brisson had created the genus *Rhea* in 1760, telling it apart from the ostrich by the toes, among other traits: three in front in *Rhea*, two in *Struthio*. Latham adopted it in the *Index ornithologicus*, p. 665, where he gives as a character feet with three front toes and a rounded callus behind. It is the oldest use of *Rhea americana* we have found.",
+    "pt": "O gênero *Rhea* havia sido criado por Brisson em 1760, que o distinguiu do avestruz, entre outros traços, pelos dedos: três na frente em *Rhea*, dois em *Struthio*. Latham o adotou no *Index ornithologicus*, p. 665, onde dá como caráter os pés com três dedos na frente e um calo arredondado atrás. É o uso mais antigo de *Rhea americana* que encontramos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Latham describe el género, pero no dice por qué deja de usar *Struthio*.",
+    "en": "Latham describes the genus but does not say why he stops using *Struthio*.",
+    "pt": "Latham descreve o gênero, mas não diz por que deixa de usar *Struthio*."
+   },
+   "docs": [
+    {
+     "t": "Latham 1790, Index ornithologicus, vol. 2, p. 665",
+     "u": "https://archive.org/details/indexornithologi21790lath",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 577-579",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Brisson 1760, Ornithologia, tomo 1, p. 46",
+     "u": "https://www.biodiversitylibrary.org/item/111091#page/88/mode/1up",
+     "v": true
+    },
+    {
+     "t": "Brisson 1760, Ornithologia, tomo 5, p. 8",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1925",
+   "tipo": "lump",
+   "nombre": "Rhea americana",
+   "carril": "Rhea",
+   "estado": "respaldo",
+   "autoridad": "Othmar Reiser",
+   "decision": "1925",
+   "ebird": null,
+   "hermanas": [
+    "Rhea macrorhyncha"
+   ],
+   "resumen": {
+    "es": "Un ñandú del nordeste de Brasil, que figuraba como otra especie, pasa a ser parte de esta.",
+    "en": "A rhea from northeastern Brazil, listed until then as another species, becomes part of this one.",
+    "pt": "Uma ema do nordeste do Brasil, que constava como outra espécie, passa a fazer parte desta."
+   },
+   "detalle": {
+    "es": "Sclater había descrito a *Rhea macrorhyncha* en 1860, a partir de un ave de origen desconocido. Salvadori la mantuvo como especie en 1895, por su plumaje más oscuro y su cráneo más angosto, aunque sospechaba que el nombre de Linnaeus correspondía justamente a esa ave del norte. El propio Reiser todavía la trataba como especie en 1910; en 1925 la nombró *Rhea americana macrorhyncha*. En 1929, Hellmayr la consideró la forma típica del ñandú, descrita dos veces. Desde entonces es solo un sinónimo. También se habían descrito como especies dos aves de la provincia de Buenos Aires: *Rhea albescens* en 1878 y *Rhea rothschildi* en 1911. Hoy las dos corresponden a la subespecie *albescens*.",
+    "en": "Sclater had described *Rhea macrorhyncha* in 1860 from a bird of unknown origin. Salvadori kept it as a species in 1895, for its darker plumage and narrower skull, although he suspected that Linnaeus's name belonged precisely to that northern bird. Reiser himself still treated it as a species in 1910; in 1925 he named it *Rhea americana macrorhyncha*. In 1929 Hellmayr considered it the typical form of the rhea, described twice. Since then it has been only a synonym. Two birds from Buenos Aires province had also been described as species: *Rhea albescens* in 1878 and *Rhea rothschildi* in 1911. Today both belong to the subspecies *albescens*.",
+    "pt": "Sclater havia descrito *Rhea macrorhyncha* em 1860, a partir de uma ave de origem desconhecida. Salvadori a manteve como espécie em 1895, pela plumagem mais escura e o crânio mais estreito, embora suspeitasse que o nome de Lineu correspondia justamente a essa ave do norte. O próprio Reiser ainda a tratava como espécie em 1910; em 1925 a chamou de *Rhea americana macrorhyncha*. Em 1929, Hellmayr a considerou a forma típica da ema, descrita duas vezes. Desde então é apenas um sinônimo. Também haviam sido descritas como espécies duas aves da província de Buenos Aires: *Rhea albescens* em 1878 e *Rhea rothschildi* em 1911. Hoje as duas correspondem à subespécie *albescens*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el trabajo de Reiser. La fecha es la que da Hellmayr en 1929.",
+    "en": "We have not opened Reiser's paper. The date is the one Hellmayr gives in 1929.",
+    "pt": "Não abrimos o trabalho de Reiser. A data é a que Hellmayr dá em 1929."
+   },
+   "docs": [
+    {
+     "t": "Hellmayr 1929, A contribution to the ornithology of northeastern Brazil, p. 500-501",
+     "u": "https://archive.org/details/contributiontoor1218hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 2-4",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 2-4",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 2-4"
+     },
+     "u": "https://archive.org/details/in.ernet.dli.2015.27773",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 4",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 578-582",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Reiser 1925, Denkschriften Akad. Wiss. Wien 76, p. 249",
+     "v": false
+    }
+   ]
+  }
+ ]
+}
