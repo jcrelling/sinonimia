@@ -1,0 +1,412 @@
+{
+ "slug": "tachyeres-patachonicus",
+ "nombre": "Tachyeres patachonicus",
+ "comunes": {
+  "en": "Flying Steamer Duck",
+  "es": "Quetro volador",
+  "es_AR": "Quetro Volador",
+  "es_BO": "Quetro Volador",
+  "es_CL": "Quetru volador",
+  "es_EC": "Quetru volador",
+  "es_ES": "Quetro volador",
+  "es_MX": "Quetro volador",
+  "es_PY": "Quetro volador",
+  "es_UY": "Quetro Volador",
+  "fr": "Brassemer de Patagonie",
+  "de": "Langflügel-Dampfschiffente"
+ },
+ "familia": "Anatidae",
+ "imagen": "tachyeres-patachonicus.webp",
+ "aprobada": true,
+ "vigencia": "v2026",
+ "carriles": [
+  "Tachyeres",
+  "Micropterus"
+ ],
+ "cambios": [
+  {
+   "anio": "1831",
+   "tipo": "original",
+   "nombre": "Micropterus patachonicus",
+   "carril": "Micropterus",
+   "estado": "respaldo",
+   "autoridad": "Phillip Parker King",
+   "decision": {
+    "es": "Presentada en diciembre de 1830, publicada en 1831",
+    "en": "Presented in December 1830, published in 1831",
+    "pt": "Apresentada em dezembro de 1830, publicada em 1831"
+   },
+   "resumen": {
+    "es": "King la describe con aves del oeste del estrecho de Magallanes. Es un pato parecido al quetro que no vuela, pero más chico.",
+    "en": "King describes it from birds from the western Strait of Magellan. It is a duck similar to the flightless steamer-duck, but smaller.",
+    "pt": "King a descreve com aves do oeste do estreito de Magalhães. É um pato parecido com o que não voa, mas menor."
+   },
+   "detalle": {
+    "es": "Hay una complicación: en 1828, King ya había usado *patachonica* para otra ave, *Oidemia patachonica*, que resultó ser el quetro no volador. AviList todavía da ese trabajo de 1828 como descripción original. La comisión internacional de nomenclatura fijó el de 1831.",
+    "en": "There is a complication: in 1828 King had already used *patachonica* for another bird, *Oidemia patachonica*, which turned out to be the flightless steamer-duck. AviList still gives that 1828 paper as the original description. The international commission on nomenclature fixed the 1831 one.",
+    "pt": "Há uma complicação: em 1828, King já havia usado *patachonica* para outra ave, *Oidemia patachonica*, que acabou sendo o pato que não voa. O AviList ainda dá esse trabalho de 1828 como descrição original. A comissão internacional de nomenclatura fixou o de 1831."
+   },
+   "motivo": {
+    "es": "King la distingue por el tamaño menor, la garganta rojiza y el pico negro verdoso.",
+    "en": "King distinguishes it by its smaller size, reddish throat and greenish black bill.",
+    "pt": "King a distingue pelo tamanho menor, pela garganta avermelhada e pelo bico preto esverdeado."
+   },
+   "docs": [
+    {
+     "t": "King 1831, Proceedings of the Committee of Science and Correspondence of the Zoological Society of London 1, p. 15",
+     "u": "https://archive.org/details/proceedingsofcom183032zool",
+     "v": true
+    },
+    {
+     "t": "King 1828, The Zoological Journal 4, p. 100",
+     "u": "https://archive.org/details/zoologicaljourna04lond",
+     "v": true
+    },
+    {
+     "t": "Livezey 1989, Bulletin of Zoological Nomenclature 46, p. 181-184",
+     "u": "https://archive.org/details/biostor-75998",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Comisión Internacional de Nomenclatura Zoológica 1991, Opinión 1648, p. 187-188",
+      "en": "International Commission on Zoological Nomenclature 1991, Opinion 1648, pp. 187-188",
+      "pt": "Comissão Internacional de Nomenclatura Zoológica 1991, Opinião 1648, p. 187-188"
+     },
+     "u": "https://archive.org/details/biostor-5292",
+     "v": true
+    },
+    {
+     "t": "Murphy 1936, Oceanic Birds of South America, vol. 2, p. 968",
+     "u": "https://archive.org/details/oceanicbirdsofso02murp",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1871",
+   "tipo": "lump",
+   "nombre": "Micropterus cinereus",
+   "carril": "Micropterus",
+   "estado": "respaldo",
+   "autoridad": "Robert O. Cunningham",
+   "decision": "1871",
+   "hermanas": [
+    "Micropterus patachonicus"
+   ],
+   "resumen": {
+    "es": "Se la une con el quetro que no vuela: los que vuelan serían los jóvenes de la misma especie.",
+    "en": "It is merged with the flightless steamer-duck: the flying ones would be the young of the same species.",
+    "pt": "É unida ao pato que não voa: os que voam seriam os jovens da mesma espécie."
+   },
+   "detalle": {
+    "es": "La idea tuvo buena recepción durante décadas. En 1891, Oustalet la discutió y volvió a separar dos especies, pero en 1895 Salvadori siguió reconociendo una sola.",
+    "en": "The idea was well received for decades. In 1891 Oustalet disputed it and separated two species again, but in 1895 Salvadori still recognized only one.",
+    "pt": "A ideia teve boa recepção durante décadas. Em 1891, Oustalet a contestou e voltou a separar duas espécies, mas em 1895 Salvadori ainda reconhecia uma só."
+   },
+   "motivo": {
+    "es": "Según Cunningham, los que volaban eran jóvenes: sus esqueletos mostraban huesos inmaduros, y los de los no voladores, no. Creía que al crecer se volvían pesados y dejaban de volar.",
+    "en": "According to Cunningham, those that flew were young: their skeletons showed immature bones and those of the flightless ones did not. He believed that as they grew they became heavy and stopped flying.",
+    "pt": "Segundo Cunningham, os que voavam eram jovens: seus esqueletos mostravam ossos imaturos, e os dos não voadores, não. Acreditava que ao crescer ficavam pesados e deixavam de voar."
+   },
+   "docs": [
+    {
+     "t": "Livezey & Humphrey 1992, Taxonomy and identification of steamer-ducks, p. 5-6",
+     "u": "https://archive.org/details/taxonomyidentifi00live",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1873, Nomenclator avium neotropicalium, p. 130",
+     "u": "https://archive.org/details/Nomenclatoraviu00n",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 373-375",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Cunningham 1871, Transactions of the Zoological Society of London 7, p. 493-501",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1875",
+   "tipo": "genero",
+   "nombre": "Tachyeres cinereus",
+   "carril": "Tachyeres",
+   "estado": "respaldo",
+   "autoridad": "Richard Owen",
+   "decision": "1875",
+   "resumen": {
+    "es": "Owen cambia el nombre del género por *Tachyeres*, que en griego quiere decir «remero veloz».",
+    "en": "Owen changes the name of the genus to *Tachyeres*, which in Greek means “swift rower”.",
+    "pt": "Owen troca o nome do gênero por *Tachyeres*, que em grego quer dizer “remador veloz”."
+   },
+   "detalle": {
+    "es": "Owen escribió *Tachyeres brachypterus*, y desde 1876 se generalizó *Tachyeres cinereus* para todos los quetros. Con ese nombre figuran en Salvadori en 1895 y en Brabourne y Chubb en 1912.",
+    "en": "Owen wrote *Tachyeres brachypterus*, and from 1876 *Tachyeres cinereus* became general for all steamer-ducks. They appear under that name in Salvadori in 1895 and in Brabourne and Chubb in 1912.",
+    "pt": "Owen escreveu *Tachyeres brachypterus*, e a partir de 1876 generalizou-se *Tachyeres cinereus* para todas estas aves. Com esse nome constam em Salvadori em 1895 e em Brabourne e Chubb em 1912."
+   },
+   "motivo": {
+    "es": "*Micropterus* no se podía usar: Lacépède ya le había dado ese nombre a un pez en 1802.",
+    "en": "*Micropterus* could not be used: Lacépède had already given that name to a fish in 1802.",
+    "pt": "*Micropterus* não podia ser usado: Lacépède já havia dado esse nome a um peixe em 1802."
+   },
+   "docs": [
+    {
+     "t": "Livezey & Humphrey 1992, Taxonomy and identification of steamer-ducks, p. 6",
+     "u": "https://archive.org/details/taxonomyidentifi00live",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 373",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 176",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": "Brabourne & Chubb 1912, The Birds of South America, vol. 1, p. 57",
+     "u": "https://archive.org/details/birdsofsouthamer01brab",
+     "v": true
+    },
+    {
+     "t": "Phillips 1925, A Natural History of the Ducks, vol. 3, p. 287",
+     "u": "https://archive.org/details/naturalhistoryof31925phil",
+     "v": true
+    },
+    {
+     "t": "Owen 1875, Transactions of the Zoological Society of London 9, p. 254",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1916",
+   "tipo": "split",
+   "nombre": "Tachyeres patachonicus",
+   "carril": "Tachyeres",
+   "estado": "respaldo",
+   "autoridad": "Frans Ernst Blaauw",
+   "decision": {
+    "es": "1916. Lo había adelantado en 1912",
+    "en": "1916. He had anticipated it in 1912",
+    "pt": "1916. Ele o havia antecipado em 1912"
+   },
+   "hermanas": [
+    "Tachyeres cinereus"
+   ],
+   "resumen": {
+    "es": "Blaauw vuelve a separar al quetro volador de los que no vuelan. Es el nombre que tiene hoy.",
+    "en": "Blaauw separates the flying steamer-duck from the flightless ones again. It is the name it has today.",
+    "pt": "Blaauw volta a separar a espécie que voa das que não voam. É o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "Livezey y Humphrey registran *Tachyeres patachonicus* ya en Holmberg, en 1895, y en Dabbene, en 1910. La separación tardó en aceptarse: Phillips la dejó sin resolver en 1925 y Peters listó una sola especie en 1931. Según Livezey y Humphrey, Lowe cerró la discusión en 1934. En 1936, Murphy reconoció tres: esta y dos que no vuelan.",
+    "en": "Livezey and Humphrey record *Tachyeres patachonicus* already in Holmberg, in 1895, and in Dabbene, in 1910. The separation took time to be accepted: Phillips left it unresolved in 1925 and Peters listed a single species in 1931. According to Livezey and Humphrey, Lowe settled the discussion in 1934. In 1936 Murphy recognized three: this one and two flightless ones.",
+    "pt": "Livezey e Humphrey registram *Tachyeres patachonicus* já em Holmberg, em 1895, e em Dabbene, em 1910. A separação demorou a ser aceita: Phillips a deixou sem resolver em 1925 e Peters listou uma só espécie em 1931. Segundo Livezey e Humphrey, Lowe encerrou a discussão em 1934. Em 1936, Murphy reconheceu três: esta e duas que não voam."
+   },
+   "motivo": {
+    "es": "Según resumen Livezey y Humphrey, Blaauw mostró que los que no vuelan son más grandes y que sus jóvenes tampoco vuelan.",
+    "en": "As summarized by Livezey and Humphrey, Blaauw showed that the flightless ones are larger and that their young do not fly either.",
+    "pt": "Segundo o resumo de Livezey e Humphrey, Blaauw mostrou que os que não voam são maiores e que seus jovens também não voam."
+   },
+   "docs": [
+    {
+     "t": "Livezey & Humphrey 1992, Taxonomy and identification of steamer-ducks, p. 7, 9-10, 20-21",
+     "u": "https://archive.org/details/taxonomyidentifi00live",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 376-377",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 376-377",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 376-377"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Phillips 1925, A Natural History of the Ducks, vol. 3, p. 287",
+     "u": "https://archive.org/details/naturalhistoryof31925phil",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 176",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": "Murphy 1936, Oceanic Birds of South America, vol. 2, p. 953-954, 968",
+     "u": "https://archive.org/details/oceanicbirdsofso02murp",
+     "v": true
+    },
+    {
+     "t": "Blaauw 1916, Ibis, p. 488-492",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1991",
+   "tipo": "revision",
+   "nombre": "Tachyeres patachonicus",
+   "carril": "Tachyeres",
+   "estado": "respaldo",
+   "autoridad": {
+    "es": "Comisión Internacional de Nomenclatura Zoológica",
+    "en": "International Commission on Zoological Nomenclature",
+    "pt": "Comissão Internacional de Nomenclatura Zoológica"
+   },
+   "decision": {
+    "es": "Votada entre septiembre y diciembre de 1990, publicada en junio de 1991",
+    "en": "Voted between September and December 1990, published in June 1991",
+    "pt": "Votada entre setembro e dezembro de 1990, publicada em junho de 1991"
+   },
+   "resumen": {
+    "es": "La comisión protege el nombre. Sin esa decisión, *patachonicus* le habría tocado al quetro que no vuela.",
+    "en": "The commission protects the name. Without that decision, *patachonicus* would have gone to the flightless steamer-duck.",
+    "pt": "A comissão protege o nome. Sem essa decisão, *patachonicus* teria ficado com o pato que não voa."
+   },
+   "detalle": {
+    "es": "Es la Opinión 1648, a pedido de Bradley Livezey: 27 votos a favor y ninguno en contra. Anula *Oidemia patachonica*, de 1828, y conserva *Micropterus patachonicus*, de 1831.",
+    "en": "It is Opinion 1648, requested by Bradley Livezey: 27 votes in favor and none against. It suppresses *Oidemia patachonica*, of 1828, and conserves *Micropterus patachonicus*, of 1831.",
+    "pt": "É a Opinião 1648, a pedido de Bradley Livezey: 27 votos a favor e nenhum contra. Suprime *Oidemia patachonica*, de 1828, e conserva *Micropterus patachonicus*, de 1831."
+   },
+   "motivo": {
+    "es": "Livezey revisó los ejemplares que King nombró en 1828 y vio que eran del quetro que no vuela. El nombre de 1831 llevaba 150 años en uso para el volador.",
+    "en": "Livezey examined the specimens King named in 1828 and found they were of the flightless steamer-duck. The 1831 name had been in use for the flying one for 150 years.",
+    "pt": "Livezey examinou os exemplares que King nomeou em 1828 e viu que eram do pato que não voa. O nome de 1831 estava em uso havia 150 anos para o que voa."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Comisión Internacional de Nomenclatura Zoológica 1991, Opinión 1648, p. 187-188",
+      "en": "International Commission on Zoological Nomenclature 1991, Opinion 1648, pp. 187-188",
+      "pt": "Comissão Internacional de Nomenclatura Zoológica 1991, Opinião 1648, p. 187-188"
+     },
+     "u": "https://archive.org/details/biostor-5292",
+     "v": true
+    },
+    {
+     "t": "Livezey 1989, Bulletin of Zoological Nomenclature 46, p. 181-184",
+     "u": "https://archive.org/details/biostor-75998",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2019",
+   "tipo": "revision",
+   "nombre": "Tachyeres patachonicus",
+   "carril": "Tachyeres",
+   "paralelo": true,
+   "estado": "disputa",
+   "autoridad": "Clements/eBird",
+   "decision": {
+    "es": "Clements: agosto de 2019. AviList decidió lo contrario en la v2025, de junio de 2025",
+    "en": "Clements: August 2019. AviList decided the opposite in v2025, June 2025",
+    "pt": "Clements: agosto de 2019. O AviList decidiu o contrário na v2025, de junho de 2025"
+   },
+   "entrada": {
+    "es": "eBird/Clements v2019, agosto de 2019",
+    "en": "eBird/Clements v2019, August 2019",
+    "pt": "eBird/Clements v2019, agosto de 2019"
+   },
+   "resumen": {
+    "es": "Las listas no coinciden en si la especie vive en las Islas Malvinas. El nombre es el mismo en las dos.",
+    "en": "The lists disagree on whether the species lives in the Falkland Islands (Malvinas). The name is the same in both.",
+    "pt": "As listas não concordam sobre se a espécie vive nas Ilhas Malvinas. O nome é o mesmo nas duas."
+   },
+   "detalle": {
+    "es": "En las Malvinas hay otro quetro, *Tachyeres brachypterus*, y algunos ejemplares vuelan. La duda es a qué especie pertenecen. El comité de AviList lo discutió entre 2020 y 2021, con opiniones divididas.",
+    "en": "Another steamer-duck, *Tachyeres brachypterus*, lives in the Falklands, and some individuals fly. The question is which species they belong to. The AviList committee discussed it between 2020 and 2021, with divided opinions.",
+    "pt": "Nas Malvinas há outra espécie do grupo, *Tachyeres brachypterus*, e alguns exemplares voam. A dúvida é a que espécie pertencem. O comitê do AviList o discutiu entre 2020 e 2021, com opiniões divididas."
+   },
+   "motivo": {
+    "es": "Dos estudios genéticos, de 2012 y 2019, se interpretan de manera distinta.",
+    "en": "Two genetic studies, from 2012 and 2019, are interpreted differently.",
+    "pt": "Dois estudos genéticos, de 2012 e 2019, são interpretados de maneira diferente."
+   },
+   "versiones": [
+    {
+     "q": {
+      "es": "Sin las Malvinas (eBird y SACC)",
+      "en": "Without the Falklands (eBird and SACC)",
+      "pt": "Sem as Malvinas (eBird e SACC)"
+     },
+     "t": {
+      "es": "En 2019, Clements quitó las islas del área de la especie. Se basó en el estudio de 2012: los quetros que vuelan allí serían *Tachyeres brachypterus*. El SACC sigue el mismo estudio.",
+      "en": "In 2019 Clements removed the islands from the species' range. It relied on the 2012 study: the steamer-ducks that fly there would be *Tachyeres brachypterus*. SACC follows the same study.",
+      "pt": "Em 2019, o Clements retirou as ilhas da área da espécie. Baseou-se no estudo de 2012: as aves que voam ali seriam *Tachyeres brachypterus*. O SACC segue o mesmo estudo."
+     }
+    },
+    {
+     "q": {
+      "es": "Con las Malvinas (AviList)",
+      "en": "With the Falklands (AviList)",
+      "pt": "Com as Malvinas (AviList)"
+     },
+     "t": {
+      "es": "Los datos genómicos de 2019 confirman que las dos especies están en las islas, donde esta es escasa. Agrega que hay señales de cruza y que conviene seguir investigando.",
+      "en": "The 2019 genomic data confirm that both species are on the islands, where this one is scarce. It adds that there are signs of interbreeding and that further research would help.",
+      "pt": "Os dados genômicos de 2019 confirmam que as duas espécies estão nas ilhas, onde esta é escassa. Acrescenta que há sinais de cruzamento e que convém continuar investigando."
+     }
+    }
+   ],
+   "docs": [
+    {
+     "t": {
+      "es": "AviList, caso 6 de 2025: Tachyeres patachonicus",
+      "en": "AviList, 2025 case 6: Tachyeres patachonicus",
+      "pt": "AviList, caso 6 de 2025: Tachyeres patachonicus"
+     },
+     "u": "https://github.com/aviantaxonomy/Proposals-Public/blob/main/v2025/taxonomic/issues/6.md",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: resumen de la decisión 2025-0006",
+      "en": "AviList v2026, explorer: summary of decision 2025-0006",
+      "pt": "AviList v2026, explorador: resumo da decisão 2025-0006"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on waterfowl",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": "Fulton, Letts & Shapiro 2012, Proceedings of the Royal Society B 279: 2339-2346",
+     "u": "https://doi.org/10.1098/rspb.2011.2599",
+     "v": false
+    },
+    {
+     "t": "Campagna, McCracken & Lovette 2019, Evolution 73: 1916-1926",
+     "u": "https://doi.org/10.1111/evo.13758",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

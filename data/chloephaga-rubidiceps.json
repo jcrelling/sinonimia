@@ -1,0 +1,229 @@
+{
+ "slug": "chloephaga-rubidiceps",
+ "nombre": "Chloephaga rubidiceps",
+ "comunes": {
+  "en": "Ruddy-headed Goose",
+  "es": "Cauquén colorado",
+  "es_AR": "Cauquén Colorado",
+  "es_BO": "Cauquén Colorado",
+  "es_CL": "Canquén colorado",
+  "es_EC": "Canquén colorado",
+  "es_ES": "Cauquén colorado",
+  "es_MX": "Cauquén colorado",
+  "es_PY": "Cauquén colorado",
+  "es_UY": "Cauquén Colorado",
+  "fr": "Ouette à tête rousse",
+  "de": "Rotkopfgans"
+ },
+ "familia": "Anatidae",
+ "imagen": "chloephaga-rubidiceps.webp",
+ "aprobada": true,
+ "vigencia": "v2026",
+ "carriles": [
+  "Chloephaga",
+  "Chloetrophus",
+  "Bernicla"
+ ],
+ "cambios": [
+  {
+   "anio": "1861",
+   "tipo": "original",
+   "nombre": "Chloephaga rubidiceps",
+   "carril": "Chloephaga",
+   "estado": "respaldo",
+   "autoridad": "Philip Lutley Sclater",
+   "decision": {
+    "es": "Tomo de 1860, publicado en 1861 según AviList",
+    "en": "Volume for 1860, published in 1861 according to AviList",
+    "pt": "Tomo de 1860, publicado em 1861 segundo o AviList"
+   },
+   "resumen": {
+    "es": "Sclater la describe con aves de las Islas Malvinas, algunas vivas en el zoológico de Londres.",
+    "en": "Sclater describes it from birds from the Falkland Islands (Malvinas), some of them alive at the London zoo.",
+    "pt": "Sclater a descreve com aves das Ilhas Malvinas, algumas vivas no zoológico de Londres."
+   },
+   "detalle": {
+    "es": "Gray la había dibujado con el nombre *inornata*, que King había usado para otra ave. Hellmayr y Conover fechan la descripción en 1860; AviList, en 1861. Eyton la escribió *rubiniceps* por error en 1869.",
+    "en": "Gray had illustrated it under the name *inornata*, which King had used for another bird. Hellmayr and Conover date the description to 1860; AviList, to 1861. Eyton misspelled it *rubiniceps* in 1869.",
+    "pt": "Gray a havia desenhado com o nome *inornata*, que King havia usado para outra ave. Hellmayr e Conover datam a descrição de 1860; o AviList, de 1861. Eyton a escreveu *rubiniceps* por erro em 1869."
+   },
+   "motivo": {
+    "es": "Se parece al cauquén de cabeza gris, *poliocephala*, pero tiene la cabeza, el cuello y el vientre rojizos, y un rayado más grueso.",
+    "en": "It resembles the Ashy-headed Goose, *poliocephala*, but its head, neck and belly are reddish and its barring is coarser.",
+    "pt": "Parece-se com *poliocephala*, de cabeça cinza, mas tem a cabeça, o pescoço e o ventre avermelhados e um barrado mais grosso."
+   },
+   "docs": [
+    {
+     "t": "Sclater 1861, Proceedings of the Zoological Society of London 28, p. 387-388",
+     "u": "https://archive.org/details/lietuvostsrmoksl60liet",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 312",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 312",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 312"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1870",
+   "tipo": "genero",
+   "nombre": "Chloetrophus rubidiceps",
+   "carril": "Chloetrophus",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Henry M. Bannister",
+   "decision": "1870",
+   "resumen": {
+    "es": "Bannister crea un género para ella y *poliocephala*. No prosperó.",
+    "en": "Bannister creates a genus for it and *poliocephala*. It did not catch on.",
+    "pt": "Bannister cria um gênero para ela e *poliocephala*. Não prosperou."
+   },
+   "detalle": {
+    "es": "Salvadori volvió a reunirlas con las demás especies de *Chloephaga* en 1895.",
+    "en": "Salvadori reunited them with the other species of *Chloephaga* in 1895.",
+    "pt": "Salvadori voltou a reuni-las com as demais espécies de *Chloephaga* em 1895."
+   },
+   "motivo": {
+    "es": "En estas dos especies el macho y la hembra tienen colores parecidos, y las patas combinan negro y naranja.",
+    "en": "In these two species male and female have similar colors, and the feet combine black and orange.",
+    "pt": "Nessas duas espécies o macho e a fêmea têm cores parecidas, e os pés combinam preto e laranja."
+   },
+   "docs": [
+    {
+     "t": "Bannister 1870, Proceedings of the Academy of Natural Sciences of Philadelphia 22, p. 131",
+     "u": "https://archive.org/details/jstor-4624119",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 307",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 307",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 307"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 136-137",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1876",
+   "tipo": "genero",
+   "nombre": "Bernicla rubidiceps",
+   "carril": "Bernicla",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Philip Lutley Sclater & Osbert Salvin",
+   "decision": "1876",
+   "resumen": {
+    "es": "Pasa por un tiempo a *Bernicla*, un género de gansos. No prosperó.",
+    "en": "For a time it moves to *Bernicla*, a genus of geese. It did not catch on.",
+    "pt": "Passa por um tempo para *Bernicla*, um gênero de gansos. Não prosperou."
+   },
+   "detalle": {
+    "es": "El propio Sclater usó ese nombre hasta 1892. Schlegel la había puesto en *Anser* en 1866. Salvadori volvió a *Chloephaga rubidiceps* en 1895, y así figura en Peters en 1931 y en la segunda edición de la lista de Peters, de 1979.",
+    "en": "Sclater himself used that name until 1892. Schlegel had placed it in *Anser* in 1866. Salvadori returned to *Chloephaga rubidiceps* in 1895, and that is how it appears in Peters in 1931 and in the second edition of Peters's list, from 1979.",
+    "pt": "O próprio Sclater usou esse nome até 1892. Schlegel a havia posto em *Anser* em 1866. Salvadori voltou a *Chloephaga rubidiceps* em 1895, e assim consta em Peters em 1931 e na segunda edição da lista de Peters, de 1979."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el trabajo de 1876.",
+    "en": "We have not opened the 1876 paper.",
+    "pt": "Não abrimos o trabalho de 1876."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 136",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 151",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 448",
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1876, Proceedings of the Zoological Society of London, p. 367",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "2014",
+   "tipo": "revision",
+   "nombre": "Chloephaga rubidiceps",
+   "carril": "Chloephaga",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Mariana Bulgarella et al.",
+   "decision": {
+    "es": "En línea en abril de 2013, en la revista en 2014",
+    "en": "Online in April 2013, in the journal in 2014",
+    "pt": "On-line em abril de 2013, na revista em 2014"
+   },
+   "resumen": {
+    "es": "Un estudio muestra que las aves de las Malvinas y las del continente están separadas. El nombre no cambia.",
+    "en": "A study shows that the birds of the Falkland Islands (Malvinas) and those of the mainland are separate. The name does not change.",
+    "pt": "Um estudo mostra que as aves das Malvinas e as do continente estão separadas. O nome não muda."
+   },
+   "detalle": {
+    "es": "Los autores proponen tratar a la población del continente como una unidad de conservación aparte y revisar su grado de amenaza. AviList no reconoce subespecies. El mismo estudio encontró que su pariente más cercano es *Chloephaga poliocephala*.",
+    "en": "The authors propose treating the mainland population as a separate conservation unit and reviewing its threat status. AviList recognizes no subspecies. The same study found that its closest relative is *Chloephaga poliocephala*.",
+    "pt": "Os autores propõem tratar a população do continente como uma unidade de conservação à parte e revisar seu grau de ameaça. O AviList não reconhece subespécies. O mesmo estudo constatou que seu parente mais próximo é *Chloephaga poliocephala*."
+   },
+   "motivo": {
+    "es": "Difieren un 1 % en la parte del ADN mitocondrial que analizaron y no comparten ninguna variante.",
+    "en": "They differ by 1% in the part of the mitochondrial DNA analyzed and share no variant.",
+    "pt": "Diferem em 1% na parte do DNA mitocondrial analisada e não compartilham nenhuma variante."
+   },
+   "docs": [
+    {
+     "t": "Bulgarella et al. 2014, Bird Conservation International 24: 59-71",
+     "u": "https://www.cambridge.org/core/product/000D3885CC8CE57B8CCB485603E4B814",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on waterfowl",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

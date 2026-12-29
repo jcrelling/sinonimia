@@ -1,0 +1,93 @@
+{
+ "slug": "tachyeres-leucocephalus",
+ "nombre": "Tachyeres leucocephalus",
+ "comunes": {
+  "en": "Chubut Steamer Duck",
+  "es": "Quetro cabeciblanco",
+  "es_AR": "Quetro Cabeza Blanca",
+  "es_BO": "Quetro Cabeza Blanca",
+  "es_EC": "Quetro Cabeza Blanca",
+  "es_ES": "Quetro cabeciblanco",
+  "es_MX": "Quetro cabeciblanco",
+  "es_PY": "Quetro cabeciblanco",
+  "es_UY": "Quetro Cabeza Blanca",
+  "fr": "Brassemer à tête blanche",
+  "de": "Weißkopf-Dampfschiffente"
+ },
+ "familia": "Anatidae",
+ "imagen": "tachyeres-leucocephalus.webp",
+ "aprobada": true,
+ "vigencia": "v2026",
+ "carriles": [
+  "Tachyeres"
+ ],
+ "cambios": [
+  {
+   "anio": "1981",
+   "tipo": "original",
+   "nombre": "Tachyeres leucocephalus",
+   "carril": "Tachyeres",
+   "estado": "respaldo",
+   "autoridad": "Philip S. Humphrey & Max C. Thompson",
+   "decision": {
+    "es": "25 de noviembre de 1981",
+    "en": "November 25, 1981",
+    "pt": "25 de novembro de 1981"
+   },
+   "resumen": {
+    "es": "Es la última de las cuatro especies de quetro en tener nombre. La describen con aves de Puerto Melo, en Chubut, Argentina.",
+    "en": "It is the last of the four steamer-duck species to be named. It is described from birds from Puerto Melo, in Chubut, Argentina.",
+    "pt": "É a última das quatro espécies do grupo a receber nome. É descrita com aves de Puerto Melo, em Chubut, Argentina."
+   },
+   "detalle": {
+    "es": "Los quetros de esa costa se conocían, pero se los anotaba como *Tachyeres pteneres* o *Tachyeres patachonicus*, casi siempre sin ejemplares. Maurice Rumboll y Francisco Erize ya sospechaban que eran otra cosa. El ejemplar que usaron de referencia está en el Museo Argentino de Ciencias Naturales. El nombre no cambió desde entonces: así figura en Clements en 2009 y en AviList.",
+    "en": "The steamer-ducks of that coast were known, but were recorded as *Tachyeres pteneres* or *Tachyeres patachonicus*, mostly without specimens. Maurice Rumboll and Francisco Erize already suspected they were something else. The reference specimen is in the Museo Argentino de Ciencias Naturales. The name has not changed since: that is how it appears in Clements in 2009 and in AviList.",
+    "pt": "As aves do grupo dessa costa eram conhecidas, mas eram anotadas como *Tachyeres pteneres* ou *Tachyeres patachonicus*, quase sempre sem exemplares. Maurice Rumboll e Francisco Erize já suspeitavam que eram outra coisa. O exemplar de referência está no Museo Argentino de Ciencias Naturales. O nome não mudou desde então: assim consta no Clements em 2009 e no AviList."
+   },
+   "motivo": {
+    "es": "El macho tiene la cabeza blanca casi todo el año. No vuela y pesa menos que *pteneres*. Se distingue del quetro de las Malvinas por la forma del esternón y del húmero, y porque no tiene collar amarillento.",
+    "en": "The male has a white head most of the year. It does not fly and weighs less than *pteneres*. It differs from the Falkland steamer-duck in the shape of the sternum and humerus, and in lacking a yellowish collar.",
+    "pt": "O macho tem a cabeça branca quase o ano todo. Não voa e pesa menos que *pteneres*. Distingue-se da espécie das Malvinas pela forma do esterno e do úmero, e porque não tem colar amarelado."
+   },
+   "docs": [
+    {
+     "t": "Humphrey & Thompson 1981, Occasional Papers of the Museum of Natural History, University of Kansas 95, p. 1-12",
+     "u": "https://archive.org/details/biostor-40454",
+     "v": true
+    },
+    {
+     "t": "Livezey & Humphrey 1992, Taxonomy and identification of steamer-ducks, p. 13-14",
+     "u": "https://archive.org/details/taxonomyidentifi00live",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de diciembre de 2009",
+      "en": "Clements, corrections of December 2009",
+      "pt": "Clements, correções de dezembro de 2009"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/dec09overview/dec09/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on waterfowl",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

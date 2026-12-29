@@ -1,0 +1,479 @@
+{
+ "slug": "tachyeres-pteneres",
+ "nombre": "Tachyeres pteneres",
+ "comunes": {
+  "en": "Fuegian Steamer Duck",
+  "es": "Quetro austral",
+  "es_AR": "Quetro Austral",
+  "es_BO": "Quetro Austral",
+  "es_CL": "Quetru no volador",
+  "es_EC": "Quetru no volador",
+  "es_ES": "Quetro austral",
+  "es_MX": "Quetro austral",
+  "es_PY": "Quetro austral",
+  "es_UY": "Quetro Austral",
+  "fr": "Brassemer cendré",
+  "de": "Magellan-Dampfschiffente"
+ },
+ "familia": "Anatidae",
+ "imagen": "tachyeres-pteneres.webp",
+ "aprobada": true,
+ "vigencia": "v2026",
+ "carriles": [
+  "Tachyeres",
+  "Micropterus",
+  "Anas"
+ ],
+ "cambios": [
+  {
+   "anio": "1844",
+   "tipo": "original",
+   "nombre": "Anas pteneres",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "autoridad": "Johann Reinhold Forster",
+   "decision": {
+    "es": "Escrita durante el viaje de 1772-1775, publicada en 1844",
+    "en": "Written during the voyage of 1772-1775, published in 1844",
+    "pt": "Escrita durante a viagem de 1772-1775, publicada em 1844"
+   },
+   "resumen": {
+    "es": "Forster la describe con aves del extremo sur de América. El texto se publicó casi setenta años después de su viaje.",
+    "en": "Forster describes it from birds from the far south of South America. The text was published almost seventy years after his voyage.",
+    "pt": "Forster a descreve com aves do extremo sul da América. O texto foi publicado quase setenta anos depois de sua viagem."
+   },
+   "detalle": {
+    "es": "AviList da Tierra del Fuego como lugar de origen. No fue el primer nombre: en 1828, King la había llamado *Oidemia patachonica*. Ese nombre casi no se usó y en 1991 quedó anulado.",
+    "en": "AviList gives Tierra del Fuego as the place of origin. It was not the first name: in 1828 King had called it *Oidemia patachonica*. That name was hardly used and was suppressed in 1991.",
+    "pt": "O AviList dá a Terra do Fogo como lugar de origem. Não foi o primeiro nome: em 1828, King a havia chamado de *Oidemia patachonica*. Esse nome quase não foi usado e em 1991 foi suprimido."
+   },
+   "motivo": {
+    "es": "Forster cuenta que ninguna volaba: escapaban golpeando el agua con las alas, como remos.",
+    "en": "Forster says that none of them flew: they escaped by beating the water with their wings, like oars.",
+    "pt": "Forster conta que nenhuma voava: fugiam batendo na água com as asas, como remos."
+   },
+   "docs": [
+    {
+     "t": "Forster 1844, Descriptiones animalium, p. 338-340",
+     "u": "https://archive.org/details/descriptionesan00fors",
+     "v": true
+    },
+    {
+     "t": "King 1828, The Zoological Journal 4, p. 100",
+     "u": "https://archive.org/details/zoologicaljourna04lond",
+     "v": true
+    },
+    {
+     "t": "Murphy 1936, Oceanic Birds of South America, vol. 2, p. 957",
+     "u": "https://archive.org/details/oceanicbirdsofso02murp",
+     "v": true
+    },
+    {
+     "t": "Livezey 1989, Bulletin of Zoological Nomenclature 46, p. 181-184",
+     "u": "https://archive.org/details/biostor-75998",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1847",
+   "tipo": "sinonimo",
+   "nombre": "Micropterus cinereus",
+   "carril": "Micropterus",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Marc Des Murs",
+   "decision": "1847",
+   "resumen": {
+    "es": "Durante el siglo XIX se la trató como la misma especie que el quetro de las Islas Malvinas y se usaron los nombres de este.",
+    "en": "During the 19th century it was treated as the same species as the steamer-duck of the Falkland Islands (Malvinas), and the latter's names were used.",
+    "pt": "Durante o século XIX foi tratada como a mesma espécie que a das Ilhas Malvinas, e usaram-se os nomes desta."
+   },
+   "detalle": {
+    "es": "*Cinereus* viene de *Anas cinerea*, el nombre que Gmelin le dio en 1789 al ave de las Malvinas. Gray había usado *Micropterus cinereus* en 1840. Darwin prefirió *Micropterus brachypterus*, por el nombre que Latham le había dado en 1790.",
+    "en": "*Cinereus* comes from *Anas cinerea*, the name Gmelin gave the Falklands bird in 1789. Gray had used *Micropterus cinereus* in 1840. Darwin preferred *Micropterus brachypterus*, from the name Latham had given it in 1790.",
+    "pt": "*Cinereus* vem de *Anas cinerea*, o nome que Gmelin deu em 1789 à ave das Malvinas. Gray havia usado *Micropterus cinereus* em 1840. Darwin preferiu *Micropterus brachypterus*, pelo nome que Latham lhe havia dado em 1790."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el texto de Des Murs.",
+    "en": "We have not opened Des Murs's text.",
+    "pt": "Não abrimos o texto de Des Murs."
+   },
+   "docs": [
+    {
+     "t": "Hellmayr 1932, The Birds of Chile, p. 335",
+     "u": "https://archive.org/details/birdsofchile191hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 375",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 375",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 375"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Phillips 1925, A Natural History of the Ducks, vol. 3, p. 287",
+     "u": "https://archive.org/details/naturalhistoryof31925phil",
+     "v": true
+    },
+    {
+     "t": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 452-453",
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1873, Nomenclator avium neotropicalium, p. 130",
+     "u": "https://archive.org/details/Nomenclatoraviu00n",
+     "v": true
+    },
+    {
+     "t": "Des Murs 1847, en Gay, Historia física y política de Chile, Zoología, tomo 1, p. 457",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1871",
+   "tipo": "lump",
+   "nombre": "Micropterus cinereus",
+   "carril": "Micropterus",
+   "estado": "respaldo",
+   "autoridad": "Robert O. Cunningham",
+   "decision": "1871",
+   "hermanas": [
+    "Micropterus patachonicus"
+   ],
+   "resumen": {
+    "es": "También se la une con el quetro que vuela: los voladores serían los jóvenes de la misma especie.",
+    "en": "It is also merged with the flying steamer-duck: the flying ones would be the young of the same species.",
+    "pt": "Também é unida ao pato que voa: os voadores seriam os jovens da mesma espécie."
+   },
+   "detalle": {
+    "es": "La idea tuvo buena recepción durante décadas. Salvadori reconoció una sola especie de quetro en 1895, y Peters, en 1931.",
+    "en": "The idea was well received for decades. Salvadori recognized a single species of steamer-duck in 1895, and so did Peters in 1931.",
+    "pt": "A ideia teve boa recepção durante décadas. Salvadori reconheceu uma só espécie do grupo em 1895, e Peters, em 1931."
+   },
+   "motivo": {
+    "es": "Según Cunningham, los que volaban eran jóvenes: sus esqueletos mostraban huesos inmaduros, y los de los no voladores, no. Creía que al crecer se volvían pesados y dejaban de volar.",
+    "en": "According to Cunningham, those that flew were young: their skeletons showed immature bones and those of the flightless ones did not. He believed that as they grew they became heavy and stopped flying.",
+    "pt": "Segundo Cunningham, os que voavam eram jovens: seus esqueletos mostravam ossos imaturos, e os dos não voadores, não. Acreditava que ao crescer ficavam pesados e deixavam de voar."
+   },
+   "docs": [
+    {
+     "t": "Livezey & Humphrey 1992, Taxonomy and identification of steamer-ducks, p. 5-6",
+     "u": "https://archive.org/details/taxonomyidentifi00live",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 373-375",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 176",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": "Cunningham 1871, Transactions of the Zoological Society of London 7, p. 493-501",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1875",
+   "tipo": "genero",
+   "nombre": "Tachyeres cinereus",
+   "carril": "Tachyeres",
+   "estado": "respaldo",
+   "autoridad": "Richard Owen",
+   "decision": "1875",
+   "resumen": {
+    "es": "Owen cambia el nombre del género por *Tachyeres*, que en griego quiere decir «remero veloz».",
+    "en": "Owen changes the name of the genus to *Tachyeres*, which in Greek means “swift rower”.",
+    "pt": "Owen troca o nome do gênero por *Tachyeres*, que em grego quer dizer “remador veloz”."
+   },
+   "detalle": {
+    "es": "Owen escribió *Tachyeres brachypterus*, y desde 1876 se generalizó *Tachyeres cinereus*. En 1916, Blaauw separó al quetro volador y dejó *cinereus* para los que no vuelan.",
+    "en": "Owen wrote *Tachyeres brachypterus*, and from 1876 *Tachyeres cinereus* became general. In 1916 Blaauw separated the flying steamer-duck and kept *cinereus* for the flightless ones.",
+    "pt": "Owen escreveu *Tachyeres brachypterus*, e a partir de 1876 generalizou-se *Tachyeres cinereus*. Em 1916, Blaauw separou a espécie que voa e deixou *cinereus* para as que não voam."
+   },
+   "motivo": {
+    "es": "*Micropterus* no se podía usar: Lacépède ya le había dado ese nombre a un pez en 1802.",
+    "en": "*Micropterus* could not be used: Lacépède had already given that name to a fish in 1802.",
+    "pt": "*Micropterus* não podia ser usado: Lacépède já havia dado esse nome a um peixe em 1802."
+   },
+   "docs": [
+    {
+     "t": "Livezey & Humphrey 1992, Taxonomy and identification of steamer-ducks, p. 6-7",
+     "u": "https://archive.org/details/taxonomyidentifi00live",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 373",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 375",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 375",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 375"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Brabourne & Chubb 1912, The Birds of South America, vol. 1, p. 57",
+     "u": "https://archive.org/details/birdsofsouthamer01brab",
+     "v": true
+    },
+    {
+     "t": "Owen 1875, Transactions of the Zoological Society of London 9, p. 254",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1931",
+   "tipo": "sinonimo",
+   "nombre": "Tachyeres brachyptera",
+   "carril": "Tachyeres",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "James Lee Peters",
+   "decision": "1931",
+   "resumen": {
+    "es": "Por unos años se le da el nombre del quetro de las Malvinas, *brachyptera*.",
+    "en": "For a few years it is given the name of the Falkland steamer-duck, *brachyptera*.",
+    "pt": "Por alguns anos recebe o nome da espécie das Malvinas, *brachyptera*."
+   },
+   "detalle": {
+    "es": "Peters reunió a todos los quetros con ese nombre, aunque aclaró que seguía abierto si eran una o dos especies. Hellmayr, en 1932, y Lowe, en 1934, escribieron *Tachyeres brachypterus* y separaron al que vuela.",
+    "en": "Peters united all the steamer-ducks under that name, although he noted that it was still open whether they were one or two species. Hellmayr, in 1932, and Lowe, in 1934, wrote *Tachyeres brachypterus* and separated the flying one.",
+    "pt": "Peters reuniu todas estas aves com esse nome, embora esclarecesse que continuava em aberto se eram uma ou duas espécies. Hellmayr, em 1932, e Lowe, em 1934, escreveram *Tachyeres brachypterus* e separaram a que voa."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Peters usa el nombre sin explicar por qué deja *cinereus*.",
+    "en": "Peters uses the name without explaining why he drops *cinereus*.",
+    "pt": "Peters usa o nome sem explicar por que deixa *cinereus*."
+   },
+   "docs": [
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 176",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": "Hellmayr 1932, The Birds of Chile, p. 335-336",
+     "u": "https://archive.org/details/birdsofchile191hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 375-376",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 375-376",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 375-376"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Livezey & Humphrey 1992, Taxonomy and identification of steamer-ducks, p. 10",
+     "u": "https://archive.org/details/taxonomyidentifi00live",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1936",
+   "tipo": "split",
+   "nombre": "Tachyeres pteneres",
+   "carril": "Tachyeres",
+   "estado": "respaldo",
+   "autoridad": "Robert Cushman Murphy",
+   "decision": "1936",
+   "hermanas": [
+    "Tachyeres brachypterus"
+   ],
+   "resumen": {
+    "es": "Murphy reconoce tres quetros: el que vuela y dos que no, uno en las Islas Malvinas y otro en el continente. Este recupera el nombre de Forster.",
+    "en": "Murphy recognizes three steamer-ducks: the flying one and two flightless ones, one in the Falkland Islands (Malvinas) and one on the mainland. The latter recovers Forster's name.",
+    "pt": "Murphy reconhece três espécies: a que voa e duas que não voam, uma nas Ilhas Malvinas e outra no continente. Esta recupera o nome de Forster."
+   },
+   "detalle": {
+    "es": "Es el uso más antiguo de *Tachyeres pteneres* que registran Hellmayr y Conover. *Anas cinerea* no servía para ningún quetro, porque ya se había usado para otro pato. Delacour y Mayr siguieron a Murphy en 1945.",
+    "en": "It is the oldest use of *Tachyeres pteneres* recorded by Hellmayr and Conover. *Anas cinerea* could not be used for any steamer-duck, because it had already been applied to another duck. Delacour and Mayr followed Murphy in 1945.",
+    "pt": "É o uso mais antigo de *Tachyeres pteneres* registrado por Hellmayr e Conover. *Anas cinerea* não servia para nenhuma destas aves, porque já havia sido usado para outro pato. Delacour e Mayr seguiram Murphy em 1945."
+   },
+   "motivo": {
+    "es": "Murphy comparó 106 ejemplares y ninguno era dudoso: las tres especies se reconocen a cualquier edad y con cualquier plumaje.",
+    "en": "Murphy compared 106 specimens and none was doubtful: the three species can be recognized at any age and in any plumage.",
+    "pt": "Murphy comparou 106 exemplares e nenhum era duvidoso: as três espécies se reconhecem em qualquer idade e com qualquer plumagem."
+   },
+   "docs": [
+    {
+     "t": "Murphy 1936, Oceanic Birds of South America, vol. 2, p. 953-957",
+     "u": "https://archive.org/details/oceanicbirdsofso02murp",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 375-376",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 375-376",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 375-376"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Delacour & Mayr 1945, The Wilson Bulletin 57, p. 15",
+     "u": "https://archive.org/details/biostor-199532",
+     "v": true
+    },
+    {
+     "t": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 452",
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1991",
+   "tipo": "revision",
+   "nombre": "Tachyeres pteneres",
+   "carril": "Tachyeres",
+   "estado": "respaldo",
+   "autoridad": {
+    "es": "Comisión Internacional de Nomenclatura Zoológica",
+    "en": "International Commission on Zoological Nomenclature",
+    "pt": "Comissão Internacional de Nomenclatura Zoológica"
+   },
+   "decision": {
+    "es": "Votada entre septiembre y diciembre de 1990, publicada en junio de 1991",
+    "en": "Voted between September and December 1990, published in June 1991",
+    "pt": "Votada entre setembro e dezembro de 1990, publicada em junho de 1991"
+   },
+   "resumen": {
+    "es": "La comisión protege el nombre de Forster y anula uno más antiguo.",
+    "en": "The commission protects Forster's name and suppresses an older one.",
+    "pt": "A comissão protege o nome de Forster e suprime um mais antigo."
+   },
+   "detalle": {
+    "es": "Es la Opinión 1648, a pedido de Bradley Livezey: 27 votos a favor y ninguno en contra. El nombre anulado es *Oidemia patachonica*, de King, de 1828.",
+    "en": "It is Opinion 1648, requested by Bradley Livezey: 27 votes in favor and none against. The suppressed name is King's *Oidemia patachonica*, of 1828.",
+    "pt": "É a Opinião 1648, a pedido de Bradley Livezey: 27 votos a favor e nenhum contra. O nome suprimido é *Oidemia patachonica*, de King, de 1828."
+   },
+   "motivo": {
+    "es": "Livezey revisó los ejemplares de King de 1828 y vio que eran de esta especie. Por antigüedad, tendría que haberse llamado *patachonicus*, el nombre que ya llevaba el quetro volador.",
+    "en": "Livezey examined King's 1828 specimens and found they were of this species. By priority it should have been called *patachonicus*, the name already borne by the flying steamer-duck.",
+    "pt": "Livezey examinou os exemplares de King de 1828 e viu que eram desta espécie. Por antiguidade, deveria ter se chamado *patachonicus*, o nome que já levava a espécie que voa."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Comisión Internacional de Nomenclatura Zoológica 1991, Opinión 1648, p. 187-188",
+      "en": "International Commission on Zoological Nomenclature 1991, Opinion 1648, pp. 187-188",
+      "pt": "Comissão Internacional de Nomenclatura Zoológica 1991, Opinião 1648, p. 187-188"
+     },
+     "u": "https://archive.org/details/biostor-5292",
+     "v": true
+    },
+    {
+     "t": "Livezey 1989, Bulletin of Zoological Nomenclature 46, p. 181-184",
+     "u": "https://archive.org/details/biostor-75998",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2026",
+   "tipo": "propuesta",
+   "nombre": "Tachyeres pteneres",
+   "carril": "Tachyeres",
+   "paralelo": true,
+   "estado": "pendiente",
+   "autoridad": "Bernabé López-Lanús & Mariano Costa",
+   "decision": {
+    "es": "Publicado en febrero de 2026. Propuesta al SACC de octubre de 2026, sin votos al 29 de diciembre de 2026",
+    "en": "Published in February 2026. SACC proposal of October 2026, no votes as of December 29, 2026",
+    "pt": "Publicado em fevereiro de 2026. Proposta ao SACC de outubro de 2026, sem votos até 29 de dezembro de 2026"
+   },
+   "hermanas": [
+    "Tachyeres ketru"
+   ],
+   "resumen": {
+    "es": "Un estudio propone que las aves de Chiloé y Aysén, en Chile, son otra especie: *Tachyeres ketru*. Todavía no se resolvió.",
+    "en": "A study proposes that the birds of Chiloé and Aysén, in Chile, are another species: *Tachyeres ketru*. It has not been settled yet.",
+    "pt": "Um estudo propõe que as aves de Chiloé e Aysén, no Chile, são outra espécie: *Tachyeres ketru*. Ainda não foi resolvido."
+   },
+   "detalle": {
+    "es": "El límite entre las dos sería la península de Taitao. Es la propuesta 1092 del SACC, de Nick Kowalske, que dice que harían falta datos genéticos. El ejemplar que Livezey y Humphrey habían elegido en 1992 para fijar el nombre *pteneres* es de Chiloé, así que los autores eligieron otro del sur. AviList y eBird mantienen una sola especie.",
+    "en": "The boundary between the two would be the Taitao Peninsula. It is SACC proposal 1092, by Nick Kowalske, who says genetic data would be needed. The specimen that Livezey and Humphrey had chosen in 1992 to fix the name *pteneres* is from Chiloé, so the authors chose another one from the south. AviList and eBird keep a single species.",
+    "pt": "O limite entre as duas seria a península de Taitao. É a proposta 1092 do SACC, de Nick Kowalske, que diz que seriam necessários dados genéticos. O exemplar que Livezey e Humphrey haviam escolhido em 1992 para fixar o nome *pteneres* é de Chiloé, por isso os autores escolheram outro do sul. AviList e eBird mantêm uma só espécie."
+   },
+   "motivo": {
+    "es": "Según los autores, las voces son distintas, y en las aves de Chiloé y Aysén el pico del macho no es igual al de la hembra; en las del sur, sí. El tamaño y el plumaje son casi iguales.",
+    "en": "According to the authors, the voices are different, and in the birds of Chiloé and Aysén the bill of the male is not the same as that of the female; in the southern ones it is. Size and plumage are almost the same.",
+    "pt": "Segundo os autores, as vozes são diferentes, e nas aves de Chiloé e Aysén o bico do macho não é igual ao da fêmea; nas do sul, sim. O tamanho e a plumagem são quase iguais."
+   },
+   "docs": [
+    {
+     "t": "López-Lanús & Costa 2026, Audiornis 5: 2-65",
+     "u": "https://archive.org/details/audiornis-2026-number-05-february-pp-1-130-tachyeres-ketru-sp-nov",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 1092",
+      "en": "SACC, proposal 1092",
+      "pt": "SACC, proposta 1092"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop1092.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on waterfowl",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

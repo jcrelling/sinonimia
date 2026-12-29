@@ -1,0 +1,307 @@
+{
+ "slug": "cairina-moschata",
+ "nombre": "Cairina moschata",
+ "comunes": {
+  "en": "Muscovy Duck",
+  "es": "Pato criollo",
+  "es_AR": "Pato Real",
+  "es_BO": "Pato Criollo",
+  "es_CL": "Pato criollo",
+  "es_CR": "Pato Real",
+  "es_CU": "Pato doméstico",
+  "es_EC": "Pato Real (Pato Machacón)",
+  "es_ES": "Pato criollo",
+  "es_HN": "Pato Real",
+  "es_MX": "Pato Real",
+  "es_PA": "Pato Real",
+  "es_PE": "Pato Criollo",
+  "es_PR": "Pato Criollo",
+  "es_PY": "Bragado",
+  "es_UY": "Pato Criollo",
+  "es_VE": "Pato Real",
+  "pt_BR": "pato-do-mato",
+  "pt_PT": "Pato-do-mato",
+  "fr": "Canard musqué",
+  "de": "Moschusente",
+  "it": "Anatra muta"
+ },
+ "familia": "Anatidae",
+ "imagen": "cairina-moschata.webp",
+ "aprobada": true,
+ "vigencia": "v2026",
+ "carriles": [
+  "Cairina",
+  "Anas"
+ ],
+ "cambios": [
+  {
+   "anio": "1758",
+   "tipo": "original",
+   "nombre": "Anas moschata",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "autoridad": {
+    "es": "Carlos Linneo",
+    "en": "Carl Linnaeus",
+    "pt": "Carlos Lineu"
+   },
+   "decision": "1758",
+   "resumen": {
+    "es": "Linneo la nombra creyendo que venía de la India. Es un pato americano.",
+    "en": "Linnaeus names it believing it came from India. It is an American duck.",
+    "pt": "Lineu a nomeia acreditando que vinha da Índia. É um pato americano."
+   },
+   "detalle": {
+    "es": "La reconoce por la cara desnuda. En Europa ya se la conocía: Linneo cita libros anteriores que la llaman pato de la India y pato de Libia.",
+    "en": "He recognizes it by the bare face. It was already known in Europe: Linnaeus cites earlier books that call it the duck of India and the duck of Libya.",
+    "pt": "Reconhece-a pela face nua. Na Europa já era conhecida: Lineu cita livros anteriores que a chamam de pato da Índia e pato da Líbia."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Linneo no explica el nombre, que significa «almizclada».",
+    "en": "Linnaeus does not explain the name, which means “musky”.",
+    "pt": "Lineu não explica o nome, que significa “almiscarada”."
+   },
+   "docs": [
+    {
+     "t": "Linnaeus 1758, Systema naturae, 10.ª ed., tomo 1, p. 124",
+     "u": "https://archive.org/details/mobot31753000798865",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 321",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 321",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 321"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1782",
+   "tipo": "sinonimo",
+   "nombre": "Anas regia",
+   "carril": "Anas",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Juan Ignacio Molina",
+   "decision": "1782",
+   "resumen": {
+    "es": "Molina le da otro nombre en su libro sobre Chile. No prosperó.",
+    "en": "Molina gives it another name in his book on Chile. It did not catch on.",
+    "pt": "Molina lhe dá outro nome em seu livro sobre o Chile. Não prosperou."
+   },
+   "detalle": {
+    "es": "Gmelin y Latham lo repitieron como si fuera una especie más. Salvadori lo puso como sinónimo en 1895, y Hellmayr y Conover en 1948.",
+    "en": "Gmelin and Latham repeated it as if it were one more species. Salvadori listed it as a synonym in 1895, and Hellmayr and Conover in 1948.",
+    "pt": "Gmelin e Latham o repetiram como se fosse mais uma espécie. Salvadori o colocou como sinônimo em 1895, e Hellmayr e Conover em 1948."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No leímos esa parte del libro de Molina.",
+    "en": "We have not read that part of Molina's book.",
+    "pt": "Não lemos essa parte do livro de Molina."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 52",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 322",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 322",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 322"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Molina 1782, Saggio sulla storia naturale del Chili, p. 234, 344",
+     "u": "https://archive.org/details/saggiosullastori01moli",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1822",
+   "tipo": "genero",
+   "nombre": "Cairina moschata",
+   "carril": "Cairina",
+   "estado": "respaldo",
+   "autoridad": "John Fleming",
+   "decision": "1822",
+   "resumen": {
+    "es": "Fleming crea *Cairina* para ella. Es el nombre que tiene hoy.",
+    "en": "Fleming creates *Cairina* for it. It is the name it has today.",
+    "pt": "Fleming cria *Cairina* para ela. É o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "Después le inventaron otros nombres de género o subgénero, que no quedaron: *Moschatus*, de Lesson, en 1828; *Gymnathus*, de Nuttall, en 1834; e *Hyonetta*, de Sundevall, en 1872. En *Cairina* también estuvo un pato de Asia, *scutulata*, hasta que Clements lo pasó a *Asarcornis* en 2016.",
+    "en": "Other genus or subgenus names were later invented for it and did not last: *Moschatus*, by Lesson, in 1828; *Gymnathus*, by Nuttall, in 1834; and *Hyonetta*, by Sundevall, in 1872. *Cairina* also held an Asian duck, *scutulata*, until Clements moved it to *Asarcornis* in 2016.",
+    "pt": "Depois inventaram outros nomes de gênero ou subgênero para ela, que não permaneceram: *Moschatus*, de Lesson, em 1828; *Gymnathus*, de Nuttall, em 1834; e *Hyonetta*, de Sundevall, em 1872. Em *Cairina* também esteve um pato da Ásia, *scutulata*, até que o Clements o passou para *Asarcornis* em 2016."
+   },
+   "motivo": {
+    "es": "Fleming la separa por la piel verrugosa y coloreada de la cara.",
+    "en": "Fleming separates it by the warty, colored skin of the face.",
+    "pt": "Fleming a separa pela pele verrugosa e colorida da face."
+   },
+   "docs": [
+    {
+     "t": "Fleming 1822, The Philosophy of Zoology, vol. 2, p. 260",
+     "u": "https://archive.org/details/philosophyofzool02flemrich",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 321-322",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 321-322",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 321-322"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 51-52",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 155",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 453-454",
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de agosto de 2016",
+      "en": "Clements, corrections of August 2016",
+      "pt": "Clements, correções de agosto de 2016"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/overview-august-2016/updates-corrections-august-2016/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1824",
+   "tipo": "sinonimo",
+   "nombre": "Cairina sylvestris",
+   "carril": "Cairina",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "James Francis Stephens",
+   "decision": "1824",
+   "resumen": {
+    "es": "Stephens le da nombre aparte a la forma silvestre de Sudamérica. No prosperó.",
+    "en": "Stephens gives a separate name to the wild form of South America. It did not catch on.",
+    "pt": "Stephens dá um nome à parte à forma silvestre da América do Sul. Não prosperou."
+   },
+   "detalle": {
+    "es": "Salvadori lo puso como sinónimo de *moschata* en 1895.",
+    "en": "Salvadori listed it as a synonym of *moschata* in 1895.",
+    "pt": "Salvadori o colocou como sinônimo de *moschata* em 1895."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el libro de Stephens.",
+    "en": "We have not opened Stephens's book.",
+    "pt": "Não abrimos o livro de Stephens."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 53",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 322",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 322",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 322"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Stephens 1824, General Zoology, vol. 12, parte 2, p. 79",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1902",
+   "tipo": "revision",
+   "nombre": "Cairina moschata",
+   "carril": "Cairina",
+   "estado": "respaldo",
+   "autoridad": "Hans von Berlepsch & Ernst Hartert",
+   "decision": "1902",
+   "resumen": {
+    "es": "Corrigen el origen: donde Linneo había escrito «India», ponen Brasil. El nombre no cambia.",
+    "en": "They correct the origin: where Linnaeus had written “India”, they put Brazil. The name does not change.",
+    "pt": "Corrigem a origem: onde Lineu havia escrito “Índia”, põem Brasil. O nome não muda."
+   },
+   "detalle": {
+    "es": "AviList mantiene esa corrección.",
+    "en": "AviList keeps that correction.",
+    "pt": "O AviList mantém essa correção."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el trabajo de Berlepsch y Hartert.",
+    "en": "We have not opened Berlepsch and Hartert's paper.",
+    "pt": "Não abrimos o trabalho de Berlepsch e Hartert."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 321",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 321",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 321"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Berlepsch & Hartert 1902, Novitates Zoologicae 9, p. 131",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

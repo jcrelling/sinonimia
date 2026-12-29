@@ -1,0 +1,302 @@
+{
+ "slug": "speculanas-specularis",
+ "nombre": "Speculanas specularis",
+ "comunes": {
+  "en": "Bronze-winged Duck",
+  "es": "Ánade anteojillo",
+  "es_AR": "Pato de Anteojos",
+  "es_BO": "Pato de Anteojos",
+  "es_CL": "Pato anteojillo",
+  "es_EC": "Pato anteojillo",
+  "es_ES": "Ánade anteojillo",
+  "es_MX": "Ánade anteojillo",
+  "es_PY": "Ánade anteojillo",
+  "es_UY": "Pato de Anteojos",
+  "fr": "Canard à lunettes",
+  "de": "Kupferspiegelente"
+ },
+ "familia": "Anatidae",
+ "imagen": "speculanas-specularis.webp",
+ "aprobada": true,
+ "vigencia": "v2026",
+ "carriles": [
+  "Speculanas",
+  "Anas"
+ ],
+ "cambios": [
+  {
+   "anio": "1828",
+   "tipo": "original",
+   "nombre": "Anas specularis",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "autoridad": "Phillip Parker King",
+   "decision": "1828",
+   "resumen": {
+    "es": "King la describe con un ave del estrecho de Magallanes. Destaca el espejo del ala, de un dorado violáceo muy brillante.",
+    "en": "King describes it from a bird from the Strait of Magellan. He highlights the wing patch, of a very bright purplish gold.",
+    "pt": "King a descreve com uma ave do estreito de Magalhães. Destaca o espelho da asa, de um dourado violáceo muito brilhante."
+   },
+   "detalle": {
+    "es": "A continuación describe *Anas specularioides*, que le parecía casi igual. Hoy están en géneros distintos.",
+    "en": "He then describes *Anas specularioides*, which seemed to him almost the same. Today they are in different genera.",
+    "pt": "Em seguida descreve *Anas specularioides*, que lhe parecia quase igual. Hoje estão em gêneros diferentes."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "King describe el ave, pero no explica el nombre.",
+    "en": "King describes the bird but does not explain the name.",
+    "pt": "King descreve a ave, mas não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "King 1828, The Zoological Journal 4, p. 98",
+     "u": "https://archive.org/details/zoologicaljourna04lond",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 331",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 331",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 331"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 215",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1835",
+   "tipo": "sinonimo",
+   "nombre": "Anas chalcoptera",
+   "carril": "Anas",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Heinrich von Kittlitz",
+   "decision": "1835",
+   "resumen": {
+    "es": "Kittlitz la nombra de nuevo con aves de Valparaíso, en Chile. No prosperó.",
+    "en": "Kittlitz names it again from birds from Valparaíso, in Chile. It did not catch on.",
+    "pt": "Kittlitz a nomeia de novo com aves de Valparaíso, no Chile. Não prosperou."
+   },
+   "detalle": {
+    "es": "Todavía lo usaban Sclater y Salvin en 1873. Salvadori volvió a *specularis* en 1895.",
+    "en": "Sclater and Salvin were still using it in 1873. Salvadori returned to *specularis* in 1895.",
+    "pt": "Sclater e Salvin ainda o usavam em 1873. Salvadori voltou a *specularis* em 1895."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el trabajo de Kittlitz.",
+    "en": "We have not opened Kittlitz's paper.",
+    "pt": "Não abrimos o trabalho de Kittlitz."
+   },
+   "docs": [
+    {
+     "t": "Hellmayr 1932, The Birds of Chile, p. 323",
+     "u": "https://archive.org/details/birdsofchile191hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 331",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 331",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 331"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1873, Nomenclator avium neotropicalium, p. 129",
+     "u": "https://archive.org/details/Nomenclatoraviu00n",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 215",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Kittlitz 1835, Mémoires présentés à l'Académie Impériale des Sciences de St. Pétersbourg 2, p. 471",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1929",
+   "tipo": "genero",
+   "nombre": "Speculanas specularis",
+   "carril": "Speculanas",
+   "estado": "respaldo",
+   "autoridad": "Hans von Boetticher",
+   "decision": "1929",
+   "resumen": {
+    "es": "Boetticher crea para ella un género propio, *Speculanas*. Es el nombre que tiene hoy, pero tardó en aceptarse.",
+    "en": "Boetticher creates a genus of its own for it, *Speculanas*. It is the name it has today, but it took time to be accepted.",
+    "pt": "Boetticher cria para ela um gênero próprio, *Speculanas*. É o nome que tem hoje, mas demorou a ser aceito."
+   },
+   "detalle": {
+    "es": "Le puso ese género a una sola especie. Hellmayr lo rechazó en 1932 y, con Conover, otra vez en 1948.",
+    "en": "He gave that genus a single species. Hellmayr rejected it in 1932 and, with Conover, again in 1948.",
+    "pt": "Deu a esse gênero uma só espécie. Hellmayr o rejeitou em 1932 e, com Conover, outra vez em 1948."
+   },
+   "motivo": {
+    "es": "Se aparta de *Lophonetta* en que no tiene copete ni la cola alargada, y su pico es más fuerte.",
+    "en": "It differs from *Lophonetta* in lacking a crest and an elongated tail, and its bill is heavier.",
+    "pt": "Difere de *Lophonetta* por não ter topete nem cauda alongada, e seu bico é mais forte."
+   },
+   "docs": [
+    {
+     "t": "Boetticher 1929, Anzeiger der Ornithologischen Gesellschaft in Bayern 2, p. 14-15",
+     "u": "https://www.zobodat.at/pdf/Anzeiger-Ornith-Ges-Bayerns_2_1_0010-0015.pdf",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 325, 331",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 325, 331",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 325, 331"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Hellmayr 1932, The Birds of Chile, p. 322",
+     "u": "https://archive.org/details/birdsofchile191hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1931",
+   "tipo": "genero",
+   "nombre": "Anas specularis",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "autoridad": "James Lee Peters",
+   "decision": "1931",
+   "resumen": {
+    "es": "Peters la mantiene en *Anas*, el género grande de los patos. Así quedó en las listas mundiales durante décadas.",
+    "en": "Peters keeps it in *Anas*, the large genus of ducks. That is how it stayed in world lists for decades.",
+    "pt": "Peters a mantém em *Anas*, o gênero grande dos patos. Assim ficou nas listas mundiais durante décadas."
+   },
+   "detalle": {
+    "es": "Delacour y Mayr también la dejaron ahí en 1945, pero avisaron que era una ubicación provisoria, porque se sabía muy poco del ave. La segunda edición de la lista mundial de Peters, de 1979, hizo lo mismo.",
+    "en": "Delacour and Mayr also left it there in 1945, but warned that the placement was tentative, because very little was known about the bird. The second edition of Peters's list, from 1979, did the same.",
+    "pt": "Delacour e Mayr também a deixaram ali em 1945, mas avisaram que era uma posição provisória, porque se sabia muito pouco da ave. A segunda edição da lista de Peters, de 1979, fez o mesmo."
+   },
+   "motivo": {
+    "es": "Peters prefiere un solo género *Anas*. La alternativa, dice, es partirlo en muchos géneros con una especie cada uno.",
+    "en": "Peters prefers a single genus *Anas*. The alternative, he says, is to break it up into many genera with one species each.",
+    "pt": "Peters prefere um só gênero *Anas*. A alternativa, diz, é dividi-lo em muitos gêneros com uma espécie cada um."
+   },
+   "docs": [
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 158, 165",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": "Delacour & Mayr 1945, The Wilson Bulletin 57, p. 18",
+     "u": "https://archive.org/details/biostor-199532",
+     "v": true
+    },
+    {
+     "t": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 473",
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on waterfowl",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2009",
+   "tipo": "genero",
+   "nombre": "Speculanas specularis",
+   "carril": "Speculanas",
+   "estado": "respaldo",
+   "autoridad": "Clements",
+   "decision": {
+    "es": "Diciembre de 2009",
+    "en": "December 2009",
+    "pt": "Dezembro de 2009"
+   },
+   "entrada": {
+    "es": "Clements, diciembre de 2009",
+    "en": "Clements, December 2009",
+    "pt": "Clements, dezembro de 2009"
+   },
+   "resumen": {
+    "es": "La lista de Clements, la base de eBird, la pasa de *Anas* a *Speculanas*.",
+    "en": "The Clements list, the basis of eBird, moves it from *Anas* to *Speculanas*.",
+    "pt": "A lista de Clements, a base do eBird, a passa de *Anas* para *Speculanas*."
+   },
+   "detalle": {
+    "es": "Clements dice que sigue al SACC. El comité cita estudios de Livezey, de 1991 y 1997, de Johnson y Sorenson, de 1999, y de Eo y otros, de 2009. AviList usa el mismo nombre.",
+    "en": "Clements says it follows SACC. The committee cites studies by Livezey, from 1991 and 1997, by Johnson and Sorenson, from 1999, and by Eo and others, from 2009. AviList uses the same name.",
+    "pt": "O Clements diz que segue o SACC. O comitê cita estudos de Livezey, de 1991 e 1997, de Johnson e Sorenson, de 1999, e de Eo e outros, de 2009. O AviList usa o mesmo nome."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Clements no da otro motivo que la coincidencia con el SACC.",
+    "en": "Clements gives no reason other than agreement with SACC.",
+    "pt": "O Clements não dá outro motivo além da concordância com o SACC."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Clements, correcciones de diciembre de 2009",
+      "en": "Clements, corrections of December 2009",
+      "pt": "Clements, correções de dezembro de 2009"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/dec09overview/dec09/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on waterfowl",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Eo, Bininda-Emonds & Carroll 2009, Zoologica Scripta 38: 465-481",
+     "u": "https://doi.org/10.1111/j.1463-6409.2008.00382.x",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

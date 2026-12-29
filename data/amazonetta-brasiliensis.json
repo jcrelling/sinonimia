@@ -1,0 +1,484 @@
+{
+ "slug": "amazonetta-brasiliensis",
+ "nombre": "Amazonetta brasiliensis",
+ "comunes": {
+  "en": "Brazilian Teal",
+  "es": "Pato brasileño",
+  "es_AR": "Pato Cutirí",
+  "es_BO": "Pato Bichichi",
+  "es_EC": "Cerceta Brasileña",
+  "es_ES": "Pato brasileño",
+  "es_MX": "Pato brasileño",
+  "es_PE": "Pato Brasileño",
+  "es_PY": "Alita azul",
+  "es_UY": "Pato Brasilero",
+  "es_VE": "Pato Brasileño",
+  "pt_BR": "marreca-ananaí",
+  "pt_PT": "Marreca-de-pé-vermelho",
+  "fr": "Canard amazonette",
+  "de": "Amazonasente",
+  "it": "Alzavola brasiliana"
+ },
+ "familia": "Anatidae",
+ "imagen": "amazonetta-brasiliensis.webp",
+ "aprobada": true,
+ "vigencia": "v2026",
+ "carriles": [
+  "Amazonetta",
+  "Anas",
+  "Nettion",
+  "Querquedula",
+  "Mareca"
+ ],
+ "cambios": [
+  {
+   "anio": "1789",
+   "tipo": "original",
+   "nombre": "Anas brasiliensis",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "autoridad": "Johann Friedrich Gmelin",
+   "decision": "1789",
+   "resumen": {
+    "es": "Gmelin la nombra a partir de un ave de Brasil que Marcgrave había descrito en 1648.",
+    "en": "Gmelin names it from a Brazilian bird that Marcgrave had described in 1648.",
+    "pt": "Gmelin a nomeia a partir de uma ave do Brasil que Marcgrave havia descrito em 1648."
+   },
+   "detalle": {
+    "es": "Marcgrave la presentaba como una segunda clase de «mareca».",
+    "en": "Marcgrave presented it as a second kind of “mareca”.",
+    "pt": "Marcgrave a apresentava como uma segunda espécie de “mareca”."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Gmelin da la descripción, pero no explica el nombre.",
+    "en": "Gmelin gives the description but does not explain the name.",
+    "pt": "Gmelin dá a descrição, mas não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "Gmelin 1789, Systema naturae, 13.ª ed., tomo 1, parte 2, p. 517",
+     "u": "https://archive.org/details/mobot31753002832563",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 347",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 347",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 347"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 458",
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1816",
+   "tipo": "sinonimo",
+   "nombre": "Anas ipecutiri",
+   "carril": "Anas",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Louis Pierre Vieillot",
+   "decision": "1816",
+   "resumen": {
+    "es": "Vieillot nombra al «Ipecutirí» que Azara había descrito en el Paraguay. Hoy es el nombre de la subespecie del sur.",
+    "en": "Vieillot names the “Ipecutirí” that Azara had described in Paraguay. Today it is the name of the southern subspecies.",
+    "pt": "Vieillot nomeia o “Ipecutirí” que Azara havia descrito no Paraguai. Hoje é o nome da subespécie do sul."
+   },
+   "detalle": {
+    "es": "Es el n.º 437 de Azara. Hubo más nombres: en 1790, Bonnaterre la llamó *Anas mareca*, y en 1825, Spix llamó *Anas paturi* a un ave del río São Francisco, en Brasil.",
+    "en": "It is Azara's no. 437. There were more names: in 1790 Bonnaterre called it *Anas mareca*, and in 1825 Spix called a bird from the São Francisco River, in Brazil, *Anas paturi*.",
+    "pt": "É o n.º 437 de Azara. Houve mais nomes: em 1790, Bonnaterre a chamou de *Anas mareca*, e em 1825, Spix chamou de *Anas paturi* uma ave do rio São Francisco, no Brasil."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el texto de Vieillot.",
+    "en": "We have not opened Vieillot's text.",
+    "pt": "Não abrimos o texto de Vieillot."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 348",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 348",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 348"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 267",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 458",
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Vieillot 1816, Nouveau dictionnaire d'histoire naturelle, nueva ed., tomo 5, p. 120",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1824",
+   "tipo": "genero",
+   "nombre": "Mareca brasiliensis",
+   "carril": "Mareca",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "James Francis Stephens",
+   "decision": "1824",
+   "resumen": {
+    "es": "Stephens la pone en *Mareca*. No prosperó.",
+    "en": "Stephens places it in *Mareca*. It did not catch on.",
+    "pt": "Stephens a põe em *Mareca*. Não prosperou."
+   },
+   "detalle": {
+    "es": "Gray lo repitió en 1845.",
+    "en": "Gray repeated it in 1845.",
+    "pt": "Gray o repetiu em 1845."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el libro de Stephens.",
+    "en": "We have not opened Stephens's book.",
+    "pt": "Não abrimos o livro de Stephens."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 267",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Stephens 1824, General Zoology, vol. 12, parte 2, p. 138",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1854",
+   "tipo": "genero",
+   "nombre": "Querquedula brasiliensis",
+   "carril": "Querquedula",
+   "estado": "respaldo",
+   "autoridad": "Hinrich Lichtenstein",
+   "decision": "1854",
+   "resumen": {
+    "es": "Pasa a *Querquedula*, un género de patos chicos.",
+    "en": "It moves to *Querquedula*, a genus of small ducks.",
+    "pt": "Passa para *Querquedula*, um gênero de patos pequenos."
+   },
+   "detalle": {
+    "es": "Es el nombre que usaron Sclater y Salvin en 1873 y Sclater y Hudson en 1889, en su libro sobre las aves de la Argentina. Antes, en 1844, Gray la había llamado *Querquedula ipecutiri*.",
+    "en": "It is the name used by Sclater and Salvin in 1873 and by Sclater and Hudson in 1889, in their book on the birds of Argentina. Earlier, in 1844, Gray had called it *Querquedula ipecutiri*.",
+    "pt": "É o nome que usaram Sclater e Salvin em 1873 e Sclater e Hudson em 1889, em seu livro sobre as aves da Argentina. Antes, em 1844, Gray a havia chamado de *Querquedula ipecutiri*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el catálogo de Lichtenstein.",
+    "en": "We have not opened Lichtenstein's catalogue.",
+    "pt": "Não abrimos o catálogo de Lichtenstein."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 267",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1873, Nomenclator avium neotropicalium, p. 129",
+     "u": "https://archive.org/details/Nomenclatoraviu00n",
+     "v": true
+    },
+    {
+     "t": "Sclater & Hudson 1889, Argentine Ornithology, vol. 2, p. 133",
+     "u": "https://archive.org/details/argentineornitho02sclarich",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 348",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 348",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 348"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1895",
+   "tipo": "genero",
+   "nombre": "Nettion brasiliense",
+   "carril": "Nettion",
+   "estado": "respaldo",
+   "autoridad": "Tommaso Salvadori",
+   "decision": "1895",
+   "resumen": {
+    "es": "Salvadori la pasa a *Nettion*, otro género de patos chicos.",
+    "en": "Salvadori moves it to *Nettion*, another genus of small ducks.",
+    "pt": "Salvadori a passa para *Nettion*, outro gênero de patos pequenos."
+   },
+   "detalle": {
+    "es": "Gray ya la había puesto en *Nettion* en 1871. El nombre se repitió en la primera mitad del siglo XX: figura en Brabourne y Chubb en 1912, como *Nettium*, en Naumburg en 1930 y todavía en Hellmayr y Conover en 1948.",
+    "en": "Gray had already placed it in *Nettion* in 1871. The name was repeated in the first half of the 20th century: it appears in Brabourne and Chubb in 1912, as *Nettium*, in Naumburg in 1930 and still in Hellmayr and Conover in 1948.",
+    "pt": "Gray já a havia posto em *Nettion* em 1871. O nome se repetiu na primeira metade do século XX: consta em Brabourne e Chubb em 1912, como *Nettium*, em Naumburg em 1930 e ainda em Hellmayr e Conover em 1948."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Salvadori no explica el cambio en la parte que leímos.",
+    "en": "Salvadori does not explain the change in the part we read.",
+    "pt": "Salvadori não explica a mudança na parte que lemos."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 266-267",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Brabourne & Chubb 1912, The Birds of South America, vol. 1, p. 56",
+     "u": "https://archive.org/details/birdsofsouthamer01brab",
+     "v": true
+    },
+    {
+     "t": "Naumburg 1930, The Birds of Matto Grosso, Brazil, p. 99",
+     "u": "https://archive.org/details/bulletin-american-museum-natural-history-60-001-432",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 348",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 348",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 348"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1929",
+   "tipo": "genero",
+   "nombre": "Amazonetta brasiliensis",
+   "carril": "Amazonetta",
+   "estado": "respaldo",
+   "autoridad": "Hans von Boetticher",
+   "decision": "1929",
+   "resumen": {
+    "es": "Boetticher crea para ella el género *Amazonetta*. Es el nombre que tiene hoy, pero tardó en aceptarse.",
+    "en": "Boetticher creates the genus *Amazonetta* for it. It is the name it has today, but it took time to be accepted.",
+    "pt": "Boetticher cria para ela o gênero *Amazonetta*. É o nome que tem hoje, mas demorou a ser aceito."
+   },
+   "detalle": {
+    "es": "Incluía también al pato de collar, que hoy está en *Callonetta*. Laubmann escribió *Amazonetta brasiliensis* en 1930, con aves de Formosa, en la Argentina.",
+    "en": "He also included the Ringed Teal, now in *Callonetta*. Laubmann wrote *Amazonetta brasiliensis* in 1930, for birds from Formosa, in Argentina.",
+    "pt": "Incluía também a marreca-de-coleira, que hoje está em *Callonetta*. Laubmann escreveu *Amazonetta brasiliensis* em 1930, com aves de Formosa, na Argentina."
+   },
+   "motivo": {
+    "es": "La separa de *Nettion* por el pico más robusto, rojo como las patas, las alas más redondeadas y el espejo del ala, grande y brillante.",
+    "en": "He separates it from *Nettion* by the heavier bill, red like the feet, the more rounded wings and the large, glossy wing patch.",
+    "pt": "Separa-a de *Nettion* pelo bico mais robusto, vermelho como os pés, pelas asas mais arredondadas e pelo espelho da asa, grande e brilhante."
+   },
+   "docs": [
+    {
+     "t": "Boetticher 1929, Anzeiger der Ornithologischen Gesellschaft in Bayern 2, p. 11-12, 15",
+     "u": "https://www.zobodat.at/pdf/Anzeiger-Ornith-Ges-Bayerns_2_1_0010-0015.pdf",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 345, 349",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 345, 349",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 345, 349"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 458",
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1931",
+   "tipo": "genero",
+   "nombre": "Anas brasiliensis",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "autoridad": "James Lee Peters",
+   "decision": "1931",
+   "resumen": {
+    "es": "Peters la pone en *Anas*, el género grande de los patos.",
+    "en": "Peters places it in *Anas*, the large genus of ducks.",
+    "pt": "Peters a põe em *Anas*, o gênero grande dos patos."
+   },
+   "detalle": {
+    "es": "Phillips había hecho lo mismo en 1923.",
+    "en": "Phillips had done the same in 1923.",
+    "pt": "Phillips havia feito o mesmo em 1923."
+   },
+   "motivo": {
+    "es": "Peters prefiere un solo género *Anas*. La alternativa, dice, es partirlo en muchos géneros con una especie cada uno.",
+    "en": "Peters prefers a single genus *Anas*. The alternative, he says, is to break it up into many genera with one species each.",
+    "pt": "Peters prefere um só gênero *Anas*. A alternativa, diz, é dividi-lo em muitos gêneros com uma espécie cada um."
+   },
+   "docs": [
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 158, 165",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": "Phillips 1923, A Natural History of the Ducks, vol. 2, p. 295",
+     "u": "https://archive.org/details/naturalhistoryof02phil",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on waterfowl",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1938",
+   "tipo": "sinonimo",
+   "nombre": "Amazonetta vittata",
+   "carril": "Amazonetta",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Jean-Marie Derscheid",
+   "decision": "1938",
+   "resumen": {
+    "es": "Derscheid describe otra especie con aves vivas que tenía en su colección. No prosperó.",
+    "en": "Derscheid describes another species from live birds in his collection. It did not catch on.",
+    "pt": "Derscheid descreve outra espécie com aves vivas que tinha em sua coleção. Não prosperou."
+   },
+   "detalle": {
+    "es": "En 1943, Zimmer y Mayr mostraron que era la variante oscura de la misma especie. La segunda edición de la lista mundial de Peters, de 1979, puso *vittata* como sinónimo de *ipecutiri*, la subespecie del sur.",
+    "en": "In 1943 Zimmer and Mayr showed that it was the dark form of the same species. The second edition of Peters's list, from 1979, listed *vittata* as a synonym of *ipecutiri*, the southern subspecies.",
+    "pt": "Em 1943, Zimmer e Mayr mostraram que era a variante escura da mesma espécie. A segunda edição da lista de Peters, de 1979, pôs *vittata* como sinônimo de *ipecutiri*, a subespécie do sul."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el trabajo de Derscheid.",
+    "en": "We have not opened Derscheid's paper.",
+    "pt": "Não abrimos o trabalho de Derscheid."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 349",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 349",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 349"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Delacour & Mayr 1945, The Wilson Bulletin 57, p. 27",
+     "u": "https://archive.org/details/biostor-199532",
+     "v": true
+    },
+    {
+     "t": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 458",
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": "Derscheid 1938, Bulletin of the British Ornithologists' Club 58, p. 60",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1945",
+   "tipo": "genero",
+   "nombre": "Amazonetta brasiliensis",
+   "carril": "Amazonetta",
+   "estado": "respaldo",
+   "autoridad": "Jean Delacour & Ernst Mayr",
+   "decision": "1945",
+   "resumen": {
+    "es": "Delacour y Mayr vuelven a *Amazonetta* y la ponen en el grupo del pato criollo. Es el nombre que quedó.",
+    "en": "Delacour and Mayr return to *Amazonetta* and place it in the group of the Muscovy Duck. It is the name that remained.",
+    "pt": "Delacour e Mayr voltam a *Amazonetta* e a põem no grupo do pato-do-mato. É o nome que ficou."
+   },
+   "detalle": {
+    "es": "En 1936, Delacour había propuesto otro nombre, *Aixopsis*. Hellmayr y Conover todavía la dejaban en *Nettion* en 1948. La segunda edición de la lista de Peters, de 1979, ya usa *Amazonetta*, igual que AviList.",
+    "en": "In 1936 Delacour had proposed another name, *Aixopsis*. Hellmayr and Conover still left it in *Nettion* in 1948. The second edition of Peters's list, from 1979, already uses *Amazonetta*, as does AviList.",
+    "pt": "Em 1936, Delacour havia proposto outro nome, *Aixopsis*. Hellmayr e Conover ainda a deixavam em *Nettion* em 1948. A segunda edição da lista de Peters, de 1979, já usa *Amazonetta*, assim como o AviList."
+   },
+   "motivo": {
+    "es": "Se parece a un pato criollo en miniatura por la forma, las proporciones de las alas y la cola, la posición de las patas y las costumbres.",
+    "en": "It resembles a miniature Muscovy Duck in shape, in the proportions of wings and tail, in the position of the legs and in habits.",
+    "pt": "Parece um pato-do-mato em miniatura pela forma, pelas proporções das asas e da cauda, pela posição das pernas e pelos hábitos."
+   },
+   "docs": [
+    {
+     "t": "Delacour & Mayr 1945, The Wilson Bulletin 57, p. 27, 30",
+     "u": "https://archive.org/details/biostor-199532",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 345, 348-349",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 345, 348-349",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 345, 348-349"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 458",
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

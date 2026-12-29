@@ -1,0 +1,352 @@
+{
+ "slug": "callonetta-leucophrys",
+ "nombre": "Callonetta leucophrys",
+ "comunes": {
+  "en": "Ringed Teal",
+  "es": "Pato acollarado",
+  "es_AR": "Pato de Collar",
+  "es_BO": "Pato de Collar",
+  "es_CL": "Pato acollarado",
+  "es_EC": "Cerceta Fajeada",
+  "es_ES": "Pato acollarado",
+  "es_MX": "Pato acollarado",
+  "es_PE": "Pato Anillado",
+  "es_PY": "Patito arroz",
+  "es_UY": "Pato de Collar",
+  "pt_BR": "marreca-de-coleira",
+  "pt_PT": "Marreca-de-coleira",
+  "fr": "Canard à collier noir",
+  "de": "Rotschulterente",
+  "it": "Alzavola dagli anelli"
+ },
+ "familia": "Anatidae",
+ "imagen": "callonetta-leucophrys.webp",
+ "aprobada": true,
+ "vigencia": "v2026",
+ "carriles": [
+  "Callonetta",
+  "Anas",
+  "Nettion",
+  "Querquedula"
+ ],
+ "cambios": [
+  {
+   "anio": "1816",
+   "tipo": "original",
+   "nombre": "Anas leucophrys",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "autoridad": "Louis Pierre Vieillot",
+   "decision": "1816",
+   "resumen": {
+    "es": "Vieillot le pone nombre científico al «Pato ceja blanca» que Azara había descrito en el Paraguay. Era la hembra.",
+    "en": "Vieillot gives a scientific name to the “Pato ceja blanca” that Azara had described in Paraguay. It was the female.",
+    "pt": "Vieillot dá nome científico ao “Pato ceja blanca” que Azara havia descrito no Paraguai. Era a fêmea."
+   },
+   "detalle": {
+    "es": "Es el n.º 442 de Azara. El macho era el n.º 441, y Vieillot lo tomó por otra especie.",
+    "en": "It is Azara's no. 442. The male was no. 441, and Vieillot took it for another species.",
+    "pt": "É o n.º 442 de Azara. O macho era o n.º 441, e Vieillot o tomou por outra espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la descripción original, así que no sabemos si el autor explica su decisión.",
+    "en": "We have not opened the original description, so we do not know whether the author explains the decision.",
+    "pt": "Não abrimos a descrição original, por isso não sabemos se o autor explica sua decisão."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 349",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 349",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 349"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 268",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 456",
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Vieillot 1816, Nouveau dictionnaire d'histoire naturelle, nueva ed., tomo 5, p. 156",
+     "u": "https://www.biodiversitylibrary.org/item/60103#page/176/mode/1up",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1816",
+   "tipo": "sinonimo",
+   "nombre": "Anas torquata",
+   "carril": "Anas",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Louis Pierre Vieillot",
+   "decision": "1816",
+   "resumen": {
+    "es": "En el mismo libro, Vieillot llama *torquata* al macho, por su collar negro. Ese nombre se usó durante más de un siglo.",
+    "en": "In the same book Vieillot calls the male *torquata*, for its black collar. That name was used for more than a century.",
+    "pt": "No mesmo livro, Vieillot chama o macho de *torquata*, por seu colar preto. Esse nome foi usado por mais de um século."
+   },
+   "detalle": {
+    "es": "Es el «Pato collar negro» de Azara. Aparecieron otros nombres: *Anas rubidoptera*, de Dubois, en 1839, y *Anas rhodopus*, de Merrem, en 1841. Eyton la llamó por error *Querquedula manillensis* y creyó que vivía en las Filipinas.",
+    "en": "It is Azara's “Pato collar negro”. Other names appeared: *Anas rubidoptera*, by Dubois, in 1839, and *Anas rhodopus*, by Merrem, in 1841. Eyton mistakenly called it *Querquedula manillensis* and believed it lived in the Philippines.",
+    "pt": "É o “Pato collar negro” de Azara. Apareceram outros nomes: *Anas rubidoptera*, de Dubois, em 1839, e *Anas rhodopus*, de Merrem, em 1841. Eyton a chamou por erro de *Querquedula manillensis* e acreditou que vivia nas Filipinas."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el texto de Vieillot.",
+    "en": "We have not opened Vieillot's text.",
+    "pt": "Não abrimos o texto de Vieillot."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 349",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 349",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 349"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 268-269",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Vieillot 1816, Nouveau dictionnaire d'histoire naturelle, nueva ed., tomo 5, p. 110",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1844",
+   "tipo": "genero",
+   "nombre": "Querquedula torquata",
+   "carril": "Querquedula",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "George Robert Gray",
+   "decision": "1844",
+   "resumen": {
+    "es": "Pasa a *Querquedula*, un género de patos chicos, con el nombre *torquata*.",
+    "en": "It moves to *Querquedula*, a genus of small ducks, under the name *torquata*.",
+    "pt": "Passa para *Querquedula*, um gênero de patos pequenos, com o nome *torquata*."
+   },
+   "detalle": {
+    "es": "Es el nombre que usaron Sclater y Salvin en 1873 y Sclater y Hudson en 1889, en su libro sobre las aves de la Argentina.",
+    "en": "It is the name used by Sclater and Salvin in 1873 and by Sclater and Hudson in 1889, in their book on the birds of Argentina.",
+    "pt": "É o nome que usaram Sclater e Salvin em 1873 e Sclater e Hudson em 1889, em seu livro sobre as aves da Argentina."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la lista de Gray.",
+    "en": "We have not opened Gray's list.",
+    "pt": "Não abrimos a lista de Gray."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 269",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1873, Nomenclator avium neotropicalium, p. 129",
+     "u": "https://archive.org/details/Nomenclatoraviu00n",
+     "v": true
+    },
+    {
+     "t": "Sclater & Hudson 1889, Argentine Ornithology, vol. 2, p. 132",
+     "u": "https://archive.org/details/argentineornitho02sclarich",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 349",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 349",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 349"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1895",
+   "tipo": "genero",
+   "nombre": "Nettion torquatum",
+   "carril": "Nettion",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Tommaso Salvadori",
+   "decision": "1895",
+   "resumen": {
+    "es": "Salvadori la pasa a *Nettion*, otro género de patos chicos.",
+    "en": "Salvadori moves it to *Nettion*, another genus of small ducks.",
+    "pt": "Salvadori a passa para *Nettion*, outro gênero de patos pequenos."
+   },
+   "detalle": {
+    "es": "Gray ya la había puesto en *Nettion* en 1871. Brabourne y Chubb la citaron como *Nettium torquatum* en 1912. En 1926, Wetmore usó *Nettion leucophrys*, y Hellmayr y Conover lo siguieron en 1948.",
+    "en": "Gray had already placed it in *Nettion* in 1871. Brabourne and Chubb cited it as *Nettium torquatum* in 1912. In 1926 Wetmore used *Nettion leucophrys*, and Hellmayr and Conover followed him in 1948.",
+    "pt": "Gray já a havia posto em *Nettion* em 1871. Brabourne e Chubb a citaram como *Nettium torquatum* em 1912. Em 1926, Wetmore usou *Nettion leucophrys*, e Hellmayr e Conover o seguiram em 1948."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Salvadori no explica el cambio en la parte que leímos.",
+    "en": "Salvadori does not explain the change in the part we read.",
+    "pt": "Salvadori não explica a mudança na parte que lemos."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 268-269",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Brabourne & Chubb 1912, The Birds of South America, vol. 1, p. 56",
+     "u": "https://archive.org/details/birdsofsouthamer01brab",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 349-350",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 349-350",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 349-350"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1923",
+   "tipo": "sinonimo",
+   "nombre": "Anas leucophrys",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "autoridad": "John C. Phillips",
+   "decision": "1923",
+   "resumen": {
+    "es": "Vuelve el nombre *leucophrys*, dentro de *Anas*, el género grande de los patos.",
+    "en": "The name *leucophrys* returns, within *Anas*, the large genus of ducks.",
+    "pt": "Volta o nome *leucophrys*, dentro de *Anas*, o gênero grande dos patos."
+   },
+   "detalle": {
+    "es": "Según Hellmayr y Conover, el *Anas torquata* de Gmelin es de 1774. Peters siguió a Phillips en 1931.",
+    "en": "According to Hellmayr and Conover, Gmelin's *Anas torquata* dates from 1774. Peters followed Phillips in 1931.",
+    "pt": "Segundo Hellmayr e Conover, o *Anas torquata* de Gmelin é de 1774. Peters seguiu Phillips em 1931."
+   },
+   "motivo": {
+    "es": "Phillips anota que Gmelin ya había usado *Anas torquata* para otra ave.",
+    "en": "Phillips notes that Gmelin had already used *Anas torquata* for another bird.",
+    "pt": "Phillips anota que Gmelin já havia usado *Anas torquata* para outra ave."
+   },
+   "docs": [
+    {
+     "t": "Phillips 1923, A Natural History of the Ducks, vol. 2, p. 302",
+     "u": "https://archive.org/details/naturalhistoryof02phil",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 349",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 349",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 349"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 158, 165",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1979",
+   "tipo": "genero",
+   "nombre": "Callonetta leucophrys",
+   "carril": "Callonetta",
+   "estado": "respaldo",
+   "autoridad": "Paul A. Johnsgard",
+   "decision": "1979",
+   "resumen": {
+    "es": "La segunda edición de la lista mundial de Peters la pone en un género propio, *Callonetta*. Es el nombre que tiene hoy.",
+    "en": "The second edition of Peters's world list places it in a genus of its own, *Callonetta*. It is the name it has today.",
+    "pt": "A segunda edição da lista mundial de Peters a põe em um gênero próprio, *Callonetta*. É o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "Delacour había creado *Callonetta* en 1936, como una división dentro de *Anas*. En 1945, con Mayr, todavía la dejaba en *Anas*, pero la llamaron una especie desconcertante: por su cortejo y su voz se parece más a los patos buceadores. No sabemos quién usó primero *Callonetta leucophrys*; el SACC cita trabajos de 1960 y 1961 a favor del género.",
+    "en": "Delacour had created *Callonetta* in 1936, as a division within *Anas*. In 1945, with Mayr, he still left it in *Anas*, but they called it a puzzling species: in courtship and voice it is more like the pochards. We do not know who first used *Callonetta leucophrys*; SACC cites papers from 1960 and 1961 in favor of the genus.",
+    "pt": "Delacour havia criado *Callonetta* em 1936, como uma divisão dentro de *Anas*. Em 1945, com Mayr, ainda a deixava em *Anas*, mas a chamaram de espécie desconcertante: pela corte e pela voz, parece-se mais com os patos mergulhadores. Não sabemos quem usou primeiro *Callonetta leucophrys*; o SACC cita trabalhos de 1960 e 1961 a favor do gênero."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La lista no explica el cambio. Cita un artículo de Johnsgard, de 1960, que no abrimos.",
+    "en": "The list does not explain the change. It cites a 1960 article by Johnsgard, which we have not opened.",
+    "pt": "A lista não explica a mudança. Cita um artigo de Johnsgard, de 1960, que não abrimos."
+   },
+   "docs": [
+    {
+     "t": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 456-457",
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": "Delacour & Mayr 1945, The Wilson Bulletin 57, p. 23",
+     "u": "https://archive.org/details/biostor-199532",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 345",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 345",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 345"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on waterfowl",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Johnsgard 1960, Bulletin of the British Ornithologists' Club 80, p. 165-167",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

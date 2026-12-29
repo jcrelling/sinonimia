@@ -1,0 +1,445 @@
+{
+ "slug": "lophonetta-specularioides",
+ "nombre": "Lophonetta specularioides",
+ "comunes": {
+  "en": "Crested Duck",
+  "es": "Ánade juarjal",
+  "es_AR": "Pato Crestón",
+  "es_BO": "Pato Crestón",
+  "es_CL": "Pato juarjual",
+  "es_EC": "Pato Crestón",
+  "es_ES": "Ánade juarjal",
+  "es_MX": "Ánade juarjal",
+  "es_PE": "Pato Crestón",
+  "es_PY": "Ánade juarjal",
+  "es_UY": "Pato Crestón",
+  "fr": "Canard huppé",
+  "de": "Schopfente"
+ },
+ "familia": "Anatidae",
+ "imagen": "lophonetta-specularioides.webp",
+ "aprobada": true,
+ "vigencia": "v2026",
+ "carriles": [
+  "Lophonetta",
+  "Anas"
+ ],
+ "cambios": [
+  {
+   "anio": "1828",
+   "tipo": "original",
+   "nombre": "Anas specularioides",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "autoridad": "Phillip Parker King",
+   "decision": "1828",
+   "resumen": {
+    "es": "King la describe con un ave del estrecho de Magallanes. Le parece muy similar a *Anas specularis*, que presenta en la misma página.",
+    "en": "King describes it from a bird from the Strait of Magellan. He finds it very similar to *Anas specularis*, which he introduces on the same page.",
+    "pt": "King a descreve com uma ave do estreito de Magalhães. Parece-lhe muito semelhante a *Anas specularis*, que apresenta na mesma página."
+   },
+   "detalle": {
+    "es": "No fue el primer nombre: en 1789, Gmelin la había llamado *Anas cristata*. Ese nombre no se puede usar porque Fischer ya lo había empleado en 1778.",
+    "en": "It was not the first name: in 1789 Gmelin had called it *Anas cristata*. That name cannot be used because Fischer had already employed it in 1778.",
+    "pt": "Não foi o primeiro nome: em 1789, Gmelin a havia chamado de *Anas cristata*. Esse nome não pode ser usado porque Fischer já o havia empregado em 1778."
+   },
+   "motivo": {
+    "es": "Dice que podría pasar por la hembra o un macho joven de la otra, pero cambian el pico, el espejo del ala, que es más angosto, y las patas, que son negras.",
+    "en": "He says it could pass for the female or a young male of the other, but the bill differs, the wing patch is narrower and the legs are black.",
+    "pt": "Diz que poderia passar pela fêmea ou por um macho jovem da outra, mas mudam o bico, o espelho da asa, que é mais estreito, e as pernas, que são pretas."
+   },
+   "docs": [
+    {
+     "t": "King 1828, The Zoological Journal 4, p. 98-99",
+     "u": "https://archive.org/details/zoologicaljourna04lond",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 332",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 332",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 332"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Gmelin 1789, Systema naturae, 13.ª ed., tomo 1, parte 2, p. 540",
+     "u": "https://archive.org/details/mobot31753002832563",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1834",
+   "tipo": "sinonimo",
+   "nombre": "Anas pyrrhogastra",
+   "carril": "Anas",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Franz Meyen",
+   "decision": "1834",
+   "resumen": {
+    "es": "Meyen la nombra de nuevo con aves de Maipo, en Chile. No prosperó.",
+    "en": "Meyen names it again from birds from Maipo, in Chile. It did not catch on.",
+    "pt": "Meyen a nomeia de novo com aves de Maipo, no Chile. Não prosperou."
+   },
+   "detalle": {
+    "es": "Eyton la pasó a otro género, como *Dafila pyrogaster*, en 1838. En 1844 apareció otro nombre más, *Anas lophyra*, en el libro póstumo de Forster.",
+    "en": "Eyton moved it to another genus, as *Dafila pyrogaster*, in 1838. In 1844 yet another name appeared, *Anas lophyra*, in Forster's posthumous book.",
+    "pt": "Eyton a passou para outro gênero, como *Dafila pyrogaster*, em 1838. Em 1844 apareceu mais um nome, *Anas lophyra*, no livro póstumo de Forster."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el trabajo de Meyen.",
+    "en": "We have not opened Meyen's paper.",
+    "pt": "Não abrimos o trabalho de Meyen."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 333",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 333",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 333"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Phillips 1923, A Natural History of the Ducks, vol. 2, p. 132",
+     "u": "https://archive.org/details/naturalhistoryof02phil",
+     "v": true
+    },
+    {
+     "t": "Meyen 1834, Nova Acta Academiae Caesareae Leopoldino-Carolinae 16, supl., p. 119",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1844",
+   "tipo": "sinonimo",
+   "nombre": "Anas cristata",
+   "carril": "Anas",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "George Robert Gray",
+   "decision": "1844",
+   "resumen": {
+    "es": "Se sigue usando el nombre de Gmelin, *cristata*, que significa «con copete». Se la llamó así hasta la década de 1930.",
+    "en": "Gmelin's name *cristata*, which means “crested”, continues in use. It was called that until the 1930s.",
+    "pt": "Continua em uso o nome de Gmelin, *cristata*, que significa “com topete”. Foi chamada assim até a década de 1930."
+   },
+   "detalle": {
+    "es": "Stephens la había puesto en *Tadorna* en 1824. Como *Anas cristata* figura en Sclater y Salvin en 1873, en Salvadori en 1895, en Phillips en 1923 y en Hellmayr en 1932. En 1909, Ménégaux nombró *alticola* a las aves del altiplano, que hoy son una subespecie.",
+    "en": "Stephens had placed it in *Tadorna* in 1824. As *Anas cristata* it appears in Sclater and Salvin in 1873, in Salvadori in 1895, in Phillips in 1923 and in Hellmayr in 1932. In 1909 Ménégaux named the birds of the high Andean plateau *alticola*; today they are a subspecies.",
+    "pt": "Stephens a havia posto em *Tadorna* em 1824. Como *Anas cristata* consta em Sclater e Salvin em 1873, em Salvadori em 1895, em Phillips em 1923 e em Hellmayr em 1932. Em 1909, Ménégaux chamou de *alticola* as aves do altiplano, que hoje são uma subespécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la lista de Gray.",
+    "en": "We have not opened Gray's list.",
+    "pt": "Não abrimos a lista de Gray."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 216",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1873, Nomenclator avium neotropicalium, p. 129",
+     "u": "https://archive.org/details/Nomenclatoraviu00n",
+     "v": true
+    },
+    {
+     "t": "Phillips 1923, A Natural History of the Ducks, vol. 2, p. 132",
+     "u": "https://archive.org/details/naturalhistoryof02phil",
+     "v": true
+    },
+    {
+     "t": "Hellmayr 1932, The Birds of Chile, p. 324",
+     "u": "https://archive.org/details/birdsofchile191hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 331-333",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 331-333",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 331-333"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1914",
+   "tipo": "genero",
+   "nombre": "Lophonetta cristata",
+   "carril": "Lophonetta",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Joseph Harvey Riley",
+   "decision": "1914",
+   "resumen": {
+    "es": "Riley crea para ella el género *Lophonetta*. Las listas de esa época la dejan en *Anas*.",
+    "en": "Riley creates the genus *Lophonetta* for it. The lists of that time leave it in *Anas*.",
+    "pt": "Riley cria para ela o gênero *Lophonetta*. As listas dessa época a deixam em *Anas*."
+   },
+   "detalle": {
+    "es": "Phillips en 1923, Wetmore en 1926, Peters en 1931 y Hellmayr en 1932 la dejaron en *Anas*. Boetticher sí lo aceptó, en 1929.",
+    "en": "Phillips in 1923, Wetmore in 1926, Peters in 1931 and Hellmayr in 1932 left it in *Anas*. Boetticher did accept it, in 1929.",
+    "pt": "Phillips em 1923, Wetmore em 1926, Peters em 1931 e Hellmayr em 1932 a deixaram em *Anas*. Boetticher o aceitou, em 1929."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La copia que consultamos no deja leer la nota de Riley.",
+    "en": "The note by Riley is not readable in the copy we consulted.",
+    "pt": "A cópia que consultamos não permite ler a nota de Riley."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 325, 333",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 325, 333",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 325, 333"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Phillips 1923, A Natural History of the Ducks, vol. 2, p. 132",
+     "u": "https://archive.org/details/naturalhistoryof02phil",
+     "v": true
+    },
+    {
+     "t": "Hellmayr 1932, The Birds of Chile, p. 322",
+     "u": "https://archive.org/details/birdsofchile191hell",
+     "v": true
+    },
+    {
+     "t": "Boetticher 1929, Anzeiger der Ornithologischen Gesellschaft in Bayern 2, p. 13",
+     "u": "https://www.zobodat.at/pdf/Anzeiger-Ornith-Ges-Bayerns_2_1_0010-0015.pdf",
+     "v": true
+    },
+    {
+     "t": "Riley 1914, Proceedings of the Biological Society of Washington 27, p. 100",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1931",
+   "tipo": "sinonimo",
+   "nombre": "Anas specularioides",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "autoridad": "James Lee Peters",
+   "decision": "1931",
+   "resumen": {
+    "es": "Peters recupera el nombre de King y la mantiene en *Anas*, el género grande de los patos.",
+    "en": "Peters recovers King's name and keeps it in *Anas*, the large genus of ducks.",
+    "pt": "Peters recupera o nome de King e a mantém em *Anas*, o gênero grande dos patos."
+   },
+   "detalle": {
+    "es": "Es el uso más antiguo de *specularioides* para toda la especie que registran Hellmayr y Conover después de la descripción de King.",
+    "en": "It is the oldest use of *specularioides* for the whole species recorded by Hellmayr and Conover after King's description.",
+    "pt": "É o uso mais antigo de *specularioides* para toda a espécie registrado por Hellmayr e Conover depois da descrição de King."
+   },
+   "motivo": {
+    "es": "Peters explica que *Anas cristata* no se puede usar, porque Fischer ya le había dado ese nombre a otra ave en 1778. En cuanto al género, prefiere uno solo, *Anas*, antes que muchos con una especie cada uno.",
+    "en": "Peters explains that *Anas cristata* cannot be used, because Fischer had already given that name to another bird in 1778. As for the genus, he prefers a single one, *Anas*, rather than many with one species each.",
+    "pt": "Peters explica que *Anas cristata* não pode ser usado, porque Fischer já havia dado esse nome a outra ave em 1778. Quanto ao gênero, prefere um só, *Anas*, a muitos com uma espécie cada um."
+   },
+   "docs": [
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 158, 165",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 332-333",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 332-333",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 332-333"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 472-473",
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1945",
+   "tipo": "genero",
+   "nombre": "Lophonetta specularioides",
+   "carril": "Lophonetta",
+   "estado": "respaldo",
+   "autoridad": "Jean Delacour & Ernst Mayr",
+   "decision": "1945",
+   "resumen": {
+    "es": "La sacan del grupo de *Anas* y la ponen con los tadornas, patos parecidos a gansos chicos, en *Lophonetta*. Es el nombre que tiene hoy.",
+    "en": "They remove it from the *Anas* group and place it with the shelducks, ducks that look like small geese, in *Lophonetta*. It is the name it has today.",
+    "pt": "Tiram-na do grupo de *Anas* e a põem com os tadornas, patos parecidos com gansos pequenos, em *Lophonetta*. É o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "Hellmayr y Conover la dejaron en *Anas* en 1948, aunque la consideraron muy rara dentro del género y probablemente más cercana a los tadornas.",
+    "en": "Hellmayr and Conover left it in *Anas* in 1948, although they considered it very aberrant in the genus and probably closer to the shelducks.",
+    "pt": "Hellmayr e Conover a deixaram em *Anas* em 1948, embora a considerassem muito aberrante no gênero e provavelmente mais próxima dos tadornas."
+   },
+   "motivo": {
+    "es": "El plumaje se parece al de *Anas*. Pero es peleadora y solitaria, y su cortejo y el dibujo de los pichones son como los de los tadornas.",
+    "en": "The plumage resembles that of *Anas*. But it is quarrelsome and solitary, and its display and the pattern of its chicks are like those of the shelducks.",
+    "pt": "A plumagem se parece com a de *Anas*. Mas é briguenta e solitária, e sua corte e o desenho dos filhotes são como os dos tadornas."
+   },
+   "docs": [
+    {
+     "t": "Delacour & Mayr 1945, The Wilson Bulletin 57, p. 11, 13, 15",
+     "u": "https://archive.org/details/biostor-199532",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 332",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 332",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 332"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1979",
+   "tipo": "genero",
+   "nombre": "Anas specularioides",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "autoridad": "Paul A. Johnsgard",
+   "decision": "1979",
+   "resumen": {
+    "es": "La segunda edición de la lista mundial de Peters la devuelve a *Anas*.",
+    "en": "The second edition of Peters's world list returns it to *Anas*.",
+    "pt": "A segunda edição da lista mundial de Peters a devolve a *Anas*."
+   },
+   "detalle": {
+    "es": "No había acuerdo: según el SACC, Meyer de Schauensee en 1970 y Blake en 1977 usaban *Lophonetta*.",
+    "en": "There was no agreement: according to SACC, Meyer de Schauensee in 1970 and Blake in 1977 used *Lophonetta*.",
+    "pt": "Não havia acordo: segundo o SACC, Meyer de Schauensee em 1970 e Blake em 1977 usavam *Lophonetta*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La lista no explica por qué la ubica en *Anas*.",
+    "en": "The list does not explain why it places it in *Anas*.",
+    "pt": "A lista não explica por que a coloca em *Anas*."
+   },
+   "docs": [
+    {
+     "t": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 472-473",
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on waterfowl",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2008",
+   "tipo": "genero",
+   "nombre": "Lophonetta specularioides",
+   "carril": "Lophonetta",
+   "estado": "respaldo",
+   "autoridad": "Clements",
+   "decision": {
+    "es": "Diciembre de 2008",
+    "en": "December 2008",
+    "pt": "Dezembro de 2008"
+   },
+   "entrada": {
+    "es": "Clements, diciembre de 2008",
+    "en": "Clements, December 2008",
+    "pt": "Clements, dezembro de 2008"
+   },
+   "resumen": {
+    "es": "La lista de Clements, la base de eBird, la pasa otra vez de *Anas* a *Lophonetta*.",
+    "en": "The Clements list, the basis of eBird, moves it again from *Anas* to *Lophonetta*.",
+    "pt": "A lista de Clements, a base do eBird, a passa outra vez de *Anas* para *Lophonetta*."
+   },
+   "detalle": {
+    "es": "Clements dice que sigue al SACC. El comité cita, a favor de *Lophonetta*, estudios de Johnson y Sorenson, de 1999, y de Eo y otros, de 2009. AviList usa el mismo nombre.",
+    "en": "Clements says it follows SACC. In favor of *Lophonetta*, the committee cites studies by Johnson and Sorenson, from 1999, and by Eo and others, from 2009. AviList uses the same name.",
+    "pt": "O Clements diz que segue o SACC. O comitê cita, a favor de *Lophonetta*, estudos de Johnson e Sorenson, de 1999, e de Eo e outros, de 2009. O AviList usa o mesmo nome."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Clements no da otro motivo que la coincidencia con el SACC.",
+    "en": "Clements gives no reason other than agreement with SACC.",
+    "pt": "O Clements não dá outro motivo além da concordância com o SACC."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Clements, correcciones de diciembre de 2008",
+      "en": "Clements, corrections of December 2008",
+      "pt": "Clements, correções de dezembro de 2008"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/dec08overview/dec08/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on waterfowl",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Eo, Bininda-Emonds & Carroll 2009, Zoologica Scripta 38: 465-481",
+     "u": "https://doi.org/10.1111/j.1463-6409.2008.00382.x",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

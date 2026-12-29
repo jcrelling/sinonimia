@@ -1,0 +1,292 @@
+{
+ "slug": "chloephaga-poliocephala",
+ "nombre": "Chloephaga poliocephala",
+ "comunes": {
+  "en": "Ashy-headed Goose",
+  "es": "Cauquén cabecigrís",
+  "es_AR": "Cauquén Real",
+  "es_BO": "Cauquén Real",
+  "es_CL": "Canquén común",
+  "es_EC": "Canquén común",
+  "es_ES": "Cauquén cabecigrís",
+  "es_MX": "Cauquén cabecigrís",
+  "es_PY": "Cauquén cabecigrís",
+  "es_UY": "Cauquén Real",
+  "fr": "Ouette à tête grise",
+  "de": "Graukopfgans",
+  "it": "Oca testagrigia"
+ },
+ "familia": "Anatidae",
+ "imagen": "chloephaga-poliocephala.webp",
+ "aprobada": true,
+ "vigencia": "v2026",
+ "carriles": [
+  "Chloephaga",
+  "Bernicla",
+  "Chloetrophus"
+ ],
+ "cambios": [
+  {
+   "anio": "1857",
+   "tipo": "original",
+   "nombre": "Chloephaga poliocephala",
+   "carril": "Chloephaga",
+   "estado": "respaldo",
+   "autoridad": "Philip Lutley Sclater",
+   "decision": "1857",
+   "resumen": {
+    "es": "Sclater le da un nombre propio. Hasta entonces se la confundía con otro cauquén, *inornata*.",
+    "en": "Sclater gives it a name of its own. Until then it had been confused with another sheldgoose, *inornata*.",
+    "pt": "Sclater lhe dá um nome próprio. Até então era confundida com outra ave do grupo, *inornata*."
+   },
+   "detalle": {
+    "es": "El nombre *poliocephala* ya figuraba en el catálogo del Museo Británico de 1844, pero sin descripción. Ese mismo año, Gray y Mitchell la dibujaron como *Bernicla inornata*. Sclater se apoyó en esa lámina y en aves vivas del zoológico de Londres.",
+    "en": "The name *poliocephala* was already in the British Museum catalogue of 1844, but without a description. That same year Gray and Mitchell illustrated it as *Bernicla inornata*. Sclater relied on that plate and on live birds at the London zoo.",
+    "pt": "O nome *poliocephala* já constava no catálogo do Museu Britânico de 1844, mas sem descrição. Nesse mesmo ano, Gray e Mitchell a desenharam como *Bernicla inornata*. Sclater se apoiou nessa prancha e em aves vivas do zoológico de Londres."
+   },
+   "motivo": {
+    "es": "Sclater dudaba de que el ave dibujada como *inornata* fuera la que King había descrito con ese nombre.",
+    "en": "Sclater doubted that the bird illustrated as *inornata* was the one King had described under that name.",
+    "pt": "Sclater duvidava de que a ave desenhada como *inornata* fosse a que King havia descrito com esse nome."
+   },
+   "docs": [
+    {
+     "t": "Sclater 1857, Proceedings of the Zoological Society of London 25, p. 128",
+     "u": "https://archive.org/details/per_proceedings-of-the-zoological-society-of-londo_proceedings-of-the-zoological-society-o_1857",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 311",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 311",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 311"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 137",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1859",
+   "tipo": "genero",
+   "nombre": "Bernicla poliocephala",
+   "carril": "Bernicla",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Philip Lutley Sclater",
+   "decision": "1859",
+   "resumen": {
+    "es": "El propio Sclater la pasa a *Bernicla*, un género de gansos. El nombre se usó unos treinta años, pero no quedó.",
+    "en": "Sclater himself moves it to *Bernicla*, a genus of geese. The name was used for some thirty years, but did not last.",
+    "pt": "O próprio Sclater a passa para *Bernicla*, um gênero de gansos. O nome foi usado por uns trinta anos, mas não ficou."
+   },
+   "detalle": {
+    "es": "Con ese nombre aparece en el libro de Sclater y Hudson sobre las aves de la Argentina, de 1889. Hubo otros intentos: Schlegel la puso en *Anser* en 1866 y Hartert en *Branta* en 1891. Desde Salvadori, en 1895, se mantuvo *Chloephaga poliocephala*: así figura en Peters en 1931 y en la segunda edición de la lista de Peters, de 1979.",
+    "en": "It appears under that name in Sclater and Hudson's book on the birds of Argentina, from 1889. There were other attempts: Schlegel placed it in *Anser* in 1866 and Hartert in *Branta* in 1891. From Salvadori, in 1895, *Chloephaga poliocephala* was kept: that is how it appears in Peters in 1931 and in the second edition of Peters's list, from 1979.",
+    "pt": "Com esse nome aparece no livro de Sclater e Hudson sobre as aves da Argentina, de 1889. Houve outras tentativas: Schlegel a pôs em *Anser* em 1866 e Hartert em *Branta* em 1891. Desde Salvadori, em 1895, manteve-se *Chloephaga poliocephala*: assim consta em Peters em 1931 e na segunda edição da lista de Peters, de 1979."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el trabajo de 1859.",
+    "en": "We have not opened the 1859 paper.",
+    "pt": "Não abrimos o trabalho de 1859."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 137-138",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Sclater & Hudson 1889, Argentine Ornithology, vol. 2, p. 124",
+     "u": "https://archive.org/details/argentineornitho02sclarich",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 311",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 311",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 311"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 151",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 448",
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Sclater 1859, Ibis, p. 328",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1862",
+   "tipo": "sinonimo",
+   "nombre": "Bernicla chiloensis",
+   "carril": "Bernicla",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Rudolph Philippi & Ludwig Landbeck",
+   "decision": "1862",
+   "resumen": {
+    "es": "Philippi y Landbeck la describen de nuevo con aves de Chiloé y Valdivia. No prosperó.",
+    "en": "Philippi and Landbeck describe it again from birds from Chiloé and Valdivia. It did not catch on.",
+    "pt": "Philippi e Landbeck a descrevem de novo com aves de Chiloé e Valdivia. Não prosperou."
+   },
+   "detalle": {
+    "es": "Hellmayr y Conover lo ponen como sinónimo de *poliocephala*.",
+    "en": "Hellmayr and Conover list it as a synonym of *poliocephala*.",
+    "pt": "Hellmayr e Conover o colocam como sinônimo de *poliocephala*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el trabajo de Philippi y Landbeck.",
+    "en": "We have not opened Philippi and Landbeck's paper.",
+    "pt": "Não abrimos o trabalho de Philippi e Landbeck."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 311",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 311",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 311"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Philippi & Landbeck 1862, Anales de la Universidad de Chile 21, p. 434",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1870",
+   "tipo": "genero",
+   "nombre": "Chloetrophus poliocephalus",
+   "carril": "Chloetrophus",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Henry M. Bannister",
+   "decision": "1870",
+   "resumen": {
+    "es": "Bannister crea un género para ella y el cauquén colorado. No prosperó.",
+    "en": "Bannister creates a genus for it and the Ruddy-headed Goose. It did not catch on.",
+    "pt": "Bannister cria um gênero para ela e *rubidiceps*. Não prosperou."
+   },
+   "detalle": {
+    "es": "Salvadori volvió a reunirlas con las demás especies de *Chloephaga* en 1895.",
+    "en": "Salvadori reunited them with the other species of *Chloephaga* in 1895.",
+    "pt": "Salvadori voltou a reuni-las com as demais espécies de *Chloephaga* em 1895."
+   },
+   "motivo": {
+    "es": "En estas dos especies el macho y la hembra tienen colores parecidos, y las patas combinan negro y naranja.",
+    "en": "In these two species male and female have similar colors, and the feet combine black and orange.",
+    "pt": "Nessas duas espécies o macho e a fêmea têm cores parecidas, e os pés combinam preto e laranja."
+   },
+   "docs": [
+    {
+     "t": "Bannister 1870, Proceedings of the Academy of Natural Sciences of Philadelphia 22, p. 131",
+     "u": "https://archive.org/details/jstor-4624119",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 307",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 307",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 307"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 137-138",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1895",
+   "tipo": "genero",
+   "nombre": "Chloephaga poliocephala",
+   "carril": "Chloephaga",
+   "estado": "respaldo",
+   "autoridad": "Tommaso Salvadori",
+   "decision": "1895",
+   "resumen": {
+    "es": "Vuelve a *Chloephaga*, el género de los cauquenes. Es el nombre que tiene hoy.",
+    "en": "It returns to *Chloephaga*, the genus of the sheldgeese. It is the name it has today.",
+    "pt": "Volta a *Chloephaga*. É o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "Peters mantuvo el nombre en 1931, y también la segunda edición de su lista, de 1979.",
+    "en": "Peters kept the name in 1931, and so did the second edition of his list, from 1979.",
+    "pt": "Peters manteve o nome em 1931, e também a segunda edição de sua lista, de 1979."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Salvadori no explica el cambio en la parte que leímos.",
+    "en": "Salvadori does not explain the change in the part we read.",
+    "pt": "Salvadori não explica a mudança na parte que lemos."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 137-138",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 151",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 448",
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  }
+ ]
+}
