@@ -25,7 +25,7 @@
 </header>
 <main>
   <section id="escena" aria-label="Evolución del nombre">
-    <p id="comun"></p>
+    <div class="dato"><p id="aviso-borrador" data-t="avisoBorrador" hidden>Borrador, sin revisar</p><p id="comun"></p></div>
     <div id="ave" aria-hidden="true"><img alt="" hidden></div>
     <h1 id="nombre"></h1>
     <div class="relato"><p id="anio"></p><div><p id="tipo"></p><p id="resumen" aria-live="polite"></p>
@@ -42,6 +42,7 @@
   <section id="cambios" class="cuerpo">
     <div id="detalle"></div>
     <p class="situacion"><span id="vigencia"></span> <span id="borrador" data-t="borrador">Ficha en borrador: todavía no fue revisada.</span> <span id="sin-traducir" hidden></span></p>
+    <div id="cita-ficha" class="cita"></div>
   </section>
 
   <section id="glosario" class="cuerpo">
@@ -65,12 +66,19 @@
     <div><dt><span class="estado pendiente" data-t="pendiente">Pendiente</span></dt><dd data-t="dPendiente">Hay una propuesta, pero no un resultado confirmado.</dd></div></dl>
     </div></div>
   </section>
+  <section id="citar" class="cuerpo">
+    <h2 data-t="citar">Cómo citar</h2>
+    <div class="citas">
+      <div><h3 data-t="citaSitio">El sitio completo</h3><div id="cita-sitio" class="cita"></div><h3 data-t="citaFicha">Una especie</h3><p data-t="dCitaFicha">Cada ficha aprobada tiene su propia cita al final de sus cambios. Es la que conviene usar si consultaste una sola especie.</p><h3 data-t="citaQue">Qué citar</h3><p data-t="dCitaQue">Para respaldar un cambio taxonómico, citá el documento original, que figura en cada cambio. Citá Sinonimia si usaste la recopilación o la síntesis.</p></div>
+      <div><h3 data-t="citaLicencia">Licencia</h3><p data-t="dCitaLicencia">Los textos y las líneas de tiempo de Sinonimia se pueden reutilizar con licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener">CC BY 4.0</a>, citando el sitio. La licencia no cubre las ilustraciones, los nombres comunes, los datos de AviList, que tienen su propia licencia, ni los documentos enlazados.</p><h3 data-t="citaHecho">Cómo se hizo</h3><p data-t="dCitaHecho">La investigación, las traducciones y parte de las ilustraciones se hicieron con asistencia de Claude, un modelo de inteligencia artificial. El autor revisa cada ficha antes de aprobarla; las demás se marcan como borrador. Las traducciones al inglés y al portugués todavía no fueron revisadas.</p></div>
+    </div>
+  </section>
   <nav id="otras" aria-labelledby="titulo-otras" hidden>
     <h2 id="titulo-otras" data-t="otras">Otras historias</h2>
     <div></div>
   </nav>
 </main>
-<footer><p data-t="credito">Los nombres vigentes siguen a AviList Core Team, 2026, <a href="https://doi.org/10.2173/avilist.v2026" target="_blank" rel="noopener">AviList: The Global Avian Checklist, v2026</a>, con licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener">CC BY 4.0</a>. De esa lista se toman datos de cada especie; los textos y las líneas de tiempo son de este sitio.</p><p data-t="creditoComunes">Los nombres comunes, salvo los nombres en inglés de AviList, vienen de los conjuntos regionales de eBird, consultados en el explorador de AviList.</p><p data-t="independiente">Proyecto personal e independiente. No es un producto de AviList, de eBird ni del Cornell Lab of Ornithology, ni cuenta con su respaldo.</p><p data-t="prueba">Versión de prueba.</p></footer>
+<footer><p data-t="credito">Los nombres vigentes siguen a AviList Core Team, 2026, <a href="https://doi.org/10.2173/avilist.v2026" target="_blank" rel="noopener">AviList: The Global Avian Checklist, v2026</a>, con licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener">CC BY 4.0</a>. De esa lista se toman datos de cada especie; los textos y las líneas de tiempo son de este sitio.</p><p data-t="creditoComunes">Los nombres comunes de Argentina los define Aves Argentinas. Los de otros países e idiomas, salvo los nombres en inglés de AviList, vienen de los conjuntos regionales de eBird. Todos se consultaron en el explorador de AviList.</p><p data-t="independiente">Proyecto personal e independiente. No es un producto de AviList, de eBird ni del Cornell Lab of Ornithology, ni cuenta con su respaldo.</p><p><a href="#citar" data-t="citar">Cómo citar</a></p><p data-t="prueba">Versión de prueba.</p></footer>
 <script src="textos.js"></script>
 <script src="app.js"></script>
 </body></html>

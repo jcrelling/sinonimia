@@ -15,7 +15,7 @@
  "de":"Martiniquezaunkönig"},
 "familia":"Troglodytidae",
 "imagen":"troglodytes-martinicensis.webp",
-"aprobada":false,
+"aprobada":true,
 "vigencia":"v2026",
 "carriles":["T. martinicensis", "Thryothorus", "T. musculus", "T. aedon"],
 "cambios":[

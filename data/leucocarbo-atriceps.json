@@ -1,147 +1,640 @@
 {
-"slug":"leucocarbo-atriceps",
-"nombre":"Leucocarbo atriceps",
-"comunes":{
- "en":"Imperial Shag",
- "es":"Cormorán imperial",
- "es_AR":"Cormorán Imperial",
- "es_BO":"Cormorán Imperial",
- "es_CL":"Cormorán imperial",
- "es_EC":"Cormorán imperial",
- "es_ES":"Cormorán imperial",
- "es_MX":"Cormorán imperial",
- "es_PY":"Cormorán imperial",
- "es_UY":"Biguá Vientre Blanco",
- "fr":"Cormoran impérial",
- "de":"Kaiserscharbe"},
-"familia":"Phalacrocoracidae",
-"imagen":"leucocarbo-atriceps.webp",
-"aprobada":false,
-"vigencia":"v2026",
-"carriles":["Leucocarbo", "Phalacrocorax"],
-"cambios":[
-{"anio":"1828",
-"tipo":"original",
-"nombre":"Phalacrocorax atriceps",
-"carril":"Phalacrocorax",
-"estado":"respaldo",
-"autoridad":"Phillip Parker King",
-"decision":"1828",
-"resumen":{
- "es":"King, un marino británico, la describe con un ejemplar del estrecho de Magallanes.",
- "en":"King, a British naval officer, describes it from a specimen taken in the Strait of Magellan.",
- "pt":"King, um marinheiro britânico, a descreve com um exemplar do estreito de Magalhães."},
-"detalle":{
- "es":"La descripción salió en una carta publicada en el *Zoological Journal*. El ejemplar era un ave joven.",
- "en":"The description came out in a letter published in the *Zoological Journal*. The specimen was a young bird.",
- "pt":"A descrição saiu em uma carta publicada no *Zoological Journal*. O exemplar era uma ave jovem."},
-"motivo":null,
-"docs":[{"t": {"es": "AviList v2025: datos de la descripción original", "en": "AviList v2025: original description data", "pt": "AviList v2025: dados da descrição original"}, "u": "https://doi.org/10.2173/avilist.v2025", "v": true}, {"t": "Avibase: Leucocarbo atriceps", "u": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=405403BD00323D03", "v": true}, {"t": "Wikipedia: Imperial shag", "u": "https://en.wikipedia.org/wiki/Imperial_shag", "v": true}, {"t": "King 1828, Zoological Journal 4: 102", "v": false}]},
-{"anio":"1988",
-"tipo":"split",
-"nombre":"Phalacrocorax atriceps",
-"carril":"Phalacrocorax",
-"estado":"respaldo",
-"autoridad":"Douglas Siegel-Causey",
-"decision":"1988",
-"hermanas":["Phalacrocorax bransfieldensis"],
-"resumen":{
- "es":"El cormorán de la Antártida se separa como especie propia.",
- "en":"The Antarctic cormorant is split as its own species.",
- "pt":"O biguá da Antártida se separa como espécie própria."},
-"detalle":{
- "es":"Murphy lo había descrito en 1936 como subespecie, *Phalacrocorax atriceps bransfieldensis*. Siegel-Causey lo trató como especie, en un género aparte llamado *Notocarbo*. Clements lo aceptó como especie desde su 4.ª edición, dentro de *Phalacrocorax*. eBird la tuvo separada desde sus primeras versiones hasta 2024.",
- "en":"Murphy had described it in 1936 as a subspecies, *Phalacrocorax atriceps bransfieldensis*. Siegel-Causey treated it as a species, in a separate genus called *Notocarbo*. Clements has accepted it as a species since its 4th edition, within *Phalacrocorax*. eBird kept it separate from its first versions until 2024.",
- "pt":"Murphy o havia descrito em 1936 como subespécie, *Phalacrocorax atriceps bransfieldensis*. Siegel-Causey o tratou como espécie, em um gênero à parte chamado *Notocarbo*. Clements o aceitou como espécie desde a 4.ª edição, dentro de *Phalacrocorax*. O eBird a manteve separada desde as primeiras versões até 2024."},
-"motivo":{
- "es":"Siegel-Causey y Lefevre (1989) sostuvieron que se podía diferenciar y que convivía con *atriceps*. Clements dice hoy que eso no se confirmó.",
- "en":"Siegel-Causey and Lefevre (1989) argued that it could be told apart and lived alongside *atriceps*. Clements now says this has not been confirmed.",
- "pt":"Siegel-Causey e Lefevre (1989) sustentaram que era possível diferenciá-lo e que convivia com *atriceps*. Clements diz hoje que isso não se confirmou."},
-"docs":[{"t": {"es": "Avibase: bransfieldensis en cada versión de Clements", "en": "Avibase: bransfieldensis in each Clements version", "pt": "Avibase: bransfieldensis em cada versão de Clements"}, "u": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=89CBCA28F098E8A5", "v": true}, {"t": {"es": "Clements: correcciones de octubre de 2025, página 2", "en": "Clements: October 2025 corrections, page 2", "pt": "Clements: correções de outubro de 2025, página 2"}, "u": "https://www.birds.cornell.edu/clementschecklist/updates-and-corrections-october-2025-page-2/", "v": true}, {"t": {"es": "Schrimpf, tesis doctoral, que resume a Siegel-Causey (1988)", "en": "Schrimpf, doctoral thesis, summarizing Siegel-Causey (1988)", "pt": "Schrimpf, tese de doutorado, que resume Siegel-Causey (1988)"}, "u": "https://static1.squarespace.com/static/6155f3824f8b101ce16955a1/t/65578405edd01569f7e08aa3/1700234246318/schrimpf-dissertation.pdf", "v": true}, {"t": "Siegel-Causey 1988", "v": false}]},
-{"anio":"antes de 2000",
-"tipo":"lump",
-"nombre":"Phalacrocorax atriceps",
-"carril":"Phalacrocorax",
-"estado":"sinref",
-"autoridad":{
- "es":"Sin identificar",
- "en":"Not identified",
- "pt":"Não identificado"},
-"decision":{
- "es":"Desconocida, 2000 o antes",
- "en":"Unknown, 2000 or earlier",
- "pt":"Desconhecida, 2000 ou antes"},
-"hermanas":["Phalacrocorax albiventer"],
-"resumen":{
- "es":"Se le une el cormorán de mejillas negras, *albiventer*, que contaba como otra especie.",
- "en":"The black-cheeked cormorant, *albiventer*, which counted as another species, is lumped into it.",
- "pt":"Une-se a ele o biguá de faces pretas, *albiventer*, que contava como outra espécie."},
-"detalle":{
- "es":"La 3.ª edición de Clements todavía listaba a *Phalacrocorax albiventer* como especie. En la 5.ª, revisada en 2000, ya es una subespecie de *atriceps*. Las dos formas se mezclan en Tierra del Fuego, según Devillers y Terschuren (1978), y Rasmussen (1994) no encontró una barrera reproductiva entre ellas. Ya figuraba así en las primeras versiones de eBird.",
- "en":"The 3rd edition of Clements still listed *Phalacrocorax albiventer* as a species. In the 5th, revised in 2000, it is already a subspecies of *atriceps*. The two forms mix in Tierra del Fuego, according to Devillers and Terschuren (1978), and Rasmussen (1994) found no reproductive barrier between them. It was already listed this way in eBird's first versions.",
- "pt":"A 3.ª edição de Clements ainda listava *Phalacrocorax albiventer* como espécie. Na 5.ª, revisada em 2000, já é uma subespécie de *atriceps*. As duas formas se misturam na Terra do Fogo, segundo Devillers e Terschuren (1978), e Rasmussen (1994) não encontrou uma barreira reprodutiva entre elas. Já constava assim nas primeiras versões do eBird."},
-"motivo":null,
-"sinMotivo":{
- "es":"Hay estudios que apoyan la unión, pero no encontramos el documento que explique por qué la adoptó Clements.",
- "en":"Some studies support the lump, but we did not find a document explaining why Clements adopted it.",
- "pt":"Há estudos que apoiam a união, mas não encontramos o documento que explique por que Clements a adotou."},
-"docs":[{"t": {"es": "Avibase: albiventer en cada versión de Clements", "en": "Avibase: albiventer in each Clements version", "pt": "Avibase: albiventer em cada versão de Clements"}, "u": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=154B5EDB", "v": true}, {"t": {"es": "Clements: correcciones de octubre de 2025, página 2", "en": "Clements: October 2025 corrections, page 2", "pt": "Clements: correções de outubro de 2025, página 2"}, "u": "https://www.birds.cornell.edu/clementschecklist/updates-and-corrections-october-2025-page-2/", "v": true}, {"t": {"es": "Devillers y Terschuren 1978", "en": "Devillers and Terschuren 1978", "pt": "Devillers e Terschuren 1978"}, "v": false}, {"t": "Rasmussen 1994", "v": false}]},
-{"anio":"2021",
-"tipo":"genero",
-"nombre":"Leucocarbo atriceps",
-"carril":"Leucocarbo",
-"estado":"disputa",
-"autoridad":"eBird/Clements",
-"decision":{
- "es":"Sin referencia",
- "en":"No reference",
- "pt":"Sem referência"},
-"entrada":{
- "es":"eBird/Clements v2021, agosto de 2021",
- "en":"eBird/Clements v2021, August 2021",
- "pt":"eBird/Clements v2021, agosto de 2021"},
-"resumen":{
- "es":"eBird la pasa a *Leucocarbo*. El SACC la mantiene en *Phalacrocorax*.",
- "en":"eBird moves it to *Leucocarbo*. SACC keeps it in *Phalacrocorax*.",
- "pt":"O eBird a passa para *Leucocarbo*. O SACC a mantém em *Phalacrocorax*."},
-"detalle":{
- "es":"Avibase muestra *Phalacrocorax atriceps* en eBird hasta 2019 y *Leucocarbo atriceps* desde 2021. En 2020 no hubo actualización.",
- "en":"Avibase shows *Phalacrocorax atriceps* in eBird until 2019 and *Leucocarbo atriceps* since 2021. There was no update in 2020.",
- "pt":"O Avibase mostra *Phalacrocorax atriceps* no eBird até 2019 e *Leucocarbo atriceps* desde 2021. Em 2020 não houve atualização."},
-"motivo":null,
-"sinMotivo":{
- "es":"Falta ubicar las correcciones de Clements de 2021, donde debería estar el motivo.",
- "en":"The 2021 Clements corrections, where the reason should be, have yet to be located.",
- "pt":"Falta localizar as correções de Clements de 2021, onde deveria estar o motivo."},
-"versiones":[{"q": {"es": "A favor de Leucocarbo", "en": "In favor of Leucocarbo", "pt": "A favor de Leucocarbo"}, "t": {"es": "Kennedy y Spencer (2014) encontraron, con datos genéticos, siete linajes antiguos dentro de los cormoranes y propusieron un género para cada uno.", "en": "Using genetic data, Kennedy and Spencer (2014) found seven ancient lineages within the cormorants and proposed a genus for each.", "pt": "Kennedy e Spencer (2014) encontraram, com dados genéticos, sete linhagens antigas dentro dos biguás e propuseram um gênero para cada uma."}}, {"q": {"es": "A favor de mantener Phalacrocorax", "en": "In favor of keeping Phalacrocorax", "pt": "A favor de manter Phalacrocorax"}, "t": {"es": "En la discusión del SACC, Cadena sostuvo que el grupo completo forma un solo linaje y que no hace falta dividirlo. Según Clements, el SACC sigue usando *Phalacrocorax*.", "en": "In the SACC discussion, Cadena argued that the whole group forms a single lineage and need not be divided. According to Clements, SACC still uses *Phalacrocorax*.", "pt": "Na discussão do SACC, Cadena sustentou que o grupo completo forma uma só linhagem e que não é preciso dividi-lo. Segundo Clements, o SACC continua usando *Phalacrocorax*."}}],
-"docs":[{"t": "Avibase: Leucocarbo atriceps", "u": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=405403BD00323D03", "v": true}, {"t": {"es": "SACC, propuesta 648", "en": "SACC, proposal 648", "pt": "SACC, proposta 648"}, "u": "https://www.museum.lsu.edu/~Remsen/SACCprop648.htm", "v": true}, {"t": {"es": "Clements: correcciones de octubre de 2025, página 2", "en": "Clements: October 2025 corrections, page 2", "pt": "Clements: correções de outubro de 2025, página 2"}, "u": "https://www.birds.cornell.edu/clementschecklist/updates-and-corrections-october-2025-page-2/", "v": true}, {"t": {"es": "Kennedy y Spencer 2014, Molecular Phylogenetics and Evolution", "en": "Kennedy and Spencer 2014, Molecular Phylogenetics and Evolution", "pt": "Kennedy e Spencer 2014, Molecular Phylogenetics and Evolution"}, "v": false}]},
-{"anio":"2025",
-"tipo":"lump",
-"nombre":"Leucocarbo atriceps",
-"carril":"Leucocarbo",
-"estado":"respaldo",
-"autoridad":{
- "es":"AviList y eBird/Clements",
- "en":"AviList and eBird/Clements",
- "pt":"AviList e eBird/Clements"},
-"decision":"AviList: 2025",
-"entrada":{
- "es":"AviList v2025, junio de 2025. eBird/Clements v2025, octubre de 2025",
- "en":"AviList v2025, June 2025. eBird/Clements v2025, October 2025",
- "pt":"AviList v2025, junho de 2025. eBird/Clements v2025, outubro de 2025"},
-"hermanas":["Leucocarbo bransfieldensis", "Leucocarbo georgianus", "Leucocarbo melanogenis", "Leucocarbo verrucosus", "Leucocarbo nivalis", "Leucocarbo purpurascens"],
-"resumen":{
- "es":"Siete especies pasan a ser una. El cormorán antártico, separado en 1988, vuelve a unirse.",
- "en":"Seven species become one. The Antarctic cormorant, split in 1988, is lumped back in.",
- "pt":"Sete espécies passam a ser uma. O biguá antártico, separado em 1988, volta a se unir."},
-"detalle":{
- "es":"Las otras seis viven en la Antártida e islas del océano Austral: Georgias del Sur, Crozet, Kerguelen, Heard y Macquarie. Ahora son subespecies de *Leucocarbo atriceps*, junto con *albiventer*.",
- "en":"The other six live in Antarctica and on islands of the Southern Ocean: South Georgia, Crozet, Kerguelen, Heard and Macquarie. They are now subspecies of *Leucocarbo atriceps*, along with *albiventer*.",
- "pt":"As outras seis vivem na Antártida e em ilhas do oceano Austral: Geórgia do Sul, Crozet, Kerguelen, Heard e Macquarie. Agora são subespécies de *Leucocarbo atriceps*, junto com *albiventer*."},
-"motivo":{
- "es":"Rawlence et al. (2022) encontraron que las formas de las islas son muy cercanas en lo genético. Clements agrega que las diferencias de aspecto no coinciden con la distancia entre islas, y aclara que nuevos estudios de genoma, voz o comportamiento podrían cambiar el resultado.",
- "en":"Rawlence et al. (2022) found that the island forms are genetically very close. Clements adds that differences in appearance do not match the distance between islands, and notes that new studies of genome, voice or behavior could change the result.",
- "pt":"Rawlence et al. (2022) constataram que as formas das ilhas são geneticamente muito próximas. Clements acrescenta que as diferenças de aparência não coincidem com a distância entre as ilhas, e esclarece que novos estudos de genoma, voz ou comportamento poderiam mudar o resultado."},
-"docs":[{"t": {"es": "AviList v2025: resumen de la decisión 897", "en": "AviList v2025: summary of decision 897", "pt": "AviList v2025: resumo da decisão 897"}, "u": "https://doi.org/10.2173/avilist.v2025", "v": true}, {"t": {"es": "Clements: correcciones de octubre de 2025, página 2", "en": "Clements: October 2025 corrections, page 2", "pt": "Clements: correções de outubro de 2025, página 2"}, "u": "https://www.birds.cornell.edu/clementschecklist/updates-and-corrections-october-2025-page-2/", "v": true}, {"t": {"es": "Avibase: bransfieldensis en cada versión de Clements", "en": "Avibase: bransfieldensis in each Clements version", "pt": "Avibase: bransfieldensis em cada versão de Clements"}, "u": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=89CBCA28F098E8A5", "v": true}, {"t": "Rawlence et al. 2022", "v": false}]}
-]
+ "slug": "leucocarbo-atriceps",
+ "nombre": "Leucocarbo atriceps",
+ "comunes": {
+  "en": "Imperial Shag",
+  "es": "Cormorán imperial",
+  "es_AR": "Cormorán Imperial",
+  "es_BO": "Cormorán Imperial",
+  "es_CL": "Cormorán imperial",
+  "es_EC": "Cormorán imperial",
+  "es_ES": "Cormorán imperial",
+  "es_MX": "Cormorán imperial",
+  "es_PY": "Cormorán imperial",
+  "es_UY": "Biguá Vientre Blanco",
+  "fr": "Cormoran impérial",
+  "de": "Kaiserscharbe"
+ },
+ "familia": "Phalacrocoracidae",
+ "imagen": "leucocarbo-atriceps.webp",
+ "aprobada": true,
+ "vigencia": "v2026",
+ "carriles": [
+  "Notocarbo",
+  "P. imperialis",
+  "Leucocarbo",
+  "Phalacrocorax"
+ ],
+ "cambios": [
+  {
+   "anio": "1828",
+   "tipo": "original",
+   "nombre": "Phalacrocorax atriceps",
+   "carril": "Phalacrocorax",
+   "estado": "respaldo",
+   "autoridad": "Phillip Parker King",
+   "decision": "1828",
+   "resumen": {
+    "es": "King, un marino británico, lo describe durante su viaje por el estrecho de Magallanes.",
+    "en": "King, a British naval officer, describes it during his voyage through the Strait of Magellan.",
+    "pt": "King, um marinheiro britânico, o descreve durante sua viagem pelo estreito de Magalhães."
+   },
+   "detalle": {
+    "es": "*Atriceps* significa «de cabeza negra». Al parecer, describió un ave joven: no menciona el blanco de las alas y la espalda del adulto. El ejemplar parece perdido.",
+    "en": "*Atriceps* means \"black-headed\". Apparently he described a young bird: he does not mention the white on the wings and back of the adult. The specimen appears to be lost.",
+    "pt": "*Atriceps* significa «de cabeça preta». Ao que parece, descreveu uma ave jovem: não menciona o branco das asas e do dorso do adulto. O exemplar parece perdido."
+   },
+   "motivo": {
+    "es": "King creyó que era nuevo. Destacó el límite muy marcado entre el negro de arriba y el blanco de abajo, el blanco que avanza hacia la nuca y el pico liso.",
+    "en": "King believed it was new. He stressed the very sharp boundary between the black above and the white below, the white extending toward the back of the neck, and the smooth bill.",
+    "pt": "King acreditou que era novo. Destacou o limite muito marcado entre o preto de cima e o branco de baixo, o branco que avança em direção à nuca e o bico liso."
+   },
+   "docs": [
+    {
+     "t": "King 1828, The Zoological Journal 4, p. 102",
+     "u": "https://archive.org/details/zoologicaljourna418281829sowe",
+     "v": true
+    },
+    {
+     "t": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 153-156",
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1831",
+   "tipo": "sinonimo",
+   "nombre": "Phalacrocorax imperialis",
+   "carril": "P. imperialis",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Phillip Parker King",
+   "decision": "1831",
+   "resumen": {
+    "es": "El mismo King le da otro nombre a un adulto con plumaje nupcial, sin notar que era la misma especie.",
+    "en": "King himself gives another name to an adult in breeding plumage, without noticing that it was the same species.",
+    "pt": "O próprio King dá outro nome a um adulto com plumagem reprodutiva, sem notar que era a mesma espécie."
+   },
+   "detalle": {
+    "es": "El nombre se usó en varias obras del siglo XIX. El nombre común «cormorán imperial» coincide con él. Cuando se vio que las dos descripciones eran de la misma ave, quedó *atriceps*, que es más antiguo. El volumen lleva la fecha 1830, pero salió en marzo de 1831.",
+    "en": "The name was used in several 19th-century works. The common name \"Imperial\" shag or cormorant matches it. When it became clear that both descriptions were of the same bird, *atriceps*, which is older, was kept. The volume is dated 1830, but came out in March 1831.",
+    "pt": "O nome foi usado em várias obras do século XIX. O nome comum «cormorão-imperial» coincide com ele. Quando se viu que as duas descrições eram da mesma ave, ficou *atriceps*, que é mais antigo. O volume traz a data de 1830, mas saiu em março de 1831."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Hellmayr y Conover explican la confusión, pero no abrimos la página de King.",
+    "en": "Hellmayr and Conover explain the confusion, but we have not opened King's page.",
+    "pt": "Hellmayr e Conover explicam a confusão, mas não abrimos a página de King."
+   },
+   "docs": [
+    {
+     "t": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 153-156",
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "King 1831, Proceedings of the Committee of Science and Correspondence of the Zoological Society 1, p. 30",
+     "u": "https://archive.org/details/proceedingsofcom183032zool",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1948",
+   "tipo": "lump",
+   "nombre": "Phalacrocorax atriceps",
+   "carril": "Phalacrocorax",
+   "estado": "respaldo",
+   "autoridad": {
+    "es": "Charles Hellmayr y Boardman Conover",
+    "en": "Charles Hellmayr and Boardman Conover",
+    "pt": "Charles Hellmayr e Boardman Conover"
+   },
+   "decision": "1948",
+   "hermanas": [
+    "Phalacrocorax albiventer"
+   ],
+   "resumen": {
+    "es": "Se unen dos cormoranes muy parecidos: el de mejillas blancas (*atriceps*) y el de mejillas oscuras (*albiventer*).",
+    "en": "Two very similar shags are merged: the white-cheeked one (*atriceps*) and the dark-cheeked one (*albiventer*).",
+    "pt": "Unem-se dois cormorões muito parecidos: o de bochechas brancas (*atriceps*) e o de bochechas escuras (*albiventer*)."
+   },
+   "detalle": {
+    "es": "Lesson había descripto a *albiventer* en 1831, con aves de las islas Malvinas, y casi todas las obras los trataban como dos especies. Es la unión más antigua que encontramos. No fue definitiva. El SACC cita esta obra entre las que los separan, pero en el original figuran unidos.",
+    "en": "Lesson had described *albiventer* in 1831, from birds of the Falkland Islands (Malvinas), and almost all works treated them as two species. It is the earliest merger we found. It was not final. SACC cites this work among those that separate them, but in the original they appear united.",
+    "pt": "Lesson havia descrito *albiventer* em 1831, com aves das ilhas Malvinas, e quase todas as obras os tratavam como duas espécies. É a união mais antiga que encontramos. Não foi definitiva. O SACC cita esta obra entre as que os separam, mas no original aparecem unidos."
+   },
+   "motivo": {
+    "es": "No lo presentan como la razón de la unión, pero señalan que en época de cría uno reemplaza al otro según la región: *albiventer* en las Malvinas y la costa de Santa Cruz, *atriceps* en Chile y Tierra del Fuego.",
+    "en": "They do not present it as the reason for the merger, but note that in the breeding season one replaces the other by region: *albiventer* in the Falklands (Malvinas) and the coast of Santa Cruz, *atriceps* in Chile and Tierra del Fuego.",
+    "pt": "Não o apresentam como a razão da união, mas assinalam que na época de reprodução um substitui o outro conforme a região: *albiventer* nas Malvinas e na costa de Santa Cruz, *atriceps* no Chile e na Terra do Fogo."
+   },
+   "docs": [
+    {
+     "t": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 153-156",
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 92",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1979",
+   "tipo": "split",
+   "nombre": "Phalacrocorax atriceps",
+   "carril": "Phalacrocorax",
+   "estado": "respaldo",
+   "autoridad": {
+    "es": "Jean Dorst y Jean-Louis Mougin",
+    "en": "Jean Dorst and Jean-Louis Mougin",
+    "pt": "Jean Dorst e Jean-Louis Mougin"
+   },
+   "decision": "1979",
+   "hermanas": [
+    "Phalacrocorax albiventer"
+   ],
+   "resumen": {
+    "es": "La lista mundial los mantiene como dos especies.",
+    "en": "The world checklist keeps them as two species.",
+    "pt": "A lista mundial os mantém como duas espécies."
+   },
+   "detalle": {
+    "es": "Es la segunda edición de la Check-list of Birds of the World. La primera, de 1931, ya los tenía aparte y no siguió la unión de 1948. Meyer de Schauensee (1970) y Blake (1977) también los tenían aparte. Dorst y Mougin los consideraron parientes muy cercanos y repartieron entre los dos a las formas de las islas subantárticas.",
+    "en": "It is the second edition of the Check-list of Birds of the World. The first, from 1931, already kept them apart, and this one did not follow the 1948 merger. Meyer de Schauensee (1970) and Blake (1977) also kept them apart. Dorst and Mougin considered them very close relatives and divided the forms of the subantarctic islands between the two.",
+    "pt": "É a segunda edição da Check-list of Birds of the World. A primeira, de 1931, já os mantinha à parte, e esta não seguiu a união de 1948. Meyer de Schauensee (1970) e Blake (1977) também os mantinham à parte. Dorst e Mougin os consideraram parentes muito próximos e repartiram entre os dois as formas das ilhas subantárticas."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La lista no explica por qué los considera especies distintas.",
+    "en": "The list does not explain why it considers them distinct species.",
+    "pt": "A lista não explica por que os considera espécies distintas."
+   },
+   "docs": [
+    {
+     "t": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 175-176",
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los cormoranes",
+      "en": "SACC, baseline list, notes on cormorants",
+      "pt": "SACC, lista base, notas sobre os cormorões"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1988",
+   "tipo": "genero",
+   "nombre": "Notocarbo atriceps",
+   "carril": "Notocarbo",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Douglas Siegel-Causey",
+   "decision": "1988",
+   "resumen": {
+    "es": "Un estudio de los huesos propone un género nuevo para este grupo, *Notocarbo*, «carbón del sur». No prospera.",
+    "en": "A study of the bones proposes a new genus for this group, *Notocarbo*, \"southern coal\". It does not prevail.",
+    "pt": "Um estudo dos ossos propõe um gênero novo para este grupo, *Notocarbo*, «carvão do sul». Não prospera."
+   },
+   "detalle": {
+    "es": "*Atriceps* es la especie tipo. Siegel-Causey no encontró diferencias entre *atriceps* y *albiventer* y los reunió en una especie, pero trató como especies aparte a los cormoranes de la Antártida (*bransfieldensis*), Georgias del Sur (*georgianus*) y Kerguelen (*verrucosus*). Un estudio genético posterior, de 2009, mostró que la mayoría de sus géneros no eran grupos naturales.",
+    "en": "*Atriceps* is the type species. Siegel-Causey found no differences between *atriceps* and *albiventer* and united them in one species, but treated the shags of Antarctica (*bransfieldensis*), South Georgia (*georgianus*) and Kerguelen (*verrucosus*) as separate species. A later genetic study, from 2009, showed that most of his genera were not natural groups.",
+    "pt": "*Atriceps* é a espécie-tipo. Siegel-Causey não encontrou diferenças entre *atriceps* e *albiventer* e os reuniu em uma espécie, mas tratou como espécies à parte os cormorões da Antártida (*bransfieldensis*), da Geórgia do Sul (*georgianus*) e de Kerguelen (*verrucosus*). Um estudo genético posterior, de 2009, mostrou que a maioria de seus gêneros não eram grupos naturais."
+   },
+   "motivo": {
+    "es": "Los agrupa un rasgo del cráneo: una saliente triangular en la parte delantera de un hueso cercano a la base del pico, el mesetmoides.",
+    "en": "They are grouped by a feature of the skull: a triangular projection at the front of a bone near the base of the bill, the mesethmoid.",
+    "pt": "São agrupados por um traço do crânio: uma saliência triangular na parte dianteira de um osso próximo à base do bico, o mesetmoide."
+   },
+   "docs": [
+    {
+     "t": "Siegel-Causey 1988, The Condor 90: 885-905",
+     "u": "https://digitalcommons.usf.edu/condor/vol90/iss4/15",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los cormoranes",
+      "en": "SACC, baseline list, notes on cormorants",
+      "pt": "SACC, lista base, notas sobre os cormorões"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "antes de 2009",
+   "tipo": "lump",
+   "nombre": "Phalacrocorax atriceps",
+   "carril": "Phalacrocorax",
+   "estado": "sinref",
+   "autoridad": {
+    "es": "Clements; no sabemos en qué versión",
+    "en": "Clements; we do not know in which version",
+    "pt": "Clements; não sabemos em qual versão"
+   },
+   "decision": {
+    "es": "Desconocida; anterior a diciembre de 2008",
+    "en": "Unknown; before December 2008",
+    "pt": "Desconhecida; anterior a dezembro de 2008"
+   },
+   "hermanas": [
+    "Phalacrocorax albiventer"
+   ],
+   "resumen": {
+    "es": "Los dos cormoranes de Sudamérica vuelven a contarse como una sola especie, ahora de manera estable.",
+    "en": "The two shags of South America are again counted as a single species, this time lastingly.",
+    "pt": "Os dois cormorões da América do Sul voltam a ser contados como uma só espécie, agora de maneira estável."
+   },
+   "detalle": {
+    "es": "La página de Clements de diciembre de 2009 dice que su versión de un año antes ya tenía a *albiventer* como subespecie de *atriceps*. El SACC también los tiene unidos. Clements agregó ahí que buena parte de la variación son formas de color que conviven y que una de las dos subespecies quizá ni siquiera sea válida.",
+    "en": "The Clements page of December 2009 says that its version of a year earlier already had *albiventer* as a subspecies of *atriceps*. SACC also has them united. Clements added there that much of the variation consists of color forms that occur together and that one of the two subspecies might not even be valid.",
+    "pt": "A página de Clements de dezembro de 2009 diz que sua versão de um ano antes já tinha *albiventer* como subespécie de *atriceps*. O SACC também os tem unidos. Clements acrescentou ali que boa parte da variação são formas de cor que convivem e que uma das duas subespécies talvez nem seja válida."
+   },
+   "motivo": {
+    "es": "Según Clements, los unieron porque se mezclan en Tierra del Fuego, como mostraron Devillers y Terschuren en 1978, y porque estudios de forma y proteínas confirmaron que no están aislados. Siegel-Causey (1986) tampoco vio diferencias en el cortejo.",
+    "en": "According to Clements, they were united because they intergrade in Tierra del Fuego, as Devillers and Terschuren showed in 1978, and because studies of form and proteins confirmed that they are not isolated. Siegel-Causey (1986) saw no differences in courtship either.",
+    "pt": "Segundo Clements, foram unidos porque se misturam na Terra do Fogo, como mostraram Devillers e Terschuren em 1978, e porque estudos de forma e proteínas confirmaram que não estão isolados. Siegel-Causey (1986) também não viu diferenças na corte."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Clements, correcciones de diciembre de 2009",
+      "en": "Clements, corrections of December 2009",
+      "pt": "Clements, correções de dezembro de 2009"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/dec09overview/dec09/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de octubre de 2025, página 2",
+      "en": "Clements, corrections of October 2025, page 2",
+      "pt": "Clements, correções de outubro de 2025, página 2"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/updates-and-corrections-october-2025-page-2/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los cormoranes",
+      "en": "SACC, baseline list, notes on cormorants",
+      "pt": "SACC, lista base, notas sobre os cormorões"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+     "v": true
+    },
+    {
+     "t": "Siegel-Causey 1986, Wilson Bulletin 98: 571-580",
+     "u": "https://archive.org/details/biostor-233412",
+     "v": true
+    },
+    {
+     "t": "Devillers & Terschuren 1978",
+     "v": false
+    },
+    {
+     "t": "Rasmussen 1991, The Condor 93: 825-839",
+     "v": false
+    },
+    {
+     "t": "Rasmussen 1994, The Auk 111: 143-161",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "antes de 2009",
+   "tipo": "split",
+   "nombre": "Phalacrocorax atriceps",
+   "carril": "Phalacrocorax",
+   "estado": "sinref",
+   "autoridad": {
+    "es": "Clements; no sabemos en qué versión",
+    "en": "Clements; we do not know in which version",
+    "pt": "Clements; não sabemos em qual versão"
+   },
+   "decision": {
+    "es": "Desconocida; anterior a diciembre de 2008",
+    "en": "Unknown; before December 2008",
+    "pt": "Desconhecida; anterior a dezembro de 2008"
+   },
+   "hermanas": [
+    "Phalacrocorax georgianus",
+    "Phalacrocorax bransfieldensis",
+    "Phalacrocorax melanogenis",
+    "Phalacrocorax verrucosus",
+    "Phalacrocorax nivalis",
+    "Phalacrocorax purpurascens"
+   ],
+   "resumen": {
+    "es": "Los cormoranes de la Antártida y de varias islas del sur pasan a contarse como seis especies aparte.",
+    "en": "The shags of Antarctica and several southern islands come to be counted as six separate species.",
+    "pt": "Os cormorões da Antártida e de várias ilhas do sul passam a ser contados como seis espécies à parte."
+   },
+   "detalle": {
+    "es": "En 1979 figuraban como formas de *atriceps* o de *albiventer*. En diciembre de 2008, Clements ya limitaba *atriceps* a las dos formas sudamericanas; en su lista de 2016, las otras seis aparecen como especies. El SACC, en cambio, siguió incluyendo en *atriceps* al cormorán de la Antártida.",
+    "en": "In 1979 they were listed as forms of *atriceps* or *albiventer*. By December 2008 Clements already limited *atriceps* to the two South American forms; in its 2016 list, the other six appear as species. SACC, by contrast, kept including the Antarctic shag in *atriceps*.",
+    "pt": "Em 1979 figuravam como formas de *atriceps* ou de *albiventer*. Em dezembro de 2008, Clements já limitava *atriceps* às duas formas sul-americanas; em sua lista de 2016, as outras seis aparecem como espécies. O SACC, por sua vez, continuou incluindo em *atriceps* o cormorão da Antártida."
+   },
+   "motivo": {
+    "es": "Según Clements, esta clasificación se difundió a partir de un trabajo de Siegel-Causey y Lefevre (1989). Sostenían que el de la Antártida se reconoce por los huesos y las medidas, y que en el pasado convivió con el de Tierra del Fuego. Clements aclara hoy que eso no se confirmó.",
+    "en": "According to Clements, this classification spread from a work by Siegel-Causey and Lefevre (1989). They held that the Antarctic one can be recognized by its bones and measurements, and that in the past it lived alongside that of Tierra del Fuego. Clements now states that this was not confirmed.",
+    "pt": "Segundo Clements, esta classificação se difundiu a partir de um trabalho de Siegel-Causey e Lefevre (1989). Sustentavam que o da Antártida se reconhece pelos ossos e pelas medidas, e que no passado conviveu com o da Terra do Fogo. Clements esclarece hoje que isso não foi confirmado."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Clements, correcciones de octubre de 2025, página 2",
+      "en": "Clements, corrections of October 2025, page 2",
+      "pt": "Clements, correções de outubro de 2025, página 2"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/updates-and-corrections-october-2025-page-2/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de diciembre de 2009",
+      "en": "Clements, corrections of December 2009",
+      "pt": "Clements, correções de dezembro de 2009"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/dec09overview/dec09/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de agosto de 2016",
+      "en": "Clements, corrections of August 2016",
+      "pt": "Clements, correções de agosto de 2016"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/overview-august-2016/updates-corrections-august-2016/",
+     "v": true
+    },
+    {
+     "t": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 175-176",
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los cormoranes",
+      "en": "SACC, baseline list, notes on cormorants",
+      "pt": "SACC, lista base, notas sobre os cormorões"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+     "v": true
+    },
+    {
+     "t": "Siegel-Causey & Lefevre 1989, The Condor 91: 408-415",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "2021",
+   "tipo": "genero",
+   "nombre": "Leucocarbo atriceps",
+   "carril": "Leucocarbo",
+   "estado": "disputa",
+   "autoridad": {
+    "es": "eBird/Clements, de acuerdo con el NACC",
+    "en": "eBird/Clements, in accord with NACC",
+    "pt": "eBird/Clements, de acordo com o NACC"
+   },
+   "decision": {
+    "es": "Agosto de 2021",
+    "en": "August 2021",
+    "pt": "Agosto de 2021"
+   },
+   "entrada": {
+    "es": "eBird/Clements v2021, 24 de agosto de 2021",
+    "en": "eBird/Clements v2021, August 24, 2021",
+    "pt": "eBird/Clements v2021, 24 de agosto de 2021"
+   },
+   "resumen": {
+    "es": "El gran género *Phalacrocorax* se divide y este cormorán pasa a *Leucocarbo*. El comité sudamericano no hace el cambio.",
+    "en": "The large genus *Phalacrocorax* is divided and this shag moves to *Leucocarbo*. The South American committee does not make the change.",
+    "pt": "O grande gênero *Phalacrocorax* é dividido e este cormorão passa para *Leucocarbo*. O comitê sul-americano não faz a mudança."
+   },
+   "detalle": {
+    "es": "Clements repartió *Phalacrocorax* en seis géneros. El texto de esa decisión lo leímos citado en iNaturalist, porque la página de correcciones de 2021 ya no está. AviList usa *Leucocarbo* desde su primera versión. El SACC había votado un cambio equivalente en la propuesta 648, de 2014: tuvo seis votos a favor y cuatro en contra, menos de los dos tercios que pide, y sigue usando *Phalacrocorax atriceps*.",
+    "en": "Clements divided *Phalacrocorax* into six genera. We read the text of that decision as quoted on iNaturalist, because the 2021 corrections page is no longer available. AviList has used *Leucocarbo* since its first version. SACC had voted on an equivalent change in proposal 648, from 2014: it got six votes in favor and four against, less than the two thirds required, and it still uses *Phalacrocorax atriceps*.",
+    "pt": "Clements repartiu *Phalacrocorax* em seis gêneros. Lemos o texto dessa decisão citado no iNaturalist, porque a página de correções de 2021 já não está disponível. O AviList usa *Leucocarbo* desde sua primeira versão. O SACC havia votado uma mudança equivalente na proposta 648, de 2014: teve seis votos a favor e quatro contra, menos que os dois terços exigidos, e continua usando *Phalacrocorax atriceps*."
+   },
+   "motivo": {
+    "es": "Kennedy y Spencer (2014) encontraron, con diez genes, siete linajes separados hace millones de años y propusieron un género para cada uno.",
+    "en": "Kennedy and Spencer (2014), using ten genes, found seven lineages separated millions of years ago and proposed a genus for each.",
+    "pt": "Kennedy e Spencer (2014) encontraram, com dez genes, sete linhagens separadas há milhões de anos e propuseram um gênero para cada uma."
+   },
+   "versiones": [
+    {
+     "q": {
+      "es": "*Leucocarbo* (AviList, eBird/Clements y NACC)",
+      "en": "*Leucocarbo* (AviList, eBird/Clements and NACC)",
+      "pt": "*Leucocarbo* (AviList, eBird/Clements e NACC)"
+     },
+     "t": {
+      "es": "Siguen a Kennedy y Spencer: los siete linajes son antiguos y están bien respaldados por el ADN, y cada uno puede ser un género.",
+      "en": "They follow Kennedy and Spencer: the seven lineages are old and well supported by DNA, and each can be a genus.",
+      "pt": "Seguem Kennedy e Spencer: as sete linhagens são antigas e estão bem respaldadas pelo DNA, e cada uma pode ser um gênero."
+     }
+    },
+    {
+     "q": {
+      "es": "*Phalacrocorax* (SACC)",
+      "en": "*Phalacrocorax* (SACC)",
+      "pt": "*Phalacrocorax* (SACC)"
+     },
+     "t": {
+      "es": "En la votación no hubo acuerdo sobre cuántos géneros reconocer. Uno de los votos en contra señaló que *Phalacrocorax*, sin los cormoranes más chicos, ya es un grupo natural y no hace falta dividirlo.",
+      "en": "There was no agreement in the vote on how many genera to recognize. One of the votes against noted that *Phalacrocorax*, without the smallest cormorants, is already a natural group and need not be divided.",
+      "pt": "Na votação não houve acordo sobre quantos gêneros reconhecer. Um dos votos contrários assinalou que *Phalacrocorax*, sem os cormorões menores, já é um grupo natural e não precisa ser dividido."
+     }
+    }
+   ],
+   "docs": [
+    {
+     "t": {
+      "es": "iNaturalist, cambio de taxón 109608, que cita a Clements v2021",
+      "en": "iNaturalist, taxon change 109608, which quotes Clements v2021",
+      "pt": "iNaturalist, mudança de táxon 109608, que cita Clements v2021"
+     },
+     "u": "https://inaturalist.ala.org.au/taxon_swaps/109608",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, resumen de agosto de 2021",
+      "en": "Clements, summary of August 2021",
+      "pt": "Clements, resumo de agosto de 2021"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/august-2021/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 648",
+      "en": "SACC, proposal 648",
+      "pt": "SACC, proposta 648"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop648.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, tabla de votos, propuestas 631-696",
+      "en": "SACC, voting chart, proposals 631-696",
+      "pt": "SACC, tabela de votos, propostas 631-696"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccpropchart631-696.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, tabla de votos, propuestas 1044 en adelante",
+      "en": "SACC, voting chart, proposals 1044 onward",
+      "pt": "SACC, tabela de votos, propostas 1044 em diante"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccpropchart1044.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los cormoranes",
+      "en": "SACC, baseline list, notes on cormorants",
+      "pt": "SACC, lista base, notas sobre os cormorões"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de octubre de 2025, página 2",
+      "en": "Clements, corrections of October 2025, page 2",
+      "pt": "Clements, correções de outubro de 2025, página 2"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/updates-and-corrections-october-2025-page-2/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Kennedy & Spencer 2014, Molecular Phylogenetics and Evolution 79: 249-257",
+     "v": false
+    },
+    {
+     "t": {
+      "es": "NACC, 62.º suplemento (Chesser et al. 2021)",
+      "en": "NACC, 62nd supplement (Chesser et al. 2021)",
+      "pt": "NACC, 62.º suplemento (Chesser et al. 2021)"
+     },
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "2025",
+   "tipo": "lump",
+   "nombre": "Leucocarbo atriceps",
+   "carril": "Leucocarbo",
+   "estado": "respaldo",
+   "autoridad": "AviList",
+   "decision": {
+    "es": "Debate entre mayo y junio de 2023. Publicada en junio de 2025",
+    "en": "Discussion between May and June 2023. Published in June 2025",
+    "pt": "Debate entre maio e junho de 2023. Publicada em junho de 2025"
+   },
+   "entrada": {
+    "es": "AviList v2025, junio de 2025. eBird/Clements v2025, 31 de octubre de 2025",
+    "en": "AviList v2025, June 2025. eBird/Clements v2025, October 31, 2025",
+    "pt": "AviList v2025, junho de 2025. eBird/Clements v2025, 31 de outubro de 2025"
+   },
+   "hermanas": [
+    "Leucocarbo georgianus",
+    "Leucocarbo bransfieldensis",
+    "Leucocarbo melanogenis",
+    "Leucocarbo verrucosus",
+    "Leucocarbo nivalis",
+    "Leucocarbo purpurascens"
+   ],
+   "resumen": {
+    "es": "Seis cormoranes de la Antártida y de islas del sur, que se contaban como especies, pasan a ser subespecies de este.",
+    "en": "Six shags of Antarctica and southern islands, which counted as species, become subspecies of this one.",
+    "pt": "Seis cormorões da Antártida e de ilhas do sul, que contavam como espécies, passam a ser subespécies deste."
+   },
+   "detalle": {
+    "es": "Son los de Georgias del Sur, la Antártida, Crozet, Kerguelen, Heard y Macquarie. Clements y eBird hicieron el mismo cambio en octubre de 2025. AviList aclara que es provisorio, hasta que haya más estudios. El caso más discutido fue el de Kerguelen, que es el más distinto por el aspecto.",
+    "en": "They are those of South Georgia, Antarctica, Crozet, Kerguelen, Heard and Macquarie. Clements and eBird made the same change in October 2025. AviList states that it is provisional, pending further study. The most debated case was that of Kerguelen, the most distinct in appearance.",
+    "pt": "São os da Geórgia do Sul, da Antártida, de Crozet, de Kerguelen, de Heard e de Macquarie. Clements e eBird fizeram a mesma mudança em outubro de 2025. O AviList esclarece que é provisório, até que haja mais estudos. O caso mais discutido foi o de Kerguelen, o mais distinto pelo aspecto."
+   },
+   "motivo": {
+    "es": "Viven en islas muy alejadas entre sí, pero casi no se diferencian en el plumaje ni en el ADN, según AviList, que cita el estudio genético de Rawlence y su equipo (2022).",
+    "en": "They live on islands very far from each other, but hardly differ in plumage or DNA, according to AviList, which cites the genetic study by Rawlence and colleagues (2022).",
+    "pt": "Vivem em ilhas muito afastadas entre si, mas quase não se diferenciam na plumagem nem no DNA, segundo o AviList, que cita o estudo genético de Rawlence e sua equipe (2022)."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "AviList v2026, explorador: resumen de la decisión 2025-0897",
+      "en": "AviList v2026, explorer: summary of decision 2025-0897",
+      "pt": "AviList v2026, explorador: resumo da decisão 2025-0897"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList, caso 897 de 2025: Leucocarbo atriceps",
+      "en": "AviList, 2025 case 897: Leucocarbo atriceps",
+      "pt": "AviList, caso 897 de 2025: Leucocarbo atriceps"
+     },
+     "u": "https://github.com/aviantaxonomy/Proposals-Public/blob/main/v2025/taxonomic/issues/897.md",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de octubre de 2025, página 2",
+      "en": "Clements, corrections of October 2025, page 2",
+      "pt": "Clements, correções de outubro de 2025, página 2"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/updates-and-corrections-october-2025-page-2/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Rawlence et al. 2022, sobre los cormoranes del océano Austral",
+      "en": "Rawlence et al. 2022, on the shags of the Southern Ocean",
+      "pt": "Rawlence et al. 2022, sobre os cormorões do oceano Austral"
+     },
+     "v": false
+    }
+   ]
+  }
+ ]
 }

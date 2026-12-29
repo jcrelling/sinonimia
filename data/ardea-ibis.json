@@ -1,187 +1,575 @@
 {
-"slug":"ardea-ibis",
-"nombre":"Ardea ibis",
-"comunes":{
- "en":"Western Cattle Egret",
- "es":"Garcilla bueyera occidental",
- "es_AR":"Garcita Bueyera",
- "es_BO":"Garcita Bueyera Occidental",
- "es_CL":"Garza bueyera",
- "es_CR":"Garceta Bueyera Occidental",
- "es_CU":"Garcita Ganadera Occidental",
- "es_DO":"Garza Ganadera",
- "es_EC":"Garceta (Garza) Bueyera Occidental",
- "es_ES":"Garcilla bueyera occidental",
- "es_HN":"Garza Ganadera Occidental",
- "es_MX":"Garza Ganadera Occidental",
- "es_PA":"Garceta Bueyera Occidental",
- "es_PR":"Garza Ganadera Occidental",
- "es_PY":"Garcilla bueyera occidental",
- "es_UY":"Garza Bueyera",
- "es_VE":"Garcita Reznera Africana",
- "pt_BR":"garça-vaqueira",
- "pt_PT":"Carraceiro",
- "fr":"Héron garde-boeufs",
- "de":"Kuhreiher",
- "it":"Airone guardabuoi"},
-"familia":"Ardeidae",
-"imagen":"ardea-ibis.webp",
-"aprobada":false,
-"vigencia":"v2026",
-"carriles":["Egretta", "Ardeola", "Ardea", "Bubulcus"],
-"cambios":[
-{"anio":"1758",
-"tipo":"original",
-"nombre":"Ardea ibis",
-"carril":"Ardea",
-"estado":"respaldo",
-"autoridad":"Carl Linnaeus",
-"decision":"1758",
-"resumen":{
- "es":"Linneo la describe con ejemplares de Egipto, junto a las demás garzas.",
- "en":"Linnaeus describes it from Egyptian birds, alongside the other herons.",
- "pt":"Lineu a descreve com exemplares do Egito, junto com as demais garças."},
-"detalle":{
- "es":"Figura en la décima edición de *Systema Naturae*, página 144.",
- "en":"It appears in the tenth edition of *Systema Naturae*, page 144.",
- "pt":"Aparece na décima edição do *Systema Naturae*, página 144."},
-"motivo":null,
-"docs":[{"t": {"es": "AviList v2025: datos de la descripción original", "en": "AviList v2025: original description data", "pt": "AviList v2025: dados da descrição original"}, "u": "https://doi.org/10.2173/avilist.v2025", "v": true}, {"t": "Wikipedia: Western cattle egret", "u": "https://en.wikipedia.org/wiki/Western_cattle_egret", "v": true}, {"t": {"es": "Linnaeus 1758, Systema Naturae, 10.ª ed., p. 144", "en": "Linnaeus 1758, Systema Naturae, 10th ed., p. 144", "pt": "Linnaeus 1758, Systema Naturae, 10.ª ed., p. 144"}, "v": false}]},
-{"anio":"1855",
-"tipo":"genero",
-"nombre":"Bubulcus ibis",
-"carril":"Bubulcus",
-"estado":"respaldo",
-"autoridad":"Charles Lucien Bonaparte",
-"decision":"1855",
-"resumen":{
- "es":"Bonaparte crea un género aparte, *Bubulcus*.",
- "en":"Bonaparte creates a separate genus, *Bubulcus*.",
- "pt":"Bonaparte cria um gênero à parte, *Bubulcus*."},
-"detalle":{
- "es":"Se publicó en *Annales des Sciences Naturelles*. *Bubulcus* fue el género usado por eBird hasta 2024.",
- "en":"It was published in *Annales des Sciences Naturelles*. eBird used *Bubulcus* until 2024.",
- "pt":"Foi publicado nos *Annales des Sciences Naturelles*. O eBird usou *Bubulcus* até 2024."},
-"motivo":null,
-"sinMotivo":{
- "es":"Falta consultar la publicación de Bonaparte. La propuesta 1049 del SACC dice que el género se sostuvo por su comportamiento y su forma, distintos de los de otras garzas.",
- "en":"Bonaparte's publication has yet to be consulted. SACC proposal 1049 says the genus was upheld because its behavior and shape differ from those of other herons.",
- "pt":"Falta consultar a publicação de Bonaparte. A proposta 1049 do SACC diz que o gênero se manteve por seu comportamento e sua forma, distintos dos de outras garças."},
-"docs":[{"t": "Wikipedia: Western cattle egret", "u": "https://en.wikipedia.org/wiki/Western_cattle_egret", "v": true}, {"t": {"es": "SACC, propuesta 1049", "en": "SACC, proposal 1049", "pt": "SACC, proposta 1049"}, "u": "https://www.museum.lsu.edu/~Remsen/SACCprop1049.htm", "v": true}, {"t": "Bonaparte 1855, Annales des Sciences Naturelles 4(1): 141", "v": false}]},
-{"anio":"1956",
-"tipo":"genero",
-"nombre":"Ardeola ibis",
-"carril":"Ardeola",
-"paralelo":true,
-"estado":"respaldo",
-"autoridad":"Walter Bock",
-"decision":"1956",
-"entrada":{
- "es":"Sin registro de que haya entrado en eBird/Clements",
- "en":"No record of it entering eBird/Clements",
- "pt":"Sem registro de que tenha entrado no eBird/Clements"},
-"resumen":{
- "es":"Bock propone ubicarla en *Ardeola*. La idea convive con *Bubulcus*.",
- "en":"Bock proposes placing it in *Ardeola*. The idea coexists with *Bubulcus*.",
- "pt":"Bock propõe colocá-la em *Ardeola*. A ideia convive com *Bubulcus*."},
-"detalle":{
- "es":"La propuesta 1049 del SACC cita este trabajo entre los que la ubicaron fuera de *Bubulcus*.",
- "en":"SACC proposal 1049 cites this work among those that placed it outside *Bubulcus*.",
- "pt":"A proposta 1049 do SACC cita este trabalho entre os que a colocaram fora de *Bubulcus*."},
-"motivo":null,
-"sinMotivo":{
- "es":"Falta consultar el trabajo de Bock.",
- "en":"Bock's paper has yet to be consulted.",
- "pt":"Falta consultar o trabalho de Bock."},
-"docs":[{"t": {"es": "SACC, propuesta 1049", "en": "SACC, proposal 1049", "pt": "SACC, proposta 1049"}, "u": "https://www.museum.lsu.edu/~Remsen/SACCprop1049.htm", "v": true}, {"t": "Bock 1956, American Museum Novitates 1779: 1–49", "v": false}]},
-{"anio":"1976",
-"tipo":"genero",
-"nombre":"Egretta ibis",
-"carril":"Egretta",
-"paralelo":true,
-"estado":"respaldo",
-"autoridad":{
- "es":"Payne y Risley",
- "en":"Payne and Risley",
- "pt":"Payne e Risley"},
-"decision":"1976",
-"entrada":{
- "es":"Sin registro de que haya entrado en eBird/Clements",
- "en":"No record of it entering eBird/Clements",
- "pt":"Sem registro de que tenha entrado no eBird/Clements"},
-"resumen":{
- "es":"Payne y Risley prefieren *Egretta*. Tampoco reemplaza a *Bubulcus*.",
- "en":"Payne and Risley prefer *Egretta*. It does not replace *Bubulcus* either.",
- "pt":"Payne e Risley preferem *Egretta*. Também não substitui *Bubulcus*."},
-"detalle":{
- "es":"Estos autores ya sugerían que las formas del oeste y del este podían ser dos especies. En 2005, Kushlan y Hancock la ubicaron directamente en *Ardea*.",
- "en":"These authors already suggested that the western and eastern forms could be two species. In 2005, Kushlan and Hancock placed it directly in *Ardea*.",
- "pt":"Esses autores já sugeriam que as formas do oeste e do leste poderiam ser duas espécies. Em 2005, Kushlan e Hancock a colocaram diretamente em *Ardea*."},
-"motivo":null,
-"sinMotivo":{
- "es":"Falta consultar el trabajo de Payne y Risley.",
- "en":"Payne and Risley's paper has yet to be consulted.",
- "pt":"Falta consultar o trabalho de Payne e Risley."},
-"docs":[{"t": {"es": "SACC, propuesta 994", "en": "SACC, proposal 994", "pt": "SACC, proposta 994"}, "u": "https://www.museum.lsu.edu/~Remsen/SACCprop994.htm", "v": true}, {"t": {"es": "SACC, propuesta 1049", "en": "SACC, proposal 1049", "pt": "SACC, proposta 1049"}, "u": "https://www.museum.lsu.edu/~Remsen/SACCprop1049.htm", "v": true}]},
-{"anio":"2023",
-"tipo":"split",
-"nombre":"Bubulcus ibis",
-"carril":"Bubulcus",
-"estado":"disputa",
-"autoridad":"eBird/Clements",
-"decision":{
- "es":"eBird: sin referencia. SACC: no la aprobó (propuesta 994, de marzo de 2024)",
- "en":"eBird: no reference. SACC: did not pass (proposal 994, March 2024)",
- "pt":"eBird: sem referência. SACC: não aprovou (proposta 994, de março de 2024)"},
-"entrada":{
- "es":"eBird/Clements v2023, octubre de 2023",
- "en":"eBird/Clements v2023, October 2023",
- "pt":"eBird/Clements v2023, outubro de 2023"},
-"hermanas":["Bubulcus coromandus"],
-"hermanasHoy":{"Bubulcus coromandus": "Ardea coromanda"},
-"resumen":{
- "es":"eBird separa a la garcita de Asia y Oceanía. El SACC no lo acepta.",
- "en":"eBird splits off the egret of Asia and Oceania. SACC does not accept it.",
- "pt":"O eBird separa a garça da Ásia e da Oceania. O SACC não aceita."},
-"detalle":{
- "es":"La forma occidental, la que colonizó América, conservó el nombre *ibis*. La oriental pasó a llamarse *Bubulcus coromandus*. Desde la versión 2024 figura como *Ardea coromanda*, y así seguía en la de 2025.",
- "en":"The western form, the one that colonized the Americas, kept the name *ibis*. The eastern form became *Bubulcus coromandus*. Since version 2024 it has been listed as *Ardea coromanda*, and it still was in 2025.",
- "pt":"A forma ocidental, a que colonizou a América, conservou o nome *ibis*. A oriental passou a se chamar *Bubulcus coromandus*. Desde a versão 2024 aparece como *Ardea coromanda*, e assim continuava na de 2025."},
-"motivo":{
- "es":"No conocemos el fundamento propio de eBird.",
- "en":"We do not know eBird's own reasoning.",
- "pt":"Não conhecemos o fundamento próprio do eBird."},
-"versiones":[{"q": {"es": "A favor de separar", "en": "In favor of splitting", "pt": "A favor de separar"}, "t": {"es": "El plumaje reproductivo y las proporciones difieren, y no se conocen ejemplares intermedios. También la aprobaron el NACC y el grupo mundial que compara listas de aves (WGAC).", "en": "Breeding plumage and proportions differ, and no intermediate specimens are known. NACC and the global working group on bird checklists (WGAC) also approved it.", "pt": "A plumagem reprodutiva e as proporções diferem, e não se conhecem exemplares intermediários. O NACC e o grupo mundial que compara listas de aves (WGAC) também a aprovaram."}}, {"q": {"es": "En contra", "en": "Against", "pt": "Contra"}, "t": {"es": "Las medidas se superponen, las diferencias de voz se discuten y faltan datos genéticos de ambas formas.", "en": "Measurements overlap, the vocal differences are debated, and genetic data covering both forms are missing.", "pt": "As medidas se sobrepõem, as diferenças de voz são discutidas e faltam dados genéticos de ambas as formas."}}],
-"docs":[{"t": {"es": "AviList v2025: resumen de la decisión 902", "en": "AviList v2025: summary of decision 902", "pt": "AviList v2025: resumo da decisão 902"}, "u": "https://doi.org/10.2173/avilist.v2025", "v": true}, {"t": {"es": "eBird: actualización taxonómica 2023", "en": "eBird: 2023 taxonomy update", "pt": "eBird: atualização taxonômica 2023"}, "u": "https://ebird.org/news/2023-taxonomy-update", "v": true}, {"t": {"es": "Avibase: versiones de Clements para Ardea coromanda", "en": "Avibase: Clements versions for Ardea coromanda", "pt": "Avibase: versões de Clements para Ardea coromanda"}, "u": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=0653A8ADF672E188", "v": true}, {"t": {"es": "SACC, propuesta 994", "en": "SACC, proposal 994", "pt": "SACC, proposta 994"}, "u": "https://www.museum.lsu.edu/~Remsen/SACCprop994.htm", "v": true}, {"t": {"es": "SACC, listado de propuestas (no aprobada)", "en": "SACC, proposal list (not passed)", "pt": "SACC, lista de propostas (não aprovada)"}, "u": "https://www.museum.lsu.edu/~Remsen/SACCproproster.htm", "v": true}]},
-{"anio":"2024",
-"tipo":"genero",
-"nombre":"Ardea ibis",
-"carril":"Ardea",
-"estado":"respaldo",
-"autoridad":{
- "es":"NACC, el comité de Norteamérica, y eBird/Clements",
- "en":"NACC, the North American committee, and eBird/Clements",
- "pt":"NACC, o comitê da América do Norte, e eBird/Clements"},
-"decision":{
- "es":"NACC: propuesta de 2024, aprobada 10 a 3",
- "en":"NACC: 2024 proposal, passed 10 to 3",
- "pt":"NACC: proposta de 2024, aprovada por 10 a 3"},
-"entrada":{
- "es":"eBird/Clements v2024, 22 de octubre de 2024",
- "en":"eBird/Clements v2024, October 22, 2024",
- "pt":"eBird/Clements v2024, 22 de outubro de 2024"},
-"resumen":{
- "es":"Vuelve a *Ardea*. Es el mismo nombre que le puso Linneo en 1758.",
- "en":"It returns to *Ardea*. It is the same name Linnaeus gave it in 1758.",
- "pt":"Volta para *Ardea*. É o mesmo nome que Lineu lhe deu em 1758."},
-"detalle":{
- "es":"El SACC recibió la propuesta equivalente (1049) en mayo de 2025. En el último listado consultado figuraba pendiente.",
- "en":"SACC received the equivalent proposal (1049) in May 2025. It was still pending in the latest list consulted.",
- "pt":"O SACC recebeu a proposta equivalente (1049) em maio de 2025. Na última lista consultada, constava como pendente."},
-"motivo":{
- "es":"Hruska et al. (2023) encontraron, con ADN nuclear, que esta garcita está dentro del grupo de *Ardea*. Mantener *Bubulcus* obligaba a dividir *Ardea* en dos. El ADN mitocondrial, en cambio, da un resultado menos firme. Es el argumento de la propuesta del NACC; no encontramos el fundamento propio de eBird.",
- "en":"Using nuclear DNA, Hruska et al. (2023) found that this egret falls within the *Ardea* group. Keeping *Bubulcus* would have meant splitting *Ardea* in two. Mitochondrial DNA gives a less firm result. This is the argument of the NACC proposal; we did not find eBird's own reasoning.",
- "pt":"Hruska et al. (2023) constataram, com DNA nuclear, que esta garça está dentro do grupo de *Ardea*. Manter *Bubulcus* obrigaria a dividir *Ardea* em dois. O DNA mitocondrial, por sua vez, dá um resultado menos firme. É o argumento da proposta do NACC; não encontramos o fundamento próprio do eBird."},
-"docs":[{"t": {"es": "AviList v2025: resumen de la decisión 1187", "en": "AviList v2025: summary of decision 1187", "pt": "AviList v2025: resumo da decisão 1187"}, "u": "https://doi.org/10.2173/avilist.v2025", "v": true}, {"t": {"es": "eBird: cambios de 2024 en Centroamérica", "en": "eBird: 2024 changes in Central America", "pt": "eBird: mudanças de 2024 na América Central"}, "u": "https://ebird.org/region/CR-P/post/taxonomy-update-2024-is-here", "v": true}, {"t": {"es": "SACC, propuesta 1049, que reproduce la del NACC", "en": "SACC, proposal 1049, which reproduces NACC's", "pt": "SACC, proposta 1049, que reproduz a do NACC"}, "u": "https://www.museum.lsu.edu/~Remsen/SACCprop1049.htm", "v": true}, {"t": "Hruska et al. 2023, Ornithology 140: ukad005", "u": "https://doi.org/10.1093/ornithology/ukad005", "v": false}]}
-]
+ "slug": "ardea-ibis",
+ "nombre": "Ardea ibis",
+ "comunes": {
+  "en": "Western Cattle Egret",
+  "es": "Garcilla bueyera occidental",
+  "es_AR": "Garcita Bueyera",
+  "es_BO": "Garcita Bueyera Occidental",
+  "es_CL": "Garza bueyera",
+  "es_CR": "Garceta Bueyera Occidental",
+  "es_CU": "Garcita Ganadera Occidental",
+  "es_DO": "Garza Ganadera",
+  "es_EC": "Garceta (Garza) Bueyera Occidental",
+  "es_ES": "Garcilla bueyera occidental",
+  "es_HN": "Garza Ganadera Occidental",
+  "es_MX": "Garza Ganadera Occidental",
+  "es_PA": "Garceta Bueyera Occidental",
+  "es_PR": "Garza Ganadera Occidental",
+  "es_PY": "Garcilla bueyera occidental",
+  "es_UY": "Garza Bueyera",
+  "es_VE": "Garcita Reznera Africana",
+  "pt_BR": "garça-vaqueira",
+  "pt_PT": "Carraceiro",
+  "fr": "Héron garde-boeufs",
+  "de": "Kuhreiher",
+  "it": "Airone guardabuoi"
+ },
+ "familia": "Ardeidae",
+ "imagen": "ardea-ibis.webp",
+ "aprobada": true,
+ "vigencia": "v2026",
+ "carriles": [
+  "Egretta",
+  "Ardeola",
+  "B. lucidus",
+  "Ardea",
+  "Bubulcus"
+ ],
+ "cambios": [
+  {
+   "anio": "1758",
+   "tipo": "original",
+   "nombre": "Ardea ibis",
+   "carril": "Ardea",
+   "estado": "respaldo",
+   "autoridad": "Carl Linnaeus",
+   "decision": "1758",
+   "resumen": {
+    "es": "Linneo la describe con aves de Egipto y la pone en *Ardea*, junto con las demás garzas.",
+    "en": "Linnaeus describes it from birds of Egypt and places it in *Ardea*, with the other herons.",
+    "pt": "Lineu a descreve com aves do Egito e a coloca em *Ardea*, junto com as demais garças."
+   },
+   "detalle": {
+    "es": "Tomó los datos del libro de viaje de Hasselquist, de 1757. La especie llegó a América por sus propios medios: el primer registro que citan Hellmayr y Conover es de 1937, en la actual Guyana.",
+    "en": "He took the data from Hasselquist's travel book of 1757. The species reached the Americas on its own: the first record cited by Hellmayr and Conover is from 1937, in what is now Guyana.",
+    "pt": "Tomou os dados do livro de viagem de Hasselquist, de 1757. A espécie chegou à América por conta própria: o primeiro registro citado por Hellmayr e Conover é de 1937, na atual Guiana."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Linneo da solo los rasgos: cabeza lisa, cuerpo blanco, pico amarillento con la punta oscura y patas negras.",
+    "en": "Linnaeus gives only the features: smooth head, white body, yellowish bill with a dark tip, and black feet.",
+    "pt": "Lineu dá apenas os traços: cabeça lisa, corpo branco, bico amarelado com a ponta escura e pés pretos."
+   },
+   "docs": [
+    {
+     "t": "Linnaeus 1758, Systema Naturae, 10.ª ed., p. 144",
+     "u": "https://archive.org/details/mobot31753000798865",
+     "v": true
+    },
+    {
+     "t": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 191-192",
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 108-109",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1855",
+   "tipo": "genero",
+   "nombre": "Bubulcus ibis",
+   "carril": "Bubulcus",
+   "estado": "respaldo",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1855",
+   "resumen": {
+    "es": "Recibe un género propio, *Bubulcus*.",
+    "en": "It gets its own genus, *Bubulcus*.",
+    "pt": "Recebe um gênero próprio, *Bubulcus*."
+   },
+   "detalle": {
+    "es": "Bonaparte publicó el nombre, pero lo tomó de un manuscrito de Pucheran. Siguió en uso en Clements y eBird hasta 2024, aunque varios autores la pusieron en otros géneros.",
+    "en": "Bonaparte published the name, but took it from a manuscript by Pucheran. It remained in use in Clements and eBird until 2024, although several authors placed the bird in other genera.",
+    "pt": "Bonaparte publicou o nome, mas o tomou de um manuscrito de Pucheran. Continuou em uso em Clements e no eBird até 2024, embora vários autores a tenham colocado em outros gêneros."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación de Bonaparte. Según el SACC, el género se mantuvo por el comportamiento y la forma del ave, distintos de los de otras garzas.",
+    "en": "We have not opened Bonaparte's publication. According to SACC, the genus was kept because of the bird's behavior and form, distinct from those of other herons.",
+    "pt": "Não abrimos a publicação de Bonaparte. Segundo o SACC, o gênero foi mantido pelo comportamento e pela forma da ave, distintos dos de outras garças."
+   },
+   "docs": [
+    {
+     "t": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 191-192",
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 205 y 210-211",
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 108-109",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 1049",
+      "en": "SACC, proposal 1049",
+      "pt": "SACC, proposta 1049"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop1049.htm",
+     "v": true
+    },
+    {
+     "t": "Bonaparte 1855, Comptes Rendus de l'Académie des Sciences 40, p. 722",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1898",
+   "tipo": "sinonimo",
+   "nombre": "Bubulcus lucidus",
+   "carril": "B. lucidus",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Richard Bowdler Sharpe",
+   "decision": "1898",
+   "resumen": {
+    "es": "Durante unos años, algunos catálogos la llaman *lucidus*, un nombre que le habían dado en Sicilia.",
+    "en": "For some years, some catalogs call it *lucidus*, a name it had been given in Sicily.",
+    "pt": "Durante alguns anos, alguns catálogos a chamam de *lucidus*, um nome que havia recebido na Sicília."
+   },
+   "detalle": {
+    "es": "*Ardea lucida* es de Rafinesque, de 1810. Salvadori ya lo usaba en 1886 y el propio Sharpe, en 1895. Sharpe trató aparte a *Bubulcus coromandus*, de Asia, aunque señaló que algunas aves de Chipre y Egipto casi no se distinguían de ella. Hartert volvió a *ibis* en 1920.",
+    "en": "*Ardea lucida* is Rafinesque's, from 1810. Salvadori was already using it in 1886, and Sharpe himself in 1895. Sharpe treated *Bubulcus coromandus*, of Asia, separately, although he noted that some birds from Cyprus and Egypt were almost indistinguishable from it. Hartert returned to *ibis* in 1920.",
+    "pt": "*Ardea lucida* é de Rafinesque, de 1810. Salvadori já o usava em 1886, e o próprio Sharpe, em 1895. Sharpe tratou à parte *Bubulcus coromandus*, da Ásia, embora tenha assinalado que algumas aves do Chipre e do Egito quase não se distinguiam dela. Hartert voltou a *ibis* em 1920."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Sharpe no dice por qué descarta *ibis*.",
+    "en": "Sharpe does not say why he rejects *ibis*.",
+    "pt": "Sharpe não diz por que descarta *ibis*."
+   },
+   "docs": [
+    {
+     "t": "Sharpe 1898, Catalogue of the Birds in the British Museum, vol. 26, p. 213-217",
+     "u": "https://archive.org/details/catalogueofbirds26brit",
+     "v": true
+    },
+    {
+     "t": "Hartert 1920, Die Vögel der paläarktischen Fauna, vol. 2, p. 1243-1245",
+     "u": "https://archive.org/details/dievgelderpal02hart",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1920",
+   "tipo": "lump",
+   "nombre": "Bubulcus ibis",
+   "carril": "Bubulcus",
+   "estado": "respaldo",
+   "autoridad": "Ernst Hartert",
+   "decision": "1920",
+   "hermanas": [
+    "Bubulcus coromandus"
+   ],
+   "resumen": {
+    "es": "La garcita de Asia, que se contaba como otra especie, pasa a ser una subespecie de esta.",
+    "en": "The cattle egret of Asia, which counted as another species, becomes a subspecies of this one.",
+    "pt": "A garça-vaqueira da Ásia, que contava como outra espécie, passa a ser uma subespécie desta."
+   },
+   "detalle": {
+    "es": "Hartert habla de una sola especie con al menos dos formas bien distintas: *ibis* y *coromandus*. Peters lo siguió en 1931 y así quedó en la mayoría de las listas durante buena parte del siglo XX. Es la unión más antigua que encontramos; puede haber otra anterior.",
+    "en": "Hartert speaks of a single species with at least two quite distinct forms: *ibis* and *coromandus*. Peters followed him in 1931 and so it stayed in most lists for much of the 20th century. It is the earliest merger we found; there may be an earlier one.",
+    "pt": "Hartert fala de uma só espécie com pelo menos duas formas bem distintas: *ibis* e *coromandus*. Peters o seguiu em 1931 e assim ficou na maioria das listas durante boa parte do século XX. É a união mais antiga que encontramos; pode haver outra anterior."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Hartert compara el plumaje, las patas y las medidas de las dos formas, pero no explica por qué las une.",
+    "en": "Hartert compares the plumage, legs and measurements of the two forms, but does not explain why he unites them.",
+    "pt": "Hartert compara a plumagem, as pernas e as medidas das duas formas, mas não explica por que as une."
+   },
+   "docs": [
+    {
+     "t": "Hartert 1920, Die Vögel der paläarktischen Fauna, vol. 2, p. 1243-1245",
+     "u": "https://archive.org/details/dievgelderpal02hart",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 108-109",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": "Sharpe 1898, Catalogue of the Birds in the British Museum, vol. 26, p. 213-217",
+     "u": "https://archive.org/details/catalogueofbirds26brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1956",
+   "tipo": "genero",
+   "nombre": "Ardeola ibis",
+   "carril": "Ardeola",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Walter Bock",
+   "decision": "1956",
+   "resumen": {
+    "es": "Bock la agrupa con las garcitas del género *Ardeola*. El cambio no se impone.",
+    "en": "Bock groups it with the small herons of the genus *Ardeola*. The change does not prevail.",
+    "pt": "Bock a agrupa com as pequenas garças do gênero *Ardeola*. A mudança não se impõe."
+   },
+   "detalle": {
+    "es": "No fue el primero: él mismo cuenta que la especie había pasado varias veces de un género al otro. Salomonsen ya había usado *Ardeola ibis* en 1934.",
+    "en": "He was not the first: he himself notes that the species had moved back and forth between the two genera. Salomonsen had already used *Ardeola ibis* in 1934.",
+    "pt": "Não foi o primeiro: ele mesmo conta que a espécie havia passado várias vezes de um gênero ao outro. Salomonsen já havia usado *Ardeola ibis* em 1934."
+   },
+   "motivo": {
+    "es": "El argumento a favor de *Bubulcus* era su costumbre de seguir al ganado para comer los insectos que espanta. Bock responde que otra garza, *Egretta thula*, también lo hace, y que en lo demás coincide con *Ardeola*.",
+    "en": "The argument for *Bubulcus* was its habit of following cattle to eat the insects they flush. Bock replies that another heron, *Egretta thula*, also does this, and that in everything else it agrees with *Ardeola*.",
+    "pt": "O argumento a favor de *Bubulcus* era seu costume de seguir o gado para comer os insetos que ele espanta. Bock responde que outra garça, *Egretta thula*, também o faz, e que no resto coincide com *Ardeola*."
+   },
+   "docs": [
+    {
+     "t": "Bock 1956, American Museum Novitates 1779, p. 18-20 y 35-36",
+     "u": "https://archive.org/details/genericreviewfa1779bock",
+     "v": true
+    },
+    {
+     "t": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 205 y 210-211",
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre las garzas",
+      "en": "SACC, baseline list, notes on herons",
+      "pt": "SACC, lista base, notas sobre as garças"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1976",
+   "tipo": "genero",
+   "nombre": "Egretta ibis",
+   "carril": "Egretta",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": {
+    "es": "Robert Payne y Christopher Risley",
+    "en": "Robert Payne and Christopher Risley",
+    "pt": "Robert Payne e Christopher Risley"
+   },
+   "decision": "1976",
+   "resumen": {
+    "es": "Otro estudio la lleva a *Egretta*, el género de varias garzas blancas. Tampoco dura.",
+    "en": "Another study moves it to *Egretta*, the genus of several white egrets. This does not last either.",
+    "pt": "Outro estudo a leva a *Egretta*, o gênero de várias garças brancas. Também não dura."
+   },
+   "detalle": {
+    "es": "Payne la mantuvo ahí en la segunda edición de la Check-list, de 1979. En el estudio de 1976, los autores también advirtieron que las formas de África y de la India eran tan distintas en época de cría que quizá fueran dos especies.",
+    "en": "Payne kept it there in the second edition of the Check-list, from 1979. In the 1976 study the authors also noted that the African and Indian forms were so different in the breeding season that they might be two species.",
+    "pt": "Payne a manteve ali na segunda edição da Check-list, de 1979. No estudo de 1976, os autores também advertiram que as formas da África e da Índia eram tão distintas na época de reprodução que talvez fossem duas espécies."
+   },
+   "motivo": {
+    "es": "Según el SACC, se basaron sobre todo en medidas del esqueleto y del cuerpo. Los primeros estudios genéticos no apoyaron esa ubicación.",
+    "en": "According to SACC, they relied mainly on measurements of skeleton and body. The first genetic studies did not support that placement.",
+    "pt": "Segundo o SACC, basearam-se sobretudo em medidas do esqueleto e do corpo. Os primeiros estudos genéticos não apoiaram essa posição."
+   },
+   "docs": [
+    {
+     "t": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 205 y 210-211",
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre las garzas",
+      "en": "SACC, baseline list, notes on herons",
+      "pt": "SACC, lista base, notas sobre as garças"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 994",
+      "en": "SACC, proposal 994",
+      "pt": "SACC, proposta 994"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop994.htm",
+     "v": true
+    },
+    {
+     "t": "Payne & Risley 1976, Miscellaneous Publications, Museum of Zoology, University of Michigan 150",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "2023",
+   "tipo": "split",
+   "nombre": "Bubulcus ibis",
+   "carril": "Bubulcus",
+   "estado": "disputa",
+   "autoridad": {
+    "es": "WGAC, el grupo de trabajo internacional sobre listas de aves, y eBird/Clements",
+    "en": "WGAC, the international working group on bird checklists, and eBird/Clements",
+    "pt": "WGAC, o grupo de trabalho internacional sobre listas de aves, e eBird/Clements"
+   },
+   "decision": {
+    "es": "Debate del WGAC entre mayo y junio de 2023",
+    "en": "WGAC discussion between May and June 2023",
+    "pt": "Debate do WGAC entre maio e junho de 2023"
+   },
+   "entrada": {
+    "es": "eBird/Clements v2023, 27 de octubre de 2023",
+    "en": "eBird/Clements v2023, October 27, 2023",
+    "pt": "eBird/Clements v2023, 27 de outubro de 2023"
+   },
+   "hermanas": [
+    "Bubulcus coromandus"
+   ],
+   "hermanasHoy": {
+    "Bubulcus coromandus": "Ardea coromanda"
+   },
+   "resumen": {
+    "es": "La garcita de Asia y Oceanía vuelve a contarse como otra especie. La nuestra, de África, Europa y América, conserva el nombre *ibis*. El comité sudamericano no aceptó la separación.",
+    "en": "The cattle egret of Asia and Oceania is again counted as another species. Ours, of Africa, Europe and the Americas, keeps the name *ibis*. The South American committee did not accept the split.",
+    "pt": "A garça-vaqueira da Ásia e da Oceania volta a ser contada como outra espécie. A nossa, da África, da Europa e da América, conserva o nome *ibis*. O comitê sul-americano não aceitou a separação."
+   },
+   "detalle": {
+    "es": "En el debate del WGAC hubo cinco opiniones a favor y tres en contra. Otros ya las habían separado: McAllan y Bruce en 1989, Rasmussen y Anderton en 2005 y el IOC desde 2008. El NACC lo hizo en 2024. AviList las trata como dos especies desde su primera versión. El SACC votó la propuesta 994, de marzo de 2024: hubo cinco votos a favor y cinco en contra, y no alcanzó la mayoría que exige. No hay estudios genéticos que incluyan a las dos.",
+    "en": "In the WGAC discussion there were five opinions in favor and three against. Others had already separated them: McAllan and Bruce in 1989, Rasmussen and Anderton in 2005 and IOC since 2008. NACC did so in 2024. AviList has treated them as two species since its first version. SACC voted on proposal 994, from March 2024: there were five votes in favor and five against, short of the majority it requires. No genetic study includes both.",
+    "pt": "No debate do WGAC houve cinco opiniões a favor e três contra. Outros já as haviam separado: McAllan e Bruce em 1989, Rasmussen e Anderton em 2005 e o IOC desde 2008. O NACC o fez em 2024. O AviList as trata como duas espécies desde sua primeira versão. O SACC votou a proposta 994, de março de 2024: houve cinco votos a favor e cinco contra, sem alcançar a maioria exigida. Não há estudos genéticos que incluam as duas."
+   },
+   "motivo": {
+    "es": "Clements y AviList se apoyan en diferencias constantes de proporciones y de plumaje de cría. AviList aclara que hace falta una revisión genética completa.",
+    "en": "Clements and AviList rely on consistent differences in proportions and breeding plumage. AviList states that a comprehensive genetic review is needed.",
+    "pt": "Clements e AviList se apoiam em diferenças constantes de proporções e de plumagem reprodutiva. O AviList esclarece que é necessária uma revisão genética completa."
+   },
+   "versiones": [
+    {
+     "q": {
+      "es": "Dos especies (AviList, eBird/Clements y NACC)",
+      "en": "Two species (AviList, eBird/Clements and NACC)",
+      "pt": "Duas espécies (AviList, eBird/Clements e NACC)"
+     },
+     "t": {
+      "es": "El plumaje de cría difiere en extensión, color y textura; también las proporciones. No cambian de a poco donde las dos áreas se acercan. Clements admite que puede haber mezcla en islas del Índico, pero le parece un caso limitado.",
+      "en": "Breeding plumage differs in extent, color and texture; so do proportions. They do not change gradually where the two ranges come close. Clements admits there may be hybridization on Indian Ocean islands, but considers it a limited case.",
+      "pt": "A plumagem reprodutiva difere em extensão, cor e textura; também as proporções. Não mudam aos poucos onde as duas áreas se aproximam. Clements admite que pode haver mistura em ilhas do Índico, mas o considera um caso limitado."
+     }
+    },
+    {
+     "q": {
+      "es": "Una sola especie (SACC)",
+      "en": "A single species (SACC)",
+      "pt": "Uma só espécie (SACC)"
+     },
+     "t": {
+      "es": "Las medidas se superponen, las diferencias de voz están discutidas y faltan datos genéticos. Un color distinto en época de cría no prueba que no puedan cruzarse.",
+      "en": "Measurements overlap, voice differences are disputed and genetic data are lacking. A different color in the breeding season does not prove that they cannot interbreed.",
+      "pt": "As medidas se sobrepõem, as diferenças de voz são discutidas e faltam dados genéticos. Uma cor distinta na época de reprodução não prova que não possam cruzar."
+     }
+    }
+   ],
+   "docs": [
+    {
+     "t": {
+      "es": "AviList, caso 902 de 2025: garcitas bueyeras",
+      "en": "AviList, 2025 case 902: cattle egrets",
+      "pt": "AviList, caso 902 de 2025: garças-vaqueiras"
+     },
+     "u": "https://github.com/aviantaxonomy/Proposals-Public/blob/main/v2025/taxonomic/issues/902.md",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: resumen de la decisión 2025-0902",
+      "en": "AviList v2026, explorer: summary of decision 2025-0902",
+      "pt": "AviList v2026, explorador: resumo da decisão 2025-0902"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de octubre de 2023",
+      "en": "Clements, corrections of October 2023",
+      "pt": "Clements, correções de outubro de 2023"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/october-2023/updates-and-corrections/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 994",
+      "en": "SACC, proposal 994",
+      "pt": "SACC, proposta 994"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop994.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, listado de propuestas",
+      "en": "SACC, proposal list",
+      "pt": "SACC, lista de propostas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCproproster.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, tabla de votos, propuestas 968-1043",
+      "en": "SACC, voting chart, proposals 968-1043",
+      "pt": "SACC, tabela de votos, propostas 968-1043"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccpropchart968-1043.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre las garzas",
+      "en": "SACC, baseline list, notes on herons",
+      "pt": "SACC, lista base, notas sobre as garças"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2024",
+   "tipo": "genero",
+   "nombre": "Ardea ibis",
+   "carril": "Ardea",
+   "estado": "respaldo",
+   "autoridad": {
+    "es": "NACC, WGAC y eBird/Clements",
+    "en": "NACC, WGAC and eBird/Clements",
+    "pt": "NACC, WGAC e eBird/Clements"
+   },
+   "decision": {
+    "es": "WGAC: debate entre marzo y mayo de 2024. NACC: aprobada 10 a 3 en 2024",
+    "en": "WGAC: discussion between March and May 2024. NACC: approved 10 to 3 in 2024",
+    "pt": "WGAC: debate entre março e maio de 2024. NACC: aprovada por 10 a 3 em 2024"
+   },
+   "entrada": {
+    "es": "eBird/Clements v2024, 22 de octubre de 2024",
+    "en": "eBird/Clements v2024, October 22, 2024",
+    "pt": "eBird/Clements v2024, 22 de outubro de 2024"
+   },
+   "resumen": {
+    "es": "El ADN la ubica dentro del grupo de las garzas grandes. Vuelve a *Ardea* y recupera el nombre exacto que le dio Linneo.",
+    "en": "DNA places it within the group of the large herons. It returns to *Ardea* and regains the exact name Linnaeus gave it.",
+    "pt": "O DNA a situa dentro do grupo das garças grandes. Volta para *Ardea* e recupera o nome exato que Lineu lhe deu."
+   },
+   "detalle": {
+    "es": "AviList la tiene en *Ardea* desde su primera versión, de 2025. El SACC lo aprobó el 29 de noviembre de 2025 (propuesta 1049, 6 votos a 3). Kushlan y Hancock ya la ponían en *Ardea* en 2005. La alternativa era conservar *Bubulcus* y sacar a otras garzas de *Ardea*, como *Ardea alba*, para llevarlas a *Casmerodius*. En esto las listas coinciden; la diferencia que sigue abierta es la del split de 2023.",
+    "en": "AviList has had it in *Ardea* since its first version, in 2025. SACC approved it on November 29, 2025 (proposal 1049, 6 votes to 3). Kushlan and Hancock already placed it in *Ardea* in 2005. The alternative was to keep *Bubulcus* and take other herons, such as *Ardea alba*, out of *Ardea* and into *Casmerodius*. The lists agree on this; the difference still open is that of the 2023 split.",
+    "pt": "O AviList a tem em *Ardea* desde sua primeira versão, de 2025. O SACC aprovou a mudança em 29 de novembro de 2025 (proposta 1049, 6 votos a 3). Kushlan e Hancock já a colocavam em *Ardea* em 2005. A alternativa era conservar *Bubulcus* e tirar outras garças de *Ardea*, como *Ardea alba*, para levá-las a *Casmerodius*. Nisso as listas coincidem; a diferença que continua aberta é a do split de 2023."
+   },
+   "motivo": {
+    "es": "Hruska y su equipo (2023) compararon el ADN de la mayoría de las garzas y la encontraron en medio de *Ardea*. Si seguía en *Bubulcus*, *Ardea* dejaba de ser un grupo natural. El ADN mitocondrial dio un resultado menos claro: la puso al lado de *Ardea*, no adentro.",
+    "en": "Hruska and colleagues (2023) compared the DNA of most herons and found it nested within *Ardea*. If it stayed in *Bubulcus*, *Ardea* was no longer a natural group. Mitochondrial DNA gave a less clear result: it placed it beside *Ardea*, not inside.",
+    "pt": "Hruska e sua equipe (2023) compararam o DNA da maioria das garças e a encontraram no meio de *Ardea*. Se continuasse em *Bubulcus*, *Ardea* deixava de ser um grupo natural. O DNA mitocondrial deu um resultado menos claro: colocou-a ao lado de *Ardea*, não dentro."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 1049",
+      "en": "SACC, proposal 1049",
+      "pt": "SACC, proposta 1049"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop1049.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList, caso 1187 de 2025: Bubulcus en Ardea",
+      "en": "AviList, 2025 case 1187: Bubulcus in Ardea",
+      "pt": "AviList, caso 1187 de 2025: Bubulcus em Ardea"
+     },
+     "u": "https://github.com/aviantaxonomy/Proposals-Public/blob/main/v2025/taxonomic/issues/1187.md",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: resumen de la decisión 2025-1187",
+      "en": "AviList v2026, explorer: summary of decision 2025-1187",
+      "pt": "AviList v2026, explorador: resumo da decisão 2025-1187"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de octubre de 2024",
+      "en": "Clements, corrections of October 2024",
+      "pt": "Clements, correções de outubro de 2024"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/updates-and-corrections-october-2024/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, listado de propuestas",
+      "en": "SACC, proposal list",
+      "pt": "SACC, lista de propostas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCproproster.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, tabla de votos, propuestas 1044 en adelante",
+      "en": "SACC, voting chart, proposals 1044 onward",
+      "pt": "SACC, tabela de votos, propostas 1044 em diante"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccpropchart1044.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre las garzas",
+      "en": "SACC, baseline list, notes on herons",
+      "pt": "SACC, lista base, notas sobre as garças"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+     "v": true
+    },
+    {
+     "t": "Hruska et al. 2023, Ornithology 140: ukad005",
+     "u": "https://doi.org/10.1093/ornithology/ukad005",
+     "v": false
+    }
+   ]
+  }
+ ]
 }

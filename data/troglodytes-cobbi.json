@@ -15,7 +15,7 @@
  "de":"Falklandzaunkönig"},
 "familia":"Troglodytidae",
 "imagen":"troglodytes-cobbi.webp",
-"aprobada":false,
+"aprobada":true,
 "vigencia":"v2026",
 "carriles":["T. cobbi", "T. musculus", "T. aedon"],
 "cambios":[

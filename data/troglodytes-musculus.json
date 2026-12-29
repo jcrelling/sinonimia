@@ -22,7 +22,7 @@
  "fr":"Troglodyte austral"},
 "familia":"Troglodytidae",
 "imagen":"troglodytes-musculus.webp",
-"aprobada":false,
+"aprobada":true,
 "vigencia":"v2026",
 "carriles":["T. musculus", "T. aedon"],
 "cambios":[

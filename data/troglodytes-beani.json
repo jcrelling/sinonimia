@@ -15,7 +15,7 @@
  "de":"Cozumelzaunkönig"},
 "familia":"Troglodytidae",
 "imagen":"troglodytes-beani.webp",
-"aprobada":false,
+"aprobada":true,
 "vigencia":"v2026",
 "carriles":["T. beani", "T. musculus", "T. aedon"],
 "cambios":[

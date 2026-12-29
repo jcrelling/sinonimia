@@ -18,7 +18,7 @@
  },
  "familia": "Furnariidae",
  "imagen": "furnarius-rufus.webp",
- "aprobada": false,
+ "aprobada": true,
  "vigencia": "v2026",
  "carriles": [
   "Furnarius",

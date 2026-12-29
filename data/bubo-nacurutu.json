@@ -1,154 +1,548 @@
 {
-"slug":"bubo-nacurutu",
-"nombre":"Bubo nacurutu",
-"comunes":{
- "en":"Tropical Horned Owl",
- "es":"Búho tropical",
- "es_BO":"Búho Americano Mayor (Tropical)",
- "es_CR":"Búho Cornudo Tropical",
- "es_EC":"Búho Coronado Tropical",
- "es_ES":"Búho tropical",
- "es_MX":"Búho Cornudo Tropical",
- "es_PE":"Búho Tropical",
- "es_PY":"Ñacurutú",
- "es_UY":"Ñacurutú",
- "es_VE":"Lechuzón Orejudo",
- "pt_BR":"jacurutu",
- "pt_PT":"Jacurutu",
- "fr":"Grand-duc nacurutu",
- "de":"Ñacurutú-Uhu"},
-"familia":"Strigidae",
-"imagen":"bubo-nacurutu.webp",
-"aprobada":false,
-"vigencia":"v2026",
-"carriles":["S. nacurutu", "B. nacurutu", "B. virginianus"],
-"cambios":[
-{"anio":"1817",
-"tipo":"original",
-"nombre":"Strix nacurutu",
-"carril":"S. nacurutu",
-"estado":"respaldo",
-"autoridad":"Louis Pierre Vieillot",
-"decision":"1817",
-"resumen":{
- "es":"Vieillot la describe como especie y toma el nombre que ya usaba Azara: ñacurutú.",
- "en":"Vieillot describes it as a species, taking the name Azara already used: ñacurutú.",
- "pt":"Vieillot a descreve como espécie e adota o nome que Azara já usava: ñacurutú."},
-"detalle":{
- "es":"Félix de Azara la había llamado \"el Ñacurutú\" en 1802, en su obra sobre las aves del Paraguay y del Río de la Plata. Vieillot la ubicó en *Strix*.",
- "en":"Félix de Azara had called it \"el Ñacurutú\" in 1802, in his work on the birds of Paraguay and the Río de la Plata. Vieillot placed it in *Strix*.",
- "pt":"Félix de Azara a havia chamado de \"el Ñacurutú\" em 1802, em sua obra sobre as aves do Paraguai e do Rio da Prata. Vieillot a colocou em *Strix*."},
-"motivo":null,
-"docs":[{"t": {"es": "AviList v2025: datos de la descripción original", "en": "AviList v2025: original description data", "pt": "AviList v2025: dados da descrição original"}, "u": "https://doi.org/10.2173/avilist.v2025", "v": true}, {"t": "Avibase: Bubo nacurutu", "u": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=8E62406FE7073D2E", "v": true}, {"t": "Wikipedia: Tropical horned owl", "u": "https://en.wikipedia.org/wiki/Bubo_virginianus_nacurutu", "v": true}, {"t": "Vieillot 1817, Nouveau dictionnaire d'histoire naturelle, vol. 7, p. 44", "v": false}]},
-{"anio":"antes de 1940",
-"tipo":"lump",
-"nombre":"Bubo virginianus",
-"carril":"B. virginianus",
-"estado":"sinref",
-"autoridad":{
- "es":"Sin identificar",
- "en":"Not identified",
- "pt":"Não identificado"},
-"decision":{
- "es":"Desconocida, 1940 o antes",
- "en":"Unknown, 1940 or earlier",
- "pt":"Desconhecida, 1940 ou antes"},
-"hermanas":["Strix nacurutu"],
-"resumen":{
- "es":"Queda como subespecie del búho de América del Norte y pasa al género *Bubo*.",
- "en":"It becomes a subspecies of the North American owl and moves to the genus *Bubo*.",
- "pt":"Torna-se subespécie da coruja da América do Norte e passa para o gênero *Bubo*."},
-"detalle":{
- "es":"La lista mundial de Peters ya la registra como *Bubo virginianus nacurutu*; el tomo es de 1940. Es la referencia más antigua encontrada, no necesariamente el año del cambio. En 1958, Traylor todavía reconocía cuatro subespecies en Sudamérica: *magellanicus*, *nacurutu*, *nigrescens* y *deserti*. En eBird figuró así hasta octubre de 2026.",
- "en":"Peters's world checklist already lists it as *Bubo virginianus nacurutu*; that volume dates from 1940. It is the oldest reference found, not necessarily the year of the change. In 1958, Traylor still recognized four subspecies in South America: *magellanicus*, *nacurutu*, *nigrescens* and *deserti*. eBird listed it this way until October 2026.",
- "pt":"A lista mundial de Peters já a registra como *Bubo virginianus nacurutu*; o volume é de 1940. É a referência mais antiga encontrada, não necessariamente o ano da mudança. Em 1958, Traylor ainda reconhecia quatro subespécies na América do Sul: *magellanicus*, *nacurutu*, *nigrescens* e *deserti*. No eBird constou assim até outubro de 2026."},
-"motivo":null,
-"sinMotivo":{
- "es":"No encontramos quién hizo la unión ni cuándo pasó de *Strix* a *Bubo*.",
- "en":"We did not find who made the lump, or when it moved from *Strix* to *Bubo*.",
- "pt":"Não encontramos quem fez a união nem quando passou de *Strix* para *Bubo*."},
-"docs":[{"t": "Avibase: Bubo virginianus nacurutu", "u": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=5BFDAF14", "v": true}, {"t": {"es": "Zoonomen, que resume a Traylor (1958)", "en": "Zoonomen, summarizing Traylor (1958)", "pt": "Zoonomen, que resume Traylor (1958)"}, "u": "https://www.zoonomen.net/avtax/n/m.html", "v": true}, {"t": "Peters 1940, Check-list of Birds of the World, vol. 4", "v": false}]},
-{"anio":"2008",
-"tipo":"propuesta",
-"nombre":"Bubo virginianus",
-"carril":"B. virginianus",
-"estado":"respaldo",
-"autoridad":"SACC",
-"decision":{
- "es":"16 de mayo de 2008, no aprobada",
- "en":"May 16, 2008, not passed",
- "pt":"16 de maio de 2008, não aprovada"},
-"resumen":{
- "es":"El comité sudamericano rechaza separar al búho del sur, *magellanicus*.",
- "en":"The South American committee declines to split the southern owl, *magellanicus*.",
- "pt":"O comitê sul-americano rejeita separar a coruja do sul, *magellanicus*."},
-"detalle":{
- "es":"La propuesta 328, de Mark Robbins, planteaba separar solo a *Bubo magellanicus*. El ñacurutú seguía dentro de *Bubo virginianus*.",
- "en":"Proposal 328, by Mark Robbins, would have split only *Bubo magellanicus*. The *nacurutu* owl remained within *Bubo virginianus*.",
- "pt":"A proposta 328, de Mark Robbins, previa separar apenas *Bubo magellanicus*. A forma *nacurutu* continuava dentro de *Bubo virginianus*."},
-"motivo":{
- "es":"La propuesta reconocía que podía haber más de una especie, pero que los datos eran pocos y faltaba un análisis de voces y de ADN de todo el grupo.",
- "en":"The proposal granted that there might be more than one species, but said the data were scant and a vocal and DNA analysis of the whole group was needed.",
- "pt":"A proposta reconhecia que poderia haver mais de uma espécie, mas que os dados eram poucos e faltava uma análise de vozes e de DNA de todo o grupo."},
-"docs":[{"t": {"es": "SACC, propuesta 328", "en": "SACC, proposal 328", "pt": "SACC, proposta 328"}, "u": "https://www.museum.lsu.edu/~Remsen/SACCprop328.htm", "v": true}, {"t": {"es": "SACC, cambios recientes", "en": "SACC, recent changes", "pt": "SACC, mudanças recentes"}, "u": "https://www.museum.lsu.edu/~Remsen/SACCRecentChanges.htm", "v": true}]},
-{"anio":"2022",
-"tipo":"split",
-"nombre":"Bubo virginianus",
-"carril":"B. virginianus",
-"estado":"respaldo",
-"autoridad":"eBird/Clements",
-"decision":{
- "es":"Octubre de 2022",
- "en":"October 2022",
- "pt":"Outubro de 2022"},
-"entrada":{
- "es":"eBird/Clements v2022, octubre de 2022",
- "en":"eBird/Clements v2022, October 2022",
- "pt":"eBird/Clements v2022, outubro de 2022"},
-"hermanas":["Bubo magellanicus"],
-"resumen":{
- "es":"Se separa el búho del sur. El ñacurutú sigue unido al de América del Norte.",
- "en":"The southern owl is split off. The *nacurutu* owl stays united with the North American one.",
- "pt":"Separa-se a coruja do sul. A forma *nacurutu* continua unida à da América do Norte."},
-"detalle":{
- "es":"*Bubo magellanicus* pasó a ser especie propia en eBird. El SACC no lo siguió enseguida: lo aprobó el 29 de noviembre de 2025.",
- "en":"*Bubo magellanicus* became its own species in eBird. SACC did not follow right away: it approved the split on November 29, 2025.",
- "pt":"*Bubo magellanicus* passou a ser espécie própria no eBird. O SACC não o seguiu de imediato: aprovou em 29 de novembro de 2025."},
-"motivo":{
- "es":"Clements cita diferencias de voz constantes en toda su distribución (López-Lanús 2015). En el norte de Argentina, las dos formas se separan por altura y ambiente, sin señales de que se crucen (Pearman y Areta 2020).",
- "en":"Clements cites consistent vocal differences across its range (López-Lanús 2015). In northern Argentina the two forms separate by elevation and habitat, with no sign of interbreeding (Pearman and Areta 2020).",
- "pt":"Clements cita diferenças de voz constantes em toda a sua distribuição (López-Lanús 2015). No norte da Argentina, as duas formas se separam por altitude e ambiente, sem sinais de cruzamento (Pearman e Areta 2020)."},
-"docs":[{"t": {"es": "AviList v2025: resumen de la decisión 387", "en": "AviList v2025: summary of decision 387", "pt": "AviList v2025: resumo da decisão 387"}, "u": "https://doi.org/10.2173/avilist.v2025", "v": true}, {"t": {"es": "Clements: correcciones de octubre de 2022", "en": "Clements: October 2022 corrections", "pt": "Clements: correções de outubro de 2022"}, "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/october-2022/updates-corrections-october-2022/", "v": true}, {"t": {"es": "SACC, cambios recientes", "en": "SACC, recent changes", "pt": "SACC, mudanças recentes"}, "u": "https://www.museum.lsu.edu/~Remsen/SACCRecentChanges.htm", "v": true}, {"t": "López-Lanús 2015, El Hornero 30: 69–88", "v": false}]},
-{"anio":"2026",
-"tipo":"split",
-"nombre":"Bubo nacurutu",
-"carril":"B. nacurutu",
-"estado":"respaldo",
-"autoridad":{
- "es":"SACC, NACC y eBird/Clements",
- "en":"SACC, NACC and eBird/Clements",
- "pt":"SACC, NACC e eBird/Clements"},
-"decision":{
- "es":"SACC: 29 de noviembre de 2025. NACC: 20 de octubre de 2026",
- "en":"SACC: November 29, 2025. NACC: October 20, 2026",
- "pt":"SACC: 29 de novembro de 2025. NACC: 20 de outubro de 2026"},
-"entrada":{
- "es":"AviList v2026 y eBird/Clements v2026, octubre de 2026",
- "en":"AviList v2026 and eBird/Clements v2026, October 2026",
- "pt":"AviList v2026 e eBird/Clements v2026, outubro de 2026"},
-"hermanas":["Bubo virginianus", "Bubo nigrescens"],
-"resumen":{
- "es":"Vuelve a ser especie, igual que el búho de los Andes del norte, *nigrescens*.",
- "en":"It becomes a species again, as does the owl of the northern Andes, *nigrescens*.",
- "pt":"Volta a ser espécie, assim como a coruja dos Andes do norte, *nigrescens*."},
-"detalle":{
- "es":"*Bubo virginianus* quedó solo para América del Norte y Central. En eBird fue un split en tres, porque *magellanicus* ya estaba separado desde 2022. Clements señala que las cuatro especies actuales se habían descrito al principio como especies.",
- "en":"*Bubo virginianus* was left for North and Central America only. In eBird it was a three-way split, because *magellanicus* had been separate since 2022. Clements notes that all four current species were first described as species.",
- "pt":"*Bubo virginianus* ficou apenas para a América do Norte e Central. No eBird foi um split em três, porque *magellanicus* já estava separado desde 2022. Clements observa que as quatro espécies atuais foram descritas de início como espécies."},
-"motivo":{
- "es":"La propuesta 1052 del SACC, de Dan Lane, reúne análisis de voces (López-Lanús 2015), grabaciones nuevas y un estudio genético (Ostrow et al. 2023), aunque advierte que ese estudio tiene una muestra mal identificada.",
- "en":"SACC proposal 1052, by Dan Lane, brings together vocal analyses (López-Lanús 2015), new recordings and a genetic study (Ostrow et al. 2023), though it warns that the study includes a misidentified sample.",
- "pt":"A proposta 1052 do SACC, de Dan Lane, reúne análises de vozes (López-Lanús 2015), gravações novas e um estudo genético (Ostrow et al. 2023), embora advirta que esse estudo tem uma amostra mal identificada."},
-"docs":[{"t": {"es": "Clements: correcciones de octubre de 2026", "en": "Clements: October 2026 corrections", "pt": "Clements: correções de outubro de 2026"}, "u": "https://www.birds.cornell.edu/clementschecklist/updates-and-corrections-october-2026/", "v": true}, {"t": {"es": "SACC, propuesta 1052", "en": "SACC, proposal 1052", "pt": "SACC, proposta 1052"}, "u": "https://www.museum.lsu.edu/~Remsen/SACCprop1052.htm", "v": true}, {"t": {"es": "NACC: 67.º suplemento, octubre de 2026", "en": "NACC: 67th supplement, October 2026", "pt": "NACC: 67.º suplemento, outubro de 2026"}, "u": "https://www.eurekalert.org/news-releases/1148007", "v": true}, {"t": {"es": "Ostrow et al. 2023, sobre la genética del grupo", "en": "Ostrow et al. 2023, on the group's genetics", "pt": "Ostrow et al. 2023, sobre a genética do grupo"}, "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10422955/", "v": false}]}
-]
+ "slug": "bubo-nacurutu",
+ "nombre": "Bubo nacurutu",
+ "comunes": {
+  "en": "Tropical Horned Owl",
+  "es": "Búho tropical",
+  "es_BO": "Búho Americano Mayor (Tropical)",
+  "es_CR": "Búho Cornudo Tropical",
+  "es_EC": "Búho Coronado Tropical",
+  "es_ES": "Búho tropical",
+  "es_MX": "Búho Cornudo Tropical",
+  "es_PE": "Búho Tropical",
+  "es_PY": "Ñacurutú",
+  "es_UY": "Ñacurutú",
+  "es_VE": "Lechuzón Orejudo",
+  "pt_BR": "jacurutu",
+  "pt_PT": "Jacurutu",
+  "fr": "Grand-duc nacurutu",
+  "de": "Ñacurutú-Uhu"
+ },
+ "familia": "Strigidae",
+ "imagen": "bubo-nacurutu.webp",
+ "aprobada": true,
+ "vigencia": "v2026",
+ "carriles": [
+  "B. magellanicus",
+  "Strix",
+  "B. nacurutu",
+  "B. virginianus"
+ ],
+ "cambios": [
+  {
+   "anio": "1817",
+   "tipo": "original",
+   "nombre": "Strix nacurutu",
+   "carril": "Strix",
+   "estado": "respaldo",
+   "autoridad": "Louis Pierre Vieillot",
+   "decision": "1817",
+   "resumen": {
+    "es": "Vieillot lo describe a partir de los apuntes de Félix de Azara. Conserva su nombre guaraní, ñacurutú.",
+    "en": "Vieillot describes it from the notes of Félix de Azara. He keeps its Guaraní name, ñacurutú.",
+    "pt": "Vieillot o descreve a partir das anotações de Félix de Azara. Conserva seu nome guarani, ñacurutú."
+   },
+   "detalle": {
+    "es": "El origen del nombre trajo confusión. Vieillot tomó la descripción de Azara, pero citó también una lámina de Buffon con un búho de Magallanes, que hoy es otra especie. Peters eligió Magallanes como localidad tipo. Traylor prefirió Paraguay, como había hecho Chapman en 1921, y así el nombre quedó para el búho de las tierras bajas. Los datos de AviList repiten la localidad de Peters.",
+    "en": "The origin of the name caused confusion. Vieillot took the description from Azara, but also cited a plate by Buffon showing an owl from Magallanes, which today is another species. Peters chose Magallanes as the type locality. Traylor preferred Paraguay, as Chapman had done in 1921, and so the name stayed with the lowland owl. The AviList data repeat Peters's locality.",
+    "pt": "A origem do nome trouxe confusão. Vieillot tomou a descrição de Azara, mas citou também uma prancha de Buffon com uma coruja de Magalhães, que hoje é outra espécie. Peters escolheu Magalhães como localidade-tipo. Traylor preferiu o Paraguai, como Chapman havia feito em 1921, e assim o nome ficou para a coruja das terras baixas. Os dados do AviList repetem a localidade de Peters."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el texto de Vieillot. Lo que contamos sale de Traylor y de Peters.",
+    "en": "We have not opened Vieillot's text. What we tell comes from Traylor and Peters.",
+    "pt": "Não abrimos o texto de Vieillot. O que contamos vem de Traylor e de Peters."
+   },
+   "docs": [
+    {
+     "t": "Traylor 1958, The Auk 75: 143-149",
+     "u": "https://archive.org/details/sim_auk_1958-04_75_2",
+     "v": true
+    },
+    {
+     "t": "Peters 1940, Check-list of Birds of the World, vol. 4, p. 113",
+     "u": "https://archive.org/details/checklistofbirds41940pete",
+     "v": true
+    },
+    {
+     "t": "Chapman 1921, The distribution of bird life in the Urubamba valley of Peru, p. 60-61",
+     "u": "https://archive.org/details/distributionofbi00chap",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Vieillot 1817, Nouveau dictionnaire d'histoire naturelle, 2.ª ed., tomo 7, p. 44",
+     "u": "https://www.biodiversitylibrary.org/item/60105#page/52/mode/1up",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1873",
+   "tipo": "lump",
+   "nombre": "Bubo virginianus",
+   "carril": "B. virginianus",
+   "estado": "respaldo",
+   "autoridad": {
+    "es": "Philip Sclater y Osbert Salvin",
+    "en": "Philip Sclater and Osbert Salvin",
+    "pt": "Philip Sclater e Osbert Salvin"
+   },
+   "decision": "1873",
+   "hermanas": [
+    "Strix nacurutu"
+   ],
+   "resumen": {
+    "es": "Los búhos con «orejas» de toda América pasan a ser una sola especie, con el nombre del de Norteamérica.",
+    "en": "The horned owls of all the Americas become a single species, under the name of the North American one.",
+    "pt": "As corujas com «orelhas» de toda a América passam a ser uma só espécie, com o nome da da América do Norte."
+   },
+   "detalle": {
+    "es": "Su lista de las aves neotropicales tiene una sola especie de *Bubo* para toda la región: *Bubo virginianus*. En 1869 ya habían usado ese nombre para un ejemplar de Tinta, Perú. Es la unión más antigua que encontramos. Para entonces ya no se usaba *Strix* para los búhos con «orejas»: no sabemos quién hizo ese cambio con esta especie.",
+    "en": "Their list of Neotropical birds has a single species of *Bubo* for the whole region: *Bubo virginianus*. In 1869 they had already used that name for a specimen from Tinta, Peru. It is the earliest merger we found. By then *Strix* was no longer used for the horned owls: we do not know who made that change for this species.",
+    "pt": "Sua lista das aves neotropicais tem uma só espécie de *Bubo* para toda a região: *Bubo virginianus*. Em 1869 já haviam usado esse nome para um exemplar de Tinta, Peru. É a união mais antiga que encontramos. Nessa época já não se usava *Strix* para as corujas com «orelhas»: não sabemos quem fez essa mudança com esta espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La lista no da razones.",
+    "en": "The list gives no reasons.",
+    "pt": "A lista não dá razões."
+   },
+   "docs": [
+    {
+     "t": "Sclater & Salvin 1873, Nomenclator avium neotropicalium, p. 116",
+     "u": "https://archive.org/details/biostor-145734",
+     "v": true
+    },
+    {
+     "t": "Chapman 1921, The distribution of bird life in the Urubamba valley of Peru, p. 60-61",
+     "u": "https://archive.org/details/distributionofbi00chap",
+     "v": true
+    },
+    {
+     "t": "Sharpe 1875, Catalogue of the Birds in the British Museum, vol. 2, p. 29",
+     "u": "https://archive.org/details/catalogueofbirds02brit",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1869, Proceedings of the Zoological Society of London, p. 155",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1875",
+   "tipo": "sinonimo",
+   "nombre": "Bubo magellanicus",
+   "carril": "B. magellanicus",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "Richard Bowdler Sharpe",
+   "decision": "1875",
+   "resumen": {
+    "es": "Otros autores separan a los búhos de Sudamérica de los del norte, pero los llaman a todos *magellanicus*, el nombre del de la Patagonia.",
+    "en": "Other authors separate the owls of South America from those of the north, but call them all *magellanicus*, the name of the Patagonian one.",
+    "pt": "Outros autores separam as corujas da América do Sul das do norte, mas chamam todas de *magellanicus*, o nome da da Patagônia."
+   },
+   "detalle": {
+    "es": "El uso venía de antes: Sharpe cita *Bubo magellanicus* en Gray, de 1844, y pone a *Strix nacurutu* entre los sinónimos. A principios del siglo XX convivieron tres nombres: *Bubo nacurutu* como especie (Brabourne y Chubb, 1912), *Bubo virginianus magellanicus* (Cory, 1918) y *Bubo virginianus nacurutu* (Chapman, 1921).",
+    "en": "The use was older: Sharpe cites *Bubo magellanicus* in Gray, from 1844, and lists *Strix nacurutu* among the synonyms. In the early 20th century three names coexisted: *Bubo nacurutu* as a species (Brabourne and Chubb, 1912), *Bubo virginianus magellanicus* (Cory, 1918) and *Bubo virginianus nacurutu* (Chapman, 1921).",
+    "pt": "O uso vinha de antes: Sharpe cita *Bubo magellanicus* em Gray, de 1844, e põe *Strix nacurutu* entre os sinônimos. No início do século XX conviveram três nomes: *Bubo nacurutu* como espécie (Brabourne e Chubb, 1912), *Bubo virginianus magellanicus* (Cory, 1918) e *Bubo virginianus nacurutu* (Chapman, 1921)."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No encontramos en Sharpe una explicación de por qué reúne esos nombres.",
+    "en": "We found no explanation in Sharpe of why he brings those names together.",
+    "pt": "Não encontramos em Sharpe uma explicação de por que reúne esses nomes."
+   },
+   "docs": [
+    {
+     "t": "Sharpe 1875, Catalogue of the Birds in the British Museum, vol. 2, p. 29",
+     "u": "https://archive.org/details/catalogueofbirds02brit",
+     "v": true
+    },
+    {
+     "t": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, p. 23",
+     "u": "https://archive.org/details/catalogueofbirds1321hell",
+     "v": true
+    },
+    {
+     "t": "Chapman 1921, The distribution of bird life in the Urubamba valley of Peru, p. 60-61",
+     "u": "https://archive.org/details/distributionofbi00chap",
+     "v": true
+    },
+    {
+     "t": "Brabourne & Chubb 1912, The Birds of South America, vol. 1, p. 74",
+     "u": "https://archive.org/details/birdsofsouthamer01brab",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1958",
+   "tipo": "revision",
+   "nombre": "Bubo virginianus",
+   "carril": "B. virginianus",
+   "estado": "respaldo",
+   "autoridad": "Melvin Traylor",
+   "decision": "1958",
+   "resumen": {
+    "es": "Traylor ordena a los búhos de Sudamérica en tres grupos: el de las tierras bajas, el del norte de los Andes y el del sur.",
+    "en": "Traylor sorts the owls of South America into three groups: that of the lowlands, that of the northern Andes and that of the south.",
+    "pt": "Traylor organiza as corujas da América do Sul em três grupos: o das terras baixas, o do norte dos Andes e o do sul."
+   },
+   "detalle": {
+    "es": "Los mantuvo como subespecies de *Bubo virginianus*, igual que Peters en 1940, pero Peters había usado *nacurutu* también para los de Magallanes. Traylor lo limitó a las tierras bajas y recuperó *magellanicus* para los del sur. Además reconoció, con dudas, a *deserti*, del nordeste de Brasil. Sus tres grupos son hoy tres especies: *nacurutu*, *nigrescens* y *magellanicus*.",
+    "en": "He kept them as subspecies of *Bubo virginianus*, like Peters in 1940, but Peters had also used *nacurutu* for those of Magallanes. Traylor limited it to the lowlands and restored *magellanicus* for the southern ones. He also recognized, with doubts, *deserti*, from northeastern Brazil. His three groups are now three species: *nacurutu*, *nigrescens* and *magellanicus*.",
+    "pt": "Ele os manteve como subespécies de *Bubo virginianus*, como Peters em 1940, mas Peters havia usado *nacurutu* também para as de Magalhães. Traylor o limitou às terras baixas e recuperou *magellanicus* para as do sul. Também reconheceu, com dúvidas, *deserti*, do nordeste do Brasil. Seus três grupos são hoje três espécies: *nacurutu*, *nigrescens* e *magellanicus*."
+   },
+   "motivo": {
+    "es": "El del sur tiene el pico chico y las barras del vientre muy juntas; el de las tierras bajas, el pico grande y las barras separadas; el del norte de los Andes es mucho más oscuro.",
+    "en": "The southern one has a small bill and closely spaced bars on the belly; the lowland one, a large bill and widely spaced bars; the northern Andean one is much darker.",
+    "pt": "A do sul tem o bico pequeno e as barras do ventre muito juntas; a das terras baixas, o bico grande e as barras separadas; a do norte dos Andes é muito mais escura."
+   },
+   "docs": [
+    {
+     "t": "Traylor 1958, The Auk 75: 143-149",
+     "u": "https://archive.org/details/sim_auk_1958-04_75_2",
+     "v": true
+    },
+    {
+     "t": "Peters 1940, Check-list of Birds of the World, vol. 4, p. 113",
+     "u": "https://archive.org/details/checklistofbirds41940pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los búhos",
+      "en": "SACC, baseline list, notes on owls",
+      "pt": "SACC, lista base, notas sobre as corujas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2008",
+   "tipo": "lump",
+   "nombre": "Bubo virginianus",
+   "carril": "B. virginianus",
+   "estado": "respaldo",
+   "autoridad": {
+    "es": "Clements, de acuerdo con el SACC",
+    "en": "Clements, in accord with SACC",
+    "pt": "Clements, de acordo com o SACC"
+   },
+   "decision": {
+    "es": "Diciembre de 2008",
+    "en": "December 2008",
+    "pt": "Dezembro de 2008"
+   },
+   "entrada": {
+    "es": "Clements, diciembre de 2008",
+    "en": "Clements, December 2008",
+    "pt": "Clements, dezembro de 2008"
+   },
+   "hermanas": [
+    "Bubo magellanicus"
+   ],
+   "resumen": {
+    "es": "Clements, que ya contaba al búho del sur como otra especie, lo vuelve a unir. Todos los de América quedan juntos otra vez.",
+    "en": "Clements, which already counted the southern owl as another species, merges it again. All those of the Americas are together once more.",
+    "pt": "Clements, que já contava a coruja do sul como outra espécie, volta a uni-la. Todas as da América ficam juntas outra vez."
+   },
+   "detalle": {
+    "es": "König y sus colegas habían propuesto separar a *magellanicus* en 1996 y varias obras los siguieron. Ese año el SACC votó la propuesta 328 para hacerlo y la rechazó, con un solo voto a favor. El NACC también había rechazado un cambio así, alrededor del año 2000. Clements aclaró que seguía al SACC.",
+    "en": "König and colleagues had proposed separating *magellanicus* in 1996 and several works followed them. That year SACC voted on proposal 328 to do so and rejected it, with a single vote in favor. NACC had also rejected such a change, around the year 2000. Clements stated that it was following SACC.",
+    "pt": "König e seus colegas haviam proposto separar *magellanicus* em 1996 e várias obras os seguiram. Nesse ano o SACC votou a proposta 328 para fazê-lo e a rejeitou, com um só voto a favor. O NACC também havia rejeitado uma mudança assim, por volta do ano 2000. Clements esclareceu que seguia o SACC."
+   },
+   "motivo": {
+    "es": "Según la propuesta, faltaba información sobre el norte de Perú, donde unas grabaciones parecían mezclar los dos cantos, y los datos genéticos publicados no decían qué aves se habían comparado.",
+    "en": "According to the proposal, information was lacking from northern Peru, where some recordings seemed to mix the two songs, and the published genetic data did not say which birds had been compared.",
+    "pt": "Segundo a proposta, faltava informação sobre o norte do Peru, onde algumas gravações pareciam misturar os dois cantos, e os dados genéticos publicados não diziam quais aves haviam sido comparadas."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Clements, correcciones de diciembre de 2008",
+      "en": "Clements, corrections of December 2008",
+      "pt": "Clements, correções de dezembro de 2008"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/dec08overview/dec08/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 328",
+      "en": "SACC, proposal 328",
+      "pt": "SACC, proposta 328"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop328.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList, caso 387 de 2025: Bubo magellanicus",
+      "en": "AviList, 2025 case 387: Bubo magellanicus",
+      "pt": "AviList, caso 387 de 2025: Bubo magellanicus"
+     },
+     "u": "https://github.com/aviantaxonomy/Proposals-Public/blob/main/v2025/taxonomic/issues/387.md",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, listado de propuestas",
+      "en": "SACC, proposal list",
+      "pt": "SACC, lista de propostas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCproproster.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, tabla de votos, propuestas 300-426",
+      "en": "SACC, voting chart, proposals 300-426",
+      "pt": "SACC, tabela de votos, propostas 300-426"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccpropchart300-426.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los búhos",
+      "en": "SACC, baseline list, notes on owls",
+      "pt": "SACC, lista base, notas sobre as corujas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2022",
+   "tipo": "split",
+   "nombre": "Bubo virginianus",
+   "carril": "B. virginianus",
+   "estado": "respaldo",
+   "autoridad": {
+    "es": "WGAC, el grupo de trabajo internacional sobre listas de aves, y eBird/Clements",
+    "en": "WGAC, the international working group on bird checklists, and eBird/Clements",
+    "pt": "WGAC, o grupo de trabalho internacional sobre listas de aves, e eBird/Clements"
+   },
+   "decision": {
+    "es": "Debate del WGAC en enero de 2022",
+    "en": "WGAC discussion in January 2022",
+    "pt": "Debate do WGAC em janeiro de 2022"
+   },
+   "entrada": {
+    "es": "eBird/Clements v2022, 25 de octubre de 2022",
+    "en": "eBird/Clements v2022, October 25, 2022",
+    "pt": "eBird/Clements v2022, 25 de outubro de 2022"
+   },
+   "hermanas": [
+    "Bubo magellanicus"
+   ],
+   "resumen": {
+    "es": "El tucúquere, del sur y los Andes, se separa por su canto. El ñacurutú sigue unido al búho de Norteamérica.",
+    "en": "The Magellanic Horned Owl, of the south and the Andes, is split because of its song. The Tropical Horned Owl stays united with the North American owl.",
+    "pt": "A coruja do sul e dos Andes se separa por seu canto. O jacurutu continua unido à coruja da América do Norte."
+   },
+   "detalle": {
+    "es": "*Bubo magellanicus* pasó a ser otra vez una especie en Clements y eBird. El IOC y BirdLife ya la reconocían, y AviList la tiene desde su primera versión. El SACC la aprobó recién el 29 de noviembre de 2025, por 9 votos a 0.",
+    "en": "*Bubo magellanicus* became a species again in Clements and eBird. IOC and BirdLife already recognized it, and AviList has had it since its first version. SACC approved it only on November 29, 2025, by 9 votes to 0.",
+    "pt": "*Bubo magellanicus* voltou a ser uma espécie em Clements e no eBird. O IOC e a BirdLife já a reconheciam, e o AviList a tem desde sua primeira versão. O SACC só a aprovou em 29 de novembro de 2025, por 9 votos a 0."
+   },
+   "motivo": {
+    "es": "López-Lanús (2015) mostró que su canto es distinto y parejo desde Tierra del Fuego hasta Perú. En Argentina vive muy cerca del ñacurutú, en otra altura y otro ambiente, y no se conocen mezclas. En el norte de Perú puede haber alguna, pero no hay pruebas de una zona amplia de cruza.",
+    "en": "López-Lanús (2015) showed that its song is distinct and uniform from Tierra del Fuego to Peru. In Argentina it lives very close to the Tropical Horned Owl, at a different elevation and in a different habitat, and no intermediates are known. In northern Peru there may be some interbreeding, but there is no evidence of a wide hybrid zone.",
+    "pt": "López-Lanús (2015) mostrou que seu canto é distinto e uniforme da Terra do Fogo ao Peru. Na Argentina vive muito perto do jacurutu, em outra altitude e outro ambiente, e não se conhecem misturas. No norte do Peru pode haver alguma, mas não há provas de uma zona ampla de cruzamento."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Clements, correcciones de octubre de 2022",
+      "en": "Clements, corrections of October 2022",
+      "pt": "Clements, correções de outubro de 2022"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/october-2022/updates-corrections-october-2022/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList, caso 387 de 2025: Bubo magellanicus",
+      "en": "AviList, 2025 case 387: Bubo magellanicus",
+      "pt": "AviList, caso 387 de 2025: Bubo magellanicus"
+     },
+     "u": "https://github.com/aviantaxonomy/Proposals-Public/blob/main/v2025/taxonomic/issues/387.md",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: resumen de la decisión 2025-0387",
+      "en": "AviList v2026, explorer: summary of decision 2025-0387",
+      "pt": "AviList v2026, explorador: resumo da decisão 2025-0387"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "López-Lanús 2015, El Hornero 30: 69-88",
+     "u": "https://www.scielo.org.ar/pdf/hornero/v30n2/v30n2a04.pdf",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 1052",
+      "en": "SACC, proposal 1052",
+      "pt": "SACC, proposta 1052"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop1052.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, tabla de votos, propuestas 1044 en adelante",
+      "en": "SACC, voting chart, proposals 1044 onward",
+      "pt": "SACC, tabela de votos, propostas 1044 em diante"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccpropchart1044.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, listado de propuestas",
+      "en": "SACC, proposal list",
+      "pt": "SACC, lista de propostas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCproproster.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2026",
+   "tipo": "split",
+   "nombre": "Bubo nacurutu",
+   "carril": "B. nacurutu",
+   "estado": "respaldo",
+   "autoridad": {
+    "es": "SACC, AviList y NACC",
+    "en": "SACC, AviList and NACC",
+    "pt": "SACC, AviList e NACC"
+   },
+   "decision": {
+    "es": "SACC: 29 de noviembre de 2025. AviList: enero de 2026. NACC: publicada el 20 de octubre de 2026",
+    "en": "SACC: November 29, 2025. AviList: January 2026. NACC: published October 20, 2026",
+    "pt": "SACC: 29 de novembro de 2025. AviList: janeiro de 2026. NACC: publicada em 20 de outubro de 2026"
+   },
+   "entrada": {
+    "es": "AviList v2026, 20 de octubre de 2026. eBird/Clements v2026, octubre de 2026 (planilla del 2 de noviembre)",
+    "en": "AviList v2026, October 20, 2026. eBird/Clements v2026, October 2026 (spreadsheet of November 2)",
+    "pt": "AviList v2026, 20 de outubro de 2026. eBird/Clements v2026, outubro de 2026 (planilha de 2 de novembro)"
+   },
+   "hermanas": [
+    "Bubo virginianus",
+    "Bubo nigrescens"
+   ],
+   "resumen": {
+    "es": "El ñacurutú vuelve a ser una especie, dos siglos después de su descripción. También se separa el de los Andes del norte.",
+    "en": "The Tropical Horned Owl is a species again, two centuries after its description. The one of the northern Andes is also split.",
+    "pt": "O jacurutu volta a ser uma espécie, dois séculos depois de sua descrição. Também se separa a dos Andes do norte."
+   },
+   "detalle": {
+    "es": "La propuesta 1052 del SACC, de Dan Lane, tuvo 8 votos a 1. En AviList, la separación de *nacurutu* salió 4 a 2: dos miembros no la encontraron bien respaldada por el canto ni por la genética. El NACC la publicó en su 67.º suplemento. AviList pide un análisis formal de las voces y más muestras genéticas para confirmarla.",
+    "en": "SACC proposal 1052, by Dan Lane, got 8 votes to 1. In AviList, the split of *nacurutu* passed 4 to 2: two members did not find it well supported by song or genetics. NACC published it in its 67th supplement. AviList asks for a formal analysis of the voices and more genetic samples to confirm it.",
+    "pt": "A proposta 1052 do SACC, de Dan Lane, teve 8 votos a 1. No AviList, a separação de *nacurutu* foi aprovada por 4 a 2: dois membros não a consideraram bem respaldada pelo canto nem pela genética. O NACC a publicou em seu 67.º suplemento. O AviList pede uma análise formal das vozes e mais amostras genéticas para confirmá-la."
+   },
+   "motivo": {
+    "es": "Pesó sobre todo el canto, que quienes votaron a favor encuentran parecido al del norte, pero distinto de manera constante. Suma que sus áreas están muy separadas y que casi todos los ñacurutúes tienen los ojos anaranjados, no amarillos. El ADN no es concluyente: según el análisis, el ñacurutú queda dentro del grupo del norte, al lado o más lejos. López-Lanús (2015), autor del análisis de voces, no había encontrado diferencias para separarlo.",
+    "en": "Song weighed most: those who voted in favor find it similar to that of the north, but consistently different. Their ranges are also far apart, and almost all Tropical Horned Owls have orange eyes, not yellow. DNA is not conclusive: depending on the analysis, the Tropical Horned Owl falls within the northern group, beside it or farther away. López-Lanús (2015), author of the voice analysis, had not found differences to separate it.",
+    "pt": "Pesou sobretudo o canto, que quem votou a favor considera parecido ao do norte, mas distinto de maneira constante. Soma-se que suas áreas estão muito separadas e que quase todos os jacurutus têm os olhos alaranjados, não amarelos. O DNA não é conclusivo: conforme a análise, o jacurutu fica dentro do grupo do norte, ao lado ou mais longe. López-Lanús (2015), autor da análise de vozes, não havia encontrado diferenças para separá-lo."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "AviList, caso 53 de 2026: Bubo virginianus en tres especies",
+      "en": "AviList, 2026 case 53: Bubo virginianus into three species",
+      "pt": "AviList, caso 53 de 2026: Bubo virginianus em três espécies"
+     },
+     "u": "https://github.com/aviantaxonomy/Proposals-Public/blob/main/v2026/taxonomic/issues/53.md",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: resumen de la decisión 2026-053",
+      "en": "AviList v2026, explorer: summary of decision 2026-053",
+      "pt": "AviList v2026, explorador: resumo da decisão 2026-053"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 1052",
+      "en": "SACC, proposal 1052",
+      "pt": "SACC, proposta 1052"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop1052.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, listado de propuestas",
+      "en": "SACC, proposal list",
+      "pt": "SACC, lista de propostas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCproproster.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, tabla de votos, propuestas 1044 en adelante",
+      "en": "SACC, voting chart, proposals 1044 onward",
+      "pt": "SACC, tabela de votos, propostas 1044 em diante"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccpropchart1044.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de octubre de 2026",
+      "en": "Clements, corrections of October 2026",
+      "pt": "Clements, correções de outubro de 2026"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/updates-and-corrections-october-2026/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AOS, anuncio del 67.º suplemento del NACC",
+      "en": "AOS, announcement of the 67th NACC supplement",
+      "pt": "AOS, anúncio do 67.º suplemento do NACC"
+     },
+     "u": "https://www.eurekalert.org/news-releases/1148007",
+     "v": true
+    },
+    {
+     "t": "López-Lanús 2015, El Hornero 30: 69-88",
+     "u": "https://www.scielo.org.ar/pdf/hornero/v30n2/v30n2a04.pdf",
+     "v": true
+    },
+    {
+     "t": "Ostrow et al. 2023, PeerJ 11: e15787",
+     "u": "https://peerj.com/articles/15787/",
+     "v": true
+    }
+   ]
+  }
+ ]
 }

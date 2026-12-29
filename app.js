@@ -2,7 +2,7 @@
 const $=s=>document.querySelector(s), raiz=document.documentElement;
 const quieto=matchMedia('(prefers-reduced-motion:reduce)');
 let T; // textos del portal en el idioma elegido (textos.js)
-let idioma='es',nombres='en',familias={},indice=[],esp=null,paso=0,reloj=0,trazos=[],ramas=[],activa=null; // activa: {i: rama elegida, hoy: si está en su nombre actual}
+let idioma='es',nombres='en',familias={},sitio=null,indice=[],esp=null,paso=0,reloj=0,trazos=[],ramas=[],activa=null; // activa: {i: rama elegida, hoy: si está en su nombre actual}
 
 // Los datos entran siempre como texto; *así* se pone en cursiva.
 const el=(t,c,...h)=>{const e=document.createElement(t);if(c)e.className=c;e.append(...h.filter(x=>x!=null));return e};
@@ -245,6 +245,22 @@ function pintarFondo(e,s=raiz.style){
   const c=hex(e.color)||hex(familias[e.familia]),noche=!c||oscuro(c);
   s.setProperty('--campo',c||calculado(e.familia));s.setProperty('--tinta',noche?'#fff':'#1b1c12');s.setProperty('--punto',noche?'#ffc67e':'#fff');s.setProperty('--contra',noche?'#000':'#fff')}
 
+/* ---------- Cita: autor, versión y dirección salen de data/sitio.json ----------
+   Sin "direccion", usa la de la página abierta. Solo las fichas aprobadas tienen cita propia. */
+function armarCita(e){ // e: la ficha; sin ella, la cita es del sitio completo
+  const base=sitio.direccion||location.href.split('#')[0],dia=new Date().toLocaleDateString(LOCAL[idioma],{day:'numeric',month:'long',year:'numeric'});
+  const obra=`Sinonimia: historia de un nombre, ${sitio.version}. `,doi=sitio.doi?`https://doi.org/${sitio.doi}. `:'';
+  return [`${sitio.autor} ${sitio.anio}. `,...(e?[el('i','',e.nombre),`. ${T.enObra}: `]:[]),`${obra}${doi}${base}${e?'#'+e.slug:''}. ${T.consultado} ${dia}.`]}
+function bloqueCita(e){
+  const texto=el('p','referencia',...armarCita(e)),b=el('button','',T.copiar),aviso=el('span','');b.type='button';aviso.setAttribute('role','status');
+  b.onclick=async()=>{try{await navigator.clipboard.writeText(texto.textContent);aviso.textContent=T.copiada}
+    catch{getSelection().selectAllChildren(texto);aviso.textContent=T.noCopiada}};
+  return [texto,el('div','copia',b,aviso)]}
+function citar(){
+  if(!sitio)return;
+  $('#cita-sitio').replaceChildren(...bloqueCita());
+  if(esp)$('#cita-ficha').replaceChildren(el('h3','',T.citarFicha),...(esp.aprobada===true?[...bloqueCita(esp),el('p','',T.fijo?.dCitaQue??$('[data-t=dCitaQue]').textContent)]:[el('p','',T.citaBorrador)]))}
+
 /* ---------- Carga y rutas ---------- */
 const fichas=new Map(); // cada ficha se pide una sola vez
 function pedir(slug){
@@ -255,7 +271,7 @@ async function abrir(slug,uso){
   try{esp=await pedir(slug)}
   catch{$('#resumen').textContent=T.errorFicha;return}
   pintarFondo(esp);ponerImagen(esp.imagen||slug+'.webp');
-  $('#borrador').hidden=esp.aprobada;
+  $('#borrador').hidden=$('#aviso-borrador').hidden=esp.aprobada===true;
   $('#nota-paralelo').hidden=!esp.cambios.some(c=>c.paralelo);
   $('#nota-ramas').hidden=!esp.cambios.some(c=>c.hermanas);
   $('#nombre').replaceChildren();delete $('#nombre').dataset.n;
@@ -274,8 +290,8 @@ function irUso(uso){
 function textosFicha(){ // lo que depende de la ficha y del idioma del portal
   $('#vigencia').textContent=T.vigente(esp.vigencia);
   $('#sin-traducir').textContent=T.sinTraducir;$('#sin-traducir').hidden=idioma==='es'||esp.cambios.every(c=>c.resumen?.[idioma]);
-  ramas=armarRamas(esp.cambios);casos();otras()}
-const ruta=()=>{const h=location.hash.slice(1).split('/')[0];if(h==='cambios'||h==='glosario')return esp?null:indice[0].slug;return indice.some(x=>x.slug===h)?h:indice[0].slug};
+  ramas=armarRamas(esp.cambios);casos();otras();citar()}
+const ruta=()=>{const h=location.hash.slice(1).split('/')[0];if(h==='cambios'||h==='glosario'||h==='citar')return esp?null:indice[0].slug;return indice.some(x=>x.slug===h)?h:indice[0].slug};
 const usoRuta=()=>location.hash.split('/')[1];
 addEventListener('hashchange',()=>{const r=ruta(),u=usoRuta();if(!r)return;
   if(r!==esp?.slug)abrir(r,u);else if(!u||!irUso(u)){parar();ir(0);reproducir()}
@@ -341,6 +357,7 @@ function ponerIdioma(k){
   inp.placeholder=T.ejemplo;for(const [id,t] of[['#escena',T.evolucion],['#mapa',T.linea],['#anterior',T.anterior],['#siguiente',T.siguiente]])$(id).setAttribute('aria-label',t);
   $('#play').textContent=reloj?T.pausar:T.reproducir;
   if(indice.length)listarNombres();
+  citar();
   if(!esp)return;
   const a=activa;textosFicha();
   dibujarMapa();a?irRama(a.i,a.hoy,false):ir(paso,false)}
@@ -355,6 +372,8 @@ ponerIdioma(idiomaInicial());
 const ro=new ResizeObserver(dibujarMapa);ro.observe($('#mapa'));
 (async()=>{
   try{familias=await(await fetch('data/familias.json')).json()}catch{} // sin este archivo, los colores se calculan
+  try{sitio=await(await fetch('data/sitio.json')).json();citar()}catch{$('#cita-sitio').hidden=true} // sin este archivo no hay cita
   try{indice=await(await fetch('data/indice.json')).json()}catch{$('#resumen').textContent=T.errorLista;return}
-  nombres=nombresIniciales();listarNombres();abrir(ruta(),usoRuta())})();
+  nombres=nombresIniciales();listarNombres();await abrir(ruta(),usoRuta());
+  if(location.hash==='#citar')$('#citar').scrollIntoView({behavior:'instant'})})(); // la escena recién ahora tiene su altura
 }

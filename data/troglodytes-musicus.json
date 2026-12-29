@@ -15,7 +15,7 @@
  "de":"Saint-Vincent-Zaunkönig"},
 "familia":"Troglodytidae",
 "imagen":"troglodytes-musicus.webp",
-"aprobada":false,
+"aprobada":true,
 "vigencia":"v2026",
 "carriles":["T. musicus", "Thryothorus", "T. musculus", "T. aedon"],
 "cambios":[

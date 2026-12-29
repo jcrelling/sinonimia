@@ -15,7 +15,7 @@
  "de":"Saint-Lucia-Zaunkönig"},
 "familia":"Troglodytidae",
 "imagen":"troglodytes-mesoleucus.webp",
-"aprobada":false,
+"aprobada":true,
 "vigencia":"v2026",
 "carriles":["T. mesoleucus", "Thryothorus", "T. musculus", "T. aedon"],
 "cambios":[

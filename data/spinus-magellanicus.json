@@ -1,163 +1,533 @@
 {
-"slug":"spinus-magellanicus",
-"nombre":"Spinus magellanicus",
-"comunes":{
- "en":"Hooded Siskin",
- "es":"Jilguero encapuchado",
- "es_AR":"Cabecitanegra",
- "es_BO":"Jilguero Encapuchado",
- "es_CL":"Jilguero peruano",
- "es_EC":"Jilguero Encapuchado",
- "es_ES":"Jilguero encapuchado",
- "es_MX":"Jilguero encapuchado",
- "es_PE":"Jilguero Encapuchado",
- "es_PY":"Cabecita negra",
- "es_UY":"Cabecitanegra",
- "es_VE":"Jilguero de Roraima",
- "pt_BR":"pintassilgo",
- "fr":"Tarin de Magellan",
- "de":"Magellanzeisig"},
-"familia":"Fringillidae",
-"imagen":"spinus-magellanicus.webp",
-"aprobada":false,
-"vigencia":"v2026",
-"carriles":["Sporagra", "Fringilla", "Spinus", "Carduelis"],
-"cambios":[
-{"anio":"1805",
-"tipo":"original",
-"nombre":"Fringilla magellanica",
-"carril":"Fringilla",
-"estado":"respaldo",
-"autoridad":"Louis Pierre Vieillot",
-"decision":"1805",
-"resumen":{
- "es":"Vieillot la describe y la ubica en *Fringilla*, el género de los pinzones.",
- "en":"Vieillot describes it and places it in *Fringilla*, the genus of the chaffinches.",
- "pt":"Vieillot o descreve e o coloca em *Fringilla*, o gênero dos tentilhões."},
-"detalle":{
- "es":"La descripción original salió en una obra sobre aves cantoras de la zona tórrida. Vieillot dio como origen el sur de América y los alrededores del estrecho de Magallanes. Avibase marca ese dato como un error y registra que Todd designó Buenos Aires como localidad tipo en 1926.",
- "en":"The original description came out in a work on songbirds of the torrid zone. Vieillot gave its origin as southern America and the surroundings of the Strait of Magellan. Avibase marks this as an error and records that Todd designated Buenos Aires as the type locality in 1926.",
- "pt":"A descrição original saiu em uma obra sobre aves canoras da zona tórrida. Vieillot indicou como origem o sul da América e os arredores do estreito de Magalhães. O Avibase marca esse dado como erro e registra que Todd designou Buenos Aires como localidade-tipo em 1926."},
-"motivo":null,
-"docs":[{"t": {"es": "AviList v2025: datos de la descripción original", "en": "AviList v2025: original description data", "pt": "AviList v2025: dados da descrição original"}, "u": "https://doi.org/10.2173/avilist.v2025", "v": true}, {"t": {"es": "Avibase: ficha de Spinus magellanicus", "en": "Avibase: Spinus magellanicus page", "pt": "Avibase: página de Spinus magellanicus"}, "u": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=77CB59D746394846", "v": true}, {"t": "Vieillot 1805, Histoire naturelle des plus beaux oiseaux chanteurs de la zone torride, p. 54", "u": "https://www.biodiversitylibrary.org/page/55964339", "v": false}]},
-{"anio":"1938",
-"tipo":"genero",
-"nombre":"Spinus magellanicus",
-"carril":"Spinus",
-"estado":"respaldo",
-"autoridad":"Charles Hellmayr",
-"decision":"1938",
-"resumen":{
- "es":"Para 1938, los cabecitanegras de América ya se clasifican en *Spinus*.",
- "en":"By 1938, the siskins of the Americas are already classified in *Spinus*.",
- "pt":"Em 1938, os pintassilgos da América já são classificados em *Spinus*."},
-"detalle":{
- "es":"El SACC cita a Hellmayr (1938) y a Meyer de Schauensee (1966, 1970) entre quienes ubicaban estas especies en *Spinus*. 1938 es la referencia más antigua encontrada hasta ahora, no necesariamente el año del cambio: el tramo entre 1805 y 1938 está sin investigar.",
- "en":"SACC cites Hellmayr (1938) and Meyer de Schauensee (1966, 1970) among those who placed these species in *Spinus*. 1938 is the oldest reference found so far, not necessarily the year of the change: the stretch from 1805 to 1938 has not been researched.",
- "pt":"O SACC cita Hellmayr (1938) e Meyer de Schauensee (1966, 1970) entre os que colocavam essas espécies em *Spinus*. 1938 é a referência mais antiga encontrada até agora, não necessariamente o ano da mudança: o trecho entre 1805 e 1938 não foi pesquisado."},
-"motivo":null,
-"docs":[{"t": {"es": "SACC, propuesta 488", "en": "SACC, proposal 488", "pt": "SACC, proposta 488"}, "u": "https://www.museum.lsu.edu/~Remsen/SACCprop488.htm", "v": true}, {"t": {"es": "SACC, clasificación, nota 3 de Fringillidae", "en": "SACC, classification, Fringillidae note 3", "pt": "SACC, classificação, nota 3 de Fringillidae"}, "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline10.htm", "v": true}]},
-{"anio":"1968",
-"tipo":"genero",
-"nombre":"Carduelis magellanica",
-"carril":"Carduelis",
-"estado":"respaldo",
-"autoridad":{
- "es":"Howell, Paynter y Rand",
- "en":"Howell, Paynter and Rand",
- "pt":"Howell, Paynter e Rand"},
-"decision":"1968",
-"resumen":{
- "es":"*Spinus* se une a *Carduelis*, un género mucho más amplio.",
- "en":"*Spinus* is merged into *Carduelis*, a much broader genus.",
- "pt":"*Spinus* se une a *Carduelis*, um gênero muito mais amplo."},
-"detalle":{
- "es":"Howell y colaboradores hicieron la fusión en el volumen 14 de la lista mundial de Peters. La siguieron la AOU (1983, 1998) y Ridgely y Tudor (1989). Clements usó *Carduelis magellanica* hasta las revisiones de 2008.",
- "en":"Howell and coauthors made the merger in volume 14 of Peters's world checklist. The AOU (1983, 1998) and Ridgely and Tudor (1989) followed it. Clements used *Carduelis magellanica* until the 2008 revisions.",
- "pt":"Howell e colaboradores fizeram a fusão no volume 14 da lista mundial de Peters. Seguiram-na a AOU (1983, 1998) e Ridgely e Tudor (1989). Clements usou *Carduelis magellanica* até as revisões de 2008."},
-"motivo":{
- "es":"Según la propuesta 488 del SACC, la fusión se hizo sin un análisis explícito.",
- "en":"According to SACC proposal 488, the merger was made without explicit analysis.",
- "pt":"Segundo a proposta 488 do SACC, a fusão foi feita sem uma análise explícita."},
-"docs":[{"t": {"es": "SACC, propuesta 488", "en": "SACC, proposal 488", "pt": "SACC, proposta 488"}, "u": "https://www.museum.lsu.edu/~Remsen/SACCprop488.htm", "v": true}, {"t": {"es": "Avibase: versiones de Clements", "en": "Avibase: Clements versions", "pt": "Avibase: versões de Clements"}, "u": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=77CB59D746394846", "v": true}]},
-{"anio":"2009",
-"tipo":"genero",
-"nombre":"Spinus magellanicus",
-"carril":"Spinus",
-"estado":"respaldo",
-"autoridad":{
- "es":"Clements, la lista que usa eBird",
- "en":"Clements, the list eBird uses",
- "pt":"Clements, a lista que o eBird usa"},
-"decision":null,
-"entrada":{
- "es":"Clements, revisiones de 2009 (6.ª edición)",
- "en":"Clements, 2009 revisions (6th edition)",
- "pt":"Clements, revisões de 2009 (6.ª edição)"},
-"resumen":{
- "es":"La lista que usa eBird recupera *Spinus*. El nombre no volvió a cambiar ahí.",
- "en":"The list eBird uses brings back *Spinus*. The name has not changed there since.",
- "pt":"A lista que o eBird usa recupera *Spinus*. O nome não voltou a mudar ali."},
-"detalle":{
- "es":"Avibase muestra *Carduelis magellanica* en Clements hasta 2008 y *Spinus magellanicus* desde las revisiones de 2009. Ese mismo año, el comité norteamericano (Chesser et al. 2009) había restaurado *Spinus* para los cabecitanegras americanos.",
- "en":"Avibase shows *Carduelis magellanica* in Clements until 2008 and *Spinus magellanicus* since the 2009 revisions. That same year, the North American committee (Chesser et al. 2009) had restored *Spinus* for the American siskins.",
- "pt":"O Avibase mostra *Carduelis magellanica* em Clements até 2008 e *Spinus magellanicus* desde as revisões de 2009. Nesse mesmo ano, o comitê norte-americano (Chesser et al. 2009) havia restaurado *Spinus* para os pintassilgos americanos."},
-"motivo":null,
-"sinMotivo":{
- "es":"No encontramos un documento de Clements que explique su decisión. La coincidencia con el comité norteamericano no prueba que haya sido la causa.",
- "en":"We did not find a Clements document explaining its decision. The coincidence with the North American committee does not prove that it was the cause.",
- "pt":"Não encontramos um documento de Clements que explique sua decisão. A coincidência com o comitê norte-americano não prova que tenha sido a causa."},
-"docs":[{"t": {"es": "Avibase: versiones de Clements y eBird", "en": "Avibase: Clements and eBird versions", "pt": "Avibase: versões de Clements e eBird"}, "u": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=77CB59D746394846", "v": true}, {"t": {"es": "SACC, propuesta 488", "en": "SACC, proposal 488", "pt": "SACC, proposta 488"}, "u": "https://www.museum.lsu.edu/~Remsen/SACCprop488.htm", "v": true}]},
-{"anio":"2011",
-"tipo":"genero",
-"nombre":"Sporagra magellanica",
-"carril":"Sporagra",
-"paralelo":true,
-"estado":"respaldo",
-"autoridad":"SACC",
-"decision":{
- "es":"1 de agosto de 2011",
- "en":"August 1, 2011",
- "pt":"1.º de agosto de 2011"},
-"entrada":{
- "es":"No entró: eBird/Clements mantuvo *Spinus magellanicus*",
- "en":"Not adopted: eBird/Clements kept *Spinus magellanicus*",
- "pt":"Não entrou: o eBird/Clements manteve *Spinus magellanicus*"},
-"resumen":{
- "es":"El comité sudamericano elige otro género, *Sporagra*. eBird no lo sigue.",
- "en":"The South American committee chooses another genus, *Sporagra*. eBird does not follow.",
- "pt":"O comitê sul-americano escolhe outro gênero, *Sporagra*. O eBird não o segue."},
-"detalle":{
- "es":"La propuesta 488, de Van Remsen, resucitó *Sporagra* Reichenbach, 1850, para los cabecitanegras sudamericanos. Durante casi cinco años la especie tuvo un nombre en el SACC y otro en eBird.",
- "en":"Proposal 488, by Van Remsen, resurrected *Sporagra* Reichenbach, 1850, for the South American siskins. For almost five years the species had one name in SACC and another in eBird.",
- "pt":"A proposta 488, de Van Remsen, ressuscitou *Sporagra* Reichenbach, 1850, para os pintassilgos sul-americanos. Durante quase cinco anos a espécie teve um nome no SACC e outro no eBird."},
-"motivo":{
- "es":"Los estudios de ADN de Arnaiz-Villena et al. (2007) y Nguembock et al. (2009) indicaban que *Carduelis*, en sentido amplio, reunía linajes que no eran parientes directos. El segundo recomendaba recuperar *Sporagra* de manera provisoria.",
- "en":"DNA studies by Arnaiz-Villena et al. (2007) and Nguembock et al. (2009) indicated that *Carduelis*, in the broad sense, grouped lineages that were not closest relatives. The second recommended bringing back *Sporagra* provisionally.",
- "pt":"Os estudos de DNA de Arnaiz-Villena et al. (2007) e Nguembock et al. (2009) indicavam que *Carduelis*, em sentido amplo, reunia linhagens que não eram parentes diretas. O segundo recomendava recuperar *Sporagra* de maneira provisória."},
-"docs":[{"t": {"es": "SACC, propuesta 488", "en": "SACC, proposal 488", "pt": "SACC, proposta 488"}, "u": "https://www.museum.lsu.edu/~Remsen/SACCprop488.htm", "v": true}, {"t": {"es": "SACC, listado de propuestas (aprobada)", "en": "SACC, proposal list (passed)", "pt": "SACC, lista de propostas (aprovada)"}, "u": "https://www.museum.lsu.edu/~Remsen/SACCproproster.htm", "v": true}, {"t": "Nguembock et al. 2009, Molecular Phylogenetics and Evolution 51: 169–181", "v": false}]},
-{"anio":"2016",
-"tipo":"genero",
-"nombre":"Spinus magellanicus",
-"carril":"Spinus",
-"estado":"respaldo",
-"autoridad":"SACC",
-"decision":{
- "es":"9 de enero de 2016",
- "en":"January 9, 2016",
- "pt":"9 de janeiro de 2016"},
-"resumen":{
- "es":"El SACC también vuelve a *Spinus*. Las dos listas coinciden otra vez.",
- "en":"SACC also returns to *Spinus*. The two lists agree again.",
- "pt":"O SACC também volta para *Spinus*. As duas listas coincidem outra vez."},
-"detalle":{
- "es":"La propuesta 675, de Beckman y Witt, reunió a todos los cabecitanegras americanos en un solo género.",
- "en":"Proposal 675, by Beckman and Witt, brought all American siskins into a single genus.",
- "pt":"A proposta 675, de Beckman e Witt, reuniu todos os pintassilgos americanos em um só gênero."},
-"motivo":{
- "es":"Un estudio con más genes y más especies (Beckman y Witt 2015) mostró que forman un grupo único y reciente, de unos dos millones de años, con diferencias demasiado chicas para sostener géneros separados.",
- "en":"A study with more genes and more species (Beckman and Witt 2015) showed that they form a single, recent group, about two million years old, with differences too small to support separate genera.",
- "pt":"Um estudo com mais genes e mais espécies (Beckman e Witt 2015) mostrou que formam um grupo único e recente, de cerca de dois milhões de anos, com diferenças pequenas demais para sustentar gêneros separados."},
-"docs":[{"t": {"es": "SACC, propuesta 675", "en": "SACC, proposal 675", "pt": "SACC, proposta 675"}, "u": "https://www.museum.lsu.edu/~Remsen/SACCprop675.htm", "v": true}, {"t": {"es": "SACC, listado de propuestas (aprobada)", "en": "SACC, proposal list (passed)", "pt": "SACC, lista de propostas (aprovada)"}, "u": "https://www.museum.lsu.edu/~Remsen/SACCproproster.htm", "v": true}, {"t": {"es": "Beckman y Witt 2015, Molecular Phylogenetics and Evolution 87: 28–45", "en": "Beckman and Witt 2015, Molecular Phylogenetics and Evolution 87: 28–45", "pt": "Beckman e Witt 2015, Molecular Phylogenetics and Evolution 87: 28–45"}, "v": false}]}
-]
+ "slug": "spinus-magellanicus",
+ "nombre": "Spinus magellanicus",
+ "comunes": {
+  "en": "Hooded Siskin",
+  "es": "Jilguero encapuchado",
+  "es_AR": "Cabecitanegra",
+  "es_BO": "Jilguero Encapuchado",
+  "es_CL": "Jilguero peruano",
+  "es_EC": "Jilguero Encapuchado",
+  "es_ES": "Jilguero encapuchado",
+  "es_MX": "Jilguero encapuchado",
+  "es_PE": "Jilguero Encapuchado",
+  "es_PY": "Cabecita negra",
+  "es_UY": "Cabecitanegra",
+  "es_VE": "Jilguero de Roraima",
+  "pt_BR": "pintassilgo",
+  "fr": "Tarin de Magellan",
+  "de": "Magellanzeisig"
+ },
+ "familia": "Fringillidae",
+ "imagen": "spinus-magellanicus.webp",
+ "aprobada": true,
+ "vigencia": "v2026",
+ "carriles": [
+  "Sporagra",
+  "Fringilla",
+  "Spinus",
+  "Chrysomitris",
+  "Carduelis"
+ ],
+ "cambios": [
+  {
+   "anio": "1805",
+   "tipo": "original",
+   "nombre": "Fringilla magellanica",
+   "carril": "Fringilla",
+   "estado": "respaldo",
+   "autoridad": "Louis Pierre Vieillot",
+   "decision": "1805",
+   "resumen": {
+    "es": "Vieillot le pone nombre a un ave que ya se conocía por libros anteriores. La ubica en *Fringilla*, el género de los pinzones.",
+    "en": "Vieillot names a bird already known from earlier books. He places it in *Fringilla*, the genus of the chaffinches.",
+    "pt": "Vieillot dá nome a uma ave já conhecida por livros anteriores. Ele a coloca em *Fringilla*, o gênero dos tentilhões."
+   },
+   "detalle": {
+    "es": "La llamó «L'Olivarez», el nombre que usaba la obra de Buffon. El epíteto viene de un error: Vieillot escribió que vivía cerca del estrecho de Magallanes, donde solo hay otra especie, *Spinus barbatus*. En 1926, Todd fijó Buenos Aires como localidad tipo. El ejemplar original no está en el museo de París.",
+    "en": "He called it \"L'Olivarez\", the name used in Buffon's work. The epithet comes from a mistake: Vieillot wrote that it lived near the Strait of Magellan, where only another species, *Spinus barbatus*, occurs. In 1926 Todd fixed Buenos Aires as the type locality. The original specimen is not in the Paris museum.",
+    "pt": "Ele a chamou de «L'Olivarez», o nome usado na obra de Buffon. O epíteto vem de um erro: Vieillot escreveu que ela vivia perto do estreito de Magalhães, onde só há outra espécie, *Spinus barbatus*. Em 1926, Todd fixou Buenos Aires como localidade-tipo. O exemplar original não está no museu de Paris."
+   },
+   "motivo": {
+    "es": "Otros la tomaban por una variedad del lúgano europeo. Vieillot la consideró una especie distinta por el tamaño, los colores más vivos y la manera en que están repartidos.",
+    "en": "Others took it for a variety of the Eurasian Siskin. Vieillot considered it a distinct species because of its size, its brighter colors and the way they are arranged.",
+    "pt": "Outros a tomavam por uma variedade do lugre europeu. Vieillot a considerou uma espécie distinta pelo tamanho, pelas cores mais vivas e pela forma como estão distribuídas."
+   },
+   "docs": [
+    {
+     "t": "Vieillot 1805, Histoire naturelle des plus beaux oiseaux chanteurs de la zone torride, p. 54",
+     "u": "https://archive.org/details/histoirenaturel00viei",
+     "v": true
+    },
+    {
+     "t": "Todd 1926, Annals of the Carnegie Museum 17, p. 11-82",
+     "u": "https://archive.org/details/biostor-238092",
+     "v": true
+    },
+    {
+     "t": "Hellmayr 1938, Catalogue of Birds of the Americas, parte XI, p. 270 y 283-285",
+     "u": "https://archive.org/details/catalogueofbirdso1311hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1838",
+   "tipo": "genero",
+   "nombre": "Chrysomitris magellanica",
+   "carril": "Chrysomitris",
+   "estado": "respaldo",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1838",
+   "resumen": {
+    "es": "Bonaparte la pasa a *Chrysomitris*, un género para los cabecitanegras y sus parientes.",
+    "en": "Bonaparte moves it to *Chrysomitris*, a genus for the siskins and their relatives.",
+    "pt": "Bonaparte a transfere para *Chrysomitris*, um gênero para os pintassilgos e seus parentes."
+   },
+   "detalle": {
+    "es": "Es el uso más antiguo de ese nombre que registra Todd. Bonaparte la incluyó en una lista de aves de Europa y Norteamérica porque Audubon había dibujado una de Kentucky; Todd creía que alguien la había llevado hasta ahí. Darwin usó el mismo nombre en 1841 para las aves de Maldonado, Uruguay. En esos años también se la puso en *Carduelis*: Lafresnaye y d'Orbigny en 1837 y Audubon en 1839. En 1850, Reichenbach creó *Sporagra*, un género que tiene a esta especie como tipo. El SACC lo recuperó en 2011.",
+    "en": "It is the earliest use of that name recorded by Todd. Bonaparte included it in a list of birds of Europe and North America because Audubon had illustrated one from Kentucky; Todd believed someone had carried it there. Darwin used the same name in 1841 for birds from Maldonado, Uruguay. In those years it was also placed in *Carduelis*: by Lafresnaye and d'Orbigny in 1837 and by Audubon in 1839. In 1850 Reichenbach created *Sporagra*, a genus that has this species as its type. SACC revived it in 2011.",
+    "pt": "É o uso mais antigo desse nome registrado por Todd. Bonaparte a incluiu em uma lista de aves da Europa e da América do Norte porque Audubon havia ilustrado uma de Kentucky; Todd acreditava que alguém a tinha levado até lá. Darwin usou o mesmo nome em 1841 para as aves de Maldonado, Uruguai. Nesses anos também foi colocada em *Carduelis*: por Lafresnaye e d'Orbigny em 1837 e por Audubon em 1839. Em 1850, Reichenbach criou *Sporagra*, um gênero que tem esta espécie como tipo. O SACC o recuperou em 2011."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Bonaparte da una lista de nombres, sin explicaciones.",
+    "en": "Bonaparte gives a list of names, without explanations.",
+    "pt": "Bonaparte apresenta uma lista de nomes, sem explicações."
+   },
+   "docs": [
+    {
+     "t": "Bonaparte 1838, A geographical and comparative list of the birds of Europe and North America, p. 33",
+     "u": "https://archive.org/details/geographicalcomp00bona",
+     "v": true
+    },
+    {
+     "t": "Darwin y Gould 1841, The Zoology of the Voyage of H.M.S. Beagle, parte 3, Birds, p. 97",
+     "u": "https://archive.org/details/zoologyofvoyageo31841fitz",
+     "v": true
+    },
+    {
+     "t": "Todd 1926, Annals of the Carnegie Museum 17, p. 11-82",
+     "u": "https://archive.org/details/biostor-238092",
+     "v": true
+    },
+    {
+     "t": "Hellmayr 1938, Catalogue of Birds of the Americas, parte XI, p. 270 y 283-285",
+     "u": "https://archive.org/details/catalogueofbirdso1311hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1888",
+   "tipo": "sinonimo",
+   "nombre": "Chrysomitris icterica",
+   "carril": "Chrysomitris",
+   "estado": "respaldo",
+   "autoridad": "Richard Bowdler Sharpe",
+   "decision": "1888",
+   "resumen": {
+    "es": "Sharpe descarta el nombre *magellanica*, porque el ave no vive en Magallanes, y usa otro más nuevo.",
+    "en": "Sharpe rejects the name *magellanica*, because the bird does not live around the Strait of Magellan, and uses a newer one.",
+    "pt": "Sharpe descarta o nome *magellanica*, porque a ave não vive em Magalhães, e usa outro mais recente."
+   },
+   "detalle": {
+    "es": "*Icterica* es el nombre que Lichtenstein le había dado en 1823 a las aves de São Paulo. Otros autores ya usaban *Chrysomitris icterica*, pero Sharpe explicó por qué y lo aplicó también a las de Buenos Aires. Según Todd, casi todos lo siguieron, hasta su propio trabajo de 1926.",
+    "en": "*Icterica* is the name Lichtenstein had given in 1823 to the birds of São Paulo. Other authors already used *Chrysomitris icterica*, but Sharpe explained why and also applied it to those of Buenos Aires. According to Todd, almost all followed him, until his own work of 1926.",
+    "pt": "*Icterica* é o nome que Lichtenstein havia dado em 1823 às aves de São Paulo. Outros autores já usavam *Chrysomitris icterica*, mas Sharpe explicou por quê e o aplicou também às de Buenos Aires. Segundo Todd, quase todos o seguiram, até seu próprio trabalho de 1926."
+   },
+   "motivo": {
+    "es": "Dio tres razones: el nombre da una idea equivocada del lugar, ya se había usado para al menos cuatro especies y la lámina de Vieillot, a su juicio, mostraba un ave de la Guayana.",
+    "en": "He gave three reasons: the name gives a wrong idea of the place, it had already been used for at least four species, and Vieillot's plate, in his view, showed a bird from Guiana.",
+    "pt": "Deu três razões: o nome dá uma ideia errada do lugar, já havia sido usado para pelo menos quatro espécies e a prancha de Vieillot, a seu ver, mostrava uma ave da Guiana."
+   },
+   "docs": [
+    {
+     "t": "Sharpe 1888, Catalogue of the Birds in the British Museum, vol. 12, p. 217-220",
+     "u": "https://archive.org/details/catalogueofbirds12brit",
+     "v": true
+    },
+    {
+     "t": "Todd 1926, Annals of the Carnegie Museum 17, p. 11-82",
+     "u": "https://archive.org/details/biostor-238092",
+     "v": true
+    },
+    {
+     "t": "Hellmayr 1938, Catalogue of Birds of the Americas, parte XI, p. 270 y 283-285",
+     "u": "https://archive.org/details/catalogueofbirdso1311hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1894",
+   "tipo": "genero",
+   "nombre": "Spinus ictericus",
+   "carril": "Spinus",
+   "estado": "respaldo",
+   "autoridad": "Hans von Berlepsch y Jan Sztolcman",
+   "decision": "1894",
+   "resumen": {
+    "es": "Cambia el género, de *Chrysomitris* a *Spinus*, que es más antiguo.",
+    "en": "The genus changes from *Chrysomitris* to *Spinus*, which is older.",
+    "pt": "Muda o gênero, de *Chrysomitris* para *Spinus*, que é mais antigo."
+   },
+   "detalle": {
+    "es": "Es el uso más antiguo de *Spinus ictericus* que registra Todd: aparece en el nombre de una forma de Perú, *Spinus ictericus peruanus*, que se describió formalmente en 1896. Diez años antes, Stejneger había mostrado que *Spinus* (Koch, 1816) tiene prioridad sobre *Chrysomitris* (Boie, 1828), porque los dos se basan en el lúgano europeo. Él lo aplicó a las especies de Norteamérica.",
+    "en": "It is the earliest use of *Spinus ictericus* recorded by Todd: it appears in the name of a form from Peru, *Spinus ictericus peruanus*, formally described in 1896. Ten years earlier, Stejneger had shown that *Spinus* (Koch, 1816) has priority over *Chrysomitris* (Boie, 1828), because both are based on the Eurasian Siskin. He applied it to the North American species.",
+    "pt": "É o uso mais antigo de *Spinus ictericus* registrado por Todd: aparece no nome de uma forma do Peru, *Spinus ictericus peruanus*, descrita formalmente em 1896. Dez anos antes, Stejneger havia mostrado que *Spinus* (Koch, 1816) tem prioridade sobre *Chrysomitris* (Boie, 1828), porque os dois se baseiam no lugre europeu. Ele o aplicou às espécies da América do Norte."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el artículo de 1894. En el de 1896, Berlepsch y Sztolcman usan *Spinus* sin explicarlo.",
+    "en": "We have not opened the 1894 article. In the 1896 one, Berlepsch and Sztolcman use *Spinus* without explaining it.",
+    "pt": "Não abrimos o artigo de 1894. No de 1896, Berlepsch e Sztolcman usam *Spinus* sem explicá-lo."
+   },
+   "docs": [
+    {
+     "t": "Todd 1926, Annals of the Carnegie Museum 17, p. 11-82",
+     "u": "https://archive.org/details/biostor-238092",
+     "v": true
+    },
+    {
+     "t": "Berlepsch y Stolzmann 1896, Proceedings of the Zoological Society of London, p. 352",
+     "u": "https://archive.org/details/proceedingsofgen96scie",
+     "v": true
+    },
+    {
+     "t": "Stejneger 1884, The Auk 1, p. 360-362",
+     "u": "https://archive.org/details/sim_auk_1884-10_1_4",
+     "v": true
+    },
+    {
+     "t": "Berlepsch y Stolzmann 1894, Ibis, p. 388",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1926",
+   "tipo": "sinonimo",
+   "nombre": "Spinus magellanicus",
+   "carril": "Spinus",
+   "estado": "respaldo",
+   "autoridad": "W. E. Clyde Todd",
+   "decision": "1926",
+   "resumen": {
+    "es": "Todd recupera el nombre original de la especie. Es la primera vez que aparece como se escribe hoy.",
+    "en": "Todd restores the original species name. It is the first time it appears as it is written today.",
+    "pt": "Todd recupera o nome original da espécie. É a primeira vez que aparece como se escreve hoje."
+   },
+   "detalle": {
+    "es": "También reunió bajo *magellanicus* formas que otros trataban aparte, de Brasil a los Andes. En 1938, Hellmayr mantuvo el nombre y sumó otras, como la de Ecuador y la de la costa de Perú. «Primera vez» se refiere a los autores que citan Todd y Hellmayr.",
+    "en": "He also brought together under *magellanicus* forms that others treated separately, from Brazil to the Andes. In 1938 Hellmayr kept the name and added others, such as those of Ecuador and the Peruvian coast. \"First time\" refers to the authors cited by Todd and Hellmayr.",
+    "pt": "Também reuniu sob *magellanicus* formas que outros tratavam à parte, do Brasil aos Andes. Em 1938, Hellmayr manteve o nome e somou outras, como a do Equador e a da costa do Peru. «Primeira vez» se refere aos autores citados por Todd e Hellmayr."
+   },
+   "motivo": {
+    "es": "Un error en la localidad no invalida un nombre, según las reglas. Para Todd, la descripción y las obras que cita Vieillot corresponden al ave de Buenos Aires, como ya había dicho Cabanis en 1866.",
+    "en": "Under the rules, an error in the locality does not invalidate a name. For Todd, the description and the works cited by Vieillot match the bird of Buenos Aires, as Cabanis had already said in 1866.",
+    "pt": "Segundo as regras, um erro na localidade não invalida um nome. Para Todd, a descrição e as obras citadas por Vieillot correspondem à ave de Buenos Aires, como Cabanis já havia dito em 1866."
+   },
+   "docs": [
+    {
+     "t": "Todd 1926, Annals of the Carnegie Museum 17, p. 11-82",
+     "u": "https://archive.org/details/biostor-238092",
+     "v": true
+    },
+    {
+     "t": "Hellmayr 1938, Catalogue of Birds of the Americas, parte XI, p. 270 y 283-285",
+     "u": "https://archive.org/details/catalogueofbirdso1311hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1968",
+   "tipo": "genero",
+   "nombre": "Carduelis magellanica",
+   "carril": "Carduelis",
+   "estado": "respaldo",
+   "autoridad": {
+    "es": "Thomas Howell, Raymond Paynter y Austin Rand",
+    "en": "Thomas Howell, Raymond Paynter and Austin Rand",
+    "pt": "Thomas Howell, Raymond Paynter e Austin Rand"
+   },
+   "decision": "1968",
+   "resumen": {
+    "es": "*Spinus* se une a *Carduelis*, el género del jilguero europeo, que pasa a ser mucho más amplio.",
+    "en": "*Spinus* is merged into *Carduelis*, the genus of the European Goldfinch, which becomes much broader.",
+    "pt": "*Spinus* se une a *Carduelis*, o gênero do pintassilgo-europeu, que passa a ser muito mais amplo."
+   },
+   "detalle": {
+    "es": "Está en el volumen 14 de la Check-list of Birds of the World, que también incluyó ahí a *Chloris*, *Sporagra* y otros géneros, y sumó a la especie una forma de Santa Cruz, Bolivia (*santaecrucis*), que Hellmayr tenía aparte. La siguieron la lista norteamericana (1983, 1998), Ridgely y Tudor (1989) y Clements, que usó este nombre hasta 2009.",
+    "en": "It is in volume 14 of the Check-list of Birds of the World, which also included *Chloris*, *Sporagra* and other genera there, and added to the species a form from Santa Cruz, Bolivia (*santaecrucis*), which Hellmayr had kept apart. It was followed by the North American list (1983, 1998), Ridgely and Tudor (1989) and Clements, which used this name until 2009.",
+    "pt": "Está no volume 14 da Check-list of Birds of the World, que também incluiu ali *Chloris*, *Sporagra* e outros gêneros, e somou à espécie uma forma de Santa Cruz, Bolívia (*santaecrucis*), que Hellmayr mantinha à parte. Foi seguida pela lista norte-americana (1983, 1998), por Ridgely e Tudor (1989) e por Clements, que usou este nome até 2009."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La lista enumera los géneros que reúne, sin justificarlo. El SACC también señaló que no se dio ninguna razón.",
+    "en": "The list enumerates the genera it brings together, without justifying it. SACC also noted that no reason was given.",
+    "pt": "A lista enumera os gêneros que reúne, sem justificar. O SACC também assinalou que não foi dada nenhuma razão."
+   },
+   "docs": [
+    {
+     "t": "Check-list of Birds of the World, vol. 14, 1968, p. 234 y 242",
+     "u": "https://archive.org/details/checklistofbirds141968pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 488",
+      "en": "SACC, proposal 488",
+      "pt": "SACC, proposta 488"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop488.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los fringílidos",
+      "en": "SACC, baseline list, notes on finches",
+      "pt": "SACC, lista base, notas sobre os fringilídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline10.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de diciembre de 2009",
+      "en": "Clements, corrections of December 2009",
+      "pt": "Clements, correções de dezembro de 2009"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/dec09overview/dec09/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2009",
+   "tipo": "genero",
+   "nombre": "Spinus magellanicus",
+   "carril": "Spinus",
+   "estado": "respaldo",
+   "autoridad": {
+    "es": "Clements, de acuerdo con el NACC",
+    "en": "Clements, in accord with NACC",
+    "pt": "Clements, de acordo com o NACC"
+   },
+   "decision": {
+    "es": "Diciembre de 2009",
+    "en": "December 2009",
+    "pt": "Dezembro de 2009"
+   },
+   "entrada": {
+    "es": "Clements, diciembre de 2009",
+    "en": "Clements, December 2009",
+    "pt": "Clements, dezembro de 2009"
+   },
+   "resumen": {
+    "es": "El ADN muestra que *Carduelis* mezclaba grupos sin parentesco cercano. Los cabecitanegras vuelven a *Spinus*.",
+    "en": "DNA shows that *Carduelis* mixed groups that were not closely related. The siskins return to *Spinus*.",
+    "pt": "O DNA mostra que *Carduelis* misturava grupos sem parentesco próximo. Os pintassilgos voltam para *Spinus*."
+   },
+   "detalle": {
+    "es": "Clements dividió *Carduelis* en cuatro géneros: *Carduelis*, *Spinus*, *Acanthis* y *Chloris*. Aclaró que seguía al comité norteamericano, que había hecho ese cambio el mismo año. eBird y AviList mantienen *Spinus magellanicus*.",
+    "en": "Clements divided *Carduelis* into four genera: *Carduelis*, *Spinus*, *Acanthis* and *Chloris*. It stated that it was following the North American committee, which had made that change the same year. eBird and AviList keep *Spinus magellanicus*.",
+    "pt": "Clements dividiu *Carduelis* em quatro gêneros: *Carduelis*, *Spinus*, *Acanthis* e *Chloris*. Esclareceu que seguia o comitê norte-americano, que havia feito essa mudança no mesmo ano. O eBird e o AviList mantêm *Spinus magellanicus*."
+   },
+   "motivo": {
+    "es": "Los trabajos de Arnaiz-Villena y su equipo indicaban que varios géneros grandes de la familia, entre ellos *Carduelis*, reunían linajes sin parentesco cercano.",
+    "en": "The work of Arnaiz-Villena and colleagues indicated that several large genera of the family, *Carduelis* among them, combined lineages that were not closely related.",
+    "pt": "Os trabalhos de Arnaiz-Villena e sua equipe indicavam que vários gêneros grandes da família, entre eles *Carduelis*, reuniam linhagens sem parentesco próximo."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Clements, correcciones de diciembre de 2009",
+      "en": "Clements, corrections of December 2009",
+      "pt": "Clements, correções de dezembro de 2009"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/dec09overview/dec09/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 488",
+      "en": "SACC, proposal 488",
+      "pt": "SACC, proposta 488"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop488.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "eBird, taxonomía v2026",
+      "en": "eBird, taxonomy v2026",
+      "pt": "eBird, taxonomia v2026"
+     },
+     "u": "https://api.ebird.org/v2/ref/taxonomy/ebird?fmt=json&species=hoosis1",
+     "v": true
+    },
+    {
+     "t": "Chesser et al. 2009, The Auk 126: 705-714",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "2011",
+   "tipo": "genero",
+   "nombre": "Sporagra magellanica",
+   "carril": "Sporagra",
+   "paralelo": true,
+   "estado": "respaldo",
+   "autoridad": "SACC",
+   "decision": {
+    "es": "1 de agosto de 2011",
+    "en": "August 1, 2011",
+    "pt": "1.º de agosto de 2011"
+   },
+   "entrada": {
+    "es": "No entró: Clements y eBird mantuvieron *Spinus magellanicus*",
+    "en": "Not adopted: Clements and eBird kept *Spinus magellanicus*",
+    "pt": "Não entrou: Clements e eBird mantiveram *Spinus magellanicus*"
+   },
+   "resumen": {
+    "es": "El comité sudamericano da un paso más y separa a los cabecitanegras de Sudamérica en su propio género. Las listas mundiales no lo siguen.",
+    "en": "The South American committee goes a step further and separates the siskins of South America in their own genus. The world lists do not follow.",
+    "pt": "O comitê sul-americano dá um passo a mais e separa os pintassilgos da América do Sul em seu próprio gênero. As listas mundiais não o seguem."
+   },
+   "detalle": {
+    "es": "Es la propuesta 488, de Van Remsen, aprobada 8 a 0. Rescató el género que Reichenbach había creado en 1850. Durante cuatro años y medio, la especie tuvo un nombre en el SACC y otro en Clements y eBird.",
+    "en": "It is proposal 488, by Van Remsen, approved 8 to 0. It revived the genus Reichenbach had created in 1850. For four and a half years, the species had one name in SACC and another in Clements and eBird.",
+    "pt": "É a proposta 488, de Van Remsen, aprovada por 8 a 0. Resgatou o gênero que Reichenbach havia criado em 1850. Durante quatro anos e meio, a espécie teve um nome no SACC e outro em Clements e no eBird."
+   },
+   "motivo": {
+    "es": "Nguembock y su equipo (2009), con más genes que los estudios anteriores, encontraron que *Spinus* tampoco era un grupo natural. Propusieron *Sporagra* de manera provisoria para las especies del Nuevo Mundo.",
+    "en": "Nguembock and colleagues (2009), with more genes than earlier studies, found that *Spinus* was not a natural group either. They proposed *Sporagra* provisionally for the New World species.",
+    "pt": "Nguembock e sua equipe (2009), com mais genes que os estudos anteriores, constataram que *Spinus* também não era um grupo natural. Propuseram *Sporagra* de maneira provisória para as espécies do Novo Mundo."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 488",
+      "en": "SACC, proposal 488",
+      "pt": "SACC, proposta 488"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop488.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, listado de propuestas",
+      "en": "SACC, proposal list",
+      "pt": "SACC, lista de propostas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCproproster.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, tabla de votos, propuestas 427-630",
+      "en": "SACC, voting chart, proposals 427-630",
+      "pt": "SACC, tabela de votos, propostas 427-630"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccpropchart427-630.php",
+     "v": true
+    },
+    {
+     "t": "Nguembock et al. 2009, Molecular Phylogenetics and Evolution 51: 169-181",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "2016",
+   "tipo": "revision",
+   "nombre": "Spinus magellanicus",
+   "carril": "Spinus",
+   "estado": "respaldo",
+   "autoridad": "SACC",
+   "decision": {
+    "es": "9 de enero de 2016",
+    "en": "January 9, 2016",
+    "pt": "9 de janeiro de 2016"
+   },
+   "resumen": {
+    "es": "El comité sudamericano también vuelve a *Spinus*. Desde entonces, todas las listas consultadas usan el mismo nombre.",
+    "en": "The South American committee also returns to *Spinus*. Since then, all the lists consulted use the same name.",
+    "pt": "O comitê sul-americano também volta para *Spinus*. Desde então, todas as listas consultadas usam o mesmo nome."
+   },
+   "detalle": {
+    "es": "Es la propuesta 675, de Elizabeth Beckman y Christopher Witt, aprobada 9 a 0. En Clements y eBird el nombre no cambió, porque ya usaban *Spinus*.",
+    "en": "It is proposal 675, by Elizabeth Beckman and Christopher Witt, approved 9 to 0. In Clements and eBird the name did not change, because they already used *Spinus*.",
+    "pt": "É a proposta 675, de Elizabeth Beckman e Christopher Witt, aprovada por 9 a 0. Em Clements e no eBird o nome não mudou, porque já usavam *Spinus*."
+   },
+   "motivo": {
+    "es": "Un estudio de 2015, con un muestreo amplio de especies y más genes, mostró que los cabecitanegras de América y el lúgano europeo forman un solo grupo, de unos dos millones de años y muy parejo en aspecto y costumbres. Los genes no coincidían sobre cómo dividirlo.",
+    "en": "A 2015 study, with broad sampling of species and more genes, showed that the American siskins and the Eurasian Siskin form a single group, about two million years old and very uniform in appearance and habits. The genes did not agree on how to divide it.",
+    "pt": "Um estudo de 2015, com uma amostragem ampla de espécies e mais genes, mostrou que os pintassilgos da América e o lugre europeu formam um só grupo, de cerca de dois milhões de anos e muito uniforme em aparência e hábitos. Os genes não coincidiam sobre como dividi-lo."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 675",
+      "en": "SACC, proposal 675",
+      "pt": "SACC, proposta 675"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop675.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, listado de propuestas",
+      "en": "SACC, proposal list",
+      "pt": "SACC, lista de propostas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCproproster.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, tabla de votos, propuestas 631-696",
+      "en": "SACC, voting chart, proposals 631-696",
+      "pt": "SACC, tabela de votos, propostas 631-696"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccpropchart631-696.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los fringílidos",
+      "en": "SACC, baseline list, notes on finches",
+      "pt": "SACC, lista base, notas sobre os fringilídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline10.htm",
+     "v": true
+    },
+    {
+     "t": "Beckman & Witt 2015, Molecular Phylogenetics and Evolution 87: 28-45",
+     "v": false
+    }
+   ]
+  }
+ ]
 }

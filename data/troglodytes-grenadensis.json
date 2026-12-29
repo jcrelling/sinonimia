@@ -15,7 +15,7 @@
  "de":"Grenadazaunkönig"},
 "familia":"Troglodytidae",
 "imagen":"troglodytes-grenadensis.webp",
-"aprobada":false,
+"aprobada":true,
 "vigencia":"v2026",
 "carriles":["T. grenadensis", "Thryothorus", "T. musculus", "T. aedon"],
 "cambios":[

@@ -22,7 +22,7 @@
  "de":"Hauszaunkönig"},
 "familia":"Troglodytidae",
 "imagen":"troglodytes-aedon.webp",
-"aprobada":false,
+"aprobada":true,
 "vigencia":"v2026",
 "carriles":["T. aedon"],
 "cambios":[
