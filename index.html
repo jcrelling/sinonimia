@@ -21,29 +21,34 @@
 <link rel="preload" href="fuentes/alegreya-500-italica-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fuentes/alegreya-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <!-- ?v= cambia con cada versión de estilo.css, textos.js y app.js: evita que el navegador mezcle archivos viejos y nuevos. Actualizarlo al modificar cualquiera de los tres. -->
-<link rel="stylesheet" href="estilo.css?v=cefb327d">
+<link rel="stylesheet" href="estilo.css?v=625992ce">
 </head><body>
 <header>
-  <a class="marca" href="#inicio">Sinonimia<span data-t="lema">Historia de un nombre</span></a>
-  <a class="ir-lista" href="#especies" data-t="todas">Todas las especies</a>
-  <form id="form-busqueda" role="search" autocomplete="off">
-    <label for="busqueda" class="oculto" data-t="buscar">Nombre científico o común, actual o anterior</label>
-    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>
-    <input id="busqueda" type="text" placeholder="Buscar un ave por cualquier nombre" role="combobox" aria-expanded="false" aria-controls="sugerencias" autocapitalize="off" spellcheck="false">
-    <ul id="sugerencias" role="listbox" hidden></ul>
-  </form>
-  <details class="idiomas">
-    <summary data-t="idiomas">Idiomas</summary>
-    <div>
-      <label><span data-t="sitio">Idioma del sitio</span><select id="idioma-portal"></select></label>
-      <label><span data-t="comunes">Nombres comunes</span><select id="idioma-nombres"></select></label>
-      <p data-t="ayuda">Si un ave no tiene nombre en ese idioma, aparece en inglés.</p>
-    </div>
-  </details>
+  <div class="titulo-sitio">
+    <a class="marca" href="#inicio">Sinonimia</a>
+    <p class="lema" data-t="lema">Historia de un nombre</p>
+    <p id="presentacion" data-t="presentacion">Los nombres científicos cambian. Acá podés ver cómo y por qué cambió el de cada ave.</p>
+    <details class="idiomas">
+      <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5.4 5-5.4 13 0 18M12 3c5.4 5 5.4 13 0 18"/></svg><span class="oculto" data-t="idiomas">Idiomas</span></summary>
+      <div>
+        <label><span data-t="sitio">Idioma del sitio</span><select id="idioma-portal"></select></label>
+        <label><span data-t="comunes">Nombres comunes</span><select id="idioma-nombres"></select></label>
+        <p data-t="ayuda">Si un ave no tiene nombre en ese idioma, aparece en inglés.</p>
+      </div>
+    </details>
+  </div>
+  <div class="herramientas">
+    <form id="form-busqueda" role="search" autocomplete="off">
+      <label for="busqueda" class="oculto" data-t="buscar">Nombre científico o común, actual o anterior</label>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>
+      <input id="busqueda" type="text" placeholder="Buscar un ave por cualquier nombre" role="combobox" aria-expanded="false" aria-controls="sugerencias" autocapitalize="off" spellcheck="false">
+      <ul id="sugerencias" role="listbox" tabindex="-1" hidden></ul>
+    </form>
+    <a class="ir-lista" href="#especies"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h12M9 12h12M9 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg><span data-t="todas">Todas las especies</span></a>
+  </div>
 </header>
 <main class="cargando">
   <section id="escena" aria-label="Evolución del nombre">
-    <p id="presentacion" data-t="presentacion">Los nombres científicos cambian. Acá podés ver cómo y por qué cambió el de cada ave.</p>
     <div class="dato"><p id="aviso-borrador" data-t="avisoBorrador" hidden>Borrador, sin revisar</p><p id="comun"></p></div>
     <div id="ave" aria-hidden="true"><img alt="" hidden></div>
     <h1 id="nombre" tabindex="-1"></h1>
