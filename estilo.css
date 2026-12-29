@@ -49,7 +49,7 @@ option{background:var(--bg);color:var(--ink)}
 .relato{grid-area:relato;display:grid;grid-template-columns:112px minmax(0,1fr);max-width:700px;min-height:122px;padding-top:4px}
 #anio{font-weight:700;font-size:44px;line-height:1;font-variant-numeric:lining-nums}#anio small{display:block;font-size:18px;font-weight:500}#anio.largo{font-size:26px}#anio::first-letter{text-transform:uppercase}
 #tipo{font-weight:700;line-height:1.3}#resumen{font-size:21px;line-height:1.32}#resumen i{font-size:1.04em}
-#ver,#ficha{display:inline-flex;align-items:center;min-height:44px;font-weight:500}
+#ver{display:inline-flex;align-items:center;min-height:44px;font-weight:500}
 #mapa{grid-area:mapa;position:relative;margin-top:4px}
 #mapa svg{display:block;width:100%;overflow:visible}
 #mapa path{fill:none;stroke:currentColor;stroke-width:4;stroke-linecap:round}

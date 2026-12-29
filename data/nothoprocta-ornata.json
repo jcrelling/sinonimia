@@ -46,9 +46,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la descripción original, así que no sabemos si el autor explica su decisión.",
-    "en": "We have not opened the original description, so we do not know whether the author explains the decision.",
-    "pt": "Não abrimos a descrição original, por isso não sabemos se o autor explica sua decisão."
+    "es": "Gray describe el plumaje y da las medidas, pero no la compara con otras especies ni explica por qué la pone en *Rhynchotus*.",
+    "en": "Gray describes the plumage and gives measurements, but he does not compare it with other species or explain why he places it in *Rhynchotus*.",
+    "pt": "Gray descreve a plumagem e dá as medidas, mas não a compara com outras espécies nem explica por que a coloca em *Rhynchotus*."
    },
    "docs": [
     {
@@ -77,7 +77,7 @@
     {
      "t": "G. R. Gray 1867, List of the specimens of birds in the collection of the British Museum, parte 5, p. 102",
      "u": "https://www.biodiversitylibrary.org/item/62932#page/110/mode/1up",
-     "v": false
+     "v": true
     }
    ]
   },
@@ -95,19 +95,18 @@
     "pt": "Sclater e Salvin criam *Nothoprocta* e a incluem desde o início. Toma o nome que leva hoje."
    },
    "detalle": {
-    "es": "Es la segunda de las cuatro especies que listan en el género nuevo, en la p. 153. Eligieron como modelo a la de Chile, *Nothoprocta perdicaria*.",
-    "en": "It is the second of the four species they list in the new genus, on p. 153. They chose the Chilean one, *Nothoprocta perdicaria*, as its model.",
-    "pt": "É a segunda das quatro espécies que listam no gênero novo, na p. 153. Escolheram como modelo a do Chile, *Nothoprocta perdicaria*."
+    "es": "Es la segunda de las cuatro especies que listan en el género nuevo, en la p. 153. Lo definen en la p. 156, donde eligen como modelo a la de Chile, *Nothoprocta perdicaria*.",
+    "en": "It is the second of the four species they list in the new genus, on p. 153. They define the genus on p. 156, where they choose the Chilean one, *Nothoprocta perdicaria*, as its model.",
+    "pt": "É a segunda das quatro espécies que listam no gênero novo, na p. 153. Eles o definem na p. 156, onde escolhem como modelo a do Chile, *Nothoprocta perdicaria*."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "Leímos la lista de la p. 153. Falta leer la p. 156, donde los autores definen el género.",
-    "en": "We read the list on p. 153. We have yet to read p. 156, where the authors define the genus.",
-    "pt": "Lemos a lista da p. 153. Falta ler a p. 156, onde os autores definem o gênero."
+   "motivo": {
+    "es": "Presentan a *Nothoprocta* como un género intermedio entre *Rhynchotus* y *Nothura*: por los escudos del tarso se acerca más a *Rhynchotus*, pero lo distinguen por el dedo posterior corto. Es la definición del género; en esa página no hablan de *ornata* en particular.",
+    "en": "They present *Nothoprocta* as a genus intermediate between *Rhynchotus* and *Nothura*: the scutes of the tarsus bring it closer to *Rhynchotus*, but the authors distinguish it by its short hind toe. This is the definition of the genus; on that page they do not discuss *ornata* in particular.",
+    "pt": "Apresentam *Nothoprocta* como um gênero intermediário entre *Rhynchotus* e *Nothura*: pelos escudos do tarso, aproxima-se mais de *Rhynchotus*, mas o distinguem pelo dedo posterior curto. É a definição do gênero; nessa página não falam de *ornata* em particular."
    },
    "docs": [
     {
-     "t": "Sclater & Salvin 1873, Nomenclator avium neotropicalium, p. 153",
+     "t": "Sclater & Salvin 1873, Nomenclator avium neotropicalium, p. 153, 156",
      "u": "https://archive.org/details/Nomenclatoraviu00n",
      "v": true
     },
@@ -144,11 +143,10 @@
     "en": "Taczanowski had described *Nothoprocta branickii* in the 1870s. Salvadori in 1895 and Peters in 1931 listed it as a species. The oldest use of *N. ornata branickii* recorded by Hellmayr and Conover is Morrison's, and they followed him in 1942: they describe it as smaller, darker and lacking the broad pale bars on the back.",
     "pt": "Taczanowski havia descrito *Nothoprocta branickii* na década de 1870. Salvadori em 1895 e Peters em 1931 a listavam como espécie. O uso mais antigo de *N. ornata branickii* registrado por Hellmayr e Conover é o de Morrison, e eles o seguiram em 1942: descrevem-na como menor, mais escura e sem as barras claras largas do dorso."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos el trabajo de Morrison.",
-    "en": "We have not opened Morrison's paper.",
-    "pt": "Não abrimos o trabalho de Morrison."
+   "motivo": {
+    "es": "En el artículo de Morrison, una nota entre corchetes firmada «C. E. H.» dice que *branickii*, conocida hasta entonces por pocos ejemplares, es tan cercana a *ornata* que no hay duda de que son la misma especie. También da sus principales diferencias: es más chica, con el pico bastante más corto y el dorso más oscuro y gris, sin barras claras llamativas. Las iniciales coinciden con las de Charles E. Hellmayr.",
+    "en": "In Morrison's article, a bracketed note signed “C. E. H.” says that *branickii*, known until then from only a few specimens, is so close to *ornata* that there is no doubt they are the same species. It also gives the main differences: it is smaller, with a much shorter bill and a darker, grayer back without conspicuous pale bars. The initials match those of Charles E. Hellmayr.",
+    "pt": "No artigo de Morrison, uma nota entre colchetes assinada «C. E. H.» diz que *branickii*, conhecida até então por poucos exemplares, é tão próxima de *ornata* que não há dúvida de que são a mesma espécie. Também dá suas principais diferenças: é menor, com o bico bem mais curto e o dorso mais escuro e cinza, sem barras claras chamativas. As iniciais coincidem com as de Charles E. Hellmayr."
    },
    "docs": [
     {
@@ -171,8 +169,9 @@
      "v": true
     },
     {
-     "t": "Morrison 1939, Ibis, p. 460",
-     "v": false
+     "t": "Morrison 1939, The Ibis, serie 14, tomo 3, p. 460",
+     "u": "https://doi.org/10.1111/j.1474-919X.1939.tb07883.x",
+     "v": true
     }
    ]
   },
@@ -211,9 +210,9 @@
     "pt": "É *Nothoprocta kalinowskii*, descrita em 1901. Hellmayr e Conover já suspeitavam em 1942 que fosse uma forma de *ornata*. O SACC a retirou de sua lista com a proposta 246, de Tom Schulenberg. Clements a eliminou em suas correções de outubro de 2007 pela mesma razão e não cita o SACC. Hoje não é nem mesmo uma subespécie: é um sinônimo de *branickii*."
    },
    "motivo": {
-    "es": "Krabbe estudió el ejemplar tipo en Varsovia. Junto con Schulenberg concluyó que era un individuo extremo de *branickii*, dentro de la variación normal de esa subespecie.",
-    "en": "Krabbe studied the type specimen in Warsaw. Together with Schulenberg he concluded that it was an extreme individual of *branickii*, within the normal variation of that subspecies.",
-    "pt": "Krabbe estudou o exemplar-tipo em Varsóvia. Junto com Schulenberg, concluiu que era um indivíduo extremo de *branickii*, dentro da variação normal dessa subespécie."
+    "es": "Krabbe estudió el ejemplar tipo en Varsovia y, junto con Schulenberg, lo comparó con doce ejemplares de *branickii*. Las diferencias de color y de largo de ala que se le atribuían resultaron ser variación individual. Los otros dos ejemplares conocidos, de La Libertad, son algo más rojizos, pero tampoco les parecieron otra especie.",
+    "en": "Krabbe studied the type specimen in Warsaw and, together with Schulenberg, compared it with twelve specimens of *branickii*. The differences in color and wing length attributed to it turned out to be individual variation. The other two known specimens, from La Libertad, are somewhat redder, but the authors did not consider them another species either.",
+    "pt": "Krabbe estudou o exemplar-tipo em Varsóvia e, junto com Schulenberg, comparou-o com doze exemplares de *branickii*. As diferenças de cor e de comprimento da asa que lhe eram atribuídas revelaram-se variação individual. Os outros dois exemplares conhecidos, de La Libertad, são um pouco mais avermelhados, mas também não lhes pareceram outra espécie."
    },
    "docs": [
     {
@@ -262,8 +261,9 @@
      "v": true
     },
     {
-     "t": "Krabbe & Schulenberg 2005, Bulletin of the British Ornithologists' Club 125: 253-260",
-     "v": false
+     "t": "Krabbe & Schulenberg 2005, Bulletin of the British Ornithologists' Club 125: 253-260 (p. 254-255, 259)",
+     "u": "https://www.biodiversitylibrary.org/part/76596",
+     "v": true
     }
    ]
   }

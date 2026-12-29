@@ -87,15 +87,15 @@
     "pt": "Passa para *Nothoprocta* e toma o nome que leva hoje."
    },
    "detalle": {
-    "es": "Sclater y Salvin habían creado el género en 1873, con la especie de Chile como modelo. El uso más antiguo de *Nothoprocta cinerascens* que registran los catálogos es el de Cabanis, para aves de la sierra de Córdoba. El cambio no fue inmediato: otros autores siguieron con *Nothura* hasta 1890. En 1942, Hellmayr y Conover sospechaban que podía ser la misma especie que la de Chile, pero no las unieron.",
-    "en": "Sclater and Salvin had created the genus in 1873, with the Chilean species as its model. The oldest use of *Nothoprocta cinerascens* recorded in the catalogues is by Cabanis, for birds from the Sierra de Córdoba. The change was not immediate: other authors kept using *Nothura* until 1890. In 1942 Hellmayr and Conover suspected it might be the same species as the Chilean one, but they did not lump them.",
-    "pt": "Sclater e Salvin haviam criado o gênero em 1873, com a espécie do Chile como modelo. O uso mais antigo de *Nothoprocta cinerascens* registrado nos catálogos é o de Cabanis, para aves da serra de Córdoba. A mudança não foi imediata: outros autores continuaram com *Nothura* até 1890. Em 1942, Hellmayr e Conover suspeitavam que pudesse ser a mesma espécie que a do Chile, mas não as uniram."
+    "es": "Sclater y Salvin habían creado el género en 1873, con la especie de Chile como modelo. El uso más antiguo de *Nothoprocta cinerascens* que registran los catálogos es el de Cabanis, para un macho de una colección de la sierra de Córdoba. El cambio no fue inmediato: otros autores siguieron con *Nothura* hasta 1890. En 1942, Hellmayr y Conover sospechaban que podía ser la misma especie que la de Chile, pero no las unieron.",
+    "en": "Sclater and Salvin had created the genus in 1873, with the Chilean species as its model. The oldest use of *Nothoprocta cinerascens* recorded in the catalogues is by Cabanis, for a male in a collection from the Sierra de Córdoba. The change was not immediate: other authors kept using *Nothura* until 1890. In 1942 Hellmayr and Conover suspected it might be the same species as the Chilean one, but they did not lump them.",
+    "pt": "Sclater e Salvin haviam criado o gênero em 1873, com a espécie do Chile como modelo. O uso mais antigo de *Nothoprocta cinerascens* registrado nos catálogos é o de Cabanis, para um macho de uma coleção da serra de Córdoba. A mudança não foi imediata: outros autores continuaram com *Nothura* até 1890. Em 1942, Hellmayr e Conover suspeitavam que pudesse ser a mesma espécie que a do Chile, mas não as uniram."
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos el trabajo de Cabanis: no sabemos si explica el cambio.",
-    "en": "We have not opened Cabanis's paper: we do not know whether he explains the change.",
-    "pt": "Não abrimos o trabalho de Cabanis: não sabemos se ele explica a mudança."
+    "es": "Cabanis usa el nombre nuevo y anota al lado el anterior, *Nothura cinerascens*, sin explicar el cambio.",
+    "en": "Cabanis uses the new name and notes the earlier one, *Nothura cinerascens*, beside it, without explaining the change.",
+    "pt": "Cabanis usa o nome novo e anota ao lado o anterior, *Nothura cinerascens*, sem explicar a mudança."
    },
    "docs": [
     {
@@ -124,7 +124,8 @@
     },
     {
      "t": "Cabanis 1878, Journal für Ornithologie 26, p. 198",
-     "v": false
+     "u": "https://www.biodiversitylibrary.org/part/141512",
+     "v": true
     }
    ]
   },
@@ -148,14 +149,14 @@
     "pt": "Um estudo de parentesco propõe um gênero novo só para esta espécie. O AviList, o eBird e o SACC não o adotaram até agora."
    },
    "detalle": {
-    "es": "AviList v2026 y eBird v2026 mantienen *Nothoprocta*. El SACC reconoce el problema en una nota y pide que alguien presente una propuesta, pero todavía no la votó. Schulenberg también lo señaló en 2026 dentro de un caso de AviList sobre otra especie. La lista personal de John Boyd sí lo adoptó, en mayo de 2025; antes la ponía en *Rhynchotus*.",
-    "en": "AviList v2026 and eBird v2026 keep *Nothoprocta*. SACC acknowledges the problem in a note and asks for someone to submit a proposal, but it has not voted on one yet. Schulenberg also pointed it out in 2026, in an AviList case about another species. John Boyd's personal list did adopt it, in May 2025; before that it placed the species in *Rhynchotus*.",
-    "pt": "O AviList v2026 e o eBird v2026 mantêm *Nothoprocta*. O SACC reconhece o problema em uma nota e pede que alguém apresente uma proposta, mas ainda não a votou. Schulenberg também o apontou em 2026, em um caso do AviList sobre outra espécie. A lista pessoal de John Boyd o adotou, em maio de 2025; antes a colocava em *Rhynchotus*."
+    "es": "En 2022, un estudio en el que participaron Almeida y Bertelli ya advertía que la posición de esta especie podía obligar a cambiar los géneros, y señalaba que con más datos la revisión tendría una base más sólida. AviList v2026 y eBird v2026 mantienen *Nothoprocta*. El SACC reconoce el problema en una nota y pide que alguien presente una propuesta, pero todavía no la votó. Schulenberg también lo señaló en 2026 dentro de un caso de AviList sobre otra especie. La lista personal de John Boyd sí lo adoptó, en mayo de 2025; antes la ponía en *Rhynchotus*.",
+    "en": "In 2022, a study that included Almeida and Bertelli already warned that the position of this species might require changing the genera, and noted that more data would put a revision on firmer ground. AviList v2026 and eBird v2026 keep *Nothoprocta*. SACC acknowledges the problem in a note and asks for someone to submit a proposal, but it has not voted on one yet. Schulenberg also pointed it out in 2026, in an AviList case about another species. John Boyd's personal list did adopt it, in May 2025; before that it placed the species in *Rhynchotus*.",
+    "pt": "Em 2022, um estudo do qual participaram Almeida e Bertelli já advertia que a posição desta espécie podia obrigar a mudar os gêneros, e apontava que mais dados dariam uma base mais sólida à revisão. O AviList v2026 e o eBird v2026 mantêm *Nothoprocta*. O SACC reconhece o problema em uma nota e pede que alguém apresente uma proposta, mas ainda não a votou. Schulenberg também o apontou em 2026, em um caso do AviList sobre outra espécie. A lista pessoal de John Boyd o adotou, em maio de 2025; antes a colocava em *Rhynchotus*."
    },
    "motivo": {
-    "es": "Los estudios de 2022 y 2025 encontraron que su pariente más cercano es *Rhynchotus*, el género de la colorada, y no las otras especies de *Nothoprocta*.",
-    "en": "The 2022 and 2025 studies found that its closest relative is *Rhynchotus*, the genus of the Red-winged Tinamou, and not the other species of *Nothoprocta*.",
-    "pt": "Os estudos de 2022 e 2025 encontraram que seu parente mais próximo é *Rhynchotus*, o gênero da perdiz, e não as outras espécies de *Nothoprocta*."
+    "es": "Los estudios de 2022 y 2025 encontraron que su pariente más cercano es *Rhynchotus*, el género de la colorada, y no las otras especies de *Nothoprocta*. En el de 2022, los tres métodos coincidieron en eso al analizar todo el ADN junto, aunque la posición de la especie variaba al analizar por separado el ADN mitocondrial y el nuclear. Al sumar los rasgos físicos y de comportamiento, uno de esos métodos la dejó con las demás *Nothoprocta*, pero con poco respaldo.",
+    "en": "The 2022 and 2025 studies found that its closest relative is *Rhynchotus*, the genus of the Red-winged Tinamou, and not the other species of *Nothoprocta*. In the 2022 study, all three methods agreed on this when all the DNA was analyzed together, although the species' position varied when mitochondrial and nuclear DNA were analyzed separately. When physical and behavioral traits were added, one of those methods left it with the other *Nothoprocta*, but with weak support.",
+    "pt": "Os estudos de 2022 e 2025 encontraram que seu parente mais próximo é *Rhynchotus*, o gênero da perdiz, e não as outras espécies de *Nothoprocta*. No de 2022, os três métodos coincidiram nisso ao analisar todo o DNA em conjunto, embora a posição da espécie variasse quando o DNA mitocondrial e o nuclear eram analisados separadamente. Ao somar os traços físicos e de comportamento, um desses métodos a deixou com as demais *Nothoprocta*, mas com pouco apoio."
    },
    "docs": [
     {
@@ -196,9 +197,9 @@
      "v": false
     },
     {
-     "t": "Almeida et al. 2022, Zoological Journal of the Linnean Society 195: 106-124",
+     "t": "Almeida et al. 2022, Zoological Journal of the Linnean Society 195: 106-124 (p. 111-112, 114, 116-117, 120)",
      "u": "https://doi.org/10.1093/zoolinnean/zlab080",
-     "v": false
+     "v": true
     }
    ]
   }

@@ -4,7 +4,8 @@
 <meta name="claude:search" content="Sinonimia, historia de un nombre: sitio en español que muestra cómo cambió el nombre científico de un ave, desde la descripción original hasta el nombre vigente en AviList. Se busca una especie por nombre actual o anterior y se recorre una línea de tiempo animada con splits, lumps, cambios de género y documentos. Campo de color a pantalla completa, nombre en letra cursiva grande y un ave ilustrada.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@1,500;1,700&family=Alegreya+Sans:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="estilo.css">
+<!-- ?v= cambia con cada versión de estilo.css, textos.js y app.js: evita que el navegador mezcle archivos viejos y nuevos. Actualizarlo al modificar cualquiera de los tres. -->
+<link rel="stylesheet" href="estilo.css?v=e27b1aff">
 </head><body>
 <header>
   <a class="marca" href="#inicio">Sinonimia<span data-t="lema">Historia de un nombre</span></a>
@@ -29,7 +30,7 @@
     <div id="ave" aria-hidden="true"><img alt="" hidden></div>
     <h1 id="nombre"></h1>
     <div class="relato"><p id="anio"></p><div><p id="tipo"></p><p id="resumen" aria-live="polite"></p>
-      <a id="ver" href="#cambios" data-t="ver">Ver motivo y documentos</a> <a id="ficha" href="#" hidden></a></div></div>
+      <a id="ver" href="#cambios" data-t="ver">Ver motivo y documentos</a></div></div>
     <div class="mandos">
       <button id="anterior" type="button" aria-label="Cambio anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
       <button id="play" type="button">Reproducir</button>
@@ -79,6 +80,6 @@
   </nav>
 </main>
 <footer><p data-t="credito">Los nombres vigentes siguen a AviList Core Team, 2026, <a href="https://doi.org/10.2173/avilist.v2026" target="_blank" rel="noopener">AviList: The Global Avian Checklist, v2026</a>, con licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener">CC BY 4.0</a>. De esa lista se toman datos de cada especie; los textos y las líneas de tiempo son de este sitio.</p><p data-t="creditoComunes">Los nombres comunes de Argentina los define Aves Argentinas. Los de otros países e idiomas, salvo los nombres en inglés de AviList, vienen de los conjuntos regionales de eBird. Todos se consultaron en el explorador de AviList.</p><p data-t="independiente">Proyecto personal e independiente. No es un producto de AviList, de eBird ni del Cornell Lab of Ornithology, ni cuenta con su respaldo.</p><p><a href="#citar" data-t="citar">Cómo citar</a></p><p data-t="prueba">Versión de prueba.</p></footer>
-<script src="textos.js"></script>
-<script src="app.js"></script>
+<script src="textos.js?v=f0bbcdd2"></script>
+<script src="app.js?v=be7e1fa2"></script>
 </body></html>

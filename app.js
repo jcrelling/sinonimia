@@ -1,5 +1,6 @@
 {
 const $=s=>document.querySelector(s), raiz=document.documentElement;
+const traer=u=>fetch(u,{cache:'no-cache'}); // pregunta siempre si el archivo cambió, para no mezclar fichas viejas y nuevas
 const quieto=matchMedia('(prefers-reduced-motion:reduce)');
 let T; // textos del portal en el idioma elegido (textos.js)
 let idioma='es',nombres='en',familias={},sitio=null,indice=[],esp=null,paso=0,reloj=0,trazos=[],ramas=[],activa=null; // activa: {i: rama elegida, hoy: si está en su nombre actual}
@@ -100,7 +101,7 @@ function dibujarMapa(){
     const t=el('button','toque');t.type='button';t.dataset.rama=ri;
     const izqT=a!=null?X(a)-14:Math.max(0,x0-100),arriba=a!=null?fino-6:holgado?fino/2:9;
     t.style.cssText=`left:${izqT}px;top:${y-arriba}px;width:${(b!=null?X(b)-16:borde+6)-izqT}px;height:${a!=null?fino-1+(r.hoy?20:0):fino-1}px`;
-    t.setAttribute('aria-label',r.grupo?T.verOtras(fecha(C[a].anio)):(vieneDe(r)?T.irA:T.seguir)(r.nombre)+(r.hoy?`, ${T.hoy} ${r.hoy}`:''));
+    t.setAttribute('aria-label',r.grupo?T.verOtras(fecha(C[a].anio)):(fichaDe(r)?T.irA:T.seguir)(r.nombre)+(r.hoy?`, ${T.hoy} ${r.hoy}`:''));
     t.onclick=()=>tocarRama(ri);t.onpointerenter=toca.onpointerenter;t.onpointerleave=toca.onpointerleave;toques.push(t);
     if(a==null){ // su origen no está en la ficha: la línea entra esfumada, sin sugerir una fecha de inicio
       const g=svg('linearGradient',{id:'entra'+b,gradientUnits:'userSpaceOnUse',x1:x0,x2:x0+giro*.6,y1:0,y2:0});
@@ -139,7 +140,7 @@ function marcar(){
 
 /* ---------- Recorrido ---------- */
 function ir(i,animar=!quieto.matches){
-  activa=null;presentar();$('#ficha').hidden=true;
+  activa=null;presentar();
   paso=Math.max(0,Math.min(i,esp.cambios.length-1));const c=esp.cambios[paso];
   ponerAnio(fecha(c.anio));$('#tipo').textContent=T.tipo[c.tipo]+(c.estado==='respaldo'?'':'. '+T.estado[c.estado]);
   $('#resumen').replaceChildren(...rico(tr(c.resumen)));
@@ -162,13 +163,12 @@ function irRama(i,hoy=false,animar=!quieto.matches){
     :corto(r.antes)===r.n?T.conserva(fecha(c.anio),c.hermanas.length+1)
     :T.formaba(fecha(c.anio),r.antes);
   $('#resumen').replaceChildren(...rico(texto+(ficha?'':' '+T.sinFicha)));
-  const a=$('#ficha');a.hidden=!ficha;if(ficha){a.href='#'+ficha.slug;a.textContent=T.abrir}
   ponerNombre(nombre,animar);marcar();detallar();
   $('#anterior').disabled=!sale;$('#siguiente').disabled=r.hasta==null&&(hoy||!r.hoy)}
 const fichaDe=r=>indice.find(x=>x.slug!==esp.slug&&(x.nombre===r.nombre||x.nombre===r.hoy));
-const vieneDe=r=>r.desde==null?fichaDe(r):null; // especie que entra en un lump y tiene ficha: se abre su historia
-function tocarRama(i){parar();const r=ramas[i],previa=vieneDe(r);
-  if(previa){location.hash=previa.slug;scrollTo({top:0,behavior:quieto.matches?'auto':'smooth'})}
+// Si la especie de la rama tiene ficha, se va directo a su historia; si no, se la muestra acá
+function tocarRama(i){parar();const r=ramas[i],ficha=r.grupo?null:fichaDe(r);
+  if(ficha){location.hash=ficha.slug;scrollTo({top:0,behavior:quieto.matches?'auto':'smooth'})}
   else if(r.grupo){ir(r.desde);$('#ver').click()}else irRama(i)}
 function mover(d){ // avanza o retrocede por la línea en la que se está
   parar();if(!activa)return ir(paso+d);
@@ -268,7 +268,7 @@ function citar(){
 /* ---------- Carga y rutas ---------- */
 const fichas=new Map(); // cada ficha se pide una sola vez
 function pedir(slug){
-  if(!fichas.has(slug))fichas.set(slug,fetch(`data/${slug}.json`).then(r=>{if(!r.ok)throw 0;return r.json()}).catch(e=>{fichas.delete(slug);throw e}));
+  if(!fichas.has(slug))fichas.set(slug,traer(`data/${slug}.json`).then(r=>{if(!r.ok)throw 0;return r.json()}).catch(e=>{fichas.delete(slug);throw e}));
   return fichas.get(slug)}
 async function abrir(slug,uso){
   parar();
@@ -396,9 +396,9 @@ ponerIdioma(idiomaInicial());
 
 const ro=new ResizeObserver(dibujarMapa);ro.observe($('#mapa'));
 (async()=>{
-  try{familias=await(await fetch('data/familias.json')).json()}catch{} // sin este archivo, los colores se calculan
-  try{sitio=await(await fetch('data/sitio.json')).json();citar()}catch{$('#cita-sitio').hidden=true} // sin este archivo no hay cita
-  try{indice=await(await fetch('data/indice.json')).json()}catch{$('#resumen').textContent=T.errorLista;return}
+  try{familias=await(await traer('data/familias.json')).json()}catch{} // sin este archivo, los colores se calculan
+  try{sitio=await(await traer('data/sitio.json')).json();citar()}catch{$('#cita-sitio').hidden=true} // sin este archivo no hay cita
+  try{indice=await(await traer('data/indice.json')).json()}catch{$('#resumen').textContent=T.errorLista;return}
   nombres=nombresIniciales();listarNombres();await abrir(ruta(),usoRuta());
   if(location.hash==='#citar')$('#citar').scrollIntoView({behavior:'instant'})})(); // la escena recién ahora tiene su altura
 }

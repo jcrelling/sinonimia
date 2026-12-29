@@ -28,22 +28,26 @@
  ],
  "cambios": [
   {
-   "anio": "1834",
+   "anio": "1837",
    "tipo": "original",
    "nombre": "Rhea pennata",
    "carril": "R. pennata",
    "estado": "respaldo",
    "autoridad": "Alcide d'Orbigny",
-   "decision": "1834",
+   "decision": {
+    "es": "A más tardar el 27 de febrero de 1837",
+    "en": "No later than February 27, 1837",
+    "pt": "O mais tardar em 27 de fevereiro de 1837"
+   },
    "resumen": {
     "es": "D'Orbigny le da nombre al ñandú de la Patagonia, en el mismo género que el ñandú grande.",
     "en": "D'Orbigny names the rhea of Patagonia, in the same genus as the larger rhea.",
     "pt": "D'Orbigny dá nome à ema da Patagônia, no mesmo gênero da ema."
    },
    "detalle": {
-    "es": "El nombre está en una nota al pie de su *Voyage dans l'Amérique méridionale*, tomo 2, p. 67. La localidad es el bajo Río Negro. En julio de 1829, en la ensenada del Agua de los Loros, al sur de Carmen de Patagones, d'Orbigny examinó los restos de una comida por zorros y comprobó que tenía plumas hasta la mitad del tarso. No existe un ejemplar tipo.",
-    "en": "The name is in a footnote of his *Voyage dans l'Amérique méridionale*, vol. 2, p. 67. The locality is the lower Río Negro. In July 1829, at the Agua de los Loros cove, south of Carmen de Patagones, d'Orbigny examined the remains of one eaten by foxes and confirmed that its tarsus was feathered halfway down. No type specimen exists.",
-    "pt": "O nome está em uma nota de rodapé de seu *Voyage dans l'Amérique méridionale*, tomo 2, p. 67. A localidade é o baixo Río Negro. Em julho de 1829, na enseada do Agua de los Loros, ao sul de Carmen de Patagones, d'Orbigny examinou os restos de uma comida por raposas e comprovou que tinha penas até a metade do tarso. Não existe um exemplar-tipo."
+    "es": "El nombre está en una nota al pie de su *Voyage dans l'Amérique méridionale*, tomo 2, p. 67. Durante un siglo se lo fechó en 1834, y AviList v2026 todavía da ese año. Dickinson mostró en 2019 que la fecha estaba mal: esa página salió a más tardar el 27 de febrero de 1837. La localidad es el bajo Río Negro. En julio de 1829, en la ensenada del Agua de los Loros, al sur de Carmen de Patagones, d'Orbigny examinó los restos de una comida por zorros y comprobó que tenía plumas hasta la mitad del tarso. No existe un ejemplar tipo.",
+    "en": "The name is in a footnote of his *Voyage dans l'Amérique méridionale*, vol. 2, p. 67. For a century it was dated 1834, and AviList v2026 still gives that year. In 2019 Dickinson showed that the date was wrong: that page came out no later than February 27, 1837. The locality is the lower Río Negro. In July 1829, at the Agua de los Loros cove, south of Carmen de Patagones, d'Orbigny examined the remains of one eaten by foxes and confirmed that its tarsus was feathered halfway down. No type specimen exists.",
+    "pt": "O nome está em uma nota de rodapé de seu *Voyage dans l'Amérique méridionale*, tomo 2, p. 67. Durante um século foi datado de 1834, e o AviList v2026 ainda traz esse ano. Dickinson mostrou em 2019 que a data estava errada: essa página saiu o mais tardar em 27 de fevereiro de 1837. A localidade é o baixo Río Negro. Em julho de 1829, na enseada do Agua de los Loros, ao sul de Carmen de Patagones, d'Orbigny examinou os restos de uma comida por raposas e comprovou que tinha penas até a metade do tarso. Não existe um exemplar-tipo."
    },
    "motivo": {
     "es": "D'Orbigny eligió el nombre por las plumitas que cubren parte de las patas y para distinguirla del ñandú grande. Cuenta que la gente del lugar ya las reconocía como dos aves distintas.",
@@ -79,8 +83,13 @@
      "v": true
     },
     {
-     "t": "d'Orbigny 1834, Voyage dans l'Amérique méridionale, tomo 2, p. 67 (nota 2) y 212",
+     "t": "d'Orbigny 1837, Voyage dans l'Amérique méridionale, tomo 2, p. 67 (nota 2) y 212",
      "u": "https://www.biodiversitylibrary.org/item/163114#page/79/mode/1up",
+     "v": true
+    },
+    {
+     "t": "Dickinson 2019, Zoological Bibliography 5(9): 403-404",
+     "u": "https://www.biodiversitylibrary.org/item/336192",
      "v": true
     }
    ]
@@ -100,9 +109,9 @@
     "pt": "Gould descreve a mesma ave como se fosse nova e a dedica a Charles Darwin, que havia levado o exemplar."
    },
    "detalle": {
-    "es": "El ejemplar venía de Puerto Deseado. Gould lo distinguió del ñandú grande por ser un quinto más chico, por el pico más corto y por los tarsos con plumas debajo de la rodilla. El nombre de d'Orbigny era tres años anterior, pero *darwinii* siguió en uso mucho tiempo: es el que figura en el catálogo de Salvadori de 1895.",
-    "en": "The specimen came from Puerto Deseado. Gould told it apart from the larger rhea because it was one-fifth smaller, had a shorter bill and had feathered tarsi below the knee. D'Orbigny's name was three years older, but *darwinii* stayed in use for a long time: it is the one in Salvadori's 1895 catalogue.",
-    "pt": "O exemplar vinha de Puerto Deseado. Gould o distinguiu da ema por ser um quinto menor, pelo bico mais curto e pelos tarsos com penas abaixo do joelho. O nome de d'Orbigny era três anos anterior, mas *darwinii* continuou em uso por muito tempo: é o que consta no catálogo de Salvadori de 1895."
+    "es": "El ejemplar venía de Puerto Deseado. Gould lo distinguió del ñandú grande por ser un quinto más chico, por el pico más corto y por los tarsos con plumas debajo de la rodilla. Lo presentó el 14 de marzo de 1837, pero esa página no se publicó antes del 21 de noviembre. El nombre de d'Orbigny era unos nueve meses anterior. Aun así, *darwinii* siguió en uso mucho tiempo: es el que figura en el catálogo de Salvadori de 1895.",
+    "en": "The specimen came from Puerto Deseado. Gould told it apart from the larger rhea because it was one-fifth smaller, had a shorter bill and had feathered tarsi below the knee. He presented it on March 14, 1837, but that page was not published before November 21. D'Orbigny's name was about nine months older. Even so, *darwinii* stayed in use for a long time: it is the one in Salvadori's 1895 catalogue.",
+    "pt": "O exemplar vinha de Puerto Deseado. Gould o distinguiu da ema por ser um quinto menor, pelo bico mais curto e pelos tarsos com penas abaixo do joelho. Apresentou-o em 14 de março de 1837, mas essa página não foi publicada antes de 21 de novembro. O nome de d'Orbigny era cerca de nove meses anterior. Mesmo assim, *darwinii* continuou em uso por muito tempo: é o que consta no catálogo de Salvadori de 1895."
    },
    "motivo": {
     "es": "Gould creía que era una especie todavía sin nombre y eligió este para reconocer el aporte de Darwin a la ciencia.",
@@ -113,6 +122,24 @@
     {
      "t": "Gould 1837, Proceedings of the Zoological Society of London, parte 5, p. 35",
      "u": "https://archive.org/details/per_proceedings-of-the-zoological-society-of-londo_proceedings-of-the-zoological-society-o_1837",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Darwin Online, texto de Gould 1837 y fecha de la sesión",
+      "en": "Darwin Online, text of Gould 1837 and date of the meeting",
+      "pt": "Darwin Online, texto de Gould 1837 e data da sessão"
+     },
+     "u": "https://darwin-online.org.uk/converted/Ancillary/1837_rhea_A177.html",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Zoonomen, fechas de entrega de los Proceedings of the Zoological Society of London",
+      "en": "Zoonomen, delivery dates of the Proceedings of the Zoological Society of London",
+      "pt": "Zoonomen, datas de entrega dos Proceedings of the Zoological Society of London"
+     },
+     "u": "http://www.zoonomen.net/cit/jourp.html",
      "v": true
     },
     {

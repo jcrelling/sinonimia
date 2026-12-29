@@ -43,11 +43,10 @@
     "en": "It is in the British Museum's list of birds, and the type specimen is kept there. The name honors the traveler Pentland, who obtained the first specimen. It should not be confused with the Puna Tinamou, *Tinamotis pentlandii*, named after the same person. Many authors wrote *pentlandi*, with a single i.",
     "pt": "Está na lista de aves do Museu Britânico, onde ficou o exemplar-tipo. O nome lembra o viajante Pentland, que conseguiu o primeiro exemplar. Não se deve confundi-la com *Tinamotis pentlandii*, que leva o nome da mesma pessoa. Muitos autores escreveram *pentlandi*, com um só i."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la descripción original, así que no sabemos si el autor explica su decisión.",
-    "en": "We have not opened the original description, so we do not know whether the author explains the decision.",
-    "pt": "Não abrimos a descrição original, por isso não sabemos se o autor explica sua decisão."
+   "motivo": {
+    "es": "Gray la compara con la especie anterior de su lista, que llama *Rhynchotus punctulatus*. Son más o menos del mismo tamaño, pero esta tiene las bandas negras del dorso más anchas y con menos jaspeado rojizo, una línea blanca mucho más angosta en las plumas del dorso y manchas blancas más chicas en las plumas de vuelo. No explica por qué la pone en *Rhynchotus*.",
+    "en": "Gray compares it with the previous species on his list, which he calls *Rhynchotus punctulatus*. They are about the same size, but this one has broader black bands on the back with less rufous marbling, a much narrower white line on the back feathers and smaller white spots on the flight feathers. He does not explain why he places it in *Rhynchotus*.",
+    "pt": "Gray a compara com a espécie anterior da sua lista, que chama de *Rhynchotus punctulatus*. São mais ou menos do mesmo tamanho, mas esta tem as faixas pretas do dorso mais largas e com menos marmoreado avermelhado, uma linha branca muito mais estreita nas penas do dorso e manchas brancas menores nas penas de voo. Não explica por que a coloca em *Rhynchotus*."
    },
    "docs": [
     {
@@ -81,7 +80,7 @@
     {
      "t": "G. R. Gray 1867, List of the specimens of birds in the collection of the British Museum, parte 5, p. 103",
      "u": "https://www.biodiversitylibrary.org/item/62932#page/111/mode/1up",
-     "v": false
+     "v": true
     }
    ]
   },
@@ -99,19 +98,18 @@
     "pt": "Sclater e Salvin criam *Nothoprocta* e a incluem desde o início."
    },
    "detalle": {
-    "es": "La lista de especies del género nuevo está en la p. 153: la de Chile, *ornata*, *pentlandi* y *curvirostris*. Eligieron como modelo a la de Chile.",
-    "en": "The list of species of the new genus is on p. 153: the Chilean one, *ornata*, *pentlandi* and *curvirostris*. They chose the Chilean one as its model.",
-    "pt": "A lista de espécies do gênero novo está na p. 153: a do Chile, *ornata*, *pentlandi* e *curvirostris*. Escolheram como modelo a do Chile."
+    "es": "La lista de especies del género nuevo está en la p. 153: *perdicaria* (la de Chile), *ornata*, *pentlandi* y *curvirostris*. La especie tipo, la que sirve de modelo al género, es *perdicaria* (p. 156).",
+    "en": "The list of species of the new genus is on p. 153: *perdicaria* (the Chilean one), *ornata*, *pentlandi* and *curvirostris*. The type species, which serves as the model for the genus, is *perdicaria* (p. 156).",
+    "pt": "A lista de espécies do gênero novo está na p. 153: *perdicaria* (a do Chile), *ornata*, *pentlandi* e *curvirostris*. A espécie-tipo, que serve de modelo para o gênero, é *perdicaria* (p. 156)."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "Leímos la lista de la p. 153. Falta leer la p. 156, donde los autores definen el género.",
-    "en": "We read the list on p. 153. We have yet to read p. 156, where the authors define the genus.",
-    "pt": "Lemos a lista da p. 153. Falta ler a p. 156, onde os autores definem o gênero."
+   "motivo": {
+    "es": "Presentan a *Nothoprocta* como un género intermedio entre *Rhynchotus* y *Nothura*: por los escudos del tarso se acerca más a *Rhynchotus*, pero lo distinguen por el dedo posterior corto. Es la definición del género; en esa página no hablan de *pentlandii* en particular.",
+    "en": "They present *Nothoprocta* as a genus intermediate between *Rhynchotus* and *Nothura*: the scutes of the tarsus bring it closer to *Rhynchotus*, but the authors distinguish it by its short hind toe. This is the definition of the genus; on that page they do not discuss *pentlandii* in particular.",
+    "pt": "Apresentam *Nothoprocta* como um gênero intermediário entre *Rhynchotus* e *Nothura*: pelos escudos do tarso, aproxima-se mais de *Rhynchotus*, mas o distinguem pelo dedo posterior curto. É a definição do gênero; nessa página não falam de *pentlandii* em particular."
    },
    "docs": [
     {
-     "t": "Sclater & Salvin 1873, Nomenclator avium neotropicalium, p. 153",
+     "t": "Sclater & Salvin 1873, Nomenclator avium neotropicalium, p. 153, 156",
      "u": "https://archive.org/details/Nomenclatoraviu00n",
      "v": true
     },
@@ -142,15 +140,15 @@
     "pt": "Cabanis descreve como outra espécie a ave das serras de Córdoba. Hoje é uma subespécie."
    },
    "detalle": {
-    "es": "El ejemplar venía de la Sierra Chica. En 1889, Sclater comparó un ejemplar enviado por Doering con los del Museo Británico y concluyó que era la misma ave que Gray ya había nombrado. En 1942, Hellmayr y Conover no la reconocían ni como subespecie. La Check-list de 1979 y AviList sí: es la de Córdoba y San Luis. En 1892, Berlepsch le dio otro nombre más, *Nothoprocta moebiusi*, a un ave de Bolivia que resultó ser un juvenil.",
-    "en": "The specimen came from the Sierra Chica. In 1889 Sclater compared a specimen sent by Doering with those in the British Museum and concluded that it was the same bird Gray had already named. In 1942 Hellmayr and Conover did not recognize it even as a subspecies. The 1979 Check-list and AviList do: it is the one from Córdoba and San Luis. In 1892 Berlepsch gave yet another name, *Nothoprocta moebiusi*, to a bird from Bolivia that turned out to be a juvenile.",
-    "pt": "O exemplar vinha da Sierra Chica. Em 1889, Sclater comparou um exemplar enviado por Doering com os do Museu Britânico e concluiu que era a mesma ave que Gray já havia nomeado. Em 1942, Hellmayr e Conover não a reconheciam nem como subespécie. A Check-list de 1979 e o AviList, sim: é a de Córdoba e San Luis. Em 1892, Berlepsch deu mais um nome, *Nothoprocta moebiusi*, a uma ave da Bolívia que era um juvenil."
+    "es": "El ejemplar venía de la Sierra Chica. F. Schulz, del museo zoológico de la Universidad de Córdoba, pidió que la especie se publicara en honor a Adolf Doering. Él la llamaba *Nothura doeringii*; Cabanis la puso en *Nothoprocta*. En 1889, Sclater comparó un ejemplar enviado por Doering con los del Museo Británico y concluyó que era la misma ave que Gray ya había nombrado. En 1942, Hellmayr y Conover no la reconocían ni como subespecie. La Check-list de 1979 y AviList sí: es la de Córdoba y San Luis. En 1892, Berlepsch le dio otro nombre más, *Nothoprocta moebiusi*, a un ave de Bolivia que resultó ser un juvenil.",
+    "en": "The specimen came from the Sierra Chica. F. Schulz, of the zoological museum of the University of Córdoba, asked for the species to be published in honor of Adolf Doering. He called it *Nothura doeringii*; Cabanis placed it in *Nothoprocta*. In 1889 Sclater compared a specimen sent by Doering with those in the British Museum and concluded that it was the same bird Gray had already named. In 1942 Hellmayr and Conover did not recognize it even as a subspecies. The 1979 Check-list and AviList do: it is the one from Córdoba and San Luis. In 1892 Berlepsch gave yet another name, *Nothoprocta moebiusi*, to a bird from Bolivia that turned out to be a juvenile.",
+    "pt": "O exemplar vinha da Sierra Chica. F. Schulz, do museu zoológico da Universidade de Córdoba, pediu que a espécie fosse publicada em homenagem a Adolf Doering. Ele a chamava de *Nothura doeringii*; Cabanis a colocou em *Nothoprocta*. Em 1889, Sclater comparou um exemplar enviado por Doering com os do Museu Britânico e concluiu que era a mesma ave que Gray já havia nomeado. Em 1942, Hellmayr e Conover não a reconheciam nem como subespécie. A Check-list de 1979 e o AviList, sim: é a de Córdoba e San Luis. Em 1892, Berlepsch deu mais um nome, *Nothoprocta moebiusi*, a uma ave da Bolívia que era um juvenil."
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos el trabajo de Cabanis: falta ver por qué la consideró distinta.",
-    "en": "We have not opened Cabanis's paper: it remains to be seen why he considered it different.",
-    "pt": "Não abrimos o trabalho de Cabanis: falta ver por que a considerou diferente."
+    "es": "Cabanis la presenta como especie nueva y la describe en detalle, pero no la compara con otras ni dice en qué se distingue.",
+    "en": "Cabanis presents it as a new species and describes it in detail, but he does not compare it with others or say how it differs.",
+    "pt": "Cabanis a apresenta como espécie nova e a descreve em detalhe, mas não a compara com outras nem diz em que se distingue."
    },
    "docs": [
     {
@@ -187,8 +185,9 @@
      "v": true
     },
     {
-     "t": "Cabanis 1878, Journal für Ornithologie 26, p. 198",
-     "v": false
+     "t": "Cabanis 1878, Journal für Ornithologie 26, p. 198-199",
+     "u": "https://www.biodiversitylibrary.org/part/141512",
+     "v": true
     }
    ]
   },
@@ -253,9 +252,9 @@
     "pt": "Outra ave dos Andes do Peru deixa de ser uma espécie à parte e fica como subespécie."
    },
    "detalle": {
-    "es": "Es *Nothoprocta oustaleti*, descrita en 1901, que Peters todavía listaba como especie en 1931. Hellmayr y Conover incluyeron en ella también a las aves de Ecuador y del norte de Perú, las que Peters llamaba *ambigua*, porque las diferencias les parecieron individuales. Las listas actuales vuelven a separar las dos subespecies.",
-    "en": "It is *Nothoprocta oustaleti*, described in 1901, which Peters still listed as a species in 1931. Hellmayr and Conover also included in it the birds from Ecuador and northern Peru, those Peters called *ambigua*, because the differences seemed individual to them. Current lists separate the two subspecies again.",
-    "pt": "É *Nothoprocta oustaleti*, descrita em 1901, que Peters ainda listava como espécie em 1931. Hellmayr e Conover incluíram nela também as aves do Equador e do norte do Peru, as que Peters chamava de *ambigua*, porque as diferenças lhes pareceram individuais. As listas atuais voltam a separar as duas subespécies."
+    "es": "Es *Nothoprocta oustaleti*, descrita en 1901, que Peters todavía listaba como especie en 1931. Hellmayr y Conover incluyeron en ella también a las aves de Ecuador y del norte de Perú, las que Peters llamaba *ambigua*, porque las diferencias les parecieron individuales. En 1968, Koepcke volvió a separar a *ambigua*: con más ejemplares, sobre todo uno recién cazado en Piura, las diferencias le parecieron considerables. Blake aceptó su conclusión en 1977. Las listas actuales también separan las dos subespecies.",
+    "en": "It is *Nothoprocta oustaleti*, described in 1901, which Peters still listed as a species in 1931. Hellmayr and Conover also included in it the birds from Ecuador and northern Peru, those Peters called *ambigua*, because the differences seemed individual to them. In 1968 Koepcke separated *ambigua* again: with more specimens, above all a freshly shot one from Piura, she found the differences considerable. Blake accepted her conclusion in 1977. Current lists also separate the two subspecies.",
+    "pt": "É *Nothoprocta oustaleti*, descrita em 1901, que Peters ainda listava como espécie em 1931. Hellmayr e Conover incluíram nela também as aves do Equador e do norte do Peru, as que Peters chamava de *ambigua*, porque as diferenças lhes pareceram individuais. Em 1968, Koepcke voltou a separar *ambigua*: com mais exemplares, sobretudo um recém-caçado em Piura, as diferenças lhe pareceram consideráveis. Blake aceitou a conclusão dela em 1977. As listas atuais também separam as duas subespécies."
    },
    "motivo": null,
    "sinMotivo": {
@@ -286,24 +285,34 @@
      },
      "u": "https://explore.avilist.org/",
      "v": true
+    },
+    {
+     "t": "Koepcke 1968, Bonner zoologische Beiträge 19: 225-234 (p. 228)",
+     "u": "https://www.biodiversitylibrary.org/part/119680",
+     "v": true
+    },
+    {
+     "t": "Blake 1977, Manual of Neotropical Birds, vol. 1, p. 60-61",
+     "u": "https://archive.org/details/manualofneotropi0001blak",
+     "v": true
     }
    ]
   },
   {
-   "anio": "antes de 1979",
+   "anio": "antes de 1968",
    "tipo": "lump",
    "nombre": "Nothoprocta pentlandii",
    "carril": "Nothoprocta",
    "estado": "respaldo",
    "autoridad": {
-    "es": "Sin identificar. La referencia más antigua que encontramos es la Check-list de Peters, 2.ª edición",
-    "en": "Not identified. The oldest reference we have found is Peters's Check-list, 2nd edition",
-    "pt": "Não identificada. A referência mais antiga que encontramos é a Check-list de Peters, 2.ª edição"
+    "es": "Sin identificar. La referencia más antigua que encontramos es Koepcke 1968",
+    "en": "Not identified. The oldest reference we have found is Koepcke 1968",
+    "pt": "Não identificada. A referência mais antiga que encontramos é Koepcke 1968"
    },
    "decision": {
-    "es": "Entre 1942 y 1979",
-    "en": "Between 1942 and 1979",
-    "pt": "Entre 1942 e 1979"
+    "es": "Entre 1942 y 1968",
+    "en": "Between 1942 and 1968",
+    "pt": "Entre 1942 e 1968"
    },
    "hermanas": [
     "Nothoprocta fulvescens"
@@ -314,17 +323,22 @@
     "pt": "Soma-se como subespécie uma ave da região de Cusco, no Peru."
    },
    "detalle": {
-    "es": "Berlepsch había descrito a *Nothoprocta fulvescens* en 1902. En 1942, Hellmayr y Conover creían que pertenecía a este grupo, pero no habían visto el ejemplar y la dejaron con un signo de pregunta. En la Check-list de 1979 ya figura como *N. pentlandii fulvescens*.",
-    "en": "Berlepsch had described *Nothoprocta fulvescens* in 1902. In 1942 Hellmayr and Conover thought it belonged to this group, but they had not seen the specimen and left it with a question mark. In the 1979 Check-list it already appears as *N. pentlandii fulvescens*.",
-    "pt": "Berlepsch havia descrito *Nothoprocta fulvescens* em 1902. Em 1942, Hellmayr e Conover achavam que pertencia a este grupo, mas não haviam visto o exemplar e a deixaram com um ponto de interrogação. Na Check-list de 1979 já consta como *N. pentlandii fulvescens*."
+    "es": "Berlepsch había descrito a *Nothoprocta fulvescens* en 1902. En 1942, Hellmayr y Conover creían que pertenecía a este grupo, pero no habían visto el ejemplar y la dejaron con un signo de pregunta. En 1968, Koepcke ya la trata como una subespecie conocida, parecida a *oustaleti* en tamaño y color, aunque algo más oscura por debajo. Blake en 1977 y la Check-list de 1979 también la listan como *N. pentlandii fulvescens*.",
+    "en": "Berlepsch had described *Nothoprocta fulvescens* in 1902. In 1942 Hellmayr and Conover thought it belonged to this group, but they had not seen the specimen and left it with a question mark. In 1968 Koepcke already treats it as a known subspecies, similar to *oustaleti* in size and color, though somewhat darker below. Blake in 1977 and the 1979 Check-list also list it as *N. pentlandii fulvescens*.",
+    "pt": "Berlepsch havia descrito *Nothoprocta fulvescens* em 1902. Em 1942, Hellmayr e Conover achavam que pertencia a este grupo, mas não haviam visto o exemplar e a deixaram com um ponto de interrogação. Em 1968, Koepcke já a trata como uma subespécie conhecida, parecida com *oustaleti* em tamanho e cor, embora um pouco mais escura por baixo. Blake em 1977 e a Check-list de 1979 também a listam como *N. pentlandii fulvescens*."
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "Falta saber quién la unió, cuándo y por qué.",
-    "en": "It remains to be known who lumped it, when and why.",
-    "pt": "Falta saber quem a uniu, quando e por quê."
+    "es": "Falta saber quién la unió, cuándo y por qué. Ni Koepcke ni Blake lo dicen.",
+    "en": "It remains to be known who lumped it, when and why. Neither Koepcke nor Blake says so.",
+    "pt": "Falta saber quem a uniu, quando e por quê. Nem Koepcke nem Blake o dizem."
    },
    "docs": [
+    {
+     "t": "Koepcke 1968, Bonner zoologische Beiträge 19: 225-234 (p. 226, 228-229)",
+     "u": "https://www.biodiversitylibrary.org/part/119680",
+     "v": true
+    },
     {
      "t": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 39",
      "u": "https://archive.org/details/checklistofbirds12pete",
@@ -342,6 +356,11 @@
     {
      "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 25",
      "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": "Blake 1977, Manual of Neotropical Birds, vol. 1, p. 61",
+     "u": "https://archive.org/details/manualofneotropi0001blak",
      "v": true
     }
    ]
