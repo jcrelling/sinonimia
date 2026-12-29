@@ -34,7 +34,6 @@
    "estado": "respaldo",
    "autoridad": "Coenraad Jacob Temminck",
    "decision": "1815",
-   "ebird": null,
    "resumen": {
     "es": "Temminck la describe a partir del «Ynambú-guazú» de Azara.",
     "en": "Temminck describes it from Azara's “Ynambú-guazú”.",
@@ -96,7 +95,6 @@
    "estado": "respaldo",
    "autoridad": "Johann Baptist von Spix",
    "decision": "1825",
-   "ebird": null,
    "resumen": {
     "es": "Spix crea el género *Rhynchotus*, pero nombra al ave como si fuera nueva.",
     "en": "Spix creates the genus *Rhynchotus*, but names the bird as if it were new.",
@@ -138,7 +136,6 @@
    "estado": "respaldo",
    "autoridad": "Johann Georg Wagler",
    "decision": "1827",
-   "ebird": null,
    "resumen": {
     "es": "Wagler junta el género de Spix con el nombre de Temminck. Es el que se usa hoy.",
     "en": "Wagler combines Spix's genus with Temminck's name. It is the one used today.",
@@ -184,7 +181,6 @@
    "estado": "respaldo",
    "autoridad": "Alfred Laubmann",
    "decision": "1930",
-   "ebird": null,
    "hermanas": [
     "Rhynchotus maculicollis"
    ],
@@ -250,10 +246,10 @@
     "en": "SACC: proposal of October 4, 2000, passed; the approval date is missing",
     "pt": "SACC: proposta de 4 de outubro de 2000, aprovada; falta a data de aprovação"
    },
-   "ebird": {
-    "es": "Anterior a los informes de eBird; Clements, diciembre de 2008",
-    "en": "Before the eBird reports; Clements, December 2008",
-    "pt": "Anterior aos informes do eBird; Clements, dezembro de 2008"
+   "entrada": {
+    "es": "Clements, diciembre de 2008",
+    "en": "Clements, December 2008",
+    "pt": "Clements, dezembro de 2008"
    },
    "hermanas": [
     "Rhynchotus maculicollis"

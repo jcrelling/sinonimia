@@ -32,7 +32,6 @@
    "estado": "respaldo",
    "autoridad": "George Robert Gray",
    "decision": "1867",
-   "ebird": null,
    "resumen": {
     "es": "Gray la nombra en el catálogo del Museo Británico, con un ejemplar que Darwin había cazado en Bahía Blanca.",
     "en": "Gray names it in the British Museum's catalogue, from a specimen Darwin had collected at Bahía Blanca.",
@@ -87,7 +86,6 @@
    "estado": "respaldo",
    "autoridad": "Alfred Laubmann",
    "decision": "1934",
-   "ebird": null,
    "hermanas": [
     "Nothura darwinii"
    ],
@@ -140,7 +138,6 @@
    "estado": "respaldo",
    "autoridad": "Boardman Conover",
    "decision": "1950",
-   "ebird": null,
    "hermanas": [
     "Nothura maculosa"
    ],

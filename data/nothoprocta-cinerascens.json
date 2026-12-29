@@ -32,7 +32,6 @@
    "estado": "respaldo",
    "autoridad": "Hermann Burmeister",
    "decision": "1860",
-   "ebird": null,
    "resumen": {
     "es": "Burmeister la describe con aves de Tucumán y la ubica en *Nothura*, el género del inambú campestre.",
     "en": "Burmeister describes it from birds from Tucumán and places it in *Nothura*, the genus of the Spotted Nothura.",
@@ -82,7 +81,6 @@
    "estado": "respaldo",
    "autoridad": "Jean Cabanis",
    "decision": "1878",
-   "ebird": null,
    "resumen": {
     "es": "Pasa a *Nothoprocta* y toma el nombre que lleva hoy.",
     "en": "It moves to *Nothoprocta* and takes the name it bears today.",
@@ -139,10 +137,10 @@
    "estado": "respaldo",
    "autoridad": "Sara Bertelli, Francisca Almeida & Norberto Giannini",
    "decision": "2025",
-   "ebird": {
-    "es": "Sin cambios: eBird v2026 usa Nothoprocta cinerascens",
-    "en": "No change: eBird v2026 uses Nothoprocta cinerascens",
-    "pt": "Sem mudanças: o eBird v2026 usa Nothoprocta cinerascens"
+   "entrada": {
+    "es": "No entró: AviList v2026 y eBird v2026 mantienen *Nothoprocta cinerascens*",
+    "en": "Not adopted: AviList v2026 and eBird v2026 keep *Nothoprocta cinerascens*",
+    "pt": "Não entrou: AviList v2026 e eBird v2026 mantêm *Nothoprocta cinerascens*"
    },
    "resumen": {
     "es": "Un estudio de parentesco propone un género nuevo solo para esta especie. AviList, eBird y el SACC no lo adoptaron hasta ahora.",

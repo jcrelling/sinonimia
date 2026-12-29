@@ -39,7 +39,6 @@
    "estado": "respaldo",
    "autoridad": "Martin Lichtenstein",
    "decision": "1819",
-   "ebird": null,
    "resumen": {
     "es": "Lichtenstein le pone nombre a un pato con cresta que ya habían descrito Marcgrave en Brasil y Azara en el Paraguay.",
     "en": "Lichtenstein names a crested duck that Marcgrave had already described in Brazil and Azara in Paraguay.",
@@ -96,7 +95,6 @@
    "estado": "respaldo",
    "autoridad": "Thomas Campbell Eyton",
    "decision": "1838",
-   "ebird": null,
    "resumen": {
     "es": "Eyton crea el género *Sarkidiornis*, pero usa para esta ave un nombre que era de otro pato.",
     "en": "Eyton creates the genus *Sarkidiornis*, but uses for this bird a name that belonged to another duck.",
@@ -147,7 +145,6 @@
    "estado": "respaldo",
    "autoridad": "Philip Lutley Sclater & Osbert Salvin",
    "decision": "1876",
-   "ebird": null,
    "resumen": {
     "es": "El ave sudamericana queda en *Sarkidiornis* con el nombre de Lichtenstein.",
     "en": "The South American bird is placed in *Sarkidiornis* with Lichtenstein's name.",
@@ -199,7 +196,6 @@
    "estado": "respaldo",
    "autoridad": "Hermann von Ihering & Rodolpho von Ihering",
    "decision": "1907",
-   "ebird": null,
    "resumen": {
     "es": "Los Ihering le ponen un nombre nuevo, porque los anteriores ya se usaban para otras aves. Es el que lleva hoy.",
     "en": "The Iherings give it a new name, because the earlier ones were already in use for other birds. It is the one it bears today.",
@@ -259,7 +255,6 @@
    "estado": "respaldo",
    "autoridad": "Jean Delacour & Ernst Mayr",
    "decision": "1945",
-   "ebird": null,
    "hermanas": [
     "Sarkidiornis sylvicola"
    ],
@@ -335,10 +330,10 @@
     "en": "August 2018",
     "pt": "Agosto de 2018"
    },
-   "ebird": {
-    "es": "v2018, agosto de 2018",
-    "en": "v2018, August 2018",
-    "pt": "v2018, agosto de 2018"
+   "entrada": {
+    "es": "eBird/Clements v2018, agosto de 2018",
+    "en": "eBird/Clements v2018, August 2018",
+    "pt": "eBird/Clements v2018, agosto de 2018"
    },
    "hermanas": [
     "Sarkidiornis melanotos"

@@ -34,7 +34,6 @@
    "estado": "respaldo",
    "autoridad": "Isidore Geoffroy Saint-Hilaire",
    "decision": "1832",
-   "ebird": null,
    "resumen": {
     "es": "Geoffroy Saint-Hilaire crea para esta ave el género *Eudromia* y le da el nombre que lleva hoy.",
     "en": "Geoffroy Saint-Hilaire creates the genus *Eudromia* for this bird and gives it the name it bears today.",
@@ -94,7 +93,6 @@
    "estado": "respaldo",
    "autoridad": "Philip Lutley Sclater & Osbert Salvin",
    "decision": "1873",
-   "ebird": null,
    "resumen": {
     "es": "Sclater y Salvin le cambian el nombre al género porque se parecía demasiado al de un chorlo.",
     "en": "Sclater and Salvin rename the genus because it was too similar to that of a plover.",
@@ -135,7 +133,6 @@
    "estado": "respaldo",
    "autoridad": "Robert Ridgway",
    "decision": "1884",
-   "ebird": null,
    "resumen": {
     "es": "Ridgway reemplaza el reemplazo: el género pasa a llamarse *Calopezus*.",
     "en": "Ridgway replaces the replacement: the genus is now called *Calopezus*.",
@@ -181,7 +178,6 @@
    "estado": "respaldo",
    "autoridad": "Charles Chubb",
    "decision": "1919",
-   "ebird": null,
    "hermanas": [
     "Calopezus formosus"
    ],
@@ -251,7 +247,6 @@
    "estado": "respaldo",
    "autoridad": "James L. Peters",
    "decision": "1931",
-   "ebird": null,
    "resumen": {
     "es": "El género vuelve a su nombre original, *Eudromia*.",
     "en": "The genus returns to its original name, *Eudromia*.",
@@ -297,7 +292,6 @@
    "estado": "respaldo",
    "autoridad": "Claës Christian Olrog",
    "decision": "1959",
-   "ebird": null,
    "hermanas": [
     "Eudromia formosa"
    ],

@@ -33,7 +33,6 @@
 "estado":"respaldo",
 "autoridad":"Johann Friedrich Naumann",
 "decision":"1823",
-"ebird":null,
 "resumen":{
  "es":"Naumann le pone nombre en una tabla comparativa y la ubica en Bahía, Brasil.",
  "en":"Naumann names it in a comparison table and places it in Bahia, Brazil.",
@@ -55,7 +54,6 @@
 "estado":"respaldo",
 "autoridad":"Harry C. Oberholser",
 "decision":"1904",
-"ebird":null,
 "resumen":{
  "es":"La primera revisión del género la mantiene como especie propia.",
  "en":"The first revision of the genus keeps it as its own species.",
@@ -79,10 +77,6 @@
  "es":"29 de marzo de 1957",
  "en":"March 29, 1957",
  "pt":"29 de março de 1957"},
-"ebird":{
- "es":"eBird la usó así hasta octubre de 2024",
- "en":"eBird used it this way until October 2024",
- "pt":"O eBird a usou assim até outubro de 2024"},
 "hermanas":["Troglodytes musculus", "Troglodytes brunneicollis"],
 "resumen":{
  "es":"La ratona del sur se une con la del norte y pierde su nombre propio.",
@@ -108,10 +102,10 @@
  "en":"Robb Brumfield and Angelo Capparella",
  "pt":"Robb Brumfield e Angelo Capparella"},
 "decision":"1996",
-"ebird":{
- "es":"No entró: eBird la mantuvo en T. aedon hasta 2024",
- "en":"Not adopted: eBird kept it in T. aedon until 2024",
- "pt":"Não entrou: o eBird a manteve em T. aedon até 2024"},
+"entrada":{
+ "es":"No entró: eBird/Clements la mantuvo en *T. aedon* hasta 2024",
+ "en":"Not adopted: eBird/Clements kept it in *T. aedon* until 2024",
+ "pt":"Não entrou: o eBird/Clements a manteve em *T. aedon* até 2024"},
 "resumen":{
  "es":"Un estudio genético propone volver a separarla. La lista de Clements no lo hace hasta 2024.",
  "en":"A genetic study proposes splitting it again. The Clements list does not do so until 2024.",
@@ -138,10 +132,10 @@
  "es":"NACC: publicado el 19 de julio de 2024",
  "en":"NACC: published July 19, 2024",
  "pt":"NACC: publicado em 19 de julho de 2024"},
-"ebird":{
- "es":"v2024, 22 de octubre de 2024",
- "en":"v2024, October 22, 2024",
- "pt":"v2024, 22 de outubro de 2024"},
+"entrada":{
+ "es":"eBird/Clements v2024, 22 de octubre de 2024",
+ "en":"eBird/Clements v2024, October 22, 2024",
+ "pt":"eBird/Clements v2024, 22 de outubro de 2024"},
 "hermanas":["Troglodytes aedon", "Troglodytes beani", "Troglodytes martinicensis", "Troglodytes mesoleucus", "Troglodytes musicus", "Troglodytes grenadensis"],
 "resumen":{
  "es":"Una especie se separa en siete. La nuestra recupera su nombre de 1823.",
@@ -166,10 +160,6 @@
  "es":"Propuesta de mayo de 2025, aprobada el 29 de septiembre de 2025",
  "en":"Proposal from May 2025, passed on September 29, 2025",
  "pt":"Proposta de maio de 2025, aprovada em 29 de setembro de 2025"},
-"ebird":{
- "es":"Sin cambios: eBird ya la había separado",
- "en":"No change: eBird had already split it",
- "pt":"Sem mudanças: o eBird já a havia separado"},
 "resumen":{
  "es":"El comité sudamericano aprueba la misma separación.",
  "en":"The South American committee approves the same split.",

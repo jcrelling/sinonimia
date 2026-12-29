@@ -33,7 +33,6 @@
    "estado": "respaldo",
    "autoridad": "Carl Linnaeus",
    "decision": "1758",
-   "ebird": null,
    "resumen": {
     "es": "Linnaeus le da su primer nombre científico y lo ubica en *Struthio*, el género del avestruz.",
     "en": "Linnaeus gives it its first scientific name and places it in *Struthio*, the genus of the ostrich.",
@@ -85,7 +84,6 @@
    "estado": "respaldo",
    "autoridad": "Carl Linnaeus",
    "decision": "1766",
-   "ebird": null,
    "resumen": {
     "es": "Linnaeus le cambia el nombre a su propia especie. El primero, *americanus*, terminó imponiéndose.",
     "en": "Linnaeus renames his own species. The first name, *americanus*, ended up prevailing.",
@@ -131,7 +129,6 @@
    "estado": "respaldo",
    "autoridad": "John Latham",
    "decision": "1790",
-   "ebird": null,
    "resumen": {
     "es": "Latham lo separa del avestruz y usa el nombre completo que lleva hasta hoy.",
     "en": "Latham separates it from the ostrich and uses the full name it still bears today.",
@@ -187,7 +184,6 @@
    "estado": "respaldo",
    "autoridad": "Othmar Reiser",
    "decision": "1925",
-   "ebird": null,
    "hermanas": [
     "Rhea macrorhyncha"
    ],

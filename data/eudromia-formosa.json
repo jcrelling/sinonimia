@@ -38,7 +38,6 @@
     "en": "July 1905",
     "pt": "Julho de 1905"
    },
-   "ebird": null,
    "resumen": {
     "es": "Lillo la describe en Tucumán como especie nueva, en el género que se usaba entonces para las martinetas.",
     "en": "Lillo describes it in Tucumán as a new species, in the genus then used for the crested tinamous.",
@@ -98,7 +97,6 @@
    "estado": "respaldo",
    "autoridad": "Charles Chubb",
    "decision": "1919",
-   "ebird": null,
    "hermanas": [
     "Calopezus formosus"
    ],
@@ -168,7 +166,6 @@
    "estado": "respaldo",
    "autoridad": "James L. Peters",
    "decision": "1931",
-   "ebird": null,
    "resumen": {
     "es": "El género vuelve a su nombre original, *Eudromia*.",
     "en": "The genus returns to its original name, *Eudromia*.",
@@ -214,7 +211,6 @@
    "estado": "respaldo",
    "autoridad": "Claës Christian Olrog",
    "decision": "1959",
-   "ebird": null,
    "hermanas": [
     "Eudromia elegans"
    ],
@@ -290,7 +286,6 @@
    "estado": "respaldo",
    "autoridad": "Claës Christian Olrog",
    "decision": "1959",
-   "ebird": null,
    "hermanas": [
     "Eudromia mira"
    ],

@@ -34,7 +34,6 @@
    "estado": "respaldo",
    "autoridad": "Johann Friedrich Gmelin",
    "decision": "1788",
-   "ebird": null,
    "resumen": {
     "es": "Gmelin le da su primer nombre científico y lo ubica en *Merops*, el género de los abejarucos.",
     "en": "Gmelin gives it its first scientific name and places it in *Merops*, the genus of the bee-eaters.",
@@ -94,7 +93,6 @@
     "en": "1816 (genus) and 1817 (full name)",
     "pt": "1816 (gênero) e 1817 (nome completo)"
    },
-   "ebird": null,
    "resumen": {
     "es": "Vieillot crea para el hornero un género propio, *Furnarius*. El nombre alude a su nido con forma de horno.",
     "en": "Vieillot creates a genus of its own for the hornero, *Furnarius*. The name alludes to its oven-shaped nest.",
@@ -164,7 +162,6 @@
     "en": "1820 (genus)",
     "pt": "1820 (gênero)"
    },
-   "ebird": null,
    "resumen": {
     "es": "Temminck propone otro género para la misma ave. Quedó como sinónimo de *Furnarius*.",
     "en": "Temminck proposes another genus for the same bird. It ended up as a synonym of *Furnarius*.",
@@ -233,7 +230,6 @@
     "pt": "Charles Hellmayr, sozinho e com Auguste Ménégaux"
    },
    "decision": "1906",
-   "ebird": null,
    "hermanas": [
     "Furnarius albogularis"
    ],

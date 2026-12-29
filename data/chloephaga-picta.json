@@ -35,7 +35,6 @@
    "estado": "respaldo",
    "autoridad": "Johann Friedrich Gmelin",
    "decision": "1789",
-   "ebird": null,
    "resumen": {
     "es": "Gmelin la nombra a partir de un ave de la Isla de los Estados que había descrito Latham. En el libro la nombra tres veces.",
     "en": "Gmelin names it from a bird from Staten Island (Isla de los Estados) that Latham had described. In the book he names it three times.",
@@ -97,7 +96,6 @@
    "estado": "respaldo",
    "autoridad": "Thomas Campbell Eyton",
    "decision": "1838",
-   "ebird": null,
    "resumen": {
     "es": "Eyton crea el género *Chloephaga* con esta ave como modelo, pero usa el nombre *magellanica*. Se siguió usando hasta principios del siglo XX.",
     "en": "Eyton creates the genus *Chloephaga* with this bird as its model, but uses the name *magellanica*. It remained in use until the early 20th century.",
@@ -159,7 +157,6 @@
    "estado": "respaldo",
    "autoridad": "Rudolph Amandus Philippi & Luis Landbeck",
    "decision": "1862",
-   "ebird": null,
    "resumen": {
     "es": "Los machos con el pecho rayado de negro se describen como otra especie. Hoy se sabe que son la misma.",
     "en": "Males with black-barred breasts are described as another species. Today they are known to be the same.",
@@ -219,7 +216,6 @@
    "estado": "respaldo",
    "autoridad": "Charles Hellmayr",
    "decision": "1932",
-   "ebird": null,
    "hermanas": [
     "Chloephaga dispar"
    ],
@@ -273,7 +269,6 @@
    "estado": "respaldo",
    "autoridad": "Check-list of Birds of the World",
    "decision": "1979",
-   "ebird": null,
    "resumen": {
     "es": "Se reconocen dos subespecies: *picta* en el continente y *leucoptera* en las Islas Malvinas.",
     "en": "Two subspecies are recognized: *picta* on the mainland and *leucoptera* on the Falkland Islands (Malvinas).",

@@ -36,7 +36,6 @@
    "estado": "respaldo",
    "autoridad": "Johann Georg Wagler",
    "decision": "1827",
-   "ebird": null,
    "resumen": {
     "es": "Wagler la separa del tataupá, con el que se la confundía.",
     "en": "Wagler separates it from the Tataupa Tinamou, with which it was confused.",
@@ -96,7 +95,6 @@
    "estado": "respaldo",
    "autoridad": "Charles Chubb",
    "decision": "1919",
-   "ebird": null,
    "resumen": {
     "es": "Pasa a *Crypturellus*, un género creado en 1914.",
     "en": "It moves to *Crypturellus*, a genus created in 1914.",
@@ -148,7 +146,6 @@
    "estado": "respaldo",
    "autoridad": "Charles Hellmayr",
    "decision": "1929",
-   "ebird": null,
    "resumen": {
     "es": "Algunos autores usan por un tiempo otro nombre de género. No prosperó.",
     "en": "Some authors use another genus name for a while. It did not catch on.",
@@ -209,10 +206,10 @@
     "en": "Published in 2025. SACC rejected it between December 2025 and March 2, 2026",
     "pt": "Publicado em 2025. O SACC o rejeitou entre dezembro de 2025 e 2 de março de 2026"
    },
-   "ebird": {
-    "es": "Sin cambios: eBird v2026 usa Crypturellus parvirostris",
-    "en": "No change: eBird v2026 uses Crypturellus parvirostris",
-    "pt": "Sem mudanças: o eBird v2026 usa Crypturellus parvirostris"
+   "entrada": {
+    "es": "No entró: AviList v2026 y eBird v2026 mantienen *Crypturellus parvirostris*",
+    "en": "Not adopted: AviList v2026 and eBird v2026 keep *Crypturellus parvirostris*",
+    "pt": "Não entrou: AviList v2026 e eBird v2026 mantêm *Crypturellus parvirostris*"
    },
    "resumen": {
     "es": "Un estudio propone que todas las especies de *Crypturellus* pasen a llamarse *Tinamus*. El comité sudamericano lo rechazó y las listas siguen igual.",

@@ -33,7 +33,6 @@
 "estado":"respaldo",
 "autoridad":"Louis Pierre Vieillot",
 "decision":"1809",
-"ebird":null,
 "resumen":{
  "es":"Vieillot la describe en su obra sobre las aves de América del Norte. Con ella crea el género *Troglodytes*.",
  "en":"Vieillot describes it in his work on the birds of North America. With it he creates the genus *Troglodytes*.",
@@ -55,7 +54,6 @@
 "estado":"respaldo",
 "autoridad":"Harry C. Oberholser",
 "decision":"1904",
-"ebird":null,
 "resumen":{
  "es":"La primera revisión del género la distingue de la ratona del sur.",
  "en":"The first revision of the genus sets it apart from the southern wren.",
@@ -79,19 +77,15 @@
  "es":"29 de marzo de 1957",
  "en":"March 29, 1957",
  "pt":"29 de março de 1957"},
-"ebird":{
- "es":"eBird la usó así hasta octubre de 2024",
- "en":"eBird used it this way until October 2024",
- "pt":"O eBird a usou assim até outubro de 2024"},
 "hermanas":["Troglodytes musculus", "Troglodytes brunneicollis"],
 "resumen":{
  "es":"Se le suman la ratona del sur y otra de México: pasan a ser una sola especie.",
  "en":"The southern wren and another from Mexico join it: they become a single species.",
  "pt":"Somam-se a ela a corruíra do sul e outra do México: passam a ser uma só espécie."},
 "detalle":{
- "es":"Paynter reunió en *Troglodytes aedon* a *musculus*, del sur, y a *brunneicollis*, de las montañas de México. La especie pasó a abarcar casi toda América.",
- "en":"Paynter brought *musculus*, from the south, and *brunneicollis*, from the mountains of Mexico, into *Troglodytes aedon*. The species came to span almost all of the Americas.",
- "pt":"Paynter reuniu em *Troglodytes aedon* a *musculus*, do sul, e a *brunneicollis*, das montanhas do México. A espécie passou a abranger quase toda a América."},
+ "es":"Paynter reunió en *Troglodytes aedon* a *musculus*, del sur, y a *brunneicollis*, de las montañas de México. La especie pasó a abarcar casi toda América. En eBird figuró así hasta octubre de 2024.",
+ "en":"Paynter brought *musculus*, from the south, and *brunneicollis*, from the mountains of Mexico, into *Troglodytes aedon*. The species came to span almost all of the Americas. eBird listed it this way until October 2024.",
+ "pt":"Paynter reuniu em *Troglodytes aedon* a *musculus*, do sul, e a *brunneicollis*, das montanhas do México. A espécie passou a abranger quase toda a América. No eBird constou assim até outubro de 2024."},
 "motivo":{
  "es":"Paynter no encontró ningún rasgo, solo ni combinado con otros, que separara siempre a *aedon* de *musculus*. También razonó que, si *brunneicollis*, en general más distinta, se cruzaba con *aedon*, había buenos motivos para incluir a *musculus*. Admitió que el caso no estaba demostrado: no se conocían cruzas entre *aedon* y *musculus*.",
  "en":"Paynter found no trait, alone or combined with others, that always separated *aedon* from *musculus*. He also reasoned that, if *brunneicollis*, generally more distinct, interbred with *aedon*, there were good grounds to include *musculus*. He admitted that the case was not proven: no interbreeding between *aedon* and *musculus* was known.",
@@ -110,10 +104,6 @@
  "es":"Marzo de 1998",
  "en":"March 1998",
  "pt":"Março de 1998"},
-"ebird":{
- "es":"Sin cambio de nombre",
- "en":"No name change",
- "pt":"Sem mudança de nome"},
 "resumen":{
  "es":"Se confirma *aedon*, aunque existía un nombre un año más antiguo.",
  "en":"*Aedon* is confirmed, although a name one year older existed.",
@@ -137,10 +127,10 @@
  "es":"19 de noviembre de 2012",
  "en":"November 19, 2012",
  "pt":"19 de novembro de 2012"},
-"ebird":{
- "es":"Actualización de 2013, anunciada el 15 de octubre de 2013",
- "en":"2013 update, announced on October 15, 2013",
- "pt":"Atualização de 2013, anunciada em 15 de outubro de 2013"},
+"entrada":{
+ "es":"Clements, agosto de 2013. eBird, 15 de octubre de 2013",
+ "en":"Clements, August 2013. eBird, October 15, 2013",
+ "pt":"Clements, agosto de 2013. eBird, 15 de outubro de 2013"},
 "hermanas":["Troglodytes cobbi"],
 "resumen":{
  "es":"La ratona de las islas Malvinas se separa y pasa a ser otra especie.",
@@ -168,10 +158,10 @@
  "es":"NACC: publicado el 19 de julio de 2024",
  "en":"NACC: published July 19, 2024",
  "pt":"NACC: publicado em 19 de julho de 2024"},
-"ebird":{
- "es":"v2024, 22 de octubre de 2024",
- "en":"v2024, October 22, 2024",
- "pt":"v2024, 22 de outubro de 2024"},
+"entrada":{
+ "es":"eBird/Clements v2024, 22 de octubre de 2024",
+ "en":"eBird/Clements v2024, October 22, 2024",
+ "pt":"eBird/Clements v2024, 22 de outubro de 2024"},
 "hermanas":["Troglodytes musculus", "Troglodytes beani", "Troglodytes martinicensis", "Troglodytes mesoleucus", "Troglodytes musicus", "Troglodytes grenadensis"],
 "resumen":{
  "es":"Una especie se separa en siete. La del norte conserva el nombre.",

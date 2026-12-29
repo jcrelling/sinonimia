@@ -27,7 +27,6 @@
 "estado":"respaldo",
 "autoridad":"Phillip Parker King",
 "decision":"1828",
-"ebird":null,
 "resumen":{
  "es":"King, un marino británico, la describe con un ejemplar del estrecho de Magallanes.",
  "en":"King, a British naval officer, describes it from a specimen taken in the Strait of Magellan.",
@@ -45,19 +44,15 @@
 "estado":"respaldo",
 "autoridad":"Douglas Siegel-Causey",
 "decision":"1988",
-"ebird":{
- "es":"eBird la tuvo separada desde sus primeras versiones hasta 2024",
- "en":"eBird kept it separate from its first versions until 2024",
- "pt":"O eBird a manteve separada desde as primeiras versões até 2024"},
 "hermanas":["Phalacrocorax bransfieldensis"],
 "resumen":{
  "es":"El cormorán de la Antártida se separa como especie propia.",
  "en":"The Antarctic cormorant is split as its own species.",
  "pt":"O biguá da Antártida se separa como espécie própria."},
 "detalle":{
- "es":"Murphy lo había descrito en 1936 como subespecie, *Phalacrocorax atriceps bransfieldensis*. Siegel-Causey lo trató como especie, en un género aparte llamado *Notocarbo*. Clements lo aceptó como especie desde su 4.ª edición, dentro de *Phalacrocorax*.",
- "en":"Murphy had described it in 1936 as a subspecies, *Phalacrocorax atriceps bransfieldensis*. Siegel-Causey treated it as a species, in a separate genus called *Notocarbo*. Clements has accepted it as a species since its 4th edition, within *Phalacrocorax*.",
- "pt":"Murphy o havia descrito em 1936 como subespécie, *Phalacrocorax atriceps bransfieldensis*. Siegel-Causey o tratou como espécie, em um gênero à parte chamado *Notocarbo*. Clements o aceitou como espécie desde a 4.ª edição, dentro de *Phalacrocorax*."},
+ "es":"Murphy lo había descrito en 1936 como subespecie, *Phalacrocorax atriceps bransfieldensis*. Siegel-Causey lo trató como especie, en un género aparte llamado *Notocarbo*. Clements lo aceptó como especie desde su 4.ª edición, dentro de *Phalacrocorax*. eBird la tuvo separada desde sus primeras versiones hasta 2024.",
+ "en":"Murphy had described it in 1936 as a subspecies, *Phalacrocorax atriceps bransfieldensis*. Siegel-Causey treated it as a species, in a separate genus called *Notocarbo*. Clements has accepted it as a species since its 4th edition, within *Phalacrocorax*. eBird kept it separate from its first versions until 2024.",
+ "pt":"Murphy o havia descrito em 1936 como subespécie, *Phalacrocorax atriceps bransfieldensis*. Siegel-Causey o tratou como espécie, em um gênero à parte chamado *Notocarbo*. Clements o aceitou como espécie desde a 4.ª edição, dentro de *Phalacrocorax*. O eBird a manteve separada desde as primeiras versões até 2024."},
 "motivo":{
  "es":"Siegel-Causey y Lefevre (1989) sostuvieron que se podía diferenciar y que convivía con *atriceps*. Clements dice hoy que eso no se confirmó.",
  "en":"Siegel-Causey and Lefevre (1989) argued that it could be told apart and lived alongside *atriceps*. Clements now says this has not been confirmed.",
@@ -76,19 +71,15 @@
  "es":"Desconocida, 2000 o antes",
  "en":"Unknown, 2000 or earlier",
  "pt":"Desconhecida, 2000 ou antes"},
-"ebird":{
- "es":"Ya figuraba así en las primeras versiones de eBird",
- "en":"Already listed this way in eBird's first versions",
- "pt":"Já constava assim nas primeiras versões do eBird"},
 "hermanas":["Phalacrocorax albiventer"],
 "resumen":{
  "es":"Se le une el cormorán de mejillas negras, *albiventer*, que contaba como otra especie.",
  "en":"The black-cheeked cormorant, *albiventer*, which counted as another species, is lumped into it.",
  "pt":"Une-se a ele o biguá de faces pretas, *albiventer*, que contava como outra espécie."},
 "detalle":{
- "es":"La 3.ª edición de Clements todavía listaba a *Phalacrocorax albiventer* como especie. En la 5.ª, revisada en 2000, ya es una subespecie de *atriceps*. Las dos formas se mezclan en Tierra del Fuego, según Devillers y Terschuren (1978), y Rasmussen (1994) no encontró una barrera reproductiva entre ellas.",
- "en":"The 3rd edition of Clements still listed *Phalacrocorax albiventer* as a species. In the 5th, revised in 2000, it is already a subspecies of *atriceps*. The two forms mix in Tierra del Fuego, according to Devillers and Terschuren (1978), and Rasmussen (1994) found no reproductive barrier between them.",
- "pt":"A 3.ª edição de Clements ainda listava *Phalacrocorax albiventer* como espécie. Na 5.ª, revisada em 2000, já é uma subespécie de *atriceps*. As duas formas se misturam na Terra do Fogo, segundo Devillers e Terschuren (1978), e Rasmussen (1994) não encontrou uma barreira reprodutiva entre elas."},
+ "es":"La 3.ª edición de Clements todavía listaba a *Phalacrocorax albiventer* como especie. En la 5.ª, revisada en 2000, ya es una subespecie de *atriceps*. Las dos formas se mezclan en Tierra del Fuego, según Devillers y Terschuren (1978), y Rasmussen (1994) no encontró una barrera reproductiva entre ellas. Ya figuraba así en las primeras versiones de eBird.",
+ "en":"The 3rd edition of Clements still listed *Phalacrocorax albiventer* as a species. In the 5th, revised in 2000, it is already a subspecies of *atriceps*. The two forms mix in Tierra del Fuego, according to Devillers and Terschuren (1978), and Rasmussen (1994) found no reproductive barrier between them. It was already listed this way in eBird's first versions.",
+ "pt":"A 3.ª edição de Clements ainda listava *Phalacrocorax albiventer* como espécie. Na 5.ª, revisada em 2000, já é uma subespécie de *atriceps*. As duas formas se misturam na Terra do Fogo, segundo Devillers e Terschuren (1978), e Rasmussen (1994) não encontrou uma barreira reprodutiva entre elas. Já constava assim nas primeiras versões do eBird."},
 "motivo":null,
 "sinMotivo":{
  "es":"Hay estudios que apoyan la unión, pero no encontramos el documento que explique por qué la adoptó Clements.",
@@ -105,10 +96,10 @@
  "es":"Sin referencia",
  "en":"No reference",
  "pt":"Sem referência"},
-"ebird":{
- "es":"v2021, agosto de 2021",
- "en":"v2021, August 2021",
- "pt":"v2021, agosto de 2021"},
+"entrada":{
+ "es":"eBird/Clements v2021, agosto de 2021",
+ "en":"eBird/Clements v2021, August 2021",
+ "pt":"eBird/Clements v2021, agosto de 2021"},
 "resumen":{
  "es":"eBird la pasa a *Leucocarbo*. El SACC la mantiene en *Phalacrocorax*.",
  "en":"eBird moves it to *Leucocarbo*. SACC keeps it in *Phalacrocorax*.",
@@ -134,10 +125,10 @@
  "en":"AviList and eBird/Clements",
  "pt":"AviList e eBird/Clements"},
 "decision":"AviList: 2025",
-"ebird":{
- "es":"v2025, octubre de 2025",
- "en":"v2025, October 2025",
- "pt":"v2025, outubro de 2025"},
+"entrada":{
+ "es":"AviList v2025, junio de 2025. eBird/Clements v2025, octubre de 2025",
+ "en":"AviList v2025, June 2025. eBird/Clements v2025, October 2025",
+ "pt":"AviList v2025, junho de 2025. eBird/Clements v2025, outubro de 2025"},
 "hermanas":["Leucocarbo bransfieldensis", "Leucocarbo georgianus", "Leucocarbo melanogenis", "Leucocarbo verrucosus", "Leucocarbo nivalis", "Leucocarbo purpurascens"],
 "resumen":{
  "es":"Siete especies pasan a ser una. El cormorán antártico, separado en 1988, vuelve a unirse.",

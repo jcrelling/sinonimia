@@ -113,7 +113,7 @@ function dibujarMapa(){
     d+=tramo(x1,y1,X(i),y2);partes.push(d)}
   d+=`L${borde} ${Y(via[fin])}`;
   C.forEach((c,i)=>{if(!c.paralelo)return;const y=Y(via[i]),a=X(i)-dx*.62,b=X(i)+dx*.62;
-    s.append(svg('path',{class:'par',d:`M${a} ${y}`+tramo(a,y,X(i),Y(c.carril))+tramo(X(i),Y(c.carril),b,y)}))});
+    s.append(svg('path',{class:'par',d:`M${a} ${y}`+tramo(a,y,X(i),Y(c.carril))+(i<fin?tramo(X(i),Y(c.carril),b,y):'')}))}); // si es el último paso, termina en su punto
   trazar(d,'propia',t=>partes.map((p,i)=>i===fin?t:i?largo(p):0));
 
   L.forEach(k=>{const i=C.findIndex(c=>c.carril===k);if(i<0)return;
@@ -200,8 +200,9 @@ function detallar(){
   if(c.hermanas)izq.append(bloque(T.hermanas[c.tipo],el('p','',...c.hermanas.flatMap((n,i)=>[i?', ':'',el('i','',n),...(c.hermanasHoy?.[n]?[` (${T.hoy} `,el('i','',c.hermanasHoy[n]),')']:[])]))));
   if(c.motivo)izq.append(bloque(T.porque,el('p','',...rico(tr(c.motivo)))));
   if(c.sinMotivo)izq.append(bloque(T.porqueSin,el('p','',...rico(tr(c.sinMotivo)))));
-  if(c.versiones)izq.append(bloque(T.versiones,el('div','versiones',...c.versiones.map(v=>el('div','',el('b','',tr(v.q)),el('p','',...rico(tr(v.t))))))));
-  const datos=el('dl','datos');[[T.quien,tr(c.autoridad)],[T.fecha,tr(c.decision)||T.sinref],[T.enEbird,tr(c.ebird)||T.anteriorEbird]].forEach(([k,v])=>datos.append(el('div','',el('dt','',k),el('dd','',v))));
+  if(c.versiones)izq.append(bloque(T.versiones,el('div','versiones',...c.versiones.map(v=>el('div','',el('b','',...rico(tr(v.q))),el('p','',...rico(tr(v.t))))))));
+  const datos=el('dl','datos');[[T.quien,tr(c.autoridad)],[T.fecha,tr(c.decision)||T.sinref],[T.entrada,tr(c.entrada)]] // si no hay dato de entrada, la fila no aparece
+    .forEach(([k,v])=>v&&datos.append(el('div','',el('dt','',k),el('dd','',...rico(v)))));
   const der=el('div','',datos,bloque(T.documentos,el('ul','',...c.docs.map(d=>{let t=tr(d.t);if(d.u){t=el('a','',t);t.href=d.u;t.target='_blank';t.rel='noopener'}
     return el('li','',t,d.v?null:el('small','',T.citado))}))));
   const pasar=(i,t,clase)=>{if(!C[i])return el('span');const b=el('button',clase,el('small','',t),`${fecha(C[i].anio)}, `,el('span','nom',C[i].nombre));b.type='button';
@@ -258,6 +259,8 @@ async function abrir(slug,uso){
   $('#nota-paralelo').hidden=!esp.cambios.some(c=>c.paralelo);
   $('#nota-ramas').hidden=!esp.cambios.some(c=>c.hermanas);
   $('#nombre').replaceChildren();delete $('#nombre').dataset.n;
+  // la palabra más larga de toda la historia fija el tamaño del nombre, para que no salte de un paso a otro
+  $('#nombre').style.setProperty('--largo',Math.max(...esp.cambios.flatMap(c=>[c.nombre,...c.hermanas??[],...Object.values(c.hermanasHoy??{})]).flatMap(n=>n.split(' ')).map(p=>p.length)));
   paso=0;activa=null;textosFicha();dibujarMapa();
   if(uso&&irUso(uso))return;
   if(quieto.matches)ir(esp.cambios.length-1);else{ir(0,false);reproducir()}}

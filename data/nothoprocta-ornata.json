@@ -34,7 +34,6 @@
    "estado": "respaldo",
    "autoridad": "George Robert Gray",
    "decision": "1867",
-   "ebird": null,
    "resumen": {
     "es": "Gray la describe con aves de Bolivia y la pone en *Rhynchotus*, el género de la colorada.",
     "en": "Gray describes it from birds from Bolivia and places it in *Rhynchotus*, the genus of the Red-winged Tinamou.",
@@ -90,7 +89,6 @@
    "estado": "respaldo",
    "autoridad": "Philip Sclater & Osbert Salvin",
    "decision": "1873",
-   "ebird": null,
    "resumen": {
     "es": "Sclater y Salvin crean *Nothoprocta* y la incluyen desde el principio. Toma el nombre que lleva hoy.",
     "en": "Sclater and Salvin create *Nothoprocta* and include it from the start. It takes the name it bears today.",
@@ -133,7 +131,6 @@
    "estado": "respaldo",
    "autoridad": "Alastair Morrison",
    "decision": "1939",
-   "ebird": null,
    "hermanas": [
     "Nothoprocta branickii"
    ],
@@ -195,7 +192,11 @@
     "en": "SACC: February 14, 2007. Clements: October 2007",
     "pt": "SACC: 14 de fevereiro de 2007. Clements: outubro de 2007"
    },
-   "ebird": null,
+   "entrada": {
+    "es": "Clements, octubre de 2007",
+    "en": "Clements, October 2007",
+    "pt": "Clements, outubro de 2007"
+   },
    "hermanas": [
     "Nothoprocta kalinowskii"
    ],

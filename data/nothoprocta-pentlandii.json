@@ -33,7 +33,6 @@
    "estado": "respaldo",
    "autoridad": "George Robert Gray",
    "decision": "1867",
-   "ebird": null,
    "resumen": {
     "es": "Gray la describe con un ave de los Andes de Bolivia y la pone en *Rhynchotus*, el género de la colorada.",
     "en": "Gray describes it from a bird from the Andes of Bolivia and places it in *Rhynchotus*, the genus of the Red-winged Tinamou.",
@@ -94,7 +93,6 @@
    "estado": "respaldo",
    "autoridad": "Philip Sclater & Osbert Salvin",
    "decision": "1873",
-   "ebird": null,
    "resumen": {
     "es": "Sclater y Salvin crean *Nothoprocta* y la incluyen desde el principio.",
     "en": "Sclater and Salvin create *Nothoprocta* and include it from the start.",
@@ -138,7 +136,6 @@
    "estado": "respaldo",
    "autoridad": "Jean Cabanis",
    "decision": "1878",
-   "ebird": null,
    "resumen": {
     "es": "Cabanis describe como otra especie al ave de las sierras de Córdoba. Hoy es una subespecie.",
     "en": "Cabanis describes the bird of the Córdoba hills as another species. Today it is a subspecies.",
@@ -203,7 +200,6 @@
    "estado": "respaldo",
    "autoridad": "James L. Peters",
    "decision": "1931",
-   "ebird": null,
    "hermanas": [
     "Nothoprocta ambigua"
    ],
@@ -248,7 +244,6 @@
    "estado": "respaldo",
    "autoridad": "Charles Hellmayr & Boardman Conover",
    "decision": "1942",
-   "ebird": null,
    "hermanas": [
     "Nothoprocta oustaleti"
    ],
@@ -310,7 +305,6 @@
     "en": "Between 1942 and 1979",
     "pt": "Entre 1942 e 1979"
    },
-   "ebird": null,
    "hermanas": [
     "Nothoprocta fulvescens"
    ],

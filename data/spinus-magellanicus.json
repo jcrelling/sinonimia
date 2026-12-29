@@ -30,7 +30,6 @@
 "estado":"respaldo",
 "autoridad":"Louis Pierre Vieillot",
 "decision":"1805",
-"ebird":null,
 "resumen":{
  "es":"Vieillot la describe y la ubica en *Fringilla*, el género de los pinzones.",
  "en":"Vieillot describes it and places it in *Fringilla*, the genus of the chaffinches.",
@@ -48,7 +47,6 @@
 "estado":"respaldo",
 "autoridad":"Charles Hellmayr",
 "decision":"1938",
-"ebird":null,
 "resumen":{
  "es":"Para 1938, los cabecitanegras de América ya se clasifican en *Spinus*.",
  "en":"By 1938, the siskins of the Americas are already classified in *Spinus*.",
@@ -69,7 +67,6 @@
  "en":"Howell, Paynter and Rand",
  "pt":"Howell, Paynter e Rand"},
 "decision":"1968",
-"ebird":null,
 "resumen":{
  "es":"*Spinus* se une a *Carduelis*, un género mucho más amplio.",
  "en":"*Spinus* is merged into *Carduelis*, a much broader genus.",
@@ -93,10 +90,10 @@
  "en":"Clements, the list eBird uses",
  "pt":"Clements, a lista que o eBird usa"},
 "decision":null,
-"ebird":{
- "es":"Revisiones de 2009 de Clements, 6.ª edición",
- "en":"2009 revisions of Clements, 6th edition",
- "pt":"Revisões de 2009 de Clements, 6.ª edição"},
+"entrada":{
+ "es":"Clements, revisiones de 2009 (6.ª edición)",
+ "en":"Clements, 2009 revisions (6th edition)",
+ "pt":"Clements, revisões de 2009 (6.ª edição)"},
 "resumen":{
  "es":"La lista que usa eBird recupera *Spinus*. El nombre no volvió a cambiar ahí.",
  "en":"The list eBird uses brings back *Spinus*. The name has not changed there since.",
@@ -122,10 +119,10 @@
  "es":"1 de agosto de 2011",
  "en":"August 1, 2011",
  "pt":"1.º de agosto de 2011"},
-"ebird":{
- "es":"Nunca entró en eBird",
- "en":"Never entered eBird",
- "pt":"Nunca entrou no eBird"},
+"entrada":{
+ "es":"No entró: eBird/Clements mantuvo *Spinus magellanicus*",
+ "en":"Not adopted: eBird/Clements kept *Spinus magellanicus*",
+ "pt":"Não entrou: o eBird/Clements manteve *Spinus magellanicus*"},
 "resumen":{
  "es":"El comité sudamericano elige otro género, *Sporagra*. eBird no lo sigue.",
  "en":"The South American committee chooses another genus, *Sporagra*. eBird does not follow.",
@@ -149,10 +146,6 @@
  "es":"9 de enero de 2016",
  "en":"January 9, 2016",
  "pt":"9 de janeiro de 2016"},
-"ebird":{
- "es":"Sin cambios: eBird ya usaba Spinus",
- "en":"No change: eBird already used Spinus",
- "pt":"Sem mudanças: o eBird já usava Spinus"},
 "resumen":{
  "es":"El SACC también vuelve a *Spinus*. Las dos listas coinciden otra vez.",
  "en":"SACC also returns to *Spinus*. The two lists agree again.",

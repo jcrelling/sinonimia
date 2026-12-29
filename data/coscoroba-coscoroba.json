@@ -36,7 +36,6 @@
    "estado": "respaldo",
    "autoridad": "Juan Ignacio Molina",
    "decision": "1782",
-   "ebird": null,
    "resumen": {
     "es": "Molina lo describe en su historia natural de Chile y usa el nombre local como nombre científico.",
     "en": "Molina describes it in his natural history of Chile and uses the local name as the scientific name.",
@@ -92,7 +91,6 @@
    "estado": "respaldo",
    "autoridad": "Louis Pierre Vieillot",
    "decision": "1816",
-   "ebird": null,
    "resumen": {
     "es": "Vieillot le da otro nombre a partir del «Ganso blanco» de Azara. Se lo considera un ganso.",
     "en": "Vieillot gives it another name from Azara's “Ganso blanco”. It is taken for a goose.",
@@ -143,7 +141,6 @@
    "estado": "respaldo",
    "autoridad": "George Robert Gray & David William Mitchell",
    "decision": "1844",
-   "ebird": null,
    "resumen": {
     "es": "Pasa al género de los cisnes y conserva el nombre de Molina.",
     "en": "It moves to the swan genus and keeps Molina's name.",
@@ -191,7 +188,6 @@
    "estado": "respaldo",
    "autoridad": "Ludwig Reichenbach",
    "decision": "1853",
-   "ebird": null,
    "resumen": {
     "es": "Reichenbach crea el género *Coscoroba* solo para esta ave, pero la llama *candida*.",
     "en": "Reichenbach creates the genus *Coscoroba* for this bird alone, but calls it *candida*.",
@@ -248,7 +244,6 @@
    "estado": "respaldo",
    "autoridad": "Leonhard Stejneger",
    "decision": "1885",
-   "ebird": null,
    "resumen": {
     "es": "Se juntan el género de Reichenbach y el nombre de Molina. El resultado es el nombre actual, con la misma palabra dos veces.",
     "en": "Reichenbach's genus and Molina's name are brought together. The result is the current name, with the same word twice.",

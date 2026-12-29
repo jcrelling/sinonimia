@@ -33,7 +33,6 @@
    "estado": "respaldo",
    "autoridad": "Juan Ignacio Molina",
    "decision": "1782",
-   "ebird": null,
    "resumen": {
     "es": "Molina la describe con aves del mar de Chiloé. El macho es blanco y la hembra, negra.",
     "en": "Molina describes it from birds of the sea around Chiloé. The male is white and the female black.",
@@ -84,7 +83,6 @@
    "estado": "respaldo",
    "autoridad": "Johann Friedrich Gmelin",
    "decision": "1789",
-   "ebird": null,
    "resumen": {
     "es": "Gmelin la nombra de nuevo a partir de aves de Tierra del Fuego. Ese nombre se usó durante todo el siglo XIX.",
     "en": "Gmelin names it again from birds from Tierra del Fuego. That name was used throughout the 19th century.",
@@ -141,7 +139,6 @@
    "estado": "respaldo",
    "autoridad": "James Francis Stephens",
    "decision": "1824",
-   "ebird": null,
    "resumen": {
     "es": "Pasa a *Bernicla*, un género de gansos, con el nombre de Gmelin.",
     "en": "It moves to *Bernicla*, a genus of geese, with Gmelin's name.",
@@ -192,7 +189,6 @@
    "estado": "respaldo",
    "autoridad": "Tommaso Salvadori",
    "decision": "1895",
-   "ebird": null,
    "resumen": {
     "es": "Vuelve el nombre de Molina, dentro del género de los cauquenes. Es el que lleva hoy.",
     "en": "Molina's name returns, within the genus of the sheldgeese. It is the one it bears today.",
@@ -244,7 +240,6 @@
    "estado": "respaldo",
    "autoridad": "John C. Phillips",
    "decision": "1916",
-   "ebird": null,
    "resumen": {
     "es": "Las aves de las Islas Malvinas se separan como subespecie, *malvinarum*.",
     "en": "The birds of the Falkland Islands (Malvinas) are separated as a subspecies, *malvinarum*.",

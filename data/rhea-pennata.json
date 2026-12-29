@@ -35,7 +35,6 @@
    "estado": "respaldo",
    "autoridad": "Alcide d'Orbigny",
    "decision": "1834",
-   "ebird": null,
    "resumen": {
     "es": "D'Orbigny le da nombre al ñandú de la Patagonia, en el mismo género que el ñandú grande.",
     "en": "D'Orbigny names the rhea of Patagonia, in the same genus as the larger rhea.",
@@ -95,7 +94,6 @@
    "estado": "respaldo",
    "autoridad": "John Gould",
    "decision": "1837",
-   "ebird": null,
    "resumen": {
     "es": "Gould describe la misma ave como si fuera nueva y se la dedica a Charles Darwin, que había llevado el ejemplar.",
     "en": "Gould describes the same bird as if it were new and names it after Charles Darwin, who had brought the specimen.",
@@ -141,7 +139,6 @@
    "estado": "respaldo",
    "autoridad": "Charles Chubb",
    "decision": "1913",
-   "ebird": null,
    "resumen": {
     "es": "Pasa a un género propio, *Pterocnemia*, separado del ñandú grande.",
     "en": "It moves to a genus of its own, *Pterocnemia*, separate from the larger rhea.",
@@ -202,7 +199,6 @@
    "estado": "respaldo",
    "autoridad": "James L. Peters",
    "decision": "1931",
-   "ebird": null,
    "hermanas": [
     "Pterocnemia tarapacensis"
    ],
@@ -252,7 +248,6 @@
    "estado": "respaldo",
    "autoridad": "Charles Sibley, Jon Ahlquist & Burt Monroe",
    "decision": "1990",
-   "ebird": null,
    "resumen": {
     "es": "Vuelve al género *Rhea*, junto al ñandú grande.",
     "en": "It returns to the genus *Rhea*, together with the larger rhea.",
@@ -348,10 +343,10 @@
     "pt": "Josep del Hoyo e Nigel Collar, com a BirdLife International"
    },
    "decision": "2014",
-   "ebird": {
-    "es": "No entró: eBird mantuvo una sola especie",
-    "en": "Not adopted: eBird kept a single species",
-    "pt": "Não entrou: o eBird manteve uma só espécie"
+   "entrada": {
+    "es": "No entró: eBird/Clements mantuvo una sola especie",
+    "en": "Not adopted: eBird/Clements kept a single species",
+    "pt": "Não entrou: o eBird/Clements manteve uma só espécie"
    },
    "hermanas": [
     "Rhea tarapacensis"
@@ -433,10 +428,10 @@
     "en": "SACC: September 29, 2025. AviList decided the opposite on January 19, 2026",
     "pt": "SACC: 29 de setembro de 2025. O AviList decidiu o contrário em 19 de janeiro de 2026"
    },
-   "ebird": {
-    "es": "Sin cambios: eBird v2026 usa Rhea pennata",
-    "en": "No change: eBird v2026 uses Rhea pennata",
-    "pt": "Sem mudanças: o eBird v2026 usa Rhea pennata"
+   "entrada": {
+    "es": "No entró: AviList v2026 y eBird v2026 mantienen *Rhea pennata*",
+    "en": "Not adopted: AviList v2026 and eBird v2026 keep *Rhea pennata*",
+    "pt": "Não entrou: AviList v2026 e eBird v2026 mantêm *Rhea pennata*"
    },
    "resumen": {
     "es": "El comité sudamericano vuelve a ponerlo en un género propio. AviList y eBird lo dejan en *Rhea*.",

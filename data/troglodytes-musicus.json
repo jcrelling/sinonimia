@@ -26,7 +26,6 @@
 "estado":"respaldo",
 "autoridad":"George N. Lawrence",
 "decision":"1878",
-"ebird":null,
 "resumen":{
  "es":"Lawrence la describe con ejemplares de San Vicente, en el Caribe.",
  "en":"Lawrence describes it from specimens from St. Vincent, in the Caribbean.",
@@ -47,7 +46,6 @@
 "estado":"respaldo",
 "autoridad":"Harry C. Oberholser",
 "decision":"1898",
-"ebird":null,
 "resumen":{
  "es":"Oberholser la pasa a *Troglodytes*, el género de las ratonas. Su nombre queda igual al de hoy.",
  "en":"Oberholser moves it to *Troglodytes*, the house wren genus. Its name becomes the one used today.",
@@ -68,7 +66,6 @@
 "estado":"respaldo",
 "autoridad":"Charles E. Hellmayr",
 "decision":"1934",
-"ebird":null,
 "hermanas":["Troglodytes beani", "Troglodytes martinicensis", "Troglodytes rufescens", "Troglodytes guadeloupensis", "Troglodytes mesoleucus", "Troglodytes musicus", "Troglodytes grenadensis"],
 "resumen":{
  "es":"Hellmayr la une con la ratona del sur, junto con otras ratonas de islas. Pierde su nombre propio.",
@@ -93,19 +90,15 @@
  "es":"29 de marzo de 1957",
  "en":"March 29, 1957",
  "pt":"29 de março de 1957"},
-"ebird":{
- "es":"eBird la usó así hasta octubre de 2024",
- "en":"eBird used it this way until October 2024",
- "pt":"O eBird a usou assim até outubro de 2024"},
 "hermanas":["Troglodytes musculus", "Troglodytes brunneicollis"],
 "resumen":{
  "es":"Las ratonas del sur, las de las islas y las del norte pasan a ser una sola especie.",
  "en":"The southern, island and northern wrens become a single species.",
  "pt":"As corruíras do sul, as das ilhas e as do norte passam a ser uma só espécie."},
 "detalle":{
- "es":"Paynter pasó a *Troglodytes aedon* todo el grupo de *musculus*, que ya incluía a esta ratona. En 1960 la incluyó como subespecie en la *Check-list of Birds of the World*.",
- "en":"Paynter moved into *Troglodytes aedon* the whole *musculus* group, which already included this wren. In 1960 he listed it as a subspecies in the *Check-list of Birds of the World*.",
- "pt":"Paynter passou para *Troglodytes aedon* todo o grupo de *musculus*, que já incluía esta corruíra. Em 1960, incluiu-a como subespécie na *Check-list of Birds of the World*."},
+ "es":"Paynter pasó a *Troglodytes aedon* todo el grupo de *musculus*, que ya incluía a esta ratona. En 1960 la incluyó como subespecie en la *Check-list of Birds of the World*. En eBird figuró así hasta octubre de 2024.",
+ "en":"Paynter moved into *Troglodytes aedon* the whole *musculus* group, which already included this wren. In 1960 he listed it as a subspecies in the *Check-list of Birds of the World*. eBird listed it this way until October 2024.",
+ "pt":"Paynter passou para *Troglodytes aedon* todo o grupo de *musculus*, que já incluía esta corruíra. Em 1960, incluiu-a como subespécie na *Check-list of Birds of the World*. No eBird constou assim até outubro de 2024."},
 "motivo":{
  "es":"Paynter no encontró ningún rasgo, solo ni combinado con otros, que separara siempre a *aedon* de *musculus*. También razonó que, si *brunneicollis*, en general más distinta, se cruzaba con *aedon*, había buenos motivos para incluir a *musculus*. Admitió que el caso no estaba demostrado y no analizó por separado a esta ratona.",
  "en":"Paynter found no trait, alone or combined with others, that always separated *aedon* from *musculus*. He also reasoned that, if *brunneicollis*, generally more distinct, interbred with *aedon*, there were good grounds to include *musculus*. He admitted that the case was not proven, and he did not analyze this wren separately.",
@@ -124,10 +117,10 @@
  "es":"NACC: publicado el 19 de julio de 2024",
  "en":"NACC: published July 19, 2024",
  "pt":"NACC: publicado em 19 de julho de 2024"},
-"ebird":{
- "es":"v2024, 22 de octubre de 2024",
- "en":"v2024, October 22, 2024",
- "pt":"v2024, 22 de outubro de 2024"},
+"entrada":{
+ "es":"eBird/Clements v2024, 22 de octubre de 2024",
+ "en":"eBird/Clements v2024, October 22, 2024",
+ "pt":"eBird/Clements v2024, 22 de outubro de 2024"},
 "hermanas":["Troglodytes aedon", "Troglodytes musculus", "Troglodytes beani", "Troglodytes martinicensis", "Troglodytes mesoleucus", "Troglodytes grenadensis"],
 "resumen":{
  "es":"Una especie se separa en siete. Esta recupera su nombre propio.",

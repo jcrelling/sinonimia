@@ -26,7 +26,6 @@
 "estado":"respaldo",
 "autoridad":"Charles Chubb",
 "decision":"1909",
-"ebird":null,
 "resumen":{
  "es":"Chubb la describe con material de las islas Malvinas. Es el mismo nombre que usa hoy.",
  "en":"Chubb describes it from material from the Falkland Islands (Malvinas). It is the same name used today.",
@@ -47,7 +46,6 @@
 "estado":"respaldo",
 "autoridad":"Charles E. Hellmayr",
 "decision":"1921",
-"ebird":null,
 "hermanas":["Troglodytes cobbi"],
 "resumen":{
  "es":"Hellmayr la trata como una forma de la ratona del sur.",
@@ -72,7 +70,6 @@
  "en":"Frank Chapman and Ludlow Griscom",
  "pt":"Frank Chapman e Ludlow Griscom"},
 "decision":"1924",
-"ebird":null,
 "hermanas":["Troglodytes musculus"],
 "resumen":{
  "es":"Una revisión de las ratonas americanas vuelve a tratarla como especie.",
@@ -94,7 +91,6 @@
 "estado":"respaldo",
 "autoridad":"Charles E. Hellmayr",
 "decision":"1934",
-"ebird":null,
 "hermanas":["Troglodytes cobbi"],
 "resumen":{
  "es":"Hellmayr la devuelve a la ratona del sur en su catálogo de las aves de América.",
@@ -119,19 +115,15 @@
  "es":"29 de marzo de 1957",
  "en":"March 29, 1957",
  "pt":"29 de março de 1957"},
-"ebird":{
- "es":"Quedó así hasta la actualización de 2013",
- "en":"It stayed this way until the 2013 update",
- "pt":"Ficou assim até a atualização de 2013"},
 "hermanas":["Troglodytes musculus", "Troglodytes brunneicollis"],
 "resumen":{
  "es":"Las ratonas del sur, las de las islas y las del norte pasan a ser una sola especie.",
  "en":"The southern, island and northern wrens become a single species.",
  "pt":"As corruíras do sul, as das ilhas e as do norte passam a ser uma só espécie."},
 "detalle":{
- "es":"Paynter pasó a *Troglodytes aedon* todo el grupo de *musculus*, sin nombrar a esta ratona. En 1960 la incluyó como subespecie en la *Check-list of Birds of the World*.",
- "en":"Paynter moved the whole *musculus* group into *Troglodytes aedon*, without naming this wren. In 1960 he listed it as a subspecies in the *Check-list of Birds of the World*.",
- "pt":"Paynter passou para *Troglodytes aedon* todo o grupo de *musculus*, sem citar esta corruíra. Em 1960, incluiu-a como subespécie na *Check-list of Birds of the World*."},
+ "es":"Paynter pasó a *Troglodytes aedon* todo el grupo de *musculus*, sin nombrar a esta ratona. En 1960 la incluyó como subespecie en la *Check-list of Birds of the World*. En eBird figuró así hasta la actualización de 2013.",
+ "en":"Paynter moved the whole *musculus* group into *Troglodytes aedon*, without naming this wren. In 1960 he listed it as a subspecies in the *Check-list of Birds of the World*. eBird listed it this way until the 2013 update.",
+ "pt":"Paynter passou para *Troglodytes aedon* todo o grupo de *musculus*, sem citar esta corruíra. Em 1960, incluiu-a como subespécie na *Check-list of Birds of the World*. No eBird constou assim até a atualização de 2013."},
 "motivo":{
  "es":"Paynter no encontró ningún rasgo, solo ni combinado con otros, que separara siempre a *aedon* de *musculus*. También razonó que, si *brunneicollis*, en general más distinta, se cruzaba con *aedon*, había buenos motivos para incluir a *musculus*. Admitió que el caso no estaba demostrado y no analizó por separado a esta ratona.",
  "en":"Paynter found no trait, alone or combined with others, that always separated *aedon* from *musculus*. He also reasoned that, if *brunneicollis*, generally more distinct, interbred with *aedon*, there were good grounds to include *musculus*. He admitted that the case was not proven, and he did not analyze this wren separately.",
@@ -148,10 +140,10 @@
  "en":"David Brewer; Juan Mazar Barnett and Mark Pearman",
  "pt":"David Brewer; Juan Mazar Barnett e Mark Pearman"},
 "decision":"2001",
-"ebird":{
- "es":"No entró: siguió dentro de T. aedon hasta 2013",
- "en":"Not adopted: it stayed within T. aedon until 2013",
- "pt":"Não entrou: continuou dentro de T. aedon até 2013"},
+"entrada":{
+ "es":"No entró: eBird/Clements la mantuvo en *T. aedon* hasta 2013",
+ "en":"Not adopted: eBird/Clements kept it in *T. aedon* until 2013",
+ "pt":"Não entrou: o eBird/Clements a manteve em *T. aedon* até 2013"},
 "resumen":{
  "es":"Un libro sobre las ratonas del mundo y una lista de las aves argentinas la tratan como especie.",
  "en":"A book on the wrens of the world and a checklist of Argentine birds treat it as a species.",
@@ -175,10 +167,10 @@
  "es":"19 de noviembre de 2012",
  "en":"November 19, 2012",
  "pt":"19 de novembro de 2012"},
-"ebird":{
- "es":"Actualización de 2013, anunciada el 15 de octubre de 2013",
- "en":"2013 update, announced on October 15, 2013",
- "pt":"Atualização de 2013, anunciada em 15 de outubro de 2013"},
+"entrada":{
+ "es":"Clements, agosto de 2013. eBird, 15 de octubre de 2013",
+ "en":"Clements, August 2013. eBird, October 15, 2013",
+ "pt":"Clements, agosto de 2013. eBird, 15 de outubro de 2013"},
 "hermanas":["Troglodytes aedon"],
 "resumen":{
  "es":"Se separa de *Troglodytes aedon* y recupera su nombre de 1909.",

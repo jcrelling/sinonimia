@@ -36,7 +36,6 @@
    "estado": "respaldo",
    "autoridad": "Coenraad Jacob Temminck",
    "decision": "1815",
-   "ebird": null,
    "resumen": {
     "es": "Temminck toma el nombre guaraní que había publicado Azara y lo convierte en nombre científico.",
     "en": "Temminck takes the Guaraní name that Azara had published and turns it into a scientific name.",
@@ -97,7 +96,6 @@
    "estado": "respaldo",
    "autoridad": "Martin Lichtenstein",
    "decision": "1823",
-   "ebird": null,
    "resumen": {
     "es": "Pasa a *Crypturus*, el nombre que Illiger había elegido para el grupo de los tinamúes.",
     "en": "It moves to *Crypturus*, the name Illiger had chosen for the tinamou group.",
@@ -150,7 +148,6 @@
    "estado": "respaldo",
    "autoridad": "William Swainson",
    "decision": "1837",
-   "ebird": null,
    "resumen": {
     "es": "Swainson nombra como especie al ave del nordeste de Brasil. Hoy es una subespecie.",
     "en": "Swainson names the bird of northeastern Brazil as a species. Today it is a subspecies.",
@@ -207,7 +204,6 @@
    "estado": "respaldo",
    "autoridad": "Johann Büttikofer",
    "decision": "1896",
-   "ebird": null,
    "resumen": {
     "es": "Un ave de pajarera, supuestamente de la Argentina, se describe como especie nueva. Era un tataupá.",
     "en": "A bird from an aviary, said to come from Argentina, is described as a new species. It was a Tataupa Tinamou.",
@@ -252,7 +248,6 @@
    "estado": "respaldo",
    "autoridad": "Lord Brabourne & Charles Chubb",
    "decision": "1914",
-   "ebird": null,
    "resumen": {
     "es": "Brabourne y Chubb crean *Crypturellus* y eligen a esta especie como modelo del género.",
     "en": "Brabourne and Chubb create *Crypturellus* and choose this species as the model of the genus.",
@@ -313,7 +308,6 @@
     "en": "December 29, 1917",
     "pt": "29 de dezembro de 1917"
    },
-   "ebird": null,
    "resumen": {
     "es": "Chubb le cambia el nombre a su propio género. El nuevo se usó unos años y se abandonó.",
     "en": "Chubb renames his own genus. The new name was used for a few years and then abandoned.",
@@ -368,10 +362,10 @@
     "en": "Published in 2025. SACC rejected it between December 2025 and March 2, 2026",
     "pt": "Publicado em 2025. O SACC o rejeitou entre dezembro de 2025 e 2 de março de 2026"
    },
-   "ebird": {
-    "es": "Sin cambios: eBird v2026 usa Crypturellus tataupa",
-    "en": "No change: eBird v2026 uses Crypturellus tataupa",
-    "pt": "Sem mudanças: o eBird v2026 usa Crypturellus tataupa"
+   "entrada": {
+    "es": "No entró: AviList v2026 y eBird v2026 mantienen *Crypturellus tataupa*",
+    "en": "Not adopted: AviList v2026 and eBird v2026 keep *Crypturellus tataupa*",
+    "pt": "Não entrou: AviList v2026 e eBird v2026 mantêm *Crypturellus tataupa*"
    },
    "resumen": {
     "es": "Un estudio propone que todas las especies de *Crypturellus* pasen a llamarse *Tinamus*. El comité sudamericano lo rechazó y las listas siguen igual.",

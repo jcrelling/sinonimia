@@ -30,7 +30,6 @@
 "estado":"respaldo",
 "autoridad":"Louis Pierre Vieillot",
 "decision":"1817",
-"ebird":null,
 "resumen":{
  "es":"Vieillot la describe como especie y toma el nombre que ya usaba Azara: ñacurutú.",
  "en":"Vieillot describes it as a species, taking the name Azara already used: ñacurutú.",
@@ -54,19 +53,15 @@
  "es":"Desconocida, 1940 o antes",
  "en":"Unknown, 1940 or earlier",
  "pt":"Desconhecida, 1940 ou antes"},
-"ebird":{
- "es":"eBird la usó así hasta octubre de 2026",
- "en":"eBird used it this way until October 2026",
- "pt":"O eBird a usou assim até outubro de 2026"},
 "hermanas":["Strix nacurutu"],
 "resumen":{
  "es":"Queda como subespecie del búho de América del Norte y pasa al género *Bubo*.",
  "en":"It becomes a subspecies of the North American owl and moves to the genus *Bubo*.",
  "pt":"Torna-se subespécie da coruja da América do Norte e passa para o gênero *Bubo*."},
 "detalle":{
- "es":"La lista mundial de Peters ya la registra como *Bubo virginianus nacurutu*; el tomo es de 1940. Es la referencia más antigua encontrada, no necesariamente el año del cambio. En 1958, Traylor todavía reconocía cuatro subespecies en Sudamérica: *magellanicus*, *nacurutu*, *nigrescens* y *deserti*.",
- "en":"Peters's world checklist already lists it as *Bubo virginianus nacurutu*; that volume dates from 1940. It is the oldest reference found, not necessarily the year of the change. In 1958, Traylor still recognized four subspecies in South America: *magellanicus*, *nacurutu*, *nigrescens* and *deserti*.",
- "pt":"A lista mundial de Peters já a registra como *Bubo virginianus nacurutu*; o volume é de 1940. É a referência mais antiga encontrada, não necessariamente o ano da mudança. Em 1958, Traylor ainda reconhecia quatro subespécies na América do Sul: *magellanicus*, *nacurutu*, *nigrescens* e *deserti*."},
+ "es":"La lista mundial de Peters ya la registra como *Bubo virginianus nacurutu*; el tomo es de 1940. Es la referencia más antigua encontrada, no necesariamente el año del cambio. En 1958, Traylor todavía reconocía cuatro subespecies en Sudamérica: *magellanicus*, *nacurutu*, *nigrescens* y *deserti*. En eBird figuró así hasta octubre de 2026.",
+ "en":"Peters's world checklist already lists it as *Bubo virginianus nacurutu*; that volume dates from 1940. It is the oldest reference found, not necessarily the year of the change. In 1958, Traylor still recognized four subspecies in South America: *magellanicus*, *nacurutu*, *nigrescens* and *deserti*. eBird listed it this way until October 2026.",
+ "pt":"A lista mundial de Peters já a registra como *Bubo virginianus nacurutu*; o volume é de 1940. É a referência mais antiga encontrada, não necessariamente o ano da mudança. Em 1958, Traylor ainda reconhecia quatro subespécies na América do Sul: *magellanicus*, *nacurutu*, *nigrescens* e *deserti*. No eBird constou assim até outubro de 2026."},
 "motivo":null,
 "sinMotivo":{
  "es":"No encontramos quién hizo la unión ni cuándo pasó de *Strix* a *Bubo*.",
@@ -83,10 +78,6 @@
  "es":"16 de mayo de 2008, no aprobada",
  "en":"May 16, 2008, not passed",
  "pt":"16 de maio de 2008, não aprovada"},
-"ebird":{
- "es":"Sin cambios",
- "en":"No change",
- "pt":"Sem mudanças"},
 "resumen":{
  "es":"El comité sudamericano rechaza separar al búho del sur, *magellanicus*.",
  "en":"The South American committee declines to split the southern owl, *magellanicus*.",
@@ -110,10 +101,10 @@
  "es":"Octubre de 2022",
  "en":"October 2022",
  "pt":"Outubro de 2022"},
-"ebird":{
- "es":"v2022, octubre de 2022",
- "en":"v2022, October 2022",
- "pt":"v2022, outubro de 2022"},
+"entrada":{
+ "es":"eBird/Clements v2022, octubre de 2022",
+ "en":"eBird/Clements v2022, October 2022",
+ "pt":"eBird/Clements v2022, outubro de 2022"},
 "hermanas":["Bubo magellanicus"],
 "resumen":{
  "es":"Se separa el búho del sur. El ñacurutú sigue unido al de América del Norte.",
@@ -141,10 +132,10 @@
  "es":"SACC: 29 de noviembre de 2025. NACC: 20 de octubre de 2026",
  "en":"SACC: November 29, 2025. NACC: October 20, 2026",
  "pt":"SACC: 29 de novembro de 2025. NACC: 20 de outubro de 2026"},
-"ebird":{
- "es":"v2026, octubre de 2026",
- "en":"v2026, October 2026",
- "pt":"v2026, outubro de 2026"},
+"entrada":{
+ "es":"AviList v2026 y eBird/Clements v2026, octubre de 2026",
+ "en":"AviList v2026 and eBird/Clements v2026, October 2026",
+ "pt":"AviList v2026 e eBird/Clements v2026, outubro de 2026"},
 "hermanas":["Bubo virginianus", "Bubo nigrescens"],
 "resumen":{
  "es":"Vuelve a ser especie, igual que el búho de los Andes del norte, *nigrescens*.",

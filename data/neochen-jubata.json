@@ -40,7 +40,6 @@
    "estado": "respaldo",
    "autoridad": "Johann Baptist von Spix",
    "decision": "1825",
-   "ebird": null,
    "resumen": {
     "es": "Spix lo describe con aves de una isla del río Solimões, en la Amazonia brasileña. Lo toma por un ganso.",
     "en": "Spix describes it from birds from an island in the Solimões river, in the Brazilian Amazon. He takes it for a goose.",
@@ -95,7 +94,6 @@
    "estado": "respaldo",
    "autoridad": "Johann Georg Wagler",
    "decision": "1832",
-   "ebird": null,
    "resumen": {
     "es": "Pasa a compartir género con el ganso del Nilo, de África.",
     "en": "It comes to share a genus with the Egyptian Goose, from Africa.",
@@ -151,7 +149,6 @@
    "estado": "respaldo",
    "autoridad": "Leonhard Stejneger",
    "decision": "1885",
-   "ebird": null,
    "resumen": {
     "es": "Cambia el nombre del género que comparte con el ganso del Nilo.",
     "en": "The genus it shares with the Egyptian Goose changes its name.",
@@ -216,7 +213,6 @@
    "estado": "respaldo",
    "autoridad": "Harry C. Oberholser",
    "decision": "1918",
-   "ebird": null,
    "resumen": {
     "es": "Oberholser lo separa del ganso africano y crea para él un género propio, *Neochen*, «ganso nuevo».",
     "en": "Oberholser separates it from the African goose and creates a genus of its own for it, *Neochen*, “new goose”.",
@@ -271,10 +267,10 @@
     "en": "December 2, 2014",
     "pt": "2 de dezembro de 2014"
    },
-   "ebird": {
-    "es": "v2015, agosto de 2015",
-    "en": "v2015, August 2015",
-    "pt": "v2015, agosto de 2015"
+   "entrada": {
+    "es": "eBird/Clements v2015, agosto de 2015",
+    "en": "eBird/Clements v2015, August 2015",
+    "pt": "eBird/Clements v2015, agosto de 2015"
    },
    "resumen": {
     "es": "El comité sudamericano la junta con la guayata, de los Andes, en un género para las dos, *Oressochen*.",
@@ -370,10 +366,10 @@
     "en": "Published in v2025, June 2025. It had been discussed between 2020 and 2021",
     "pt": "Publicada na v2025, de junho de 2025. Havia sido discutida entre 2020 e 2021"
    },
-   "ebird": {
-    "es": "Sin cambios: eBird v2026 usa Oressochen jubatus",
-    "en": "No change: eBird v2026 uses Oressochen jubatus",
-    "pt": "Sem mudanças: o eBird v2026 usa Oressochen jubatus"
+   "entrada": {
+    "es": "AviList v2025, junio de 2025",
+    "en": "AviList v2025, June 2025",
+    "pt": "AviList v2025, junho de 2025"
    },
    "resumen": {
     "es": "AviList no acepta *Oressochen* y vuelve al nombre anterior, *Neochen jubata*. eBird y el comité sudamericano siguen con *Oressochen jubatus*.",

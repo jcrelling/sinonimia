@@ -34,7 +34,6 @@
    "estado": "respaldo",
    "autoridad": "Louis Pierre Vieillot",
    "decision": "1819",
-   "ebird": null,
    "resumen": {
     "es": "Vieillot le pone nombre al «Mocoicogoé» que Azara había descrito en Paraguay.",
     "en": "Vieillot names the “Mocoicogoé” that Azara had described in Paraguay.",
@@ -90,7 +89,6 @@
    "estado": "respaldo",
    "autoridad": "Louis Pierre Vieillot",
    "decision": "1820",
-   "ebird": null,
    "resumen": {
     "es": "El propio Vieillot la pasa a *Tinamus* un año después. Es el nombre que lleva hoy.",
     "en": "Vieillot himself moves it to *Tinamus* a year later. It is the name it bears today.",
@@ -137,7 +135,6 @@
    "estado": "respaldo",
    "autoridad": "George Robert Gray",
    "decision": "1867",
-   "ebird": null,
    "resumen": {
     "es": "Gray describe la misma ave con otro nombre, a partir de ejemplares de Brasil. No prosperó.",
     "en": "Gray describes the same bird under another name, from specimens from Brazil. It did not catch on.",
@@ -183,7 +180,6 @@
    "estado": "respaldo",
    "autoridad": "Charles Hellmayr & Boardman Conover",
    "decision": "1942",
-   "ebird": null,
    "resumen": {
     "es": "Dos especialistas sospechan que es la misma especie que *Tinamus major*, pero no las unen.",
     "en": "Two specialists suspect it is the same species as *Tinamus major*, but they do not lump them.",
@@ -243,10 +239,10 @@
     "en": "Published in 2025. SACC rejected it between December 2025 and March 2, 2026",
     "pt": "Publicado em 2025. O SACC o rejeitou entre dezembro de 2025 e 2 de março de 2026"
    },
-   "ebird": {
-    "es": "Sin cambios: eBird v2026 usa Tinamus solitarius",
-    "en": "No change: eBird v2026 uses Tinamus solitarius",
-    "pt": "Sem mudanças: o eBird v2026 usa Tinamus solitarius"
+   "entrada": {
+    "es": "No entró: AviList v2026 y eBird v2026 mantienen *Tinamus solitarius*",
+    "en": "Not adopted: AviList v2026 and eBird v2026 keep *Tinamus solitarius*",
+    "pt": "Não entrou: AviList v2026 e eBird v2026 mantêm *Tinamus solitarius*"
    },
    "resumen": {
     "es": "Un estudio propone cambiarle el género al macuco y a los demás tinamúes grandes de selva. El comité sudamericano lo rechazó y las listas siguen igual.",

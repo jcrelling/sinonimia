@@ -36,7 +36,6 @@
    "estado": "respaldo",
    "autoridad": "Carl Linnaeus",
    "decision": "1766",
-   "ebird": null,
    "resumen": {
     "es": "Linnaeus le da nombre científico al «Anhima» de Brasil, un ave grande con un cuerno en la frente.",
     "en": "Linnaeus gives a scientific name to the “Anhima” of Brazil, a large bird with a horn on its forehead.",
@@ -92,7 +91,6 @@
    "estado": "respaldo",
    "autoridad": "Alexander von Humboldt",
    "decision": "1805",
-   "ebird": null,
    "resumen": {
     "es": "Humboldt le pone otro nombre a la misma ave, para Colombia. No prosperó.",
     "en": "Humboldt gives another name to the same bird, from Colombia. It did not catch on.",
@@ -133,7 +131,6 @@
    "estado": "respaldo",
    "autoridad": "Witmer Stone",
    "decision": "1913",
-   "ebird": null,
    "resumen": {
     "es": "Pasa a *Anhima*, un género más antiguo que el de Linnaeus. Es el nombre que lleva hoy.",
     "en": "It moves to *Anhima*, a genus older than Linnaeus's. It is the name it bears today.",

@@ -37,7 +37,6 @@
 "estado":"respaldo",
 "autoridad":"Carl Linnaeus",
 "decision":"1758",
-"ebird":null,
 "resumen":{
  "es":"Linneo la describe con ejemplares de Egipto, junto a las demás garzas.",
  "en":"Linnaeus describes it from Egyptian birds, alongside the other herons.",
@@ -55,7 +54,6 @@
 "estado":"respaldo",
 "autoridad":"Charles Lucien Bonaparte",
 "decision":"1855",
-"ebird":null,
 "resumen":{
  "es":"Bonaparte crea un género aparte, *Bubulcus*.",
  "en":"Bonaparte creates a separate genus, *Bubulcus*.",
@@ -78,10 +76,10 @@
 "estado":"respaldo",
 "autoridad":"Walter Bock",
 "decision":"1956",
-"ebird":{
- "es":"Sin registro de que haya entrado en eBird",
- "en":"No record of it entering eBird",
- "pt":"Sem registro de que tenha entrado no eBird"},
+"entrada":{
+ "es":"Sin registro de que haya entrado en eBird/Clements",
+ "en":"No record of it entering eBird/Clements",
+ "pt":"Sem registro de que tenha entrado no eBird/Clements"},
 "resumen":{
  "es":"Bock propone ubicarla en *Ardeola*. La idea convive con *Bubulcus*.",
  "en":"Bock proposes placing it in *Ardeola*. The idea coexists with *Bubulcus*.",
@@ -107,10 +105,10 @@
  "en":"Payne and Risley",
  "pt":"Payne e Risley"},
 "decision":"1976",
-"ebird":{
- "es":"Sin registro de que haya entrado en eBird",
- "en":"No record of it entering eBird",
- "pt":"Sem registro de que tenha entrado no eBird"},
+"entrada":{
+ "es":"Sin registro de que haya entrado en eBird/Clements",
+ "en":"No record of it entering eBird/Clements",
+ "pt":"Sem registro de que tenha entrado no eBird/Clements"},
 "resumen":{
  "es":"Payne y Risley prefieren *Egretta*. Tampoco reemplaza a *Bubulcus*.",
  "en":"Payne and Risley prefer *Egretta*. It does not replace *Bubulcus* either.",
@@ -135,10 +133,10 @@
  "es":"eBird: sin referencia. SACC: no la aprobó (propuesta 994, de marzo de 2024)",
  "en":"eBird: no reference. SACC: did not pass (proposal 994, March 2024)",
  "pt":"eBird: sem referência. SACC: não aprovou (proposta 994, de março de 2024)"},
-"ebird":{
- "es":"v2023, octubre de 2023",
- "en":"v2023, October 2023",
- "pt":"v2023, outubro de 2023"},
+"entrada":{
+ "es":"eBird/Clements v2023, octubre de 2023",
+ "en":"eBird/Clements v2023, October 2023",
+ "pt":"eBird/Clements v2023, outubro de 2023"},
 "hermanas":["Bubulcus coromandus"],
 "hermanasHoy":{"Bubulcus coromandus": "Ardea coromanda"},
 "resumen":{
@@ -168,10 +166,10 @@
  "es":"NACC: propuesta de 2024, aprobada 10 a 3",
  "en":"NACC: 2024 proposal, passed 10 to 3",
  "pt":"NACC: proposta de 2024, aprovada por 10 a 3"},
-"ebird":{
- "es":"v2024, 22 de octubre de 2024",
- "en":"v2024, October 22, 2024",
- "pt":"v2024, 22 de outubro de 2024"},
+"entrada":{
+ "es":"eBird/Clements v2024, 22 de octubre de 2024",
+ "en":"eBird/Clements v2024, October 22, 2024",
+ "pt":"eBird/Clements v2024, 22 de outubro de 2024"},
 "resumen":{
  "es":"Vuelve a *Ardea*. Es el mismo nombre que le puso Linneo en 1758.",
  "en":"It returns to *Ardea*. It is the same name Linnaeus gave it in 1758.",

@@ -33,7 +33,6 @@
    "estado": "respaldo",
    "autoridad": "Coenraad Jacob Temminck",
    "decision": "1815",
-   "ebird": null,
    "resumen": {
     "es": "Temminck la describe a partir del «Ynambuí» que Azara había observado en Paraguay.",
     "en": "Temminck describes it from the “Ynambuí” that Azara had observed in Paraguay.",
@@ -89,7 +88,6 @@
    "estado": "respaldo",
    "autoridad": "George Robert Gray",
    "decision": "1844",
-   "ebird": null,
    "resumen": {
     "es": "Pasa al género *Nothura* y toma el nombre que lleva hoy.",
     "en": "It moves to the genus *Nothura* and takes the name it bears today.",
@@ -144,7 +142,6 @@
    "estado": "respaldo",
    "autoridad": "Alfred Laubmann",
    "decision": "1934",
-   "ebird": null,
    "hermanas": [
     "Nothura darwinii"
    ],
@@ -197,7 +194,6 @@
    "estado": "respaldo",
    "autoridad": "Boardman Conover",
    "decision": "1950",
-   "ebird": null,
    "hermanas": [
     "Nothura darwinii",
     "Nothura chacoensis"
@@ -259,10 +255,10 @@
     "en": "SACC: July 1, 2018",
     "pt": "SACC: 1.º de julho de 2018"
    },
-   "ebird": {
-    "es": "v2019, agosto de 2019",
-    "en": "v2019, August 2019",
-    "pt": "v2019, agosto de 2019"
+   "entrada": {
+    "es": "eBird/Clements v2019, agosto de 2019",
+    "en": "eBird/Clements v2019, August 2019",
+    "pt": "eBird/Clements v2019, agosto de 2019"
    },
    "hermanas": [
     "Nothura chacoensis"

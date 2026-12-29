@@ -48,7 +48,6 @@
     "pt": "Carlos Lineu"
    },
    "decision": "1758",
-   "ebird": null,
    "resumen": {
     "es": "Linneo la nombra a partir del dibujo de un ave de las Antillas que había publicado George Edwards.",
     "en": "Linnaeus names it from a picture of a West Indian bird that George Edwards had published.",
@@ -100,7 +99,6 @@
    "estado": "respaldo",
    "autoridad": "Johann Georg Wagler",
    "decision": "1832",
-   "ebird": null,
    "resumen": {
     "es": "Wagler la pasa a otro género de patos. No prosperó.",
     "en": "Wagler moves it to another genus of ducks. It did not catch on.",
@@ -137,7 +135,6 @@
    "estado": "respaldo",
    "autoridad": "Thomas Campbell Eyton",
    "decision": "1838",
-   "ebird": null,
    "resumen": {
     "es": "Pasa a *Dendrocygna*, el género de los patos silbones. Es el nombre que tiene hoy.",
     "en": "It moves to *Dendrocygna*, the genus of the whistling ducks. It is the name it has today.",
@@ -188,7 +185,6 @@
    "estado": "respaldo",
    "autoridad": "Philip Lutley Sclater & Osbert Salvin",
    "decision": "1873",
-   "ebird": null,
    "hermanas": [
     "Dendrocygna discolor"
    ],
@@ -247,7 +243,6 @@
    "estado": "respaldo",
    "autoridad": "Charles Hellmayr",
    "decision": "1929",
-   "ebird": null,
    "hermanas": [
     "Dendrocygna discolor"
    ],
@@ -302,10 +297,10 @@
    "estado": "respaldo",
    "autoridad": "Richard C. Banks",
    "decision": "1978",
-   "ebird": {
-    "es": "Septiembre de 2013 (Clements: agosto de 2013)",
-    "en": "September 2013 (Clements: August 2013)",
-    "pt": "Setembro de 2013 (Clements: agosto de 2013)"
+   "entrada": {
+    "es": "Clements, agosto de 2013. eBird, septiembre de 2013",
+    "en": "Clements, August 2013. eBird, September 2013",
+    "pt": "Clements, agosto de 2013. eBird, setembro de 2013"
    },
    "resumen": {
     "es": "La especie no cambia, pero sí el reparto de los nombres: *autumnalis* pasa a ser la subespecie del sur y la del norte se llama *fulgens*.",

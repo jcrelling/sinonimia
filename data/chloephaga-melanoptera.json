@@ -35,7 +35,6 @@
    "estado": "respaldo",
    "autoridad": "Thomas Campbell Eyton",
    "decision": "1838",
-   "ebird": null,
    "resumen": {
     "es": "Eyton la describe con un ave del lago Titicaca que había traído de su viaje el capitán King.",
     "en": "Eyton describes it from a bird from Lake Titicaca that Captain King had brought home.",
@@ -86,7 +85,6 @@
    "estado": "respaldo",
    "autoridad": "Johann Jakob von Tschudi",
    "decision": "1843",
-   "ebird": null,
    "resumen": {
     "es": "Tschudi la describe otra vez, con aves del Perú. No prosperó.",
     "en": "Tschudi describes it again, from birds from Peru. It did not catch on.",
@@ -133,7 +131,6 @@
    "estado": "respaldo",
    "autoridad": "Marc Athanase Parfait Œillet des Murs",
    "decision": "1848",
-   "ebird": null,
    "resumen": {
     "es": "Des Murs la pasa a *Bernicla* en su trabajo sobre las aves de Chile. El nombre se usó durante décadas, pero no quedó.",
     "en": "Des Murs moves it to *Bernicla* in his work on the birds of Chile. The name was used for decades but did not last.",
@@ -189,7 +186,6 @@
    "estado": "respaldo",
    "autoridad": "Martin Lichtenstein",
    "decision": "1854",
-   "ebird": null,
    "resumen": {
     "es": "Pasa a *Chloephaga*, el género de los cauquenes.",
     "en": "It moves to *Chloephaga*, the genus of the sheldgeese.",
@@ -246,7 +242,6 @@
    "estado": "respaldo",
    "autoridad": "Henry M. Bannister",
    "decision": "1870",
-   "ebird": null,
    "resumen": {
     "es": "Bannister le crea un género propio, *Oressochen*. No prosperó en su momento, pero volvió en 2014.",
     "en": "Bannister creates a genus of its own for it, *Oressochen*. It did not catch on at the time, but it returned in 2014.",
@@ -301,10 +296,10 @@
     "en": "December 2, 2014",
     "pt": "2 de dezembro de 2014"
    },
-   "ebird": {
-    "es": "v2015, agosto de 2015",
-    "en": "v2015, August 2015",
-    "pt": "v2015, agosto de 2015"
+   "entrada": {
+    "es": "eBird/Clements v2015, agosto de 2015",
+    "en": "eBird/Clements v2015, August 2015",
+    "pt": "eBird/Clements v2015, agosto de 2015"
    },
    "resumen": {
     "es": "El comité sudamericano la junta con el ganso de monte, de las tierras bajas tropicales, en un género para las dos, *Oressochen*.",
@@ -400,10 +395,10 @@
     "en": "Published in v2025, June 2025. It had been discussed between 2020 and 2021",
     "pt": "Publicada na v2025, de junho de 2025. Havia sido discutida entre 2020 e 2021"
    },
-   "ebird": {
-    "es": "Sin cambios: eBird v2026 usa Oressochen melanopterus",
-    "en": "No change: eBird v2026 uses Oressochen melanopterus",
-    "pt": "Sem mudanças: o eBird v2026 usa Oressochen melanopterus"
+   "entrada": {
+    "es": "AviList v2025, junio de 2025",
+    "en": "AviList v2025, June 2025",
+    "pt": "AviList v2025, junho de 2025"
    },
    "resumen": {
     "es": "AviList no acepta *Oressochen* y vuelve al nombre anterior, *Chloephaga melanoptera*. eBird y el comité sudamericano siguen con *Oressochen melanopterus*.",

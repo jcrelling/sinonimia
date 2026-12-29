@@ -40,7 +40,7 @@ option{background:var(--bg);color:var(--ink)}
 #escena{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,36%);grid-template-areas:"dato ave" "nombre ave" "relato mandos" "mapa mapa" "notas notas";column-gap:24px;padding-block:16px 24px;container-type:inline-size}
 #comun{grid-area:dato;align-self:end;font-size:24px;line-height:1.2;font-weight:500}#comun span{display:block;font-size:17px;font-weight:400}
 #ave{grid-area:ave;align-self:end}#ave img{display:block;width:100%;height:clamp(220px,40vh,400px);aspect-ratio:auto;object-fit:contain;object-position:right bottom}
-#nombre{grid-area:nombre;font-weight:500;font-size:clamp(50px,min(10cqw,16vh),132px);line-height:.92;letter-spacing:-.015em;padding-block:6px 14px;white-space:nowrap}
+#nombre{grid-area:nombre;font-weight:500;font-size:min(clamp(50px,min(10cqw,16vh),132px),calc(130cqw/var(--largo,10)));line-height:.92;letter-spacing:-.015em;padding-block:6px 14px;white-space:nowrap}
 #nombre .fila{display:block;position:relative;width:max-content}
 #nombre b{display:inline-block;font-weight:inherit;white-space:pre;will-change:transform}
 #nombre .sale{position:absolute;top:0}
@@ -124,7 +124,7 @@ footer{padding-block:32px 44px;font-size:16px;display:grid;gap:6px;color:var(--s
  header{flex-wrap:wrap;row-gap:12px}.marca{font-size:40px}.marca span{font-size:20px}form{order:1;flex:1 1 100%}
  #escena{grid-template-columns:minmax(0,1fr) minmax(0,42%);grid-template-areas:"dato ave" "nombre nombre" "relato relato" "mandos mandos" "mapa mapa" "notas notas"}
  #comun{padding-bottom:10px;font-size:22px}#comun span{font-size:16px}#ave img{height:auto;aspect-ratio:44/38;max-height:150px}
- #nombre{font-size:min(17.5cqw,84px);padding-block:4px 8px}
+ #nombre{font-size:min(17.5cqw,84px,calc(205cqw/var(--largo,10)));padding-block:4px 8px}
  #mapa text{font-size:16px}#mapa .rama{font-size:15px}#nodos span{font-size:15px}
  .relato{grid-template-columns:88px minmax(0,1fr);min-height:166px}#anio{font-size:36px}#anio.largo{font-size:21px}#resumen{font-size:20px}
  .mandos{justify-content:start;padding:0 0 10px}#play{flex:1;max-width:200px}

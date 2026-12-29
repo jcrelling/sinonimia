@@ -38,7 +38,6 @@
    "estado": "respaldo",
    "autoridad": "Coenraad Jacob Temminck",
    "decision": "1815",
-   "ebird": null,
    "resumen": {
     "es": "Temminck le pone nombre al «Ynambú listado» que Azara había descrito en Paraguay.",
     "en": "Temminck names the “Ynambú listado” that Azara had described in Paraguay.",
@@ -95,7 +94,6 @@
    "estado": "respaldo",
    "autoridad": "Louis Pierre Vieillot",
    "decision": "1819",
-   "ebird": null,
    "resumen": {
     "es": "Vieillot le pone otro nombre a la misma ave de Azara. No prosperó.",
     "en": "Vieillot gives Azara's same bird another name. It did not catch on.",
@@ -146,7 +144,6 @@
    "estado": "respaldo",
    "autoridad": "Johann Georg Wagler",
    "decision": "1827",
-   "ebird": null,
    "resumen": {
     "es": "Pasa a *Crypturus*, el nombre que Illiger había elegido para el grupo de los tinamúes.",
     "en": "It moves to *Crypturus*, the name Illiger had chosen for the tinamou group.",
@@ -198,7 +195,6 @@
    "estado": "respaldo",
    "autoridad": "Lord Brabourne & Charles Chubb",
    "decision": "1914",
-   "ebird": null,
    "hermanas": [
     "Crypturus scolopax"
    ],
@@ -263,7 +259,6 @@
    "estado": "respaldo",
    "autoridad": "Charles Hellmayr",
    "decision": "1929",
-   "ebird": null,
    "hermanas": [
     "Crypturus adspersus"
    ],
@@ -317,7 +312,6 @@
    "estado": "respaldo",
    "autoridad": "Elsie Naumburg & Alfred Laubmann",
    "decision": "1930",
-   "ebird": null,
    "resumen": {
     "es": "Pasa a *Crypturellus*, el género que tiene hoy.",
     "en": "It moves to *Crypturellus*, the genus it has today.",
@@ -373,10 +367,10 @@
     "en": "Published in 2025. SACC rejected it between December 2025 and March 2, 2026",
     "pt": "Publicado em 2025. O SACC o rejeitou entre dezembro de 2025 e 2 de março de 2026"
    },
-   "ebird": {
-    "es": "Sin cambios: eBird v2026 usa Crypturellus undulatus",
-    "en": "No change: eBird v2026 uses Crypturellus undulatus",
-    "pt": "Sem mudanças: o eBird v2026 usa Crypturellus undulatus"
+   "entrada": {
+    "es": "No entró: AviList v2026 y eBird v2026 mantienen *Crypturellus undulatus*",
+    "en": "Not adopted: AviList v2026 and eBird v2026 keep *Crypturellus undulatus*",
+    "pt": "Não entrou: AviList v2026 e eBird v2026 mantêm *Crypturellus undulatus*"
    },
    "resumen": {
     "es": "Un estudio propone que todas las especies de *Crypturellus* pasen a llamarse *Tinamus*. El comité sudamericano lo rechazó y las listas siguen igual.",
