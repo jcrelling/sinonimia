@@ -44,6 +44,7 @@ function ponerNombre(nombre,animar){
    Trazo grueso: la especie de la ficha. Trazos finos: las otras especies de un split o un lump (campo "hermanas"). */
 const corto=n=>{const p=n.split(' ');return p.length>1?p[0][0]+'. '+p.slice(1).join(' '):n};
 const raizDe=n=>n.split(' ').pop().replace(/(us|a|um|is|e)$/,'');
+const mismaEspecie=(a,b)=>raizDe(a)===raizDe(b); // mismo epíteto, aunque cambie el género y la terminación
 function armarRamas(C){ // a cada hermana, un tramo: nace en un split y termina en el borde o en un lump
   const ramas=[],abiertas=new Map();let previo=C[0].nombre;
   C.forEach((c,i)=>{
@@ -52,14 +53,35 @@ function armarRamas(C){ // a cada hermana, un tramo: nace en un split y termina 
       let n=c.hermanas.filter(x=>corto(x)!==corto(c.nombre));const sobran=n.length>8?n.length-7:0;
       if(sobran)n=[...n.slice(0,7),T.mas(sobran)];
       n.forEach((x,k)=>{const grupo=sobran>0&&k===7,r={n:grupo?x:corto(x),nombre:x,desde:i,hasta:null,hoy:hoy[corto(x)],antes:previo,grupo};ramas.push(r);abiertas.set(r.n,r)})}
-    if(c.hermanas&&c.tipo==='lump')
-      new Map([...c.hermanas,c.nombre].filter(x=>corto(x)!==corto(previo)).map(x=>[corto(x),x])).forEach((nombre,x)=>{
+    if(c.hermanas&&c.tipo==='lump') // c.nombre es otra especie solo si no es la propia, que en el mismo paso cambió de género
+      new Map([...c.hermanas,...mismaEspecie(c.nombre,previo)?[]:[c.nombre]].filter(x=>corto(x)!==corto(previo)).map(x=>[corto(x),x])).forEach((nombre,x)=>{
         // la misma rama, aunque haya cambiado de género desde el split
         const [clave,r]=[...abiertas].find(([k])=>k===x)??[...abiertas].find(([k])=>raizDe(k)===raizDe(x))??[];if(r){r.hasta=i;abiertas.delete(clave)}else ramas.push({n:x,nombre,desde:null,hasta:i})});
     if(!c.paralelo)previo=c.nombre});
   return ramas}
+// Un trazo tenue con todo el recorrido y otro encima que avanza; hitos = largo visible en cada paso
+function trazar(s,d,clase,hitos,...marcas){const av=svg('path',{d,class:clase+' avance'}),f=svg('path',{d,class:clase+' fondo'}),total=svg('path',{d}).getTotalLength();
+  s.append(f,av,...marcas);av.style.strokeDasharray=`${total} ${total+20}`;
+  trazos.push({av,total,hitos:hitos(total),marcas});return[f,av]}
+// Zona sensible de una rama: la línea y, encima, un botón que cubre su nombre
+function tocable(s,ri,linea,d,caja){const r=ramas[ri],C=esp.cambios,toca=svg('path',{d,class:'toca'}),t=el('button','toque');
+  t.type='button';t.dataset.rama=ri;t.style.cssText=caja;
+  t.setAttribute('aria-label',r.grupo?T.verOtras(fecha(C[r.desde].anio)):(fichaDe(r)?T.irA:T.seguir)(r.nombre)+(r.hoy?`, ${T.hoy} ${r.hoy}`:''));
+  toca.onclick=t.onclick=()=>tocarRama(ri);toca.onpointerenter=t.onpointerenter=()=>linea.classList.add('cerca');toca.onpointerleave=t.onpointerleave=()=>linea.classList.remove('cerca');
+  s.append(toca);return t}
+// Rama cuyo origen no está en la ficha: la línea entra esfumada, sin sugerir una fecha de inicio
+function esfumar(s,lineas,id,x1,x2){const g=svg('linearGradient',{id,gradientUnits:'userSpaceOnUse',x1,x2,y1:0,y2:0});
+  g.append(svg('stop',{offset:0,'stop-color':'currentColor','stop-opacity':0}),svg('stop',{offset:1,'stop-color':'currentColor'}));
+  s.append(g);lineas.forEach(l=>l.style.stroke=`url(#${id})`)}
+// Punto de un cambio; yAnio: altura del año, igual para todos
+function nodo(c,i,x,y,yAnio){const b=el('button','nodo '+c.estado),t=el('span','',...(/^antes de /.test(c.anio)?[el('small','',T.antesDe),c.anio.slice(9)]:[fecha(c.anio)]));b.type='button';
+  b.style.left=x+'px';b.style.top=y+'px';t.style.top=(yAnio-y)+'px';
+  b.setAttribute('aria-label',`${fecha(c.anio)}, ${c.nombre}. ${T.tipo[c.tipo]}. ${T.estado[c.estado]}`+(c.hermanas?`. ${T.hermanas[c.tipo]}: ${c.hermanas.map(n=>n+(c.hermanasHoy?.[n]?`, ${T.hoy} ${c.hermanasHoy[n]}`:'')).join(', ')}`:''));
+  b.onclick=()=>{parar();ir(i)};b.append(t);return b}
 function dibujarMapa(){
   if(!esp)return;
+  if(angosto.matches)return dibujarAngosto();
+  centrar=$('#mapa').onscroll=null;$('#mapa svg').style.width='';
   const s=$('#mapa svg'),W=$('#mapa').clientWidth,C=esp.cambios,L=esp.carriles,fin=C.length-1,alto=W<620?46:52,fino=W<620?34:29;
   // Las ramas sin carril propio van debajo. Las más breves quedan más cerca del tronco, así ninguna cruza a otra;
   // dos ramas que no coinciden en el tiempo comparten renglón, si hay lugar para sus nombres.
@@ -71,15 +93,11 @@ function dibujarMapa(){
   extra.forEach((e,k)=>{yExtra[k]=y0+=fino;if(e.hoy)y0+=20}); // lugar para el nombre actual, debajo de la línea
   const H=(extra.length?y0:base0)+62;
   const Y=k=>34+L.indexOf(k)*alto,yRama=r=>L.includes(r.n)?Y(r.n):yExtra[r.renglon];
-  const izq=24,der=C[fin].tipo==='split'?136:54,dx=(W-izq-der)/fin,X=i=>izq+i*dx,borde=W-6,giro=Math.min(dx*.72,120);
+  const izq=24,der=C[fin].tipo==='split'?136:54,dx=(W-izq-der)/(fin||1),X=i=>izq+i*dx,borde=W-6,giro=Math.min(dx*.72,120);
   let base=C[0].carril;const via=C.map(c=>c.paralelo?base:(base=c.carril));
   const tramo=(x1,y1,x2,y2)=>y1===y2?`L${x2} ${y2}`:`C${(x1+x2)/2} ${y1} ${(x1+x2)/2} ${y2} ${x2} ${y2}`;
   const largo=d=>svg('path',{d}).getTotalLength();
   s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.style.height=H+'px';s.replaceChildren();trazos=[];
-  // Un trazo tenue con todo el recorrido y otro encima que avanza; hitos = largo visible en cada paso
-  const trazar=(d,clase,hitos,...marcas)=>{const total=largo(d),av=svg('path',{d,class:clase+' avance'});
-    const f=svg('path',{d,class:clase+' fondo'});s.append(f,av,...marcas);av.style.strokeDasharray=`${total} ${total+20}`;
-    trazos.push({av,total,hitos:hitos(total),marcas});return[f,av]};
 
   const toques=[]; // zona sensible de cada rama: la línea y su nombre
   ramas.forEach((r,ri)=>{const y=yRama(r),a=r.desde,b=r.hasta;let d,x0;
@@ -94,19 +112,11 @@ function dibujarMapa(){
     marcas.forEach(m=>m.dataset.i=clave);
     const punto=marcas.find(m=>m.tagName==='circle');let puntoHoy=null;
     if(r.hoy&&b==null){const t=svg('text',{x:borde,y:y+20,'text-anchor':'end',class:'rama'},T.hoy+' '+corto(r.hoy));puntoHoy=svg('circle',{cx:borde,cy:y,r:5});for(const m of[t,puntoHoy]){m.dataset.i=fin;marcas.push(m)}}
-    const lineas=trazar(d,'hermana',t=>C.map((_,k)=>k<clave?0:(b!=null&&k>=b)||k===fin?t:curva+X(k)-X(a)),...marcas);
+    const lineas=trazar(s,d,'hermana',t=>C.map((_,k)=>k<clave?0:(b!=null&&k>=b)||k===fin?t:curva+X(k)-X(a)),...marcas);
     Object.assign(trazos.at(-1),{rama:ri,punto,puntoHoy});
-    const toca=svg('path',{d,class:'toca'});toca.onclick=()=>tocarRama(ri);
-    toca.onpointerenter=()=>lineas[1].classList.add('cerca');toca.onpointerleave=()=>lineas[1].classList.remove('cerca');s.append(toca);
-    const t=el('button','toque');t.type='button';t.dataset.rama=ri;
     const izqT=a!=null?X(a)-14:Math.max(0,x0-100),arriba=a!=null?fino-6:holgado?fino/2:9;
-    t.style.cssText=`left:${izqT}px;top:${y-arriba}px;width:${(b!=null?X(b)-16:borde+6)-izqT}px;height:${a!=null?fino-1+(r.hoy?20:0):fino-1}px`;
-    t.setAttribute('aria-label',r.grupo?T.verOtras(fecha(C[a].anio)):(fichaDe(r)?T.irA:T.seguir)(r.nombre)+(r.hoy?`, ${T.hoy} ${r.hoy}`:''));
-    t.onclick=()=>tocarRama(ri);t.onpointerenter=toca.onpointerenter;t.onpointerleave=toca.onpointerleave;toques.push(t);
-    if(a==null){ // su origen no está en la ficha: la línea entra esfumada, sin sugerir una fecha de inicio
-      const g=svg('linearGradient',{id:'entra'+b,gradientUnits:'userSpaceOnUse',x1:x0,x2:x0+giro*.6,y1:0,y2:0});
-      g.append(svg('stop',{offset:0,'stop-color':'currentColor','stop-opacity':0}),svg('stop',{offset:1,'stop-color':'currentColor'}));
-      s.append(g);lineas.forEach(l=>l.style.stroke=`url(#entra${b})`)}});
+    toques.push(tocable(s,ri,lineas[1],d,`left:${izqT}px;top:${y-arriba}px;width:${(b!=null?X(b)-16:borde+6)-izqT}px;height:${a!=null?fino-1+(r.hoy?20:0):fino-1}px`));
+    if(a==null)esfumar(s,lineas,'entra'+b,x0,x0+giro*.6)});
 
   let d=`M${X(0)} ${Y(via[0])}`;const partes=[d];
   for(let i=1;i<=fin;i++){const y1=Y(via[i-1]),y2=Y(via[i]);let x1=X(i-1);
@@ -115,18 +125,14 @@ function dibujarMapa(){
   d+=`L${borde} ${Y(via[fin])}`;
   C.forEach((c,i)=>{if(!c.paralelo)return;const y=Y(via[i]),a=X(i)-dx*.62,b=X(i)+dx*.62;
     s.append(svg('path',{class:'par',d:`M${a} ${y}`+tramo(a,y,X(i),Y(c.carril))+(i<fin?tramo(X(i),Y(c.carril),b,y):'')}))}); // si es el último paso, termina en su punto
-  trazar(d,'propia',t=>partes.map((p,i)=>i===fin?t:i?largo(p):0));
+  trazar(s,d,'propia',t=>partes.map((p,i)=>i===fin?t:i?largo(p):0));
 
   L.forEach(k=>{const i=C.findIndex(c=>c.carril===k);if(i<0)return;
     const entra=ramas.find(r=>r.desde==null&&r.n===k);
     if(entra)return; // el nombre ya está junto a la línea que entra
     const baja=i>0&&!C[i].paralelo&&Y(k)>Y(via[i-1]);
     s.append(svg('text',{x:i?X(i):X(0)-10,y:Y(k)+(baja?28:-18),'text-anchor':i===0?'start':i===fin?'end':'middle'},k))});
-  $('#nodos').replaceChildren(...toques,...C.map((c,i)=>{
-    const b=el('button','nodo '+c.estado),t=el('span','',...(/^antes de /.test(c.anio)?[el('small','',T.antesDe),c.anio.slice(9)]:[fecha(c.anio)])),y=Y(c.carril);b.type='button';
-    b.style.left=X(i)+'px';b.style.top=y+'px';t.style.top=(H-y+2)+'px';
-    b.setAttribute('aria-label',`${fecha(c.anio)}, ${c.nombre}. ${T.tipo[c.tipo]}. ${T.estado[c.estado]}`+(c.hermanas?`. ${T.hermanas[c.tipo]}: ${c.hermanas.map(n=>n+(c.hermanasHoy?.[n]?`, ${T.hoy} ${c.hermanasHoy[n]}`:'')).join(', ')}`:''));
-    b.onclick=()=>{parar();ir(i)};b.append(t);return b}));
+  $('#nodos').replaceChildren(...toques,...C.map((c,i)=>nodo(c,i,X(i),Y(c.carril),H+2)));
   marcar()}
 function marcar(){
   trazos.forEach(({av,total,hitos,marcas,rama,punto,puntoHoy})=>{const elegida=activa!=null&&rama===activa.i,v=elegida&&(activa.hoy||!puntoHoy)?total:hitos[paso]; // sin más pasos, la rama elegida se ve entera
@@ -136,16 +142,110 @@ function marcar(){
     [punto,puntoHoy].forEach(p=>p?.setAttribute('r',p.classList.contains('aqui')?(p===puntoHoy?8:10):5))});
   $('#escena').classList.toggle('en-rama',!!activa);
   document.querySelectorAll('#nodos .toque').forEach(b=>+b.dataset.rama===activa?.i?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current'));
-  document.querySelectorAll('#nodos .nodo').forEach((b,i)=>{b.classList.toggle('pasado',i<paso||(i===paso&&!!activa));i===paso&&!activa?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')})}
+  document.querySelectorAll('#nodos .nodo').forEach((b,i)=>{b.classList.toggle('pasado',i<paso||(i===paso&&!!activa));i===paso&&!activa?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});centrar?.()}
+
+/* Pantallas angostas: la misma línea, tan ancha como pidan los rótulos. El desplazamiento es solo del mapa y centrar() deja a la vista el punto activo. */
+const angosto=matchMedia('(max-width:619.98px)'),lapiz=document.createElement('canvas').getContext('2d');
+let centrar=null; // solo existe con el mapa angosto
+const anchoDe=(t,rama)=>{lapiz.font=`italic 500 ${rama?15:16}px Alegreya,Georgia,serif`;return Math.ceil(lapiz.measureText(t).width)}; // los tamaños de #mapa text en estilo.css
+// Un trazo es una lista de tramos [x1,y1,x2,y2]: recto si no cambia de altura, curvo si cambia
+const enPath=t=>t.map(([a,b,c,d],i)=>(i?'':`M${a} ${b}`)+(b===d?`L${c} ${d}`:`C${(a+c)/2} ${b} ${(a+c)/2} ${d} ${c} ${d}`)).join('');
+const enPuntos=t=>t.flatMap(([a,b,c,d])=>{const n=Math.ceil(Math.hypot(c-a,d-b)/3)+1;
+  return Array.from({length:n+1},(_,i)=>{const u=i/n,w=1-u;return b===d?[a+(c-a)*u,b]:[w*w*w*a+1.5*w*u*(a+c)+u*u*u*c,w*w*b*(w+3*u)+u*u*d*(u+3*w)]})});
+function dibujarAngosto(){
+  const m=$('#mapa'),s=$('#mapa svg'),W=m.clientWidth,C=esp.cambios,L=esp.carriles,fin=C.length-1,alto=48,fino=44,giro=38,paralela=70;
+  const conRama=i=>ramas.some(r=>r.desde===i||r.hasta===i),abierta=r=>r.hoy&&r.hasta==null;
+  // Renglones: como en escritorio, las ramas más breves van más cerca del tronco. Una que entra sin origen conocido puede ocupar dos pasos.
+  const extra=[],usos=ramas.map((r,ri)=>({r,ri,n:anchoDe(r.n,true),ini:r.desde??(r.hasta>1&&!conRama(r.hasta-1)?r.hasta-2:r.hasta-1),ter:r.hasta??fin+1}));
+  usos.filter(u=>!L.includes(u.r.n)).sort((a,b)=>(a.ter-a.ini)-(b.ter-b.ini)).forEach(u=>{
+    let k=extra.findIndex(e=>e.usos.every(o=>o.ter<=u.ini||u.ter<=o.ini));if(k<0)k=extra.push({usos:[]})-1;
+    extra[k].usos.push(u);if(abierta(u.r))extra[k].hoy=true;u.renglon=k});
+  const Y=k=>40+L.indexOf(k)*alto,yExtra=[];let y0=Y(L.at(-1))+4;
+  extra.forEach((e,k)=>{yExtra[k]=y0+=fino;if(e.hoy)y0+=20}); // lugar para el nombre actual, debajo de la línea
+  const H=(extra.length?y0:y0-4)+70;
+  usos.forEach(u=>u.y=L.includes(u.r.n)?Y(u.r.n):yExtra[u.renglon]);
+  let base=C[0].carril;const via=C.map(c=>c.paralelo?base:(base=c.carril));
+
+  // Distancias mínimas: 62 px entre puntos vecinos, para que no se pisen las zonas táctiles de 44, y lo que mida el nombre de cada rama
+  const pide=[],paso1=Array(fin+1).fill(62);let cola=36;
+  usos.forEach(u=>{const {r,n}=u;
+    if(r.desde!=null){let c=r.desde+1;while(c<=fin&&!conRama(c))c++;
+      if(c<=fin)pide.push([r.desde,c,26+n+giro]);else cola=Math.max(cola,28+n);
+      if(abierta(r))cola=Math.max(cola,anchoDe(T.hoy+' '+corto(r.hoy),true)+18)}
+    else{pide.push([u.ini,r.hasta,n+24+giro+(conRama(u.ini)?22:0)]);
+      u.nodo=C.findLastIndex((c,i)=>i<r.hasta&&c.carril===r.n);if(u.nodo>=0)pide.push([u.nodo,r.hasta,n+70+giro])}}); // no empieza sobre un punto de su mismo carril
+
+  // Cada rótulo toma el primer lugar libre de líneas, puntos y otros rótulos. Si no encuentra, se ensancha ese paso y se vuelve a empezar.
+  let xs,ancho,borde,tronco,pares,rotulos;const X=i=>xs[i];
+  for(let vuelta=0,falla=0;falla!=null;vuelta++){
+    falla=null;xs=[30];for(let j=1;j<=fin;j++)xs[j]=Math.max(xs[j-1]+paso1[j],...pide.filter(p=>p[1]===j).map(p=>xs[p[0]]+p[2]));
+    ancho=xs[fin]+cola;if(ancho<W){const mas=fin?(W-ancho)/fin:0;xs=xs.map((x,j)=>x+mas*j);ancho=W}
+    borde=ancho-6;
+    tronco=C.map((c,i)=>{if(!i)return[];const y1=Y(via[i-1]),y2=Y(via[i]),x=X(i)-(c.tipo==='split'?giro:62);
+      return y1!==y2&&x>X(i-1)?[[X(i-1),y1,x,y1],[x,y1,X(i),y2]]:[[X(i-1),y1,X(i),y2]]}); // en un split se abre en el mismo punto que sus hermanas
+    tronco.push([[X(fin),Y(via[fin]),borde,Y(via[fin])]]);
+    pares=C.flatMap((c,i)=>{if(!c.paralelo)return[];const y=Y(via[i]),yc=Y(c.carril),lado=j=>Math.min(Math.abs(X(j)-X(i)),paralela)*.62;
+      return[[...i?[[X(i)-lado(i-1),y,X(i),yc]]:[],...i<fin?[[X(i),yc,X(i)+lado(i+1),y]]:[]]]});
+    usos.forEach(u=>{const {r,y}=u,a=r.desde,b=r.hasta;u.trazo=[];
+      if(a!=null){u.x=u.x0=X(a);u.trazo.push([X(a)-giro,Y(via[a-1]??via[a]),X(a),y])}
+      else{u.x=Math.max(X(b)-giro-u.n-20,8);u.x0=Math.max(u.x-26,u.nodo>=0?X(u.nodo)+18:0)}
+      u.trazo.push([u.x0,y,b!=null?X(b)-giro:borde,y]);if(b!=null)u.trazo.push([X(b)-giro,y,X(b),Y(via[b])])});
+    const puntos=enPuntos([...tronco,...pares,...usos.map(u=>u.trazo)].flat());
+    const discos=[...C.map((c,i)=>[X(i),Y(c.carril),16]),...usos.flatMap(u=>[[u.x,u.y,12],...abierta(u.r)?[[borde,u.y,10]]:[]])];
+    rotulos=[];const cajas=[];
+    const poner=(txt,rama,clave,i,lugares)=>{const n=anchoDe(txt,rama),caja=([x,y,ancla])=>{const l=ancla==='middle'?x-n/2:ancla==='end'?x-n:x;return[l-3,y-13,l+n+3,y+6]};
+      const libre=lugares.find(p=>{const [l,t,r,b]=caja(p);return l>=0&&r<=ancho&&t>=0&&!puntos.some(([x,y])=>x>l-2&&x<r+2&&y>t-2&&y<b+2)
+        &&!discos.some(([x,y,d])=>x+d>l&&x-d<r&&y+d>t&&y-d<b)&&!cajas.some(c=>c[0]<r&&c[2]>l&&c[1]<b&&c[3]>t)});
+      if(!libre)falla??=i;const p=libre??lugares[0];cajas.push(caja(p));
+      rotulos.push({clave,e:svg('text',{x:p[0],y:p[1],'text-anchor':p[2],...rama?{class:'rama'}:{}},txt)})};
+    usos.forEach(({r,ri,x,y})=>{poner(r.n,true,ri,r.desde!=null?Math.min(r.desde+1,fin):r.hasta,[[x+16,y-10,'start'],[x+16,y+21,'start']]);
+      if(abierta(r))poner(T.hoy+' '+corto(r.hoy),true,'hoy'+ri,fin,[[borde,y+23,'end']])});
+    L.forEach(k=>{const i=C.findIndex(c=>c.carril===k);if(i<0||ramas.some(r=>r.n===k))return; // si es una rama, el nombre ya está junto a su línea
+      const x=X(i),y=Y(k),op=[y-23,y+30].flatMap(v=>[[x,v,'middle'],[x-12,v,'start'],[x+12,v,'end'],[x-24,v,'start'],[x+2,v,'start'],[x-2,v,'end']]);
+      poner(k,false,'carril',Math.max(1,i),[...op,...[5,-2].flatMap(v=>[[x+20,y+v,'start'],[x-20,y+v,'end']])])});
+    if(vuelta>60)break; // no debería pasar: queda el primer lugar de la lista
+    if(falla!=null){if(falla<=fin)paso1[falla]+=8;if(falla<fin)paso1[falla+1]+=8;else cola+=8;pide.forEach(p=>{if(p[1]===falla)p[2]+=6})}}
+
+  s.setAttribute('viewBox',`0 0 ${ancho} ${H}`);s.style.width=ancho+'px';s.style.height=H+'px';s.replaceChildren();trazos=[];
+  const largo=d=>svg('path',{d}).getTotalLength(),toques=[];
+  usos.forEach(({r,ri,n,x,x0,y,trazo})=>{const a=r.desde,b=r.hasta,clave=a??b,d=enPath(trazo),curva=a!=null?largo(enPath(trazo.slice(0,1))):0;
+    const punto=svg('circle',{cx:x,cy:y,r:5}),marcas=[punto,rotulos.find(t=>t.clave===ri).e];marcas.forEach(e=>e.dataset.i=clave);let puntoHoy=null;
+    if(abierta(r)){puntoHoy=svg('circle',{cx:borde,cy:y,r:5});for(const e of[rotulos.find(t=>t.clave==='hoy'+ri).e,puntoHoy]){e.dataset.i=fin;marcas.push(e)}}
+    const lineas=trazar(s,d,'hermana',t=>C.map((_,k)=>k<clave?0:(b!=null&&k>=b)||k===fin?t:curva+X(k)-X(a)),...marcas);
+    Object.assign(trazos.at(-1),{rama:ri,punto,puntoHoy});
+    if(a==null)esfumar(s,lineas,'entra'+ri,x0,x);
+    const hasta=puntoHoy?ancho:Math.min(x+22+n,b!=null?X(b)-22:ancho);
+    toques.push(tocable(s,ri,lineas[1],d,`left:${x-14}px;top:${y-22}px;width:${Math.max(44,hasta-x+14)}px;height:${puntoHoy?64:44}px`))});
+  pares.forEach(t=>s.append(svg('path',{class:'par',d:enPath(t)})));
+  trazar(s,enPath(tronco.flat()),'propia',t=>C.map((_,i)=>i===fin?t:i?largo(enPath(tronco.slice(0,i+1).flat())):0));
+  s.append(...rotulos.filter(t=>t.clave==='carril').map(t=>t.e));
+  $('#nodos').replaceChildren(...toques,...C.map((c,i)=>nodo(c,i,X(i),Y(c.carril),H-6)));
+  const bordes=()=>{m.classList.toggle('mas-izq',m.scrollLeft>4);m.classList.toggle('mas-der',m.scrollLeft+m.clientWidth<ancho-4)};
+  m.onscroll=bordes;bordes();
+  centrar=()=>{const u=activa&&usos[activa.i],x=!u?X(paso):activa.hoy?ancho:u.x+u.n/2;m.scrollTo({left:x-m.clientWidth/2,behavior:quieto.matches?'auto':'smooth'})};
+  marcar()}
+document.fonts?.addEventListener('loadingdone',()=>{if(angosto.matches)dibujarMapa()}); // los anchos dependen de la tipografía
 
 /* ---------- Recorrido ---------- */
 function ir(i,animar=!quieto.matches){
-  activa=null;presentar();
+  activa=null;presentar();$('#hoy').hidden=false;
   paso=Math.max(0,Math.min(i,esp.cambios.length-1));const c=esp.cambios[paso];
-  ponerAnio(fecha(c.anio));$('#tipo').textContent=T.tipo[c.tipo]+(c.estado==='respaldo'?'':'. '+T.estado[c.estado]);
+  ponerAnio(fecha(c.anio));$('#tipo').textContent=rotulo(c);
   $('#resumen').replaceChildren(...rico(tr(c.resumen)));
-  ponerNombre(c.nombre,animar);marcar();detallar();
+  ponerNombre(c.nombre,animar);
+  c.nombre===esp.nombre&&paso>=vigente()?ponerHoy():ponerHoy(esp.nombre,()=>ir(vigente()));
+  marcar();detallar();
   $('#anterior').disabled=paso===0;$('#siguiente').disabled=paso===esp.cambios.length-1}
+// Paso en el que queda el nombre vigente. No siempre es el último: puede haber después un nombre paralelo o una propuesta que no lo cambió
+const vigente=()=>{const i=esp.cambios.findLastIndex(c=>c.nombre===esp.nombre);return i<0?esp.cambios.length-1:i};
+// Debajo del nombre: "Nombre actual" o, si en pantalla hay otro, cuál es el de hoy, con enlace a ese paso. Sin nombre ni enlace: ya es el actual
+function ponerHoy(nombre,alTocar){
+  const p=$('#hoy'),a=p.firstElementChild,foco=document.activeElement===a;
+  p.classList.toggle('es-actual',!nombre);a.replaceChildren(...nombre?rico(T.nombreHoy(nombre)):[T.actual]);
+  if(nombre)a.href='#'+esp.slug;else a.removeAttribute('href');
+  a.onclick=nombre?e=>{if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();parar();alTocar()}:null;
+  if(foco&&!nombre)requestAnimationFrame(()=>$('#nodos [aria-current]')?.focus({preventScroll:true}))} // el enlace dejó de serlo: el foco pasa al punto actual
+const rotulo=c=>T.tipo[c.tipo]+(c.estado==='respaldo'?'':'. '+T.estado[c.estado]);
 // "antes de 1940" → "antes de" chico, 1940 grande
 function ponerAnio(t){const m=t.match(/^(.+) (\d{4})$/);$('#anio').replaceChildren(...(m?[el('small','',m[1]+' '),m[2]]:[t]));$('#anio').classList.toggle('largo',!m&&t.length>5)}
 // Encabezado: la especie de la ficha o, en una rama, de dónde sale
@@ -156,14 +256,17 @@ function irRama(i,hoy=false,animar=!quieto.matches){
   const r=ramas[i],C=esp.cambios,sale=r.desde!=null,c=C[r.desde??r.hasta],nombre=hoy?r.hoy:r.nombre;
   activa={i,hoy};paso=hoy?C.length-1:r.desde??r.hasta;presentar(true);
   ponerAnio(hoy?T.Hoy:sale||/^antes/.test(c.anio)?fecha(c.anio):T.hasta(fecha(c.anio)));
-  $('#tipo').textContent=(hoy?T.actual:sale?T.surge:T.entra)+(hoy||c.estado==='respaldo'?'':'. '+T.estado[c.estado]);
+  $('#tipo').textContent=(sale?T.surge:T.entra)+(hoy||c.estado==='respaldo'?'':'. '+T.estado[c.estado]);
   const ficha=fichaDe(r);
   const texto=hoy?T.fueSplit(r.nombre,fecha(c.anio))
     :!sale?T.eraAparte(C[r.hasta-1].nombre)
     :corto(r.antes)===r.n?T.conserva(fecha(c.anio),c.hermanas.length+1)
     :T.formaba(fecha(c.anio),r.antes);
   $('#resumen').replaceChildren(...rico(texto+(ficha?'':' '+T.sinFicha)));
-  ponerNombre(nombre,animar);marcar();detallar();
+  ponerNombre(nombre,animar);
+  $('#hoy').hidden=false; // sin dato de su nombre actual, no se dice nada: puede haber cambiado
+  if(hoy)ponerHoy();else if(r.hasta!=null)ponerHoy(esp.nombre,()=>ir(vigente()));else if(r.hoy)ponerHoy(r.hoy,()=>irRama(i,true));else $('#hoy').hidden=true;
+  marcar();detallar();
   $('#anterior').disabled=!sale;$('#siguiente').disabled=r.hasta==null&&(hoy||!r.hoy)}
 const fichaDe=r=>indice.find(x=>x.slug!==esp.slug&&(x.nombre===r.nombre||x.nombre===r.hoy));
 // Si la especie de la rama tiene ficha, se va directo a su historia; si no, se la muestra acá
@@ -171,7 +274,7 @@ function tocarRama(i){parar();const r=ramas[i],ficha=r.grupo?null:fichaDe(r);
   if(ficha){location.hash=ficha.slug;scrollTo({top:0,behavior:quieto.matches?'auto':'smooth'})}
   else if(r.grupo){ir(r.desde);$('#ver').click()}else irRama(i)}
 function mover(d){ // avanza o retrocede por la línea en la que se está
-  parar();if(!activa)return ir(paso+d);
+  if(!esp)return;parar();if(!activa)return ir(paso+d);
   const r=ramas[activa.i];
   if(d>0){if(r.hoy&&!activa.hoy&&r.hasta==null)irRama(activa.i,true);else if(r.hasta!=null)ir(r.hasta)}
   else if(activa.hoy)irRama(activa.i);
@@ -179,15 +282,17 @@ function mover(d){ // avanza o retrocede por la línea en la que se está
 function parar(){clearTimeout(reloj);reloj=0;$('#play').textContent=T.reproducir;$('#resumen').ariaLive='polite'}
 function reproducir(){
   if(esp.cambios.length<2)return; // con un solo paso no hay nada que recorrer
-  if(activa||paso===esp.cambios.length-1)ir(0);
-  $('#play').textContent=T.pausar;clearTimeout(reloj);$('#resumen').ariaLive='off'; // en bucle, un lector de pantalla no terminaría nunca
-  const seguir=()=>{const final=paso===esp.cambios.length-1; // al llegar al nombre actual espera un poco más y vuelve a empezar
-    reloj=setTimeout(()=>{ir(final?0:paso+1);seguir()},final?5500:3200)};
+  if(activa||paso>=vigente())ir(0);
+  $('#play').textContent=T.pausar;clearTimeout(reloj);$('#resumen').ariaLive='off'; // un lector de pantalla no llegaría a leer cada paso
+  // Una sola vez: pasa por todos los cambios y se detiene en el nombre vigente
+  const seguir=()=>{reloj=setTimeout(()=>{
+    const final=paso===esp.cambios.length-1;ir(final?vigente():paso+1);
+    final||(paso===esp.cambios.length-1&&paso===vigente())?parar():seguir()},3200)};
   seguir()}
 $('#play').onclick=()=>reloj?parar():reproducir();
 $('#anterior').onclick=()=>mover(-1);
 $('#siguiente').onclick=()=>mover(1);
-$('#escena').addEventListener('keydown',e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(!d)return;e.preventDefault();mover(d);if(e.target.closest('#nodos'))$('#nodos [aria-current]')?.focus()});
+$('#escena').addEventListener('keydown',e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(!d)return;e.preventDefault();mover(d);if(e.target.closest('#nodos')){$('#nodos [aria-current]')?.focus();centrar?.()}}); // el foco corta el desplazamiento del mapa: se retoma
 $('#cambios').addEventListener('focusin',()=>{if(reloj)parar()}); // quien entra al detalle con el teclado no lo pierde
 $('#ver').onclick=e=>{e.preventDefault();parar();verDetalle()};
 
@@ -219,14 +324,14 @@ new IntersectionObserver(([e])=>{if(e.isIntersecting&&reloj)parar()},{rootMargin
 
 /* ---------- Glosario: cada término lleva a los pasos de esta historia donde ocurre ---------- */
 function casos(){document.querySelectorAll('.casos').forEach(p=>{
-  const l=esp.cambios.map((c,i)=>({c,i})).filter(({c})=>c.tipo===p.dataset.tipo);p.hidden=!l.length;
+  const l=(esp?.cambios??[]).map((c,i)=>({c,i})).filter(({c})=>c.tipo===p.dataset.tipo);p.hidden=!l.length;
   p.replaceChildren(T.casos+' ',...l.map(({c,i})=>{const b=el('button','',fecha(c.anio));b.type='button';b.onclick=()=>{parar();ir(i);scrollTo({top:0,behavior:quieto.matches?'auto':'smooth'})};return b}))})}
 const ojo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visto');ojo.unobserve(e.target)}}),{threshold:.6});
 document.querySelectorAll('.terminos svg').forEach(s=>ojo.observe(s));
 
 /* ---------- Otras historias: primero las de la misma familia ---------- */
 function otras(){
-  const l=indice.filter(x=>x.slug!==esp.slug).sort((a,b)=>(b.familia===esp.familia)-(a.familia===esp.familia)).slice(0,5);
+  const l=indice.filter(x=>x.slug!==esp?.slug).sort((a,b)=>(b.familia===esp?.familia)-(a.familia===esp?.familia)).slice(0,5);
   $('#otras').hidden=!l.length;
   $('#otras div').replaceChildren(...l.map(x=>{const a=el('a','',el('span','nom',x.nombre),comunDe(x)),i=el('img');a.href='#'+x.slug;pintarFondo(x,a.style);
     i.alt='';i.loading='lazy';i.onerror=()=>i.remove();i.src=`img/${x.slug}.webp`;a.append(i);return a}))}
@@ -270,10 +375,15 @@ const fichas=new Map(); // cada ficha se pide una sola vez
 function pedir(slug){
   if(!fichas.has(slug))fichas.set(slug,traer(`data/${slug}.json`).then(r=>{if(!r.ok)throw 0;return r.json()}).catch(e=>{fichas.delete(slug);throw e}));
   return fichas.get(slug)}
-async function abrir(slug,uso){
-  parar();
-  try{esp=await pedir(slug)}
-  catch{$('#resumen').textContent=T.errorFicha;return}
+// Las tipografías se piden junto con los datos, para dibujar la escena una sola vez, ya con sus medidas. Si tardan, no se las espera.
+const letras=Promise.race([Promise.allSettled(['400 18px "Alegreya Sans"','500 18px "Alegreya Sans"','700 18px "Alegreya Sans"','italic 500 18px Alegreya'].map(f=>document.fonts?.load(f))),new Promise(r=>setTimeout(r,1500))]);
+let pedido=0; // número del último pedido: una respuesta anterior, buena o mala, se descarta
+async function abrir(slug,uso,sola){ // sola: en la portada, la historia arranca sin que la pidan
+  const este=++pedido;let ficha;parar();
+  try{ficha=await pedir(slug);await letras}
+  catch{if(este===pedido){$('#resumen').textContent=T.errorFicha;listo()}return}
+  if(este!==pedido)return;
+  parar();esp=ficha;falta=null;vaciar(false);listo();
   pintarFondo(esp);ponerImagen(esp.imagen||slug+'.webp');
   $('#borrador').hidden=$('#aviso-borrador').hidden=esp.aprobada===true;
   $('#nota-paralelo').hidden=!esp.cambios.some(c=>c.paralelo);
@@ -283,7 +393,20 @@ async function abrir(slug,uso){
   $('#nombre').style.setProperty('--largo',Math.max(...esp.cambios.flatMap(c=>[c.nombre,...c.hermanas??[],...Object.values(c.hermanasHoy??{})]).flatMap(n=>n.split(' ')).map(p=>p.length)));
   paso=0;activa=null;$('#play').disabled=esp.cambios.length<2;textosFicha();dibujarMapa();
   if(uso&&irUso(uso))return;
-  if(quieto.matches)ir(esp.cambios.length-1);else{ir(0,false);reproducir()}}
+  if(sola&&!quieto.matches&&esp.cambios.length>1){ir(0,false);reproducir()}else ir(vigente(),false)}
+function listo(){$('main').classList.remove('cargando')} // hasta acá, estilo.css reserva el espacio de la escena
+// Dirección sin ficha: la escena queda con el aviso y la búsqueda, sin línea de tiempo ni detalle
+let falta=null; // el nombre pedido, mientras se muestra el aviso
+function vaciar(si){for(const s of['#anio','#ver','#hoy','.mandos','#mapa','#notas','#cambios'])$(s).hidden=si;$('#a-buscar').hidden=!si}
+function faltar(h){
+  pedido++;parar();esp=activa=null;ramas=[];trazos=[];
+  try{h=decodeURIComponent(h)}catch{}
+  falta=h.replace(/[-*\s]+/g,' ').trim().slice(0,60);
+  vaciar(true);listo();$('#escena').classList.remove('en-rama');$('#aviso-borrador').hidden=true;$('#comun').replaceChildren();$('#tipo').textContent='';
+  $('#nombre').replaceChildren();delete $('#nombre').dataset.n;$('#nombre').style.removeProperty('--largo');
+  pintarFondo({});ponerImagen(GENERICA);avisarFalta()}
+function avisarFalta(){ponerNombre(T.sinPagina,false);$('#resumen').textContent=T.noExiste(falta);casos();otras()}
+$('#a-buscar').onclick=e=>{e.preventDefault();inp.value=falta;inp.focus();inp.select();sugerir()}; // con lo que se escribió, por si es un error de tipeo o un nombre anterior
 // #especie/nombre-anterior: abre la historia en el momento en que llevaba ese nombre
 const enRuta=n=>n.toLowerCase().replace(/ /g,'-');
 function irUso(uso){
@@ -297,17 +420,21 @@ function textosFicha(){ // lo que depende de la ficha y del idioma del portal
   ramas=armarRamas(esp.cambios);casos();otras();citar()}
 // Sin una especie en la dirección (la raíz o el nombre del sitio), se muestra una al azar
 function azar(){const l=indice.filter(x=>x.slug!==esp?.slug);return(l[Math.floor(Math.random()*l.length)]??indice[0]).slug}
-function ruta(){
+const SECCIONES=['cambios','glosario','citar'];
+function ruta(){ // la especie de la dirección; null si es una sección de esta página; '' si no hay ficha con ese nombre
   const h=location.hash.slice(1).split('/')[0];if(indice.some(x=>x.slug===h))return h;
-  if(esp&&['cambios','glosario','citar'].includes(h))return null;
+  if((esp||falta!=null)&&SECCIONES.includes(h))return null;
+  if(h&&h!=='inicio'&&!SECCIONES.includes(h))return'';
   // se recuerda en el historial: con el botón Atrás vuelve la misma; al recargar, sale otra
-  const previa=esp&&history.state?.azar,s=indice.some(x=>x.slug===previa)?previa:azar();
+  const previa=(esp||falta!=null)&&history.state?.azar,s=indice.some(x=>x.slug===previa)?previa:azar();
   try{history.replaceState({azar:s},'')}catch{}
   return s}
 $('.marca').onclick=e=>{if(!esp||location.hash!=='#inicio')return;e.preventDefault();history.replaceState(null,'');dispatchEvent(new Event('hashchange'))};
 const usoRuta=()=>location.hash.split('/')[1];
-addEventListener('hashchange',()=>{const r=ruta(),u=usoRuta();if(!r)return;
-  if(r!==esp?.slug)abrir(r,u);else if(!u||!irUso(u)){parar();ir(0);reproducir()}
+const irRuta=()=>{const r=ruta();if(r==='')return faltar(location.hash.slice(1).split('/')[0]);return abrir(r,usoRuta(),['','#inicio'].includes(location.hash))};
+addEventListener('hashchange',()=>{if(!indice.length)return; // todavía no cargó el listado: al terminar se lee la dirección
+  const r=ruta(),u=usoRuta();if(r===null)return;
+  if(!r||r!==esp?.slug)irRuta();else{pedido++;if(!u||!irUso(u)){parar();ir(vigente())}} // sigue en la misma: lo que estuviera en camino ya no va
   scrollTo({top:0,behavior:'instant'})});
 
 /* ---------- Búsqueda ----------
@@ -322,22 +449,40 @@ function periodo(e,nombre){ // qué relación tuvo la especie con ese nombre, se
   const p=e.cambios.find(c=>c.paralelo&&c.nombre===nombre);if(p)return[T.alternativo,fecha(p.anio)];
   const u=e.cambios.find(c=>c.tipo==='lump'&&c.hermanas?.includes(nombre));if(u)return[T.unida,fecha(u.anio)];
   return[T.sinonimo]}
+// "T. aedon", "T aedon" o "Tr. aedon": inicial del género y comienzo de la especie. Solo para nombres científicos.
+const abreviado=q=>q.match(/^([a-z]{1,3})\. ?(.*)$/)??q.match(/^([a-z]) (.+)$/);
+function coincide(q,n,cientifico){
+  n=llano(n);if(n.includes(q))return true;
+  const a=cientifico&&abreviado(q),e=n.indexOf(' ');return!!a&&n.startsWith(a[1])&&n.startsWith(a[2],e+1)}
+// ¿n empieza con q, con una letra cambiada, de más, de menos o invertida con la de al lado?
+function casi(q,n){let i=0;while(i<q.length&&q[i]===n[i])i++;const r=q.slice(i+1);
+  return n.startsWith(r,i+1)||n.startsWith(r,i)||n.startsWith(q.slice(i),i+1)||(q[i]===n[i+1]&&q[i+1]===n[i]&&n.startsWith(q.slice(i+2),i+2))}
+function parecido(q,n,cientifico){ // desde el comienzo de cualquier palabra; con textos muy cortos casi todo se parecería
+  n=llano(n);const a=cientifico&&abreviado(q);
+  if(a&&a[2].length>3&&n.startsWith(a[1])&&casi(a[2],n.slice(n.indexOf(' ')+1)))return true;
+  return q.length>4&&[...n.matchAll(/[^\s()\-'’]+/g)].some(m=>casi(q,n.slice(m.index)))}
+function buscar(q,va){ // va: cómo se compara, exacto o con un error
+  const grupos=new Map(),actuales=indice.filter(x=>!q||va(q,x.nombre,true)||Object.values(x.comunes).some(n=>va(q,n)));
+  if(q)for(const x of indice){if(va(q,x.nombre,true))continue;
+    for(const n of x.anteriores)if(va(q,n,true))grupos.set(n,[...grupos.get(n)??[],x])}
+  return{actuales,grupos}}
+const TOPE=8;
 function sugerir(){
-  const q=llano(inp.value),grupos=new Map();
-  const actuales=indice.filter(x=>!q||[x.nombre,...Object.values(x.comunes)].some(n=>llano(n).includes(q))).slice(0,8);
-  if(q)for(const x of indice){if(llano(x.nombre).includes(q))continue;
-    for(const n of x.anteriores)if(llano(n).includes(q))grupos.set(n,[...grupos.get(n)??[],x])}
-  op=[];const filas=[];
+  const q=llano(inp.value);let va=coincide,{actuales,grupos}=buscar(q,va);
+  const cerca=!actuales.length&&!grupos.size;if(cerca)({actuales,grupos}=buscar(q,va=parecido));
+  op=[];const filas=[],nota=(clase,...h)=>{const t=el('li',clase,...h);t.setAttribute('role','presentation');filas.push(t)};
   const fila=(x,uso)=>{const i=op.push({slug:x.slug,uso})-1,cuando=el('span','cuando',...(!uso&&grupos.size?[T.actual]:[]));
     // si solo coincide un nombre común de otro idioma, se lo muestra al lado
-    const otro=!uso&&q&&!llano(x.nombre+' '+comunDe(x).textContent).includes(q)&&Object.values(x.comunes).find(n=>llano(n).includes(q));
+    const otro=!uso&&q&&!va(q,x.nombre,true)&&!va(q,comunDe(x).textContent)&&Object.values(x.comunes).find(n=>va(q,n));
     const li=el('li','',el('span','',el('span','nom',x.nombre),el('small','',comunDe(x),otro?` (${otro})`:null)),cuando);
     li.id='op'+i;li.setAttribute('role','option');li.onpointerdown=e=>e.preventDefault();li.onclick=()=>elegir(i);filas.push(li);
     if(uso)pedir(x.slug).then(e=>cuando.replaceChildren(...periodo(e,uso).map(t=>el('span','',t)))).catch(()=>{})};
-  actuales.forEach(x=>fila(x));
+  if(cerca)nota('grupo',T.quizas);
+  actuales.slice(0,TOPE).forEach(x=>fila(x));
+  if(actuales.length>TOPE)nota('nada',T.faltan(actuales.length-TOPE));
   // primero el nombre que se escribió completo
   [...grupos].sort(([a],[b])=>(llano(b)===q)-(llano(a)===q)).forEach(([n,l])=>{
-    const t=el('li','grupo',...rico((indice.some(x=>x.nombre===n)?T.otrosUsos:T.nombreViejo)(n)));t.setAttribute('role','presentation');filas.push(t);
+    nota('grupo',...rico((indice.some(x=>x.nombre===n)?T.otrosUsos:T.nombreViejo)(n)));
     l.forEach(x=>fila(x,n))});
   sel=q&&op.length?0:-1;
   ul.replaceChildren(...(op.length?filas:[el('li','nada',T.noHay(indice.slice(0,4).map(x=>x.nombre).join(', ')))]));
@@ -383,22 +528,31 @@ function ponerIdioma(k){
   $('#play').textContent=reloj?T.pausar:T.reproducir;
   if(indice.length)listarNombres();
   citar();
-  if(!esp)return;
+  if(!esp){if(falta!=null)avisarFalta();return}
   const a=activa;textosFicha();
   dibujarMapa();a?irRama(a.i,a.hoy,false):ir(paso,false)}
 llenar($('#idioma-portal'),Object.entries(TEXTOS).map(([k,t])=>[k,t.idioma]),idiomaInicial());
 $('#idioma-portal').onchange=e=>{ponerIdioma(e.target.value);guardar('portal',idioma)};
-$('#idioma-nombres').onchange=e=>{nombres=e.target.value;guardar('nombres',nombres);if(esp){presentar(!!activa);otras()}};
+$('#idioma-nombres').onchange=e=>{nombres=e.target.value;guardar('nombres',nombres);if(esp)presentar(!!activa);if(esp||falta!=null)otras()};
 const menu=$('.idiomas'); // se cierra al tocar afuera o con Escape
 document.addEventListener('pointerdown',e=>{if(!menu.contains(e.target))menu.open=false});
 menu.addEventListener('keydown',e=>{if(e.key==='Escape'){menu.open=false;menu.firstElementChild.focus()}});
 ponerIdioma(idiomaInicial());
 
+/* ---------- Secciones que se pliegan en el celular; en pantallas grandes están siempre abiertas ---------- */
+const celular=matchMedia('(max-width:700px)'),pliegues=[...document.querySelectorAll('.pliegue')];
+function plegar(){pliegues.forEach(d=>{d.open=!celular.matches;d.firstElementChild.tabIndex=celular.matches?0:-1})}
+pliegues.forEach(d=>d.firstElementChild.addEventListener('click',e=>{if(!celular.matches)e.preventDefault()}));
+const desplegar=h=>{const d=['#citar','#glosario'].includes(h)&&$(h+' .pliegue');if(d)d.open=true}; // un enlace a la sección la abre
+plegar();desplegar(location.hash);celular.addEventListener('change',()=>{plegar();desplegar(location.hash)});
+document.addEventListener('click',e=>{const a=e.target.closest?.('a[href^="#"]');if(a)desplegar(a.getAttribute('href'))}); // también si la dirección ya era esa
+addEventListener('hashchange',()=>desplegar(location.hash));
+
 const ro=new ResizeObserver(dibujarMapa);ro.observe($('#mapa'));
 (async()=>{
   try{familias=await(await traer('data/familias.json')).json()}catch{} // sin este archivo, los colores se calculan
   try{sitio=await(await traer('data/sitio.json')).json();citar()}catch{$('#cita-sitio').hidden=true} // sin este archivo no hay cita
-  try{indice=await(await traer('data/indice.json')).json()}catch{$('#resumen').textContent=T.errorLista;return}
-  nombres=nombresIniciales();listarNombres();await abrir(ruta(),usoRuta());
-  if(location.hash==='#citar')$('#citar').scrollIntoView({behavior:'instant'})})(); // la escena recién ahora tiene su altura
+  try{indice=await(await traer('data/indice.json')).json()}catch{$('#resumen').textContent=T.errorLista;listo();return}
+  nombres=nombresIniciales();listarNombres();await irRuta();
+  if(['#citar','#glosario'].includes(location.hash))$(location.hash).scrollIntoView({behavior:'instant'})})(); // la escena recién ahora tiene su altura
 }
