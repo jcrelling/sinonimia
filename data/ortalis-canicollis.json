@@ -1,0 +1,250 @@
+{
+ "slug": "ortalis-canicollis",
+ "nombre": "Ortalis canicollis",
+ "comunes": {
+  "en": "Chaco Chachalaca",
+  "es": "Chachalaca charata",
+  "es_AR": "Charata",
+  "es_BO": "Charata",
+  "es_EC": "Charata",
+  "es_ES": "Chachalaca charata",
+  "es_MX": "Chachalaca charata",
+  "es_PY": "Charata",
+  "es_UY": "Charata",
+  "pt_BR": "aracuã-do-pantanal",
+  "pt_PT": "Aracuã-do-pantanal",
+  "fr": "Ortalide du Chaco",
+  "de": "Chacoguan"
+ },
+ "familia": "Cracidae",
+ "imagen": "ortalis-canicollis.webp",
+ "aprobada": true,
+ "revisada": "2026-12-30",
+ "vigencia": "v2026",
+ "carriles": [
+  "Ortalis",
+  "Ortalida",
+  "Penelope"
+ ],
+ "cambios": [
+  {
+   "anio": "1830",
+   "tipo": "original",
+   "nombre": "Penelope canicollis",
+   "carril": "Penelope",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Johann Georg Wagler",
+   "decision": "1830",
+   "resumen": {
+    "es": "Wagler le pone nombre científico al «yacú caraguatá» que Azara había descrito en el Paraguay.",
+    "en": "Wagler gives a scientific name to the \"yacú caraguatá\" Azara had described from Paraguay.",
+    "pt": "Wagler dá nome científico ao «yacú caraguatá» que Azara havia descrito no Paraguai."
+   },
+   "detalle": {
+    "es": "Es el n.º 336 de Azara. Wagler nunca había visto un ejemplar. En 1964, Vaurie propuso los alrededores de Asunción como el lugar de origen de la especie, porque Azara vivió allí muchos años.",
+    "en": "It is Azara's no. 336. Wagler had never seen a specimen. In 1964 Vaurie proposed the surroundings of Asunción as the species' place of origin, because Azara lived there for many years.",
+    "pt": "É o n.º 336 de Azara. Wagler nunca havia visto um exemplar. Em 1964, Vaurie propôs os arredores de Assunção como o lugar de origem da espécie, porque Azara viveu ali muitos anos."
+   },
+   "motivo": {
+    "es": "Temminck y Vieillot creían que el ave de Azara era la chachalaca de la Guayana. Para Wagler era, sin duda, otra especie.",
+    "en": "Temminck and Vieillot thought Azara's bird was the chachalaca of Guiana. To Wagler it was certainly another species.",
+    "pt": "Temminck e Vieillot achavam que a ave de Azara era o aracuã da Guiana. Para Wagler era, sem dúvida, outra espécie."
+   },
+   "docs": [
+    {
+     "t": "Wagler 1830, Isis von Oken 23, col. 1111-1112",
+     "u": "https://archive.org/details/isisvonoken1830oken",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1870, Proceedings of the Zoological Society of London, p. 506-507, 534",
+     "u": "https://archive.org/details/biostor-99930",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 181",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 181",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 181"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Vaurie 1964, American Museum Novitates 2197, p. 5",
+     "u": "https://archive.org/details/systematicnotes2197vaur",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1832",
+   "tipo": "genero",
+   "nombre": "Ortalida canicollis",
+   "carril": "Ortalida",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Johann Georg Wagler",
+   "decision": "1832",
+   "resumen": {
+    "es": "Dos años después, el propio Wagler la pasa al género de las chachalacas.",
+    "en": "Two years later, Wagler himself moves it to the genus of the chachalacas.",
+    "pt": "Dois anos depois, o próprio Wagler a passa ao gênero dos aracuãs."
+   },
+   "detalle": {
+    "es": "El género lo había creado Merrem en 1786. Burmeister siguió escribiendo *Penelope canicollis* hasta 1861, pero Sclater y Salvin usaron *Ortalida* en 1870 y en 1873.",
+    "en": "Merrem had created the genus in 1786. Burmeister went on writing *Penelope canicollis* until 1861, but Sclater and Salvin used *Ortalida* in 1870 and 1873.",
+    "pt": "O gênero havia sido criado por Merrem em 1786. Burmeister continuou escrevendo *Penelope canicollis* até 1861, mas Sclater e Salvin usaram *Ortalida* em 1870 e em 1873."
+   },
+   "motivo": {
+    "es": "Las primeras plumas del ala no se angostan en la punta. Además, no tienen el pliegue de piel que cuelga de la garganta en las pavas, y una línea de plumitas les divide el mentón desnudo.",
+    "en": "The first wing feathers do not narrow at the tip. They also lack the fold of skin that hangs from the throat of guans, and a line of small feathers divides the bare chin.",
+    "pt": "As primeiras penas da asa não se estreitam na ponta. Além disso, não têm a dobra de pele que pende da garganta nos jacus, e uma linha de peninhas divide o queixo nu."
+   },
+   "docs": [
+    {
+     "t": "Wagler 1832, Isis von Oken 25, col. 1226-1227",
+     "u": "https://archive.org/details/isisvonoken1832oken",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1870, Proceedings of the Zoological Society of London, p. 505, 534-535",
+     "u": "https://archive.org/details/biostor-99930",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1873, Nomenclator avium neotropicalium, p. 136",
+     "u": "https://archive.org/details/Nomenclatoraviu00n",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 181",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 181",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 181"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1880",
+   "tipo": "genero",
+   "nombre": "Ortalis canicollis",
+   "carril": "Ortalis",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Osbert Salvin",
+   "decision": "1880",
+   "resumen": {
+    "es": "Se corrige la forma del género: *Ortalida* pasa a escribirse *Ortalis*. Es el nombre que tiene hoy.",
+    "en": "The form of the genus name is corrected: *Ortalida* becomes *Ortalis*. It is the name used today.",
+    "pt": "Corrige-se a forma do gênero: *Ortalida* passa a ser escrito *Ortalis*. É o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "No es un cambio de parentesco: es el mismo género, bien escrito. Salvin la llamó así para aves de Tucumán y Salta. Es el uso más antiguo que registran Ogilvie-Grant y Hellmayr y Conover.",
+    "en": "It is not a change of relationship: it is the same genus, correctly spelled. Salvin called it so for birds from Tucumán and Salta. It is the earliest use recorded by Ogilvie-Grant and by Hellmayr and Conover.",
+    "pt": "Não é uma mudança de parentesco: é o mesmo gênero, bem escrito. Salvin a chamou assim para aves de Tucumán e Salta. É o uso mais antigo registrado por Ogilvie-Grant e por Hellmayr e Conover."
+   },
+   "motivo": {
+    "es": "Merrem había escrito la palabra dentro de una frase en latín, que obligaba a decir «Ortalida». El nombre en sí es *Ortalis*. Lo explicó Wharton en 1879, y esa forma se impuso.",
+    "en": "Merrem had written the word within a Latin sentence that required \"Ortalida\". The name itself is *Ortalis*. Wharton explained this in 1879, and that form took hold.",
+    "pt": "Merrem havia escrito a palavra dentro de uma frase em latim, que obrigava a dizer «Ortalida». O nome em si é *Ortalis*. Wharton explicou isso em 1879, e essa forma se impôs."
+   },
+   "docs": [
+    {
+     "t": "Donegan 2015, Bulletin of Zoological Nomenclature 72, p. 142-143",
+     "u": "https://archive.org/details/biostor-284924",
+     "v": true
+    },
+    {
+     "t": "Ogilvie-Grant 1893, Catalogue of the Birds in the British Museum, vol. 22, p. 508",
+     "u": "https://archive.org/details/catalogueofbirds22brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 181",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 181",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 181"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Salvin 1880, Ibis, p. 363",
+     "v": false
+    },
+    {
+     "t": "Wharton 1879",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1964",
+   "tipo": "revision",
+   "nombre": "Ortalis canicollis",
+   "carril": "Ortalis",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Vaurie",
+   "decision": {
+    "es": "29 de septiembre de 1964",
+    "en": "29 September 1964",
+    "pt": "29 de setembro de 1964"
+   },
+   "resumen": {
+    "es": "Vaurie revisa toda la especie y la deja con dos subespecies. El nombre no cambia.",
+    "en": "Vaurie reviews the whole species and leaves it with two subspecies. The name does not change.",
+    "pt": "Vaurie revisa toda a espécie e a deixa com duas subespécies. O nome não muda."
+   },
+   "detalle": {
+    "es": "Estudió 65 ejemplares. Reconoció a *pantanalensis*, del Pantanal de Mato Grosso, y a *canicollis*, del Chaco, que es la de la Argentina. Son las dos que reconoce AviList. Descartó a *ungeri*, del Paraguay. A *grisea*, descrita en 1921 y que Peters ya había unido a *canicollis*, prefirió no reconocerla hasta reunir más ejemplares.",
+    "en": "He studied 65 specimens. He recognized *pantanalensis*, of the Mato Grosso Pantanal, and *canicollis*, of the Chaco, the one in Argentina. They are the two that AviList recognizes. He discarded *ungeri*, from Paraguay. As for *grisea*, described in 1921 and already merged with *canicollis* by Peters, he preferred not to recognize it until more specimens were gathered.",
+    "pt": "Estudou 65 exemplares. Reconheceu *pantanalensis*, do Pantanal de Mato Grosso, e *canicollis*, do Chaco, que é a da Argentina. São as duas que a AviList reconhece. Descartou *ungeri*, do Paraguai. Quanto a *grisea*, descrita em 1921 e que Peters já havia unido a *canicollis*, preferiu não a reconhecer até reunir mais exemplares."
+   },
+   "motivo": {
+    "es": "*Pantanalensis* es más grande, más oscura y más rojiza.",
+    "en": "*Pantanalensis* is larger, darker and more rufous.",
+    "pt": "*Pantanalensis* é maior, mais escura e mais avermelhada."
+   },
+   "docs": [
+    {
+     "t": "Vaurie 1964, American Museum Novitates 2197, p. 2-5",
+     "u": "https://archive.org/details/systematicnotes2197vaur",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 181-182",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 181-182",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 181-182"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

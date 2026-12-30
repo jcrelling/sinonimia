@@ -1,0 +1,263 @@
+{
+ "slug": "penelope-dabbenei",
+ "nombre": "Penelope dabbenei",
+ "comunes": {
+  "en": "Red-faced Guan",
+  "es": "Pava carirroja",
+  "es_AR": "Pava de Monte Alisera",
+  "es_BO": "Pava Cara Roja",
+  "es_EC": "Pava de Monte Alisera",
+  "es_ES": "Pava carirroja",
+  "es_MX": "Pava carirroja",
+  "es_PY": "Pava carirroja",
+  "es_UY": "Pava de Monte Alisera",
+  "fr": "Pénélope de Dabbene",
+  "de": "Rotgesichtguan"
+ },
+ "familia": "Cracidae",
+ "imagen": "penelope-dabbenei.webp",
+ "aprobada": true,
+ "revisada": "2026-12-30",
+ "vigencia": "v2026",
+ "carriles": [
+  "P. dabbenei",
+  "P. nigrifrons",
+  "P. montagnii"
+ ],
+ "cambios": [
+  {
+   "anio": "1918",
+   "tipo": "original",
+   "nombre": "Penelope nigrifrons",
+   "carril": "P. nigrifrons",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Roberto Dabbene",
+   "decision": "1918",
+   "resumen": {
+    "es": "Dabbene la describe con un ave del cerro de Calilegua, en Jujuy.",
+    "en": "Dabbene describes it from a bird from Cerro de Calilegua, in Jujuy, Argentina.",
+    "pt": "Dabbene a descreve com uma ave do cerro de Calilegua, em Jujuy, na Argentina."
+   },
+   "detalle": {
+    "es": "Salió en mayo en la revista *Physis* y se reimprimió en *El Hornero* ese mismo año. El ejemplar quedó en el museo de Buenos Aires. Peters la incluyó con este nombre en su lista mundial de 1934, para el sur de Bolivia y Jujuy.",
+    "en": "It appeared in May in the journal *Physis* and was reprinted in *El Hornero* that same year. The specimen stayed in the Buenos Aires museum. Peters included it under this name in his 1934 world list, for southern Bolivia and Jujuy.",
+    "pt": "Saiu em maio na revista *Physis* e foi reimpressa em *El Hornero* no mesmo ano. O exemplar ficou no museu de Buenos Aires. Peters a incluiu com este nome em sua lista mundial de 1934, para o sul da Bolívia e Jujuy."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la descripción de Dabbene.",
+    "en": "We have not opened Dabbene's description.",
+    "pt": "Não abrimos a descrição de Dabbene."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 154",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 154",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 154"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Peters 1934, Check-list of Birds of the World, vol. 2, p. 14",
+     "u": "https://archive.org/details/checklistofbirds21934pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Dabbene 1918, Physis 4, p. 102",
+     "v": false
+    },
+    {
+     "t": "Dabbene 1918, El Hornero 1, p. 178",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1942",
+   "tipo": "sinonimo",
+   "nombre": "Penelope dabbenei",
+   "carril": "P. dabbenei",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "Charles Hellmayr y Boardman Conover",
+    "en": "Charles Hellmayr and Boardman Conover",
+    "pt": "Charles Hellmayr e Boardman Conover"
+   },
+   "decision": "1942",
+   "resumen": {
+    "es": "El nombre de Dabbene ya estaba usado para otra pava. Hellmayr y Conover le ponen uno nuevo, en su honor.",
+    "en": "Dabbene's name was already in use for another guan. Hellmayr and Conover give it a new one, in his honor.",
+    "pt": "O nome de Dabbene já estava usado para outro jacu. Hellmayr e Conover lhe dão um novo, em sua homenagem."
+   },
+   "detalle": {
+    "es": "La creían cercana a *Penelope montagnii*, por las patas finas y pardas y el pliegue de la garganta. La separaron con claridad de *Penelope obscura bridgesi*, que vive en las mismas zonas de Bolivia y la Argentina.",
+    "en": "They thought it close to *Penelope montagnii*, because of the slender brown legs and the fold on the throat. They clearly separated it from *Penelope obscura bridgesi*, which lives in the same parts of Bolivia and Argentina.",
+    "pt": "Achavam-na próxima de *Penelope montagnii*, pelas patas finas e pardas e a dobra da garganta. Separaram-na com clareza de *Penelope obscura bridgesi*, que vive nas mesmas zonas da Bolívia e da Argentina."
+   },
+   "motivo": {
+    "es": "Lesson había llamado *Penelope nigrifrons* a la yacutinga en 1831. Dos aves del mismo género no pueden compartir el nombre, y vale el más antiguo.",
+    "en": "Lesson had called the Black-fronted Piping-Guan *Penelope nigrifrons* in 1831. Two birds in the same genus cannot share a name, and the older one stands.",
+    "pt": "Lesson havia chamado a jacutinga de *Penelope nigrifrons* em 1831. Duas aves do mesmo gênero não podem compartilhar o nome, e vale o mais antigo."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 154-155",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 154-155",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 154-155"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Vaurie 1966, American Museum Novitates 2251, p. 3",
+     "u": "https://archive.org/details/systematicnotes2251vaur",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 1, notas sobre los crácidos",
+      "en": "SACC, baseline list, part 1, notes on the guans and curassows",
+      "pt": "SACC, lista base, parte 1, notas sobre os cracídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1965",
+   "tipo": "lump",
+   "nombre": "Penelope montagnii",
+   "carril": "P. montagnii",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "François Vuilleumier",
+   "decision": "1965",
+   "hermanas": [
+    "Penelope montagnii"
+   ],
+   "resumen": {
+    "es": "Vuilleumier la une con *Penelope montagnii*, otra pava de los Andes. No prosperó.",
+    "en": "Vuilleumier merges it with *Penelope montagnii*, another Andean guan. It did not catch on.",
+    "pt": "Vuilleumier a une com *Penelope montagnii*, outro jacu dos Andes. Não prosperou."
+   },
+   "detalle": {
+    "es": "Se apoyó en Claes Olrog, que en 1960 había dicho que quizá fuera una forma ecológica de *montagnii*. Olrog era más cauto: en su lista de 1963 la escribió «Penelope (montagnii) dabbenei», con la duda a la vista.",
+    "en": "He relied on Claes Olrog, who in 1960 had said it was perhaps an ecological form of *montagnii*. Olrog was more cautious: in his 1963 list he wrote it as \"Penelope (montagnii) dabbenei\", leaving the doubt in view.",
+    "pt": "Apoiou-se em Claes Olrog, que em 1960 havia dito que talvez fosse uma forma ecológica de *montagnii*. Olrog era mais cauteloso: em sua lista de 1963 a escreveu «Penelope (montagnii) dabbenei», com a dúvida à vista."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el trabajo de Vuilleumier ni el de Olrog. Según Vaurie, Olrog comparó solo el plumaje y las medidas, y no encontró diferencias importantes.",
+    "en": "We have not opened Vuilleumier's paper or Olrog's. According to Vaurie, Olrog compared only plumage and measurements, and found no important differences.",
+    "pt": "Não abrimos o trabalho de Vuilleumier nem o de Olrog. Segundo Vaurie, Olrog comparou só a plumagem e as medidas, e não encontrou diferenças importantes."
+   },
+   "docs": [
+    {
+     "t": "Vaurie 1966, American Museum Novitates 2251, p. 3, 12-14",
+     "u": "https://archive.org/details/systematicnotes2251vaur",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 1, notas sobre los crácidos",
+      "en": "SACC, baseline list, part 1, notes on the guans and curassows",
+      "pt": "SACC, lista base, parte 1, notas sobre os cracídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": "Vuilleumier 1965, Bulletin of the Museum of Comparative Zoology 134: 1-27",
+     "v": false
+    },
+    {
+     "t": "Olrog 1960",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1966",
+   "tipo": "revision",
+   "nombre": "Penelope dabbenei",
+   "carril": "P. dabbenei",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Vaurie",
+   "decision": {
+    "es": "8 de julio de 1966",
+    "en": "8 July 1966",
+    "pt": "8 de julho de 1966"
+   },
+   "resumen": {
+    "es": "Vaurie revisa el caso y la mantiene como especie propia.",
+    "en": "Vaurie reviews the case and keeps it as a species of its own.",
+    "pt": "Vaurie revisa o caso e a mantém como espécie própria."
+   },
+   "detalle": {
+    "es": "Para él, su pariente más cercana era *Penelope obscura*, no *montagnii*. Un estudio genético de 2016, citado por el SACC, encontró en cambio que su pariente más cercana es *montagnii*. AviList y el SACC la tratan como especie.",
+    "en": "For him its closest relative was *Penelope obscura*, not *montagnii*. A 2016 genetic study cited by the SACC found instead that its closest relative is *montagnii*. AviList and the SACC treat it as a species.",
+    "pt": "Para ele, seu parente mais próximo era *Penelope obscura*, não *montagnii*. Um estudo genético de 2016, citado pelo SACC, encontrou, em vez disso, que seu parente mais próximo é *montagnii*. AviList e o SACC a tratam como espécie."
+   },
+   "motivo": {
+    "es": "Es mucho más grande que la *montagnii* de Bolivia: las alas de los machos miden unos 4 centímetros más de promedio. Además tiene la piel de la cara roja, no azul oscura, y las patas pardas, no rojas. Vaurie creía que esos colores separan a las especies de pavas.",
+    "en": "It is much larger than the *montagnii* of Bolivia: the wings of males are about 4 centimeters longer on average. It also has red facial skin, not dark blue, and brown legs, not red. Vaurie thought these colors separate guan species.",
+    "pt": "É muito maior que a *montagnii* da Bolívia: as asas dos machos medem uns 4 centímetros a mais em média. Além disso, tem a pele da cara vermelha, não azul-escura, e as patas pardas, não vermelhas. Vaurie achava que essas cores separam as espécies de jacus."
+   },
+   "docs": [
+    {
+     "t": "Vaurie 1966, American Museum Novitates 2251, p. 12-14",
+     "u": "https://archive.org/details/systematicnotes2251vaur",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 1, notas sobre los crácidos",
+      "en": "SACC, baseline list, part 1, notes on the guans and curassows",
+      "pt": "SACC, lista base, parte 1, notas sobre os cracídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": "Hosner et al. 2016",
+     "v": false
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

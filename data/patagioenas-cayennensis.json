@@ -1,0 +1,388 @@
+{
+ "slug": "patagioenas-cayennensis",
+ "nombre": "Patagioenas cayennensis",
+ "otrosNombres": [
+  "Columba pallidicrissa"
+ ],
+ "comunes": {
+  "en": "Pale-vented Pigeon",
+  "es": "Paloma colorada",
+  "es_AR": "Paloma Colorada",
+  "es_BO": "Paloma Colorada",
+  "es_CR": "Paloma Colorada",
+  "es_EC": "Paloma Ventripálida",
+  "es_ES": "Paloma colorada",
+  "es_HN": "Paloma Vientre Pálido",
+  "es_MX": "Paloma Colorada",
+  "es_PA": "Paloma Colorada",
+  "es_PE": "Paloma Colorada",
+  "es_PY": "Paloma colorada",
+  "es_UY": "Paloma Colorada",
+  "es_VE": "Paloma Colorada",
+  "pt_BR": "pomba-galega",
+  "pt_PT": "Pomba-galega",
+  "fr": "Pigeon rousset",
+  "de": "Rotrückentaube"
+ },
+ "familia": "Columbidae",
+ "imagen": "patagioenas-cayennensis.webp",
+ "aprobada": true,
+ "revisada": "2026-12-30",
+ "vigencia": "v2026",
+ "carriles": [
+  "Patagioenas",
+  "C. cayennensis",
+  "C. rufina",
+  "C. sylvestris",
+  "Chloroenas"
+ ],
+ "cambios": [
+  {
+   "anio": "1792",
+   "tipo": "original",
+   "nombre": "Columba cayennensis",
+   "carril": "C. cayennensis",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Pierre Joseph Bonnaterre",
+   "decision": "1792",
+   "resumen": {
+    "es": "Bonnaterre le pone nombre científico a una paloma de Cayena.",
+    "en": "Bonnaterre gives a scientific name to a pigeon from Cayenne.",
+    "pt": "Bonnaterre dá nome científico a uma pomba de Caiena."
+   },
+   "detalle": {
+    "es": "Se basó en la «paloma de Cayena» que Holandre había descrito dos años antes. AviList aclara que ese lugar corresponde a Surinam. El nombre pasó casi inadvertido durante más de un siglo.",
+    "en": "He relied on the \"Cayenne pigeon\" that Holandre had described two years earlier. AviList notes that this place corresponds to Suriname. The name went almost unnoticed for more than a century.",
+    "pt": "Baseou-se na «pomba de Caiena» que Holandre havia descrito dois anos antes. A AviList esclarece que esse lugar corresponde ao Suriname. O nome passou quase despercebido por mais de um século."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la obra de Bonnaterre.",
+    "en": "We have not opened Bonnaterre's work.",
+    "pt": "Não abrimos a obra de Bonnaterre."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 455",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 455",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 455"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Bonnaterre 1792, Tableau encyclopédique et méthodique, Ornithologie, vol. 1, p. 234",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1810",
+   "tipo": "sinonimo",
+   "nombre": "Columba rufina",
+   "carril": "C. rufina",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Coenraad Jacob Temminck",
+   "decision": "1810",
+   "resumen": {
+    "es": "Temminck la nombra de nuevo con un ave de la Guayana Francesa. Es el nombre que se usó por más de cien años.",
+    "en": "Temminck names it again from a bird from French Guiana. It is the name that was used for over a hundred years.",
+    "pt": "Temminck a nomeia de novo com uma ave da Guiana Francesa. É o nome que se usou por mais de cem anos."
+   },
+   "detalle": {
+    "es": "Salió en el libro de láminas de Pauline Knip. Salvadori lo usó en el catálogo del Museo Británico de 1893, y Peters en su lista mundial de 1937.",
+    "en": "It appeared in Pauline Knip's book of plates. Salvadori used it in the 1893 British Museum catalogue, and Peters in his 1937 world list.",
+    "pt": "Saiu no livro de pranchas de Pauline Knip. Salvadori o usou no catálogo do Museu Britânico de 1893, e Peters em sua lista mundial de 1937."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la obra de Temminck y Knip.",
+    "en": "We have not opened Temminck and Knip's work.",
+    "pt": "Não abrimos a obra de Temminck e Knip."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 455",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 455",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 455"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 287",
+     "u": "https://archive.org/details/catalogueofbirds21brit",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1873, Nomenclator avium neotropicalium, p. 132",
+     "u": "https://archive.org/details/Nomenclatoraviu00n",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 66",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": "Temminck & Knip 1810, Les Pigeons, vol. 1, p. 59, lám. 24",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1818",
+   "tipo": "sinonimo",
+   "nombre": "Columba sylvestris",
+   "carril": "C. sylvestris",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Louis Jean Pierre Vieillot",
+   "decision": "1818",
+   "resumen": {
+    "es": "Vieillot nombra aparte a las aves del Paraguay, la «paloma montés» de Azara. Hoy es la subespecie de la Argentina.",
+    "en": "Vieillot gives a separate name to the birds of Paraguay, Azara's \"paloma montés\". Today it is the subspecies of Argentina.",
+    "pt": "Vieillot nomeia à parte as aves do Paraguai, a «paloma montés» de Azara. Hoje é a subespécie da Argentina."
+   },
+   "detalle": {
+    "es": "Temminck ya la había confundido con esa paloma de Chile. Hellmayr la trató como subespecie de *rufina* en 1906, y Peters siguió igual en 1937. En el medio, Charles Chubb, en 1910, y Roberto Dabbene, en 1913, la usaron como especie.",
+    "en": "Temminck had already confused it with that Chilean pigeon. Hellmayr treated it as a subspecies of *rufina* in 1906, and Peters did the same in 1937. In between, Charles Chubb, in 1910, and Roberto Dabbene, in 1913, used it as a species.",
+    "pt": "Temminck já a havia confundido com essa pomba do Chile. Hellmayr a tratou como subespécie de *rufina* em 1906, e Peters fez o mesmo em 1937. Nesse meio-tempo, Charles Chubb, em 1910, e Roberto Dabbene, em 1913, a usaram como espécie."
+   },
+   "motivo": {
+    "es": "Sonnini sospechaba que el ave de Azara era la paloma de alas negras que Molina había descrito en Chile. A Vieillot la descripción de Molina le parecía demasiado corta para asegurarlo, y prefirió dejarla aparte.",
+    "en": "Sonnini suspected that Azara's bird was the black-winged pigeon Molina had described from Chile. Vieillot found Molina's description too short to be sure, and preferred to keep it apart.",
+    "pt": "Sonnini suspeitava que a ave de Azara era a pomba de asas pretas que Molina havia descrito no Chile. Vieillot considerava a descrição de Molina curta demais para ter certeza, e preferiu deixá-la à parte."
+   },
+   "docs": [
+    {
+     "t": "Vieillot 1818, Nouveau dictionnaire d'histoire naturelle, nouv. éd., vol. 26, p. 366",
+     "u": "https://archive.org/details/b33488022_0026",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 458-459",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 458-459",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 458-459"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Ridgway 1916, The Birds of North and Middle America, vol. 7, p. 287",
+     "u": "https://archive.org/details/bulletinunitedst5071916unit",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 67",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1854",
+   "tipo": "genero",
+   "nombre": "Chloroenas rufina",
+   "carril": "Chloroenas",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1854",
+   "resumen": {
+    "es": "Bonaparte la saca de *Columba* y la pone en *Chloroenas*, con otras palomas americanas. No se impuso.",
+    "en": "Bonaparte takes it out of *Columba* and places it in *Chloroenas*, with other American pigeons. It did not take hold.",
+    "pt": "Bonaparte a tira de *Columba* e a põe em *Chloroenas*, com outras pombas americanas. Não se impôs."
+   },
+   "detalle": {
+    "es": "Reichenbach había creado ese género en 1852, junto con *Patagioenas*, pero a esta paloma la ponía en otro, *Janthoenas*. Burmeister, en 1856, y Robert Ridgway, en 1916, también usaron *Chloroenas*. Salvadori, Peters y Hellmayr y Conover siguieron con *Columba*.",
+    "en": "Reichenbach had created that genus in 1852, together with *Patagioenas*, but he placed this pigeon in another, *Janthoenas*. Burmeister, in 1856, and Robert Ridgway, in 1916, also used *Chloroenas*. Salvadori, Peters, and Hellmayr and Conover kept *Columba*.",
+    "pt": "Reichenbach havia criado esse gênero em 1852, junto com *Patagioenas*, mas punha esta pomba em outro, *Janthoenas*. Burmeister, em 1856, e Robert Ridgway, em 1916, também usaram *Chloroenas*. Salvadori, Peters e Hellmayr e Conover ficaram com *Columba*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Bonaparte no explica por qué la pone en ese género.",
+    "en": "Bonaparte does not explain why he places it in that genus.",
+    "pt": "Bonaparte não explica por que a põe nesse gênero."
+   },
+   "docs": [
+    {
+     "t": "Bonaparte 1854, Comptes rendus de l'Académie des sciences 39, p. 1108",
+     "u": "https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1854-12-11_39_24",
+     "v": true
+    },
+    {
+     "t": "Burmeister 1856, Systematische Uebersicht der Thiere Brasiliens, vol. 3, p. 291",
+     "u": "https://archive.org/details/systematischeueb03burm",
+     "v": true
+    },
+    {
+     "t": "Reichenbach 1852, Avium systema naturale, p. XXV",
+     "u": "https://archive.org/details/aviumsystemanatu00reic",
+     "v": true
+    },
+    {
+     "t": "Ridgway 1916, The Birds of North and Middle America, vol. 7, p. 284-304",
+     "u": "https://archive.org/details/bulletinunitedst5071916unit",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 241, 287",
+     "u": "https://archive.org/details/catalogueofbirds21brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 430-431",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 430-431",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 430-431"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1937",
+   "tipo": "sinonimo",
+   "nombre": "Columba cayennensis",
+   "carril": "C. cayennensis",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "W. E. Clyde Todd",
+   "decision": "1937",
+   "resumen": {
+    "es": "Todd recupera el nombre de Bonnaterre, que era más antiguo.",
+    "en": "Todd brings back Bonnaterre's name, which was older.",
+    "pt": "Todd recupera o nome de Bonnaterre, que era mais antigo."
+   },
+   "detalle": {
+    "es": "Lo dijo en una nota al pie, y contó que Giebel ya lo había notado en 1872. Hellmayr y Conover lo adoptaron en 1942.",
+    "en": "He said so in a footnote, and mentioned that Giebel had already noticed it in 1872. Hellmayr and Conover adopted it in 1942.",
+    "pt": "Disse isso em uma nota de rodapé, e contou que Giebel já o havia notado em 1872. Hellmayr e Conover o adotaram em 1942."
+   },
+   "motivo": {
+    "es": "La descripción de Bonnaterre permite reconocer al ave sin dudas y es anterior a la de Temminck, de 1810.",
+    "en": "Bonnaterre's description allows the bird to be recognized without doubt, and it is earlier than Temminck's of 1810.",
+    "pt": "A descrição de Bonnaterre permite reconhecer a ave sem dúvida e é anterior à de Temminck, de 1810."
+   },
+   "docs": [
+    {
+     "t": "Todd 1937, Proceedings of the Biological Society of Washington 50, p. 186",
+     "u": "https://archive.org/details/biostor-83538",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 455",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 455",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 455"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2003",
+   "tipo": "genero",
+   "nombre": "Patagioenas cayennensis",
+   "carril": "Patagioenas",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "NACC y SACC, cada uno con su decisión",
+    "en": "NACC and SACC, each with its own decision",
+    "pt": "NACC e SACC, cada um com sua decisão"
+   },
+   "decision": "2003",
+   "entrada": {
+    "es": "*Patagioenas* ya figura en la 6.ª edición de Clements (2007); falta confirmar en qué edición entró",
+    "en": "*Patagioenas* already appears in the 6th edition of Clements (2007); the edition in which it entered remains to be confirmed",
+    "pt": "*Patagioenas* já figura na 6.ª edição de Clements (2007); falta confirmar em que edição entrou"
+   },
+   "resumen": {
+    "es": "Las palomas americanas salen de *Columba* y pasan a *Patagioenas*. Es el nombre que tiene hoy.",
+    "en": "The American pigeons leave *Columba* and move to *Patagioenas*. It is the name used today.",
+    "pt": "As pombas americanas saem de *Columba* e passam a *Patagioenas*. É o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "El comité de América del Norte lo publicó el 7 de agosto de 2003. El SACC lo aprobó por 9 a 0, con una propuesta de julio. Son dos decisiones separadas. Las dos citaron también datos de anatomía, sangre y conducta.",
+    "en": "The North American committee published it on 7 August 2003. The SACC approved it 9 to 0, with a proposal from July. They are two separate decisions. Both also cited data on anatomy, blood and behavior.",
+    "pt": "O comitê da América do Norte o publicou em 7 de agosto de 2003. O SACC o aprovou por 9 a 0, com uma proposta de julho. São duas decisões separadas. As duas citaram também dados de anatomia, sangue e comportamento."
+   },
+   "motivo": {
+    "es": "Los estudios de ADN mostraron que las palomas americanas y las del Viejo Mundo no forman un grupo propio: las del Viejo Mundo están más cerca de las tórtolas *Streptopelia*. *Columba* quedó para ellas.",
+    "en": "DNA studies showed that the American pigeons and those of the Old World do not form a group of their own: the Old World ones are closer to the *Streptopelia* doves. *Columba* was kept for those.",
+    "pt": "Os estudos de DNA mostraram que as pombas americanas e as do Velho Mundo não formam um grupo próprio: as do Velho Mundo estão mais próximas das rolas *Streptopelia*. *Columba* ficou para elas."
+   },
+   "docs": [
+    {
+     "t": "American Ornithologists' Union 2003, The Auk 120, p. 923-931",
+     "u": "https://americanornithology.org/wp-content/uploads/2022/08/NACC_Supplements_2000_2022.pdf",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 47",
+      "en": "SACC, proposal 47",
+      "pt": "SACC, proposta 47"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop47.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, tabla de votos 1-99",
+      "en": "SACC, vote chart 1-99",
+      "pt": "SACC, tabela de votos 1-99"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccpropchart1-99.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre las palomas",
+      "en": "SACC, baseline list, part 2, notes on the pigeons and doves",
+      "pt": "SACC, lista base, parte 2, notas sobre as pombas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de octubre de 2007",
+      "en": "Clements, corrections of October 2007",
+      "pt": "Clements, correções de outubro de 2007"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/oct07overview/",
+     "v": true
+    },
+    {
+     "t": "Johnson & Clayton 2000, Molecular Phylogenetics and Evolution 14: 141-151",
+     "v": false
+    },
+    {
+     "t": "Johnson et al. 2001, The Auk 118: 874-887",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

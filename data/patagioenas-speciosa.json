@@ -1,0 +1,275 @@
+{
+ "slug": "patagioenas-speciosa",
+ "nombre": "Patagioenas speciosa",
+ "otrosNombres": [
+  "Chloroenas spilodera"
+ ],
+ "comunes": {
+  "en": "Scaled Pigeon",
+  "es": "Paloma escamosa",
+  "es_AR": "Paloma Trocal",
+  "es_BO": "Paloma Escamada",
+  "es_CR": "Paloma Escamosa",
+  "es_EC": "Paloma Escamosa",
+  "es_ES": "Paloma escamosa",
+  "es_HN": "Paloma Empedrada",
+  "es_MX": "Paloma Escamosa",
+  "es_PA": "Paloma Escamosa",
+  "es_PE": "Paloma Escamosa",
+  "es_PY": "Paloma trocal",
+  "es_UY": "Paloma Trocal",
+  "es_VE": "Paloma Guacoa",
+  "pt_BR": "pomba-trocal",
+  "pt_PT": "Pomba-trocal",
+  "fr": "Pigeon ramiret",
+  "de": "Schuppenbauchtaube"
+ },
+ "familia": "Columbidae",
+ "imagen": "patagioenas-speciosa.webp",
+ "aprobada": true,
+ "revisada": "2026-12-30",
+ "vigencia": "v2026",
+ "carriles": [
+  "Patagioenas",
+  "Columba",
+  "Lepidoenas"
+ ],
+ "cambios": [
+  {
+   "anio": "1789",
+   "tipo": "original",
+   "nombre": "Columba speciosa",
+   "carril": "Columba",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Johann Friedrich Gmelin",
+   "decision": "1789",
+   "resumen": {
+    "es": "Gmelin le pone nombre científico a la paloma de Cayena que ya aparecía en las láminas de Daubenton.",
+    "en": "Gmelin gives a scientific name to the pigeon from Cayenne that already appeared in Daubenton's plates.",
+    "pt": "Gmelin dá nome científico à pomba de Caiena que já aparecia nas pranchas de Daubenton."
+   },
+   "detalle": {
+    "es": "Es la lámina 213, «pigeon ramier de Cayenne». Buffon la había llamado «ramiret» en 1771, y así se la llama todavía en francés.",
+    "en": "It is plate 213, \"pigeon ramier de Cayenne\". Buffon had called it \"ramiret\" in 1771, and it is still called that in French.",
+    "pt": "É a prancha 213, «pigeon ramier de Cayenne». Buffon a havia chamado de «ramiret» em 1771, e assim ainda se chama em francês."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No pudimos leer la página de Gmelin.",
+    "en": "We could not read Gmelin's page.",
+    "pt": "Não pudemos ler a página de Gmelin."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 281",
+     "u": "https://archive.org/details/catalogueofbirds21brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 434",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 434",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 434"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Gmelin 1789, Systema Naturae, 13.ª ed., vol. 1, parte 2, p. 783",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1852",
+   "tipo": "genero",
+   "nombre": "Lepidoenas speciosa",
+   "carril": "Lepidoenas",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Ludwig Reichenbach",
+   "decision": "1852",
+   "resumen": {
+    "es": "Reichenbach le crea un género para ella sola. Varios autores lo usaron, pero no se impuso.",
+    "en": "Reichenbach creates a genus for it alone. Several authors used it, but it did not take hold.",
+    "pt": "Reichenbach cria um gênero só para ela. Vários autores o usaram, mas não se impôs."
+   },
+   "detalle": {
+    "es": "En la misma página creó *Patagioenas*, su género actual, para otra paloma. Usaron *Lepidoenas* Bonaparte, Pelzeln y, en 1916, Ridgway. Salvadori, en 1893, siguió con *Columba*: decía que solo algunos de esos grupos se podían definir bien. Peters, en 1937, también.",
+    "en": "On the same page he created *Patagioenas*, its present genus, for another pigeon. *Lepidoenas* was used by Bonaparte, Pelzeln and, in 1916, Ridgway. Salvadori, in 1893, kept *Columba*: he said that only some of those groups could be well defined. So did Peters, in 1937.",
+    "pt": "Na mesma página criou *Patagioenas*, seu gênero atual, para outra pomba. Usaram *Lepidoenas* Bonaparte, Pelzeln e, em 1916, Ridgway. Salvadori, em 1893, continuou com *Columba*: dizia que só alguns desses grupos podiam ser bem definidos. Peters, em 1937, também."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Reichenbach solo da el género y la especie que lo representa.",
+    "en": "Reichenbach gives only the genus and the species that represents it.",
+    "pt": "Reichenbach dá só o gênero e a espécie que o representa."
+   },
+   "docs": [
+    {
+     "t": "Reichenbach 1852, Avium systema naturale, p. XXV",
+     "u": "https://archive.org/details/aviumsystemanatu00reic",
+     "v": true
+    },
+    {
+     "t": "Ridgway 1916, The Birds of North and Middle America, vol. 7, p. 315-320",
+     "u": "https://archive.org/details/bulletinunitedst5071916unit",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 241, 281",
+     "u": "https://archive.org/details/catalogueofbirds21brit",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 71",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 430, 434",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 430, 434",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 430, 434"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1856",
+   "tipo": "genero",
+   "nombre": "Patagioenas speciosa",
+   "carril": "Patagioenas",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Hermann Burmeister",
+   "decision": "1856",
+   "resumen": {
+    "es": "Burmeister la llama igual que hoy, casi un siglo y medio antes de que el nombre se impusiera.",
+    "en": "Burmeister gives it the same name as today, almost a century and a half before it took hold.",
+    "pt": "Burmeister a chama como hoje, quase um século e meio antes de o nome se impor."
+   },
+   "detalle": {
+    "es": "Puso en *Patagioenas* a varias palomas de Brasil y dejó a *Lepidoenas* como una sección de ese género. Ridgway no registra otros usos hasta 1916.",
+    "en": "He placed several pigeons of Brazil in *Patagioenas* and left *Lepidoenas* as a section of that genus. Ridgway records no other uses up to 1916.",
+    "pt": "Pôs em *Patagioenas* várias pombas do Brasil e deixou *Lepidoenas* como uma seção desse gênero. Ridgway não registra outros usos até 1916."
+   },
+   "motivo": {
+    "es": "Las palomas que reunió ahí tienen bordes metálicos en las plumas del cuello, que parecen escamas. También tienen la cola más corta y el pico más fuerte que las de *Chloroenas*.",
+    "en": "The pigeons he grouped there have metallic edges on the neck feathers, which look like scales. They also have a shorter tail and a stronger bill than those of *Chloroenas*.",
+    "pt": "As pombas que reuniu ali têm bordas metálicas nas penas do pescoço, que parecem escamas. Também têm a cauda mais curta e o bico mais forte que as de *Chloroenas*."
+   },
+   "docs": [
+    {
+     "t": "Burmeister 1856, Systematische Uebersicht der Thiere Brasiliens, vol. 3, p. 292-293",
+     "u": "https://archive.org/details/systematischeueb03burm",
+     "v": true
+    },
+    {
+     "t": "Ridgway 1916, The Birds of North and Middle America, vol. 7, p. 316-319",
+     "u": "https://archive.org/details/bulletinunitedst5071916unit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2003",
+   "tipo": "genero",
+   "nombre": "Patagioenas speciosa",
+   "carril": "Patagioenas",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "NACC y SACC, cada uno con su decisión",
+    "en": "NACC and SACC, each with its own decision",
+    "pt": "NACC e SACC, cada um com sua decisão"
+   },
+   "decision": "2003",
+   "entrada": {
+    "es": "*Patagioenas* ya figura en la 6.ª edición de Clements (2007); falta confirmar en qué edición entró",
+    "en": "*Patagioenas* already appears in the 6th edition of Clements (2007); the edition in which it entered remains to be confirmed",
+    "pt": "*Patagioenas* já figura na 6.ª edição de Clements (2007); falta confirmar em que edição entrou"
+   },
+   "resumen": {
+    "es": "Las palomas americanas salen de *Columba* y pasan a *Patagioenas*. Es el nombre que tiene hoy.",
+    "en": "The American pigeons leave *Columba* and move to *Patagioenas*. It is the name used today.",
+    "pt": "As pombas americanas saem de *Columba* e passam a *Patagioenas*. É o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "El comité de América del Norte lo publicó el 7 de agosto de 2003. El SACC lo aprobó por 9 a 0, con una propuesta de julio. Son dos decisiones separadas. Las dos citaron también datos de anatomía, sangre y conducta.",
+    "en": "The North American committee published it on 7 August 2003. The SACC approved it 9 to 0, with a proposal from July. They are two separate decisions. Both also cited data on anatomy, blood and behavior.",
+    "pt": "O comitê da América do Norte o publicou em 7 de agosto de 2003. O SACC o aprovou por 9 a 0, com uma proposta de julho. São duas decisões separadas. As duas citaram também dados de anatomia, sangue e comportamento."
+   },
+   "motivo": {
+    "es": "Los estudios de ADN mostraron que las palomas americanas y las del Viejo Mundo no forman un grupo propio: las del Viejo Mundo están más cerca de las tórtolas *Streptopelia*. *Columba* quedó para ellas.",
+    "en": "DNA studies showed that the American pigeons and those of the Old World do not form a group of their own: the Old World ones are closer to the *Streptopelia* doves. *Columba* was kept for those.",
+    "pt": "Os estudos de DNA mostraram que as pombas americanas e as do Velho Mundo não formam um grupo próprio: as do Velho Mundo estão mais próximas das rolas *Streptopelia*. *Columba* ficou para elas."
+   },
+   "docs": [
+    {
+     "t": "American Ornithologists' Union 2003, The Auk 120, p. 923-931",
+     "u": "https://americanornithology.org/wp-content/uploads/2022/08/NACC_Supplements_2000_2022.pdf",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 47",
+      "en": "SACC, proposal 47",
+      "pt": "SACC, proposta 47"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop47.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, tabla de votos 1-99",
+      "en": "SACC, vote chart 1-99",
+      "pt": "SACC, tabela de votos 1-99"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccpropchart1-99.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre las palomas",
+      "en": "SACC, baseline list, part 2, notes on the pigeons and doves",
+      "pt": "SACC, lista base, parte 2, notas sobre as pombas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de octubre de 2007",
+      "en": "Clements, corrections of October 2007",
+      "pt": "Clements, correções de outubro de 2007"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/oct07overview/",
+     "v": true
+    },
+    {
+     "t": "Johnson & Clayton 2000, Molecular Phylogenetics and Evolution 14: 141-151",
+     "v": false
+    },
+    {
+     "t": "Johnson et al. 2001, The Auk 118: 874-887",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,451 @@
+{
+ "slug": "crax-fasciolata",
+ "nombre": "Crax fasciolata",
+ "otrosNombres": [
+  "Crax sulcirostris"
+ ],
+ "comunes": {
+  "en": "Bare-faced Curassow",
+  "es": "Pavón muitú",
+  "es_AR": "Muitú",
+  "es_BO": "Paujil Pintado",
+  "es_EC": "Muitú",
+  "es_ES": "Pavón muitú",
+  "es_MX": "Pavón muitú",
+  "es_PY": "Pava pintada",
+  "es_UY": "Muitú",
+  "pt_BR": "mutum-de-penacho",
+  "pt_PT": "Mutum-de-penacho",
+  "fr": "Hocco à face nue",
+  "de": "Nacktgesichthokko"
+ },
+ "familia": "Cracidae",
+ "imagen": "crax-fasciolata.webp",
+ "aprobada": true,
+ "revisada": "2026-12-30",
+ "vigencia": "v2026",
+ "carriles": [
+  "C. fasciolata",
+  "C. sclateri"
+ ],
+ "cambios": [
+  {
+   "anio": "1825",
+   "tipo": "original",
+   "nombre": "Crax fasciolata",
+   "carril": "C. fasciolata",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Johann Baptist von Spix",
+   "decision": "1825",
+   "resumen": {
+    "es": "Spix la describe con un ave de las selvas de Pará, en Brasil.",
+    "en": "Spix describes it from a bird from the forests of Pará, in Brazil.",
+    "pt": "Spix a descreve com uma ave das matas do Pará, no Brasil."
+   },
+   "detalle": {
+    "es": "Describe un ave negra con rayas finas y claras, que es como se ven las hembras. El ejemplar se perdió. Azara ya había descrito al macho y a la hembra en el Paraguay, como «mitú», pero durante décadas se los confundió con otra especie, *Crax alector*.",
+    "en": "He describes a black bird with fine pale bars, which is what the females look like. The specimen was lost. Azara had already described the male and the female from Paraguay, as \"mitú\", but for decades they were confused with another species, *Crax alector*.",
+    "pt": "Descreve uma ave preta com listras finas e claras, que é como se veem as fêmeas. O exemplar se perdeu. Azara já havia descrito o macho e a fêmea no Paraguai, como «mitú», mas durante décadas foram confundidos com outra espécie, *Crax alector*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Spix da la descripción, sin compararla con otras especies.",
+    "en": "Spix gives the description, without comparing it with other species.",
+    "pt": "Spix dá a descrição, sem compará-la com outras espécies."
+   },
+   "docs": [
+    {
+     "t": "Spix 1825, Avium species novae, vol. 2, p. 48-49, lám. 62a",
+     "u": "https://archive.org/details/AviumspeciesnovIISpix",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1870, Proceedings of the Zoological Society of London, p. 506, 515",
+     "u": "https://archive.org/details/biostor-99930",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 123-124",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 123-124",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 123-124"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1867",
+   "tipo": "sinonimo",
+   "nombre": "Crax sclateri",
+   "carril": "C. sclateri",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "George Robert Gray",
+   "decision": "1867",
+   "resumen": {
+    "es": "Gray la nombra otra vez. Ese nombre se impone para las aves del Paraguay y la Argentina.",
+    "en": "Gray names it again. That name takes hold for the birds of Paraguay and Argentina.",
+    "pt": "Gray a nomeia outra vez. Esse nome se impõe para as aves do Paraguai e da Argentina."
+   },
+   "detalle": {
+    "es": "Gray usó cuatro aves del Museo Británico. Dos figuraban como de México, un error, y dos como variedades de Sudamérica. Sclater y Salvin adoptaron el nombre en 1870. Creían que la de Spix podía ser *Crax pinima*, una especie de Pará recién descrita. Sclater y Hudson la llamaron así en la Argentina en 1889.",
+    "en": "Gray used four birds in the British Museum. Two were listed as from Mexico, an error, and two as varieties from South America. Sclater and Salvin adopted the name in 1870. They thought Spix's bird might be *Crax pinima*, a newly described species from Pará. Sclater and Hudson called it so in Argentina in 1889.",
+    "pt": "Gray usou quatro aves do Museu Britânico. Duas figuravam como do México, um erro, e duas como variedades da América do Sul. Sclater e Salvin adotaram o nome em 1870. Achavam que a de Spix podia ser *Crax pinima*, uma espécie do Pará recém-descrita. Sclater e Hudson a chamaram assim na Argentina em 1889."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la lista de Gray.",
+    "en": "We have not opened Gray's list.",
+    "pt": "Não abrimos a lista de Gray."
+   },
+   "docs": [
+    {
+     "t": "Sclater & Salvin 1870, Proceedings of the Zoological Society of London, p. 506, 515, 518",
+     "u": "https://archive.org/details/biostor-99930",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1873, Nomenclator avium neotropicalium, p. 135",
+     "u": "https://archive.org/details/Nomenclatoraviu00n",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 124",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 124",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 124"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Vaurie 1967, American Museum Novitates 2305, p. 8",
+     "u": "https://archive.org/details/systematicnotes2305vaur",
+     "v": true
+    },
+    {
+     "t": "Gray 1867, List of the specimens of birds in the British Museum, parte 5, Gallinae, p. 14",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1893",
+   "tipo": "sinonimo",
+   "nombre": "Crax fasciolata",
+   "carril": "C. fasciolata",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "William Robert Ogilvie-Grant",
+   "decision": "1893",
+   "resumen": {
+    "es": "El catálogo del Museo Británico vuelve al nombre de Spix.",
+    "en": "The British Museum catalogue returns to Spix's name.",
+    "pt": "O catálogo do Museu Britânico volta ao nome de Spix."
+   },
+   "detalle": {
+    "es": "Pone a *Crax sclateri* como sinónimo. De paso, separa dos hembras que Gray había incluido en ella y las describe como una especie nueva, *Crax grayi*, que hoy es la subespecie de Bolivia.",
+    "en": "It lists *Crax sclateri* as a synonym. Along the way it separates two females Gray had included in it and describes them as a new species, *Crax grayi*, today the subspecies of Bolivia.",
+    "pt": "Põe *Crax sclateri* como sinônimo. De passagem, separa duas fêmeas que Gray havia incluído nela e as descreve como uma espécie nova, *Crax grayi*, hoje a subespécie da Bolívia."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo une los dos nombres sin explicar por qué.",
+    "en": "The catalogue joins the two names without explaining why.",
+    "pt": "O catálogo une os dois nomes sem explicar por quê."
+   },
+   "docs": [
+    {
+     "t": "Ogilvie-Grant 1893, Catalogue of the Birds in the British Museum, vol. 22, p. 476-477, 480-481",
+     "u": "https://archive.org/details/catalogueofbirds22brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 123-125",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 123-125",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 123-125"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1906",
+   "tipo": "sinonimo",
+   "nombre": "Crax sclateri",
+   "carril": "C. sclateri",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Charles Hellmayr",
+   "decision": "1906",
+   "resumen": {
+    "es": "Hellmayr revisa las aves de Spix y descarta su nombre. Vuelve *Crax sclateri*.",
+    "en": "Hellmayr reviews Spix's birds and discards his name. *Crax sclateri* returns.",
+    "pt": "Hellmayr revisa as aves de Spix e descarta seu nome. Volta *Crax sclateri*."
+   },
+   "detalle": {
+    "es": "Después de él usaron ese nombre Ihering en Brasil, Dabbene en la Argentina y Naumburg en Mato Grosso, entre otros. El propio Hellmayr lo corrigió en 1942.",
+    "en": "After him that name was used by Ihering in Brazil, Dabbene in Argentina and Naumburg in Mato Grosso, among others. Hellmayr himself corrected it in 1942.",
+    "pt": "Depois dele usaram esse nome Ihering no Brasil, Dabbene na Argentina e Naumburg em Mato Grosso, entre outros. O próprio Hellmayr o corrigiu em 1942."
+   },
+   "motivo": {
+    "es": "Los colores del copete que daba Spix no coincidían con los de las hembras de *sclateri* que tenía para comparar.",
+    "en": "The crest colors Spix gave did not match those of the *sclateri* females he had for comparison.",
+    "pt": "As cores da crista que Spix dava não coincidiam com as das fêmeas de *sclateri* que tinha para comparar."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 123-124",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 123-124",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 123-124"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Hellmayr 1906, Abhandlungen der Bayerischen Akademie der Wissenschaften 22, p. 681-682",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1934",
+   "tipo": "sinonimo",
+   "nombre": "Crax fasciolata",
+   "carril": "C. fasciolata",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1934",
+   "resumen": {
+    "es": "La lista mundial de Peters recupera el nombre de Spix y deja a *sclateri* como subespecie. Es el que tiene hoy.",
+    "en": "Peters's world list brings back Spix's name and leaves *sclateri* as a subspecies. It is the one used today.",
+    "pt": "A lista mundial de Peters recupera o nome de Spix e deixa *sclateri* como subespécie. É o que tem hoje."
+   },
+   "detalle": {
+    "es": "Para Peters, *sclateri* era la forma del sudeste de Bolivia, el Paraguay, la Argentina y São Paulo, y *Crax pinima*, otra especie. Un año después, Olivério Pinto sostuvo que *sclateri* no se distinguía ni como subespecie. Hellmayr y Conover, en 1942, y Vaurie, en 1967, le dieron la razón.",
+    "en": "For Peters, *sclateri* was the form of southeastern Bolivia, Paraguay, Argentina and São Paulo, and *Crax pinima* another species. A year later, Olivério Pinto argued that *sclateri* could not be told apart even as a subspecies. Hellmayr and Conover, in 1942, and Vaurie, in 1967, agreed.",
+    "pt": "Para Peters, *sclateri* era a forma do sudeste da Bolívia, do Paraguai, da Argentina e de São Paulo, e *Crax pinima*, outra espécie. Um ano depois, Olivério Pinto sustentou que *sclateri* não se distinguia nem como subespécie. Hellmayr e Conover, em 1942, e Vaurie, em 1967, lhe deram razão."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La lista de Peters no lo explica.",
+    "en": "Peters's list does not explain it.",
+    "pt": "A lista de Peters não o explica."
+   },
+   "docs": [
+    {
+     "t": "Peters 1934, Check-list of Birds of the World, vol. 2, p. 11",
+     "u": "https://archive.org/details/checklistofbirds21934pete",
+     "v": true
+    },
+    {
+     "t": "Pinto 1938, Catalogo das aves do Brasil, parte 1, nota sobre Crax sclateri",
+     "u": "https://archive.org/details/Catalogodasaves00Pint",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 123-124",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 123-124",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 123-124"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Vaurie 1967, American Museum Novitates 2305, p. 8",
+     "u": "https://archive.org/details/systematicnotes2305vaur",
+     "v": true
+    },
+    {
+     "t": "Pinto 1935, Boletim Biologico, nova série, 2, p. 69-75",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1942",
+   "tipo": "lump",
+   "nombre": "Crax fasciolata",
+   "carril": "C. fasciolata",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "Charles Hellmayr y Boardman Conover",
+    "en": "Charles Hellmayr and Boardman Conover",
+    "pt": "Charles Hellmayr e Boardman Conover"
+   },
+   "decision": "1942",
+   "hermanas": [
+    "Crax pinima"
+   ],
+   "resumen": {
+    "es": "Hellmayr y Conover le suman a *Crax pinima*, el ave del noreste de Brasil.",
+    "en": "Hellmayr and Conover add *Crax pinima*, the bird of northeastern Brazil.",
+    "pt": "Hellmayr e Conover lhe somam *Crax pinima*, a ave do nordeste do Brasil."
+   },
+   "detalle": {
+    "es": "Pelzeln la había descrito en 1870. Hellmayr ya la había puesto en 1912 como subespecie, pero de *Crax sclateri*. En 1967, Vaurie estudió el género y mantuvo una sola especie, con tres subespecies que se distinguen por las hembras.",
+    "en": "Pelzeln had described it in 1870. Hellmayr had already listed it as a subspecies in 1912, but of *Crax sclateri*. In 1967 Vaurie studied the genus and kept a single species, with three subspecies told apart by the females.",
+    "pt": "Pelzeln a havia descrito em 1870. Hellmayr já a havia posto em 1912 como subespécie, mas de *Crax sclateri*. Em 1967, Vaurie estudou o gênero e manteve uma só espécie, com três subespécies que se distinguem pelas fêmeas."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Describen en qué se diferencian, pero no dicen por qué las tratan como subespecies.",
+    "en": "They describe how they differ but do not say why they treat them as subspecies.",
+    "pt": "Descrevem em que se diferenciam, mas não dizem por que as tratam como subespécies."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 123-126",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 123-126",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 123-126"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Vaurie 1967, American Museum Novitates 2305, p. 7-11",
+     "u": "https://archive.org/details/systematicnotes2305vaur",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 1, notas sobre los crácidos",
+      "en": "SACC, baseline list, part 1, notes on the guans and curassows",
+      "pt": "SACC, lista base, parte 1, notas sobre os cracídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2014",
+   "tipo": "split",
+   "nombre": "Crax fasciolata",
+   "carril": "C. fasciolata",
+   "paralelo": true,
+   "estado": "disputa",
+   "autoridad": {
+    "es": "Josep del Hoyo y Nigel Collar, con BirdLife International",
+    "en": "Josep del Hoyo and Nigel Collar, with BirdLife International",
+    "pt": "Josep del Hoyo e Nigel Collar, com a BirdLife International"
+   },
+   "decision": "2014",
+   "entrada": {
+    "es": "No entró: eBird/Clements y AviList v2026 mantienen una sola especie",
+    "en": "Not adopted: eBird/Clements and AviList v2026 keep a single species",
+    "pt": "Não entrou: eBird/Clements e AviList v2026 mantêm uma só espécie"
+   },
+   "hermanas": [
+    "Crax pinima"
+   ],
+   "resumen": {
+    "es": "BirdLife vuelve a separar a *Crax pinima*, que está casi extinta. AviList, eBird y el comité sudamericano mantienen una sola especie.",
+    "en": "BirdLife separates *Crax pinima* again, which is almost extinct. AviList, eBird and the South American committee keep a single species.",
+    "pt": "A BirdLife volta a separar *Crax pinima*, que está quase extinta. AviList, eBird e o comitê sul-americano mantêm uma só espécie."
+   },
+   "detalle": {
+    "es": "No afecta el nombre de las aves de la Argentina. El grupo que preparaba AviList lo discutió en 2021: tres miembros votaron por separarla, dos de ellos con dudas, y tres por no hacerlo. Quedó como una sola especie, en la decisión 2025-0112. Luís Fábio Silveira anticipó entonces que su equipo tenía datos para tratar como especies a *fasciolata*, *pinima* y *grayi*, todavía sin publicar. AviList dice que BirdLife está adaptando su lista, y que puede llevar hasta cinco años.",
+    "en": "It does not affect the name of the birds of Argentina. The group preparing AviList discussed it in 2021: three members voted to separate it, two of them with doubts, and three not to. It remained a single species, in decision 2025-0112. Luís Fábio Silveira said then that his team had data for treating *fasciolata*, *pinima* and *grayi* as species, still unpublished. AviList says that BirdLife is adapting its list, and that this may take up to five years.",
+    "pt": "Não afeta o nome das aves da Argentina. O grupo que preparava a AviList o discutiu em 2021: três membros votaram por separá-la, dois deles com dúvidas, e três por não o fazer. Ficou como uma só espécie, na decisão 2025-0112. Luís Fábio Silveira antecipou então que sua equipe tinha dados para tratar como espécies *fasciolata*, *pinima* e *grayi*, ainda sem publicar. A AviList diz que a BirdLife está adaptando sua lista, e que pode levar até cinco anos."
+   },
+   "motivo": {
+    "es": "BirdLife se basó en el plumaje y el tamaño de las hembras. En AviList objetaron que el tamaño salía de un solo ejemplar.",
+    "en": "BirdLife relied on the plumage and size of the females. At AviList it was objected that the size came from a single specimen.",
+    "pt": "A BirdLife se baseou na plumagem e no tamanho das fêmeas. Na AviList objetaram que o tamanho vinha de um só exemplar."
+   },
+   "versiones": [
+    {
+     "q": {
+      "es": "Una sola especie, *Crax fasciolata* (AviList, eBird/Clements y SACC)",
+      "en": "A single species, *Crax fasciolata* (AviList, eBird/Clements and SACC)",
+      "pt": "Uma só espécie, *Crax fasciolata* (AviList, eBird/Clements e SACC)"
+     },
+     "t": {
+      "es": "Según AviList, las diferencias se midieron en muy pocos ejemplares y faltan datos genéticos publicados.",
+      "en": "According to AviList, the differences were measured in very few specimens, and published genetic data are lacking.",
+      "pt": "Segundo a AviList, as diferenças foram medidas em pouquíssimos exemplares e faltam dados genéticos publicados."
+     }
+    },
+    {
+     "q": {
+      "es": "Dos especies, *Crax fasciolata* y *Crax pinima* (BirdLife)",
+      "en": "Two species, *Crax fasciolata* and *Crax pinima* (BirdLife)",
+      "pt": "Duas espécies, *Crax fasciolata* e *Crax pinima* (BirdLife)"
+     },
+     "t": {
+      "es": "Las hembras de *pinima* tienen otro plumaje, y BirdLife las considera más chicas.",
+      "en": "The females of *pinima* have a different plumage, and BirdLife considers them smaller.",
+      "pt": "As fêmeas de *pinima* têm outra plumagem, e a BirdLife as considera menores."
+     }
+    }
+   ],
+   "docs": [
+    {
+     "t": {
+      "es": "AviList, caso 112 de 2025: separar Crax pinima",
+      "en": "AviList, 2025 case 112: split Crax pinima",
+      "pt": "AviList, caso 112 de 2025: separar Crax pinima"
+     },
+     "u": "https://github.com/aviantaxonomy/Proposals-Public/blob/main/v2025/taxonomic/issues/112.md",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: resumen de la decisión 2025-0112",
+      "en": "AviList v2026, explorer: summary of decision 2025-0112",
+      "pt": "AviList v2026, explorador: resumo da decisão 2025-0112"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList, página principal",
+      "en": "AviList, home page",
+      "pt": "AviList, página principal"
+     },
+     "u": "https://www.avilist.org/?p=6",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 1, notas sobre los crácidos",
+      "en": "SACC, baseline list, part 1, notes on the guans and curassows",
+      "pt": "SACC, lista base, parte 1, notas sobre os cracídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": "Avibase: Crax fasciolata pinima",
+     "u": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=E9BD382295FA12CB",
+     "v": false
+    },
+    {
+     "t": "del Hoyo & Collar 2014, HBW and BirdLife International Illustrated Checklist, vol. 1",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

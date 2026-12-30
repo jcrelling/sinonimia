@@ -1,0 +1,294 @@
+{
+ "slug": "odontophorus-capueira",
+ "nombre": "Odontophorus capueira",
+ "otrosNombres": [
+  "Perdix guianensis",
+  "Perdix dentata",
+  "Odontophorus capistratus"
+ ],
+ "comunes": {
+  "en": "Spot-winged Wood Quail",
+  "es": "Corcovado urú",
+  "es_AR": "Urú",
+  "es_BO": "Urú",
+  "es_EC": "Urú",
+  "es_ES": "Corcovado urú",
+  "es_MX": "Corcovado urú",
+  "es_PY": "Urú",
+  "es_UY": "Urú",
+  "pt_BR": "uru",
+  "pt_PT": "Uru",
+  "fr": "Tocro uru",
+  "de": "Capueirawachtel"
+ },
+ "familia": "Odontophoridae",
+ "imagen": "odontophorus-capueira.webp",
+ "aprobada": true,
+ "revisada": "2026-12-30",
+ "vigencia": "v2026",
+ "carriles": [
+  "O. capueira",
+  "O. dentatus",
+  "P. capueira",
+  "Ortyx"
+ ],
+ "cambios": [
+  {
+   "anio": "1825",
+   "tipo": "original",
+   "nombre": "Perdix capueira",
+   "carril": "P. capueira",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Johann Baptist von Spix",
+   "decision": "1825",
+   "resumen": {
+    "es": "Spix la describe con aves de Río de Janeiro y Minas Gerais. Usa el nombre que le daban en Brasil.",
+    "en": "Spix describes it from birds from Rio de Janeiro and Minas Gerais. He uses the name it was given in Brazil.",
+    "pt": "Spix a descreve com aves do Rio de Janeiro e de Minas Gerais. Usa o nome que lhe davam no Brasil."
+   },
+   "detalle": {
+    "es": "La puso en *Perdix*, el género de las perdices de Europa. El ejemplar está en el museo de Múnich.",
+    "en": "He placed it in *Perdix*, the genus of the partridges of Europe. The specimen is in the Munich museum.",
+    "pt": "Colocou-a em *Perdix*, o gênero das perdizes da Europa. O exemplar está no museu de Munique."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Spix dice que otros autores la llamaban *Perdix guianensis* y *Perdix dentata*, pero no explica por qué no usa esos nombres.",
+    "en": "Spix says other authors called it *Perdix guianensis* and *Perdix dentata*, but does not explain why he does not use those names.",
+    "pt": "Spix diz que outros autores a chamavam de *Perdix guianensis* e *Perdix dentata*, mas não explica por que não usa esses nomes."
+   },
+   "docs": [
+    {
+     "t": "Spix 1825, Avium species novae, vol. 2, p. 59, lám. 76a",
+     "u": "https://archive.org/details/AviumspeciesnovIISpix",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 266",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 266",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 266"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1828",
+   "tipo": "sinonimo",
+   "nombre": "Ortyx capistrata",
+   "carril": "Ortyx",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "William Jardine & Prideaux John Selby",
+   "decision": "1828",
+   "resumen": {
+    "es": "Jardine y Selby la nombran de nuevo con un ave de Sudamérica. Después se vio que era la misma.",
+    "en": "Jardine and Selby name it again from a South American bird. It was later found to be the same.",
+    "pt": "Jardine e Selby a nomeiam de novo com uma ave da América do Sul. Depois se viu que era a mesma."
+   },
+   "detalle": {
+    "es": "En 1844, George Robert Gray la pasó a su género actual con este nombre: *Odontophorus capistratus*. No encontramos otros usos.",
+    "en": "In 1844 George Robert Gray moved it to its present genus under this name: *Odontophorus capistratus*. We found no other uses.",
+    "pt": "Em 1844, George Robert Gray a passou a seu gênero atual com este nome: *Odontophorus capistratus*. Não encontramos outros usos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la obra de Jardine y Selby.",
+    "en": "We have not opened Jardine and Selby's work.",
+    "pt": "Não abrimos a obra de Jardine e Selby."
+   },
+   "docs": [
+    {
+     "t": "Ogilvie-Grant 1893, Catalogue of the Birds in the British Museum, vol. 22, p. 434",
+     "u": "https://archive.org/details/catalogueofbirds22brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 267",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 267",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 267"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Jardine & Selby 1828, Illustrations of Ornithology, vol. 1, lám. 38",
+     "v": false
+    },
+    {
+     "t": "Gray 1844, List of the specimens of birds in the British Museum, parte 3, p. 43",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1846",
+   "tipo": "genero",
+   "nombre": "Odontophorus dentatus",
+   "carril": "O. dentatus",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "John Gould",
+   "decision": "1846",
+   "resumen": {
+    "es": "Gould la pone en *Odontophorus*, el género de los urúes y corcovados, pero con un nombre equivocado.",
+    "en": "Gould places it in *Odontophorus*, the genus of the wood-quails, but under the wrong name.",
+    "pt": "Gould a põe em *Odontophorus*, o gênero dos urus, mas com um nome errado."
+   },
+   "detalle": {
+    "es": "El error venía de antes: Lichtenstein, en 1823, y el príncipe de Wied, en 1833, ya la llamaban *Perdix dentata*. *Odontophorus dentatus* se usó casi medio siglo, por ejemplo en Burmeister y en Sclater y Salvin.",
+    "en": "The mistake was older: Lichtenstein, in 1823, and Prince Wied, in 1833, already called it *Perdix dentata*. *Odontophorus dentatus* was used for almost half a century, for instance by Burmeister and by Sclater and Salvin.",
+    "pt": "O erro vinha de antes: Lichtenstein, em 1823, e o príncipe de Wied, em 1833, já a chamavam de *Perdix dentata*. *Odontophorus dentatus* foi usado por quase meio século, por exemplo em Burmeister e em Sclater e Salvin."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la monografía de Gould.",
+    "en": "We have not opened Gould's monograph.",
+    "pt": "Não abrimos a monografia de Gould."
+   },
+   "docs": [
+    {
+     "t": "Ogilvie-Grant 1893, Catalogue of the Birds in the British Museum, vol. 22, p. 434",
+     "u": "https://archive.org/details/catalogueofbirds22brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 267",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 267",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 267"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1873, Nomenclator avium neotropicalium, p. 138",
+     "u": "https://archive.org/details/Nomenclatoraviu00n",
+     "v": true
+    },
+    {
+     "t": "Gould 1846, A Monograph of the Odontophorinae, parte 2, lám. 26",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1893",
+   "tipo": "sinonimo",
+   "nombre": "Odontophorus capueira",
+   "carril": "O. capueira",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "William Robert Ogilvie-Grant",
+   "decision": "1893",
+   "resumen": {
+    "es": "El catálogo del Museo Británico recupera el nombre de Spix. Es el que tiene hoy.",
+    "en": "The British Museum catalogue brings back Spix's name. It is the one used today.",
+    "pt": "O catálogo do Museu Britânico recupera o nome de Spix. É o que tem hoje."
+   },
+   "detalle": {
+    "es": "Lo siguieron todas las listas posteriores que consultamos.",
+    "en": "All the later lists we consulted followed it.",
+    "pt": "Foi seguido por todas as listas posteriores que consultamos."
+   },
+   "motivo": {
+    "es": "La *Perdix dentata* de Temminck era otra ave: el corcovado de la Guayana y la Amazonia, *Odontophorus gujanensis*.",
+    "en": "Temminck's *Perdix dentata* was another bird: the wood-quail of Guiana and Amazonia, *Odontophorus gujanensis*.",
+    "pt": "A *Perdix dentata* de Temminck era outra ave: o uru da Guiana e da Amazônia, *Odontophorus gujanensis*."
+   },
+   "docs": [
+    {
+     "t": "Ogilvie-Grant 1893, Catalogue of the Birds in the British Museum, vol. 22, p. 432, 434",
+     "u": "https://archive.org/details/catalogueofbirds22brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 266-268",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 266-268",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 266-268"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Peters 1934, Check-list of Birds of the World, vol. 2, p. 53",
+     "u": "https://archive.org/details/checklistofbirds21934pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1929",
+   "tipo": "lump",
+   "nombre": "Odontophorus capueira",
+   "carril": "O. capueira",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Charles Hellmayr",
+   "decision": "1929",
+   "hermanas": [
+    "Odontophorus plumbeicollis"
+   ],
+   "resumen": {
+    "es": "Hellmayr le une el urú de Ceará, en el noreste de Brasil, que se había descrito como otra especie.",
+    "en": "Hellmayr merges with it the wood-quail of Ceará, in northeastern Brazil, which had been described as another species.",
+    "pt": "Hellmayr lhe une o uru do Ceará, no nordeste do Brasil, que havia sido descrito como outra espécie."
+   },
+   "detalle": {
+    "es": "Charles Cory lo había llamado *Odontophorus plumbeicollis* en 1915, con un solo ejemplar en mal estado. En 1942, Hellmayr y Conover lo encontraron muy parecido al del sur y pidieron más material para confirmar si valía como subespecie. AviList no reconoce subespecies.",
+    "en": "Charles Cory had called it *Odontophorus plumbeicollis* in 1915, from a single specimen in poor condition. In 1942 Hellmayr and Conover found it very similar to the southern bird and asked for more material to confirm whether it was valid as a subspecies. AviList recognizes no subspecies.",
+    "pt": "Charles Cory o havia chamado de *Odontophorus plumbeicollis* em 1915, com um só exemplar em mau estado. Em 1942, Hellmayr e Conover o acharam muito parecido com o do sul e pediram mais material para confirmar se valia como subespécie. A AviList não reconhece subespécies."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el trabajo de Hellmayr de 1929.",
+    "en": "We have not opened Hellmayr's 1929 paper.",
+    "pt": "Não abrimos o trabalho de Hellmayr de 1929."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 268",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 268",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 268"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Peters 1934, Check-list of Birds of the World, vol. 2, p. 53",
+     "u": "https://archive.org/details/checklistofbirds21934pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Hellmayr 1929, Field Museum of Natural History, Zoological Series 12, p. 474",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

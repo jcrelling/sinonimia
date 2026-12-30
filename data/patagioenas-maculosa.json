@@ -1,0 +1,426 @@
+{
+ "slug": "patagioenas-maculosa",
+ "nombre": "Patagioenas maculosa",
+ "otrosNombres": [
+  "Chloroenas fallax",
+  "Crossophthalmus reichenbachi"
+ ],
+ "comunes": {
+  "en": "Spot-winged Pigeon",
+  "es": "Paloma moteada común",
+  "es_AR": "Paloma Manchada",
+  "es_BO": "Paloma Ala Moteada/Blanca",
+  "es_CL": "Paloma manchada",
+  "es_EC": "Paloma de Ala Moteada",
+  "es_ES": "Paloma moteada común",
+  "es_MX": "Paloma moteada común",
+  "es_PE": "Paloma de Ala Moteada",
+  "es_PY": "Paloma manchada",
+  "es_UY": "Paloma Ala Manchada",
+  "pt_BR": "pomba-do-orvalho",
+  "pt_PT": "Pomba-do-orvalho",
+  "fr": "Pigeon tigré",
+  "de": "Fleckentaube"
+ },
+ "familia": "Columbidae",
+ "imagen": "patagioenas-maculosa.webp",
+ "aprobada": true,
+ "revisada": "2026-12-30",
+ "vigencia": "v2026",
+ "carriles": [
+  "Patagioenas",
+  "C. maculosa",
+  "C. poeciloptera",
+  "Notioenas"
+ ],
+ "cambios": [
+  {
+   "anio": "1813",
+   "tipo": "original",
+   "nombre": "Columba maculosa",
+   "carril": "C. maculosa",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Coenraad Jacob Temminck",
+   "decision": "1813",
+   "resumen": {
+    "es": "Temminck le pone nombre científico a otra paloma de Azara, por las manchas blancas de las alas.",
+    "en": "Temminck gives a scientific name to another of Azara's pigeons, for the white spots on its wings.",
+    "pt": "Temminck dá nome científico a outra pomba de Azara, pelas manchas brancas das asas."
+   },
+   "detalle": {
+    "es": "Es el n.º 318 de Azara, que la había visto solo entre los 27 y los 28 grados de latitud. *Maculosa* quiere decir manchada.",
+    "en": "It is Azara's no. 318; he had seen it only between 27 and 28 degrees of latitude. *Maculosa* means spotted.",
+    "pt": "É o n.º 318 de Azara, que a havia visto só entre os 27 e os 28 graus de latitude. *Maculosa* quer dizer manchada."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Temminck da la descripción de Azara, sin discutir otras opciones.",
+    "en": "Temminck gives Azara's description, without discussing other options.",
+    "pt": "Temminck dá a descrição de Azara, sem discutir outras opções."
+   },
+   "docs": [
+    {
+     "t": "Temminck 1813, Histoire naturelle générale des pigeons et des gallinacés, vol. 1, p. 113, 450",
+     "u": "https://archive.org/details/histoirenaturel08unkngoog",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 439-440",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 439-440",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 439-440"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1818",
+   "tipo": "sinonimo",
+   "nombre": "Columba poeciloptera",
+   "carril": "C. poeciloptera",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Louis Jean Pierre Vieillot",
+   "decision": "1818",
+   "resumen": {
+    "es": "Vieillot le pone otro nombre a la misma ave de Azara.",
+    "en": "Vieillot gives another name to the same bird of Azara's.",
+    "pt": "Vieillot dá outro nome à mesma ave de Azara."
+   },
+   "detalle": {
+    "es": "No fue el único: Bonaparte la llamó *Crossophthalmus reichenbachi* en 1854, y Schlegel, *Chloroenas fallax* en 1873. En 1856, Burmeister usó *Patagioenas maculosa*, el mismo nombre que tiene hoy. Lo usó también Frenzel en Córdoba, en 1891, pero no se impuso.",
+    "en": "He was not the only one: Bonaparte called it *Crossophthalmus reichenbachi* in 1854, and Schlegel *Chloroenas fallax* in 1873. In 1856 Burmeister used *Patagioenas maculosa*, the same name as today. Frenzel also used it in Córdoba, Argentina, in 1891, but it did not take hold.",
+    "pt": "Não foi o único: Bonaparte a chamou de *Crossophthalmus reichenbachi* em 1854, e Schlegel, de *Chloroenas fallax* em 1873. Em 1856, Burmeister usou *Patagioenas maculosa*, o mesmo nome que tem hoje. Frenzel também o usou em Córdoba, na Argentina, em 1891, mas não se impôs."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Vieillot no menciona el nombre de Temminck.",
+    "en": "Vieillot does not mention Temminck's name.",
+    "pt": "Vieillot não menciona o nome de Temminck."
+   },
+   "docs": [
+    {
+     "t": "Vieillot 1818, Nouveau dictionnaire d'histoire naturelle, nouv. éd., vol. 26, p. 344",
+     "u": "https://archive.org/details/b33488022_0026",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 440-441",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 440-441",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 440-441"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Bonaparte 1854, Comptes rendus de l'Académie des sciences 39, p. 1110",
+     "u": "https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1854-12-11_39_24",
+     "v": true
+    },
+    {
+     "t": "Burmeister 1856, Systematische Uebersicht der Thiere Brasiliens, vol. 3, p. 294",
+     "u": "https://archive.org/details/systematischeueb03burm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1918",
+   "tipo": "genero",
+   "nombre": "Notioenas maculosa",
+   "carril": "Notioenas",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Carlos Marelli",
+   "decision": "1918",
+   "resumen": {
+    "es": "Marelli la pone en *Notioenas*, un género creado para ella. Se usó pocos años.",
+    "en": "Marelli places it in *Notioenas*, a genus created for it. It was used for only a few years.",
+    "pt": "Marelli a põe em *Notioenas*, um gênero criado para ela. Foi usado poucos anos."
+   },
+   "detalle": {
+    "es": "El género lo había creado Robert Ridgway en 1915. También lo usó Alexander Wetmore en 1926. Peters, en 1937, siguió con *Columba*.",
+    "en": "Robert Ridgway had created the genus in 1915. Alexander Wetmore also used it in 1926. Peters, in 1937, kept *Columba*.",
+    "pt": "O gênero havia sido criado por Robert Ridgway em 1915. Também o usou Alexander Wetmore em 1926. Peters, em 1937, continuou com *Columba*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el trabajo de Marelli ni la descripción de Ridgway.",
+    "en": "We have not opened Marelli's paper or Ridgway's description.",
+    "pt": "Não abrimos o trabalho de Marelli nem a descrição de Ridgway."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 431, 441",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 431, 441",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 431, 441"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Ridgway 1916, The Birds of North and Middle America, vol. 7, p. 280",
+     "u": "https://archive.org/details/bulletinunitedst5071916unit",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 63",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": "Marelli 1918, El Hornero 1, p. 75",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1937",
+   "tipo": "lump",
+   "nombre": "Columba maculosa",
+   "carril": "C. maculosa",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1937",
+   "hermanas": [
+    "Columba albipennis"
+   ],
+   "resumen": {
+    "es": "La lista mundial de Peters le une la paloma de los Andes de Perú y Bolivia, *Columba albipennis*.",
+    "en": "Peters's world list merges with it the pigeon of the Andes of Peru and Bolivia, *Columba albipennis*.",
+    "pt": "A lista mundial de Peters lhe une a pomba dos Andes do Peru e da Bolívia, *Columba albipennis*."
+   },
+   "detalle": {
+    "es": "Sclater y Salvin la habían descrito en 1876 como especie cercana a *maculosa*, con una franja blanca en el ala en vez de manchas. Salvadori mantuvo las dos en 1893. Hellmayr y Conover también la trataron como subespecie en 1942.",
+    "en": "Sclater and Salvin had described it in 1876 as a species close to *maculosa*, with a white band on the wing instead of spots. Salvadori kept both in 1893. Hellmayr and Conover also treated it as a subspecies in 1942.",
+    "pt": "Sclater e Salvin a haviam descrito em 1876 como espécie próxima de *maculosa*, com uma faixa branca na asa em vez de manchas. Salvadori manteve as duas em 1893. Hellmayr e Conover também a trataram como subespécie em 1942."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La lista de Peters no lo explica.",
+    "en": "Peters's list does not explain it.",
+    "pt": "A lista de Peters não o explica."
+   },
+   "docs": [
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 63",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1876, Proceedings of the Zoological Society of London, p. 18",
+     "u": "https://archive.org/details/per_proceedings-of-the-scientific-meetings-of-the_1876_16",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 272-273",
+     "u": "https://archive.org/details/catalogueofbirds21brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 439",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 439",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 439"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2003",
+   "tipo": "genero",
+   "nombre": "Patagioenas maculosa",
+   "carril": "Patagioenas",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "SACC",
+   "decision": "2003",
+   "entrada": {
+    "es": "*Patagioenas* ya figura en la 6.ª edición de Clements (2007); falta confirmar en qué edición entró",
+    "en": "*Patagioenas* already appears in the 6th edition of Clements (2007); the edition in which it entered remains to be confirmed",
+    "pt": "*Patagioenas* já figura na 6.ª edição de Clements (2007); falta confirmar em que edição entrou"
+   },
+   "resumen": {
+    "es": "Las palomas americanas salen de *Columba* y pasan a *Patagioenas*. Es el nombre que tiene hoy.",
+    "en": "The American pigeons leave *Columba* and move to *Patagioenas*. It is the name used today.",
+    "pt": "As pombas americanas saem de *Columba* e passam a *Patagioenas*. É o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "El SACC lo aprobó por 9 a 0, con una propuesta de Richard Banks de julio de 2003. El comité de América del Norte había hecho el mismo cambio para las palomas de su región, que no incluye a esta.",
+    "en": "The SACC approved it 9 to 0, with a proposal by Richard Banks from July 2003. The North American committee had made the same change for the pigeons of its region, which does not include this one.",
+    "pt": "O SACC o aprovou por 9 a 0, com uma proposta de Richard Banks de julho de 2003. O comitê da América do Norte havia feito a mesma mudança para as pombas de sua região, que não inclui esta."
+   },
+   "motivo": {
+    "es": "Los estudios de ADN mostraron que las palomas americanas y las del Viejo Mundo no forman un grupo propio: las del Viejo Mundo están más cerca de las tórtolas *Streptopelia*. *Columba* quedó para ellas.",
+    "en": "DNA studies showed that the American pigeons and those of the Old World do not form a group of their own: the Old World ones are closer to the *Streptopelia* doves. *Columba* was kept for those.",
+    "pt": "Os estudos de DNA mostraram que as pombas americanas e as do Velho Mundo não formam um grupo próprio: as do Velho Mundo estão mais próximas das rolas *Streptopelia*. *Columba* ficou para elas."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 47",
+      "en": "SACC, proposal 47",
+      "pt": "SACC, proposta 47"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop47.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, tabla de votos 1-99",
+      "en": "SACC, vote chart 1-99",
+      "pt": "SACC, tabela de votos 1-99"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccpropchart1-99.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre las palomas",
+      "en": "SACC, baseline list, part 2, notes on the pigeons and doves",
+      "pt": "SACC, lista base, parte 2, notas sobre as pombas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de octubre de 2007",
+      "en": "Clements, corrections of October 2007",
+      "pt": "Clements, correções de outubro de 2007"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/oct07overview/",
+     "v": true
+    },
+    {
+     "t": "Johnson & Clayton 2000, Molecular Phylogenetics and Evolution 14: 141-151",
+     "v": false
+    },
+    {
+     "t": "Johnson et al. 2001, The Auk 118: 874-887",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "2014",
+   "tipo": "split",
+   "nombre": "Patagioenas maculosa",
+   "carril": "Patagioenas",
+   "paralelo": true,
+   "estado": "disputa",
+   "autoridad": {
+    "es": "Josep del Hoyo y Nigel Collar, con BirdLife International",
+    "en": "Josep del Hoyo and Nigel Collar, with BirdLife International",
+    "pt": "Josep del Hoyo e Nigel Collar, com a BirdLife International"
+   },
+   "decision": "2014",
+   "entrada": {
+    "es": "No entró: eBird/Clements y AviList v2026 mantienen una sola especie",
+    "en": "Not adopted: eBird/Clements and AviList v2026 keep a single species",
+    "pt": "Não entrou: eBird/Clements e AviList v2026 mantêm uma só espécie"
+   },
+   "hermanas": [
+    "Patagioenas albipennis"
+   ],
+   "resumen": {
+    "es": "BirdLife vuelve a separar a *albipennis*. AviList, eBird y el comité sudamericano mantienen una sola especie.",
+    "en": "BirdLife separates *albipennis* again. AviList, eBird and the South American committee keep a single species.",
+    "pt": "A BirdLife volta a separar *albipennis*. AviList, eBird e o comitê sul-americano mantêm uma só espécie."
+   },
+   "detalle": {
+    "es": "Las dos formas viven en la Argentina, así que la diferencia cambia cuántas especies se cuentan en el país. El grupo que preparaba AviList lo discutió en 2022 y ningún miembro votó por separarlas: es la decisión 2025-0403. Juan Areta contó que en los valles Calchaquíes, en Salta, viven muy cerca una de la otra, y que *maculosa* llega al menos a los 2000 metros.",
+    "en": "Both forms live in Argentina, so the difference changes how many species are counted in the country. The group preparing AviList discussed it in 2022 and no member voted to separate them: it is decision 2025-0403. Juan Areta reported that in the Calchaquí Valleys, in Salta, they live very close to each other, and that *maculosa* reaches at least 2000 meters.",
+    "pt": "As duas formas vivem na Argentina, de modo que a diferença muda quantas espécies se contam no país. O grupo que preparava a AviList o discutiu em 2022 e nenhum membro votou por separá-las: é a decisão 2025-0403. Juan Areta contou que nos vales Calchaquíes, em Salta, vivem muito perto uma da outra, e que *maculosa* chega pelo menos aos 2000 metros."
+   },
+   "motivo": {
+    "es": "BirdLife se basó en la franja blanca del ala, el plumaje más pálido, el pico más largo y la altura a la que vive.",
+    "en": "BirdLife relied on the white wing band, the paler plumage, the longer bill and the altitude at which it lives.",
+    "pt": "A BirdLife se baseou na faixa branca da asa, na plumagem mais pálida, no bico mais longo e na altitude em que vive."
+   },
+   "versiones": [
+    {
+     "q": {
+      "es": "Una sola especie, *Patagioenas maculosa* (AviList, eBird/Clements y SACC)",
+      "en": "A single species, *Patagioenas maculosa* (AviList, eBird/Clements and SACC)",
+      "pt": "Uma só espécie, *Patagioenas maculosa* (AviList, eBird/Clements e SACC)"
+     },
+     "t": {
+      "es": "Según AviList, la base para separarlas es débil y no hay datos de la voz. Parecen reemplazarse según la altura.",
+      "en": "According to AviList, the basis for separating them is weak and there are no data on voice. They seem to replace each other by altitude.",
+      "pt": "Segundo a AviList, a base para separá-las é fraca e não há dados da voz. Parecem substituir-se conforme a altitude."
+     }
+    },
+    {
+     "q": {
+      "es": "Dos especies, *Patagioenas maculosa* y *Patagioenas albipennis* (BirdLife)",
+      "en": "Two species, *Patagioenas maculosa* and *Patagioenas albipennis* (BirdLife)",
+      "pt": "Duas espécies, *Patagioenas maculosa* e *Patagioenas albipennis* (BirdLife)"
+     },
+     "t": {
+      "es": "La franja blanca del ala y las otras diferencias alcanzan para tratarlas como especies.",
+      "en": "The white wing band and the other differences are enough to treat them as species.",
+      "pt": "A faixa branca da asa e as outras diferenças bastam para tratá-las como espécies."
+     }
+    }
+   ],
+   "docs": [
+    {
+     "t": {
+      "es": "AviList, caso 403 de 2025: separar Patagioenas albipennis",
+      "en": "AviList, 2025 case 403: split Patagioenas albipennis",
+      "pt": "AviList, caso 403 de 2025: separar Patagioenas albipennis"
+     },
+     "u": "https://github.com/aviantaxonomy/Proposals-Public/blob/main/v2025/taxonomic/issues/403.md",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: resumen de la decisión 2025-0403",
+      "en": "AviList v2026, explorer: summary of decision 2025-0403",
+      "pt": "AviList v2026, explorador: resumo da decisão 2025-0403"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre las palomas",
+      "en": "SACC, baseline list, part 2, notes on the pigeons and doves",
+      "pt": "SACC, lista base, parte 2, notas sobre as pombas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    },
+    {
+     "t": "Avibase: Patagioenas maculosa albipennis",
+     "u": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=9DAE75390A64BCF5",
+     "v": false
+    },
+    {
+     "t": "del Hoyo & Collar 2014, HBW and BirdLife International Illustrated Checklist, vol. 1",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

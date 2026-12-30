@@ -1,0 +1,277 @@
+{
+ "slug": "patagioenas-picazuro",
+ "nombre": "Patagioenas picazuro",
+ "otrosNombres": [
+  "Patagioenas loricata"
+ ],
+ "comunes": {
+  "en": "Picazuro Pigeon",
+  "es": "Paloma picazuró",
+  "es_AR": "Paloma Picazuró",
+  "es_BO": "Paloma Torcaza",
+  "es_CL": "Paloma picazuró",
+  "es_EC": "Paloma Picazuró",
+  "es_ES": "Paloma picazuró",
+  "es_MX": "Paloma picazuró",
+  "es_PE": "Paloma Picazuró",
+  "es_PY": "Paloma turca",
+  "es_UY": "Paloma de Monte",
+  "pt_BR": "pomba-asa-branca",
+  "pt_PT": "Pombão",
+  "fr": "Pigeon picazuro",
+  "de": "Picazurotaube"
+ },
+ "familia": "Columbidae",
+ "imagen": "patagioenas-picazuro.webp",
+ "aprobada": true,
+ "revisada": "2026-12-30",
+ "vigencia": "v2026",
+ "carriles": [
+  "Patagioenas",
+  "C. picazuro",
+  "C. loricata",
+  "Picazurus"
+ ],
+ "cambios": [
+  {
+   "anio": "1813",
+   "tipo": "original",
+   "nombre": "Columba picazuro",
+   "carril": "C. picazuro",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Coenraad Jacob Temminck",
+   "decision": "1813",
+   "resumen": {
+    "es": "Temminck le pone nombre científico a la «picazuró» que Azara había descrito en el Paraguay.",
+    "en": "Temminck gives a scientific name to the \"picazuró\" Azara had described from Paraguay.",
+    "pt": "Temminck dá nome científico à «picazuró» que Azara havia descrito no Paraguai."
+   },
+   "detalle": {
+    "es": "Es el n.º 317 de Azara, y Temminck conservó el nombre guaraní. Cuenta que *ro* quiere decir amargo: la carne toma ese gusto cuando la paloma come ciertos frutos.",
+    "en": "It is Azara's no. 317, and Temminck kept the Guaraní name. He says that *ro* means bitter: the meat takes on that taste when the pigeon eats certain fruits.",
+    "pt": "É o n.º 317 de Azara, e Temminck conservou o nome guarani. Conta que *ro* quer dizer amargo: a carne ganha esse gosto quando a pomba come certos frutos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Temminck da la descripción de Azara, sin discutir otras opciones.",
+    "en": "Temminck gives Azara's description, without discussing other options.",
+    "pt": "Temminck dá a descrição de Azara, sem discutir outras opções."
+   },
+   "docs": [
+    {
+     "t": "Temminck 1813, Histoire naturelle générale des pigeons et des gallinacés, vol. 1, p. 111-112, 449",
+     "u": "https://archive.org/details/histoirenaturel08unkngoog",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 436",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 436",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 436"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1823",
+   "tipo": "sinonimo",
+   "nombre": "Columba loricata",
+   "carril": "C. loricata",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Martin Lichtenstein",
+   "decision": "1823",
+   "resumen": {
+    "es": "Lichtenstein le pone otro nombre a la misma ave de Azara.",
+    "en": "Lichtenstein gives another name to the same bird of Azara's.",
+    "pt": "Lichtenstein dá outro nome à mesma ave de Azara."
+   },
+   "detalle": {
+    "es": "Charles Darwin la citó así en Maldonado, Uruguay. En 1856, Burmeister usó *Patagioenas loricata*, pero mezcló bajo ese nombre más de una especie. Al ave de Azara la contaba en parte como *maculosa*, la paloma manchada, y lo repitió en 1860.",
+    "en": "Charles Darwin cited it under this name from Maldonado, Uruguay. In 1856 Burmeister used *Patagioenas loricata*, but mixed more than one species under that name. He counted Azara's bird partly as *maculosa*, the Spot-winged Pigeon, and did so again in 1860.",
+    "pt": "Charles Darwin a citou assim em Maldonado, Uruguai. Em 1856, Burmeister usou *Patagioenas loricata*, mas misturou sob esse nome mais de uma espécie. A ave de Azara ele contava em parte como *maculosa*, a pomba-do-orvalho, e repetiu isso em 1860."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el catálogo de Lichtenstein.",
+    "en": "We have not opened Lichtenstein's catalogue.",
+    "pt": "Não abrimos o catálogo de Lichtenstein."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 437",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 437",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 437"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Burmeister 1856, Systematische Uebersicht der Thiere Brasiliens, vol. 3, p. 294-295",
+     "u": "https://archive.org/details/systematischeueb03burm",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 271",
+     "u": "https://archive.org/details/catalogueofbirds21brit",
+     "v": true
+    },
+    {
+     "t": "Burmeister 1860, Journal für Ornithologie 8, p. 258-259",
+     "u": "https://archive.org/details/biostor-142059",
+     "v": true
+    },
+    {
+     "t": "Lichtenstein 1823, Verzeichniss der Doubletten, p. 67",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1870",
+   "tipo": "genero",
+   "nombre": "Picazurus picazuro",
+   "carril": "Picazurus",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "George Robert Gray",
+   "decision": "1870",
+   "resumen": {
+    "es": "Gray la pone en un género propio, *Picazurus*. En la Argentina y el Uruguay se usó recién en el siglo XX.",
+    "en": "Gray places it in a genus of its own, *Picazurus*. In Argentina and Uruguay it was used only in the 20th century.",
+    "pt": "Gray a põe em um gênero próprio, *Picazurus*. Na Argentina e no Uruguai só foi usado no século XX."
+   },
+   "detalle": {
+    "es": "El género lo había creado Des Murs en 1854, y Gray lo escribía *Picazuros*. Lo usaron Roberto Dabbene en 1917, Marelli en 1918 y Alexander Wetmore en 1926. Salvadori, en 1893, y Peters, en 1937, siguieron con *Columba*.",
+    "en": "Des Murs had created the genus in 1854, and Gray spelled it *Picazuros*. It was used by Roberto Dabbene in 1917, Marelli in 1918 and Alexander Wetmore in 1926. Salvadori, in 1893, and Peters, in 1937, kept *Columba*.",
+    "pt": "O gênero havia sido criado por Des Murs em 1854, e Gray o escrevia *Picazuros*. Usaram-no Roberto Dabbene em 1917, Marelli em 1918 e Alexander Wetmore em 1926. Salvadori, em 1893, e Peters, em 1937, continuaram com *Columba*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la lista de Gray.",
+    "en": "We have not opened Gray's list.",
+    "pt": "Não abrimos a lista de Gray."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 271",
+     "u": "https://archive.org/details/catalogueofbirds21brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 430, 437",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 430, 437",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 430, 437"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 62",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": "Gray 1870, Hand-list of Birds, parte 2, p. 235",
+     "v": false
+    },
+    {
+     "t": "Dabbene 1917, El Hornero 1, p. 30",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "2003",
+   "tipo": "genero",
+   "nombre": "Patagioenas picazuro",
+   "carril": "Patagioenas",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "SACC",
+   "decision": "2003",
+   "entrada": {
+    "es": "*Patagioenas* ya figura en la 6.ª edición de Clements (2007); falta confirmar en qué edición entró",
+    "en": "*Patagioenas* already appears in the 6th edition of Clements (2007); the edition in which it entered remains to be confirmed",
+    "pt": "*Patagioenas* já figura na 6.ª edição de Clements (2007); falta confirmar em que edição entrou"
+   },
+   "resumen": {
+    "es": "Las palomas americanas salen de *Columba* y pasan a *Patagioenas*. Es el nombre que tiene hoy.",
+    "en": "The American pigeons leave *Columba* and move to *Patagioenas*. It is the name used today.",
+    "pt": "As pombas americanas saem de *Columba* e passam a *Patagioenas*. É o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "El SACC lo aprobó por 9 a 0, con una propuesta de Richard Banks de julio de 2003. El comité de América del Norte había hecho el mismo cambio para las palomas de su región, que no incluye a esta.",
+    "en": "The SACC approved it 9 to 0, with a proposal by Richard Banks from July 2003. The North American committee had made the same change for the pigeons of its region, which does not include this one.",
+    "pt": "O SACC o aprovou por 9 a 0, com uma proposta de Richard Banks de julho de 2003. O comitê da América do Norte havia feito a mesma mudança para as pombas de sua região, que não inclui esta."
+   },
+   "motivo": {
+    "es": "Los estudios de ADN mostraron que las palomas americanas y las del Viejo Mundo no forman un grupo propio: las del Viejo Mundo están más cerca de las tórtolas *Streptopelia*. *Columba* quedó para ellas.",
+    "en": "DNA studies showed that the American pigeons and those of the Old World do not form a group of their own: the Old World ones are closer to the *Streptopelia* doves. *Columba* was kept for those.",
+    "pt": "Os estudos de DNA mostraram que as pombas americanas e as do Velho Mundo não formam um grupo próprio: as do Velho Mundo estão mais próximas das rolas *Streptopelia*. *Columba* ficou para elas."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 47",
+      "en": "SACC, proposal 47",
+      "pt": "SACC, proposta 47"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop47.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, tabla de votos 1-99",
+      "en": "SACC, vote chart 1-99",
+      "pt": "SACC, tabela de votos 1-99"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccpropchart1-99.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre las palomas",
+      "en": "SACC, baseline list, part 2, notes on the pigeons and doves",
+      "pt": "SACC, lista base, parte 2, notas sobre as pombas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de octubre de 2007",
+      "en": "Clements, corrections of October 2007",
+      "pt": "Clements, correções de outubro de 2007"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/oct07overview/",
+     "v": true
+    },
+    {
+     "t": "Johnson & Clayton 2000, Molecular Phylogenetics and Evolution 14: 141-151",
+     "v": false
+    },
+    {
+     "t": "Johnson et al. 2001, The Auk 118: 874-887",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

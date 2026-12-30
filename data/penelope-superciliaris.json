@@ -1,0 +1,270 @@
+{
+ "slug": "penelope-superciliaris",
+ "nombre": "Penelope superciliaris",
+ "comunes": {
+  "en": "Rusty-margined Guan",
+  "es": "Pava yacupemba",
+  "es_AR": "Yacupoí",
+  "es_BO": "Pava Guaracachi",
+  "es_EC": "Yacupoí",
+  "es_ES": "Pava yacupemba",
+  "es_MX": "Pava yacupemba",
+  "es_PY": "Pava de monte chica",
+  "es_UY": "Yacupoí",
+  "pt_BR": "jacupemba",
+  "pt_PT": "Jacupemba",
+  "fr": "Pénélope péoa",
+  "de": "Weißstirnguan"
+ },
+ "familia": "Cracidae",
+ "imagen": "penelope-superciliaris.webp",
+ "aprobada": true,
+ "revisada": "2026-12-30",
+ "vigencia": "v2026",
+ "carriles": [
+  "Penelope",
+  "Salpiza"
+ ],
+ "cambios": [
+  {
+   "anio": "1815",
+   "tipo": "original",
+   "nombre": "Penelope superciliaris",
+   "carril": "Penelope",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Coenraad Jacob Temminck",
+   "decision": "1815",
+   "resumen": {
+    "es": "Temminck la describe con aves de Brasil. El nombre alude a la ceja blanca.",
+    "en": "Temminck describes it from birds from Brazil. The name refers to the white eyebrow.",
+    "pt": "Temminck a descreve com aves do Brasil. O nome alude à sobrancelha branca."
+   },
+   "detalle": {
+    "es": "El nombre lo había ideado Johann Illiger. Temminck la ubica sobre todo en la zona de Pará, y cuenta que su ejemplar y tres del museo de Berlín se los debían al conde de Hoffmannsegg. En 1933, Oscar Neumann quiso llevar el nombre a las aves de Bahía. Hellmayr y Conover lo rechazaron en 1942, porque Temminck nombra expresamente a Pará.",
+    "en": "The name had been devised by Johann Illiger. Temminck places it mainly in the Pará area, and says that his specimen and three in the Berlin museum were owed to Count Hoffmannsegg. In 1933 Oscar Neumann tried to move the name to the birds of Bahia. Hellmayr and Conover rejected this in 1942, because Temminck expressly names Pará.",
+    "pt": "O nome havia sido idealizado por Johann Illiger. Temminck a situa sobretudo na região do Pará, e conta que seu exemplar e três do museu de Berlim se deviam ao conde de Hoffmannsegg. Em 1933, Oscar Neumann quis levar o nome para as aves da Bahia. Hellmayr e Conover o rejeitaram em 1942, porque Temminck nomeia expressamente o Pará."
+   },
+   "motivo": {
+    "es": "Es bastante más chica que las otras pavas que conocía, no tiene copete ni siquiera de adulta, y sus patas son largas y finas. Se parecía más al «yacuhú» de Azara, pero medía unas cinco pulgadas y media menos.",
+    "en": "It is clearly smaller than the other guans he knew, has no crest even as an adult, and its legs are long and slender. It was closer to Azara's \"yacuhú\", but measured some five and a half inches less.",
+    "pt": "É bem menor que os outros jacus que conhecia, não tem crista nem quando adulta, e suas patas são longas e finas. Parecia-se mais com o «yacuhú» de Azara, mas media umas cinco polegadas e meia a menos."
+   },
+   "docs": [
+    {
+     "t": "Temminck 1815, Histoire naturelle générale des pigeons et des gallinacés, vol. 3, p. 72-75",
+     "u": "https://archive.org/details/bub_gb_TRAOAAAAQAAJ",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 146-147",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 146-147",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 146-147"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1825",
+   "tipo": "sinonimo",
+   "nombre": "Penelope jacupemba",
+   "carril": "Penelope",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Johann Baptist von Spix",
+   "decision": "1825",
+   "resumen": {
+    "es": "Spix le da otro nombre a las aves de Río de Janeiro.",
+    "en": "Spix gives another name to the birds of Rio de Janeiro.",
+    "pt": "Spix dá outro nome às aves do Rio de Janeiro."
+   },
+   "detalle": {
+    "es": "Spix sabía que Temminck ya la había llamado *superciliaris*: lo dice en su propio texto. Wagler, en 1830, y Sclater y Salvin, en 1870, tomaron los dos nombres como uno solo. *Jacupemba* quedó como nombre de la subespecie del centro y el este de Brasil. Las aves de la Argentina son de otra, *major*, que Bertoni describió en el Paraguay en 1901.",
+    "en": "Spix knew that Temminck had already called it *superciliaris*: he says so in his own text. Wagler, in 1830, and Sclater and Salvin, in 1870, treated the two names as one. *Jacupemba* remained as the name of the subspecies of central and eastern Brazil. The birds of Argentina belong to another one, *major*, which Bertoni described from Paraguay in 1901.",
+    "pt": "Spix sabia que Temminck já a havia chamado de *superciliaris*: diz isso em seu próprio texto. Wagler, em 1830, e Sclater e Salvin, em 1870, trataram os dois nomes como um só. *Jacupemba* ficou como nome da subespécie do centro e do leste do Brasil. As aves da Argentina são de outra, *major*, que Bertoni descreveu no Paraguai em 1901."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Spix describe el ave, pero no dice por qué le cambia el nombre.",
+    "en": "Spix describes the bird but does not say why he changes its name.",
+    "pt": "Spix descreve a ave, mas não diz por que lhe muda o nome."
+   },
+   "docs": [
+    {
+     "t": "Spix 1825, Avium species novae, vol. 2, p. 55-56, lám. 72",
+     "u": "https://archive.org/details/AviumspeciesnovIISpix",
+     "v": true
+    },
+    {
+     "t": "Wagler 1830, Isis von Oken 23, col. 1110",
+     "u": "https://archive.org/details/isisvonoken1830oken",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1870, Proceedings of the Zoological Society of London, p. 528",
+     "u": "https://archive.org/details/biostor-99930",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 148-149",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 148-149",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 148-149"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1832",
+   "tipo": "genero",
+   "nombre": "Salpiza superciliaris",
+   "carril": "Salpiza",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Johann Georg Wagler",
+   "decision": "1832",
+   "resumen": {
+    "es": "Wagler reparte las pavas en varios géneros y pone a esta en uno nuevo, *Salpiza*.",
+    "en": "Wagler divides the guans among several genera and places this one in a new genus, *Salpiza*.",
+    "pt": "Wagler reparte os jacus em vários gêneros e põe este em um novo, *Salpiza*."
+   },
+   "detalle": {
+    "es": "Dejó *Penelope* para las yacutingas y sus parientes. Otros autores, como el príncipe de Wied en 1833, siguieron escribiendo *Penelope superciliaris*. En 1870, Sclater y Salvin explicaron por qué correspondía: el ave con la que Merrem había creado *Penelope* era una de las que Wagler llamó *Salpiza*.",
+    "en": "He kept *Penelope* for the piping-guans and their relatives. Other authors, such as Prince Wied in 1833, went on writing *Penelope superciliaris*. In 1870 Sclater and Salvin explained why that was right: the bird on which Merrem had created *Penelope* was one of those Wagler called *Salpiza*.",
+    "pt": "Deixou *Penelope* para as jacutingas e seus parentes. Outros autores, como o príncipe de Wied em 1833, continuaram escrevendo *Penelope superciliaris*. Em 1870, Sclater e Salvin explicaram por que era o correto: a ave com a qual Merrem havia criado *Penelope* era uma das que Wagler chamou de *Salpiza*."
+   },
+   "motivo": {
+    "es": "Las yacutingas tienen las tres primeras plumas del ala muy angostas en la punta y las patas robustas. En las de *Salpiza* las plumas del ala se angostan apenas, las patas son finas y la tráquea hace una curva antes de entrar en el pecho.",
+    "en": "The piping-guans have the first three wing feathers very narrow at the tip, and stout legs. In those of *Salpiza* the wing feathers narrow only slightly, the legs are slender, and the windpipe makes a curve before entering the chest.",
+    "pt": "As jacutingas têm as três primeiras penas da asa muito estreitas na ponta e as patas robustas. Nas de *Salpiza* as penas da asa se estreitam só um pouco, as patas são finas e a traqueia faz uma curva antes de entrar no peito."
+   },
+   "docs": [
+    {
+     "t": "Wagler 1832, Isis von Oken 25, col. 1226",
+     "u": "https://archive.org/details/isisvonoken1832oken",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1870, Proceedings of the Zoological Society of London, p. 507, 528",
+     "u": "https://archive.org/details/biostor-99930",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2017",
+   "tipo": "revision",
+   "nombre": "Penelope superciliaris",
+   "carril": "Penelope",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "Diego Evangelista-Vargas y otros",
+    "en": "Diego Evangelista-Vargas and others",
+    "pt": "Diego Evangelista-Vargas e outros"
+   },
+   "decision": {
+    "es": "20 de julio de 2017",
+    "en": "20 July 2017",
+    "pt": "20 de julho de 2017"
+   },
+   "entrada": {
+    "es": "eBird/Clements v2024, octubre de 2024",
+    "en": "eBird/Clements v2024, October 2024",
+    "pt": "eBird/Clements v2024, outubro de 2024"
+   },
+   "resumen": {
+    "es": "Un estudio recupera a *pseudonyma*, la población de cara azul de la Amazonia. Por ahora es una subespecie y el nombre no cambia.",
+    "en": "A study brings back *pseudonyma*, the blue-faced population of Amazonia. For now it is a subspecies and the name does not change.",
+    "pt": "Um estudo recupera *pseudonyma*, a população de cara azul da Amazônia. Por enquanto é uma subespécie e o nome não muda."
+   },
+   "detalle": {
+    "es": "Vive entre los ríos Madeira y Tapajós. Neumann la había descrito en 1933, y Hellmayr y Conover y Vaurie la habían descartado. Clements y AviList la reconocen, y Clements dice que es candidata a especie. Una tesis de la Universidad de São Paulo, también de 2017, propuso repartir a *Penelope superciliaris* en cuatro especies: ni AviList ni Clements la siguieron.",
+    "en": "It lives between the Madeira and Tapajós rivers. Neumann had described it in 1933, and Hellmayr and Conover and Vaurie had discarded it. Clements and AviList recognize it, and Clements says it is a candidate for species status. A University of São Paulo thesis, also from 2017, proposed dividing *Penelope superciliaris* into four species: neither AviList nor Clements followed it.",
+    "pt": "Vive entre os rios Madeira e Tapajós. Neumann a havia descrito em 1933, e Hellmayr e Conover e Vaurie a haviam descartado. Clements e AviList a reconhecem, e Clements diz que é candidata a espécie. Uma dissertação da Universidade de São Paulo, também de 2017, propôs repartir *Penelope superciliaris* em quatro espécies: nem a AviList nem Clements a seguiram."
+   },
+   "motivo": {
+    "es": "En vida, estas aves tienen la piel de la cara de un azul vivo. Les habían puesto dos nombres, y *pseudonyma* es el más antiguo.",
+    "en": "In life, these birds have bright blue facial skin. They had been given two names, and *pseudonyma* is the older.",
+    "pt": "Em vida, estas aves têm a pele da cara de um azul vivo. Haviam recebido dois nomes, e *pseudonyma* é o mais antigo."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Evangelista-Vargas et al. 2017, Zootaxa 4294: 436-442 (resumen)",
+      "en": "Evangelista-Vargas et al. 2017, Zootaxa 4294: 436-442 (abstract)",
+      "pt": "Evangelista-Vargas et al. 2017, Zootaxa 4294: 436-442 (resumo)"
+     },
+     "u": "https://mapress.com/zt/article/view/zootaxa.4294.4.3",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de octubre de 2024",
+      "en": "Clements, corrections of October 2024",
+      "pt": "Clements, correções de outubro de 2024"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/updates-and-corrections-october-2024/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 147",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 147",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 147"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Vaurie 1966, American Museum Novitates 2251, p. 18-19",
+     "u": "https://archive.org/details/systematicnotes2251vaur",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Evangelista Vargas 2017, tesis de maestría, Universidad de São Paulo (resumen)",
+      "en": "Evangelista Vargas 2017, master's thesis, University of São Paulo (abstract)",
+      "pt": "Evangelista Vargas 2017, dissertação de mestrado, Universidade de São Paulo (resumo)"
+     },
+     "u": "https://teses.usp.br/teses/disponiveis/38/38131/tde-11072017-173408/en.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

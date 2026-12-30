@@ -4,6 +4,7 @@
  "comunes": {
   "en": "Tropical Horned Owl",
   "es": "Búho tropical",
+  "es_AR": "Ñacurutú",
   "es_BO": "Búho Americano Mayor (Tropical)",
   "es_CR": "Búho Cornudo Tropical",
   "es_EC": "Búho Coronado Tropical",
@@ -21,6 +22,7 @@
  "familia": "Strigidae",
  "imagen": "bubo-nacurutu.webp",
  "aprobada": true,
+ "revisada": "2026-12-30",
  "vigencia": "v2026",
  "carriles": [
   "B. magellanicus",
@@ -35,7 +37,7 @@
    "nombre": "Strix nacurutu",
    "carril": "Strix",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Louis Pierre Vieillot",
    "decision": "1817",
    "resumen": {
@@ -44,15 +46,15 @@
     "pt": "Vieillot o descreve a partir das anotações de Félix de Azara. Conserva seu nome guarani, ñacurutú."
    },
    "detalle": {
-    "es": "El origen del nombre trajo confusión. Vieillot tomó la descripción de Azara, pero citó también una lámina de Buffon con un búho de Magallanes, que hoy es otra especie. Peters eligió Magallanes como localidad tipo. Traylor prefirió Paraguay, como había hecho Chapman en 1921, y así el nombre quedó para el búho de las tierras bajas. Los datos de AviList repiten la localidad de Peters.",
-    "en": "The origin of the name caused confusion. Vieillot took the description from Azara, but also cited a plate by Buffon showing an owl from Magallanes, which today is another species. Peters chose Magallanes as the type locality. Traylor preferred Paraguay, as Chapman had done in 1921, and so the name stayed with the lowland owl. The AviList data repeat Peters's locality.",
-    "pt": "A origem do nome trouxe confusão. Vieillot tomou a descrição de Azara, mas citou também uma prancha de Buffon com uma coruja de Magalhães, que hoje é outra espécie. Peters escolheu Magalhães como localidade-tipo. Traylor preferiu o Paraguai, como Chapman havia feito em 1921, e assim o nome ficou para a coruja das terras baixas. Os dados do AviList repetem a localidade de Peters."
+    "es": "El origen del nombre trajo confusión. Vieillot tomó la descripción de Azara, pero citó también una lámina de Buffon con un búho de Magallanes, que hoy es otra especie. Peters eligió Magallanes como localidad tipo. Traylor prefirió Paraguay, como había hecho Chapman en 1921, y así el nombre quedó para el búho de las tierras bajas. Los datos de AviList repiten la localidad de Peters. El propio Vieillot dudaba de que fuera distinto del búho de Norteamérica: escribió que, si no eran la misma especie, eran dos razas muy cercanas, una del norte y otra del sur.",
+    "en": "The origin of the name caused confusion. Vieillot took the description from Azara, but also cited a plate by Buffon showing an owl from Magallanes, which today is another species. Peters chose Magallanes as the type locality. Traylor preferred Paraguay, as Chapman had done in 1921, and so the name stayed with the lowland owl. The AviList data repeat Peters's locality. Vieillot himself doubted that it was distinct from the North American owl: he wrote that, if they were not the same species, they were two very close races, one of the north and the other of the south.",
+    "pt": "A origem do nome trouxe confusão. Vieillot tomou a descrição de Azara, mas citou também uma prancha de Buffon com uma coruja de Magalhães, que hoje é outra espécie. Peters escolheu Magalhães como localidade-tipo. Traylor preferiu o Paraguai, como Chapman havia feito em 1921, e assim o nome ficou para a coruja das terras baixas. Os dados do AviList repetem a localidade de Peters. O próprio Vieillot duvidava que fosse distinta da coruja da América do Norte: escreveu que, se não eram a mesma espécie, eram duas raças muito próximas, uma do norte e outra do sul."
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos el texto de Vieillot. Lo que contamos sale de Traylor y de Peters.",
-    "en": "We have not opened Vieillot's text. What we tell comes from Traylor and Peters.",
-    "pt": "Não abrimos o texto de Vieillot. O que contamos vem de Traylor e de Peters."
+    "es": "Vieillot niega que sea una variedad del búho real de Europa, como lo había presentado Buffon, pero no dice en qué se basa. Tampoco explica por qué lo nombra aparte del de Norteamérica.",
+    "en": "Vieillot denies that it is a variety of the eagle-owl of Europe, as Buffon had presented it, but does not say on what grounds. Nor does he explain why he names it apart from the North American one.",
+    "pt": "Vieillot nega que seja uma variedade do bufo-real da Europa, como Buffon a havia apresentado, mas não diz em que se baseia. Tampouco explica por que a nomeia à parte da da América do Norte."
    },
    "docs": [
     {
@@ -80,9 +82,62 @@
      "v": true
     },
     {
-     "t": "Vieillot 1817, Nouveau dictionnaire d'histoire naturelle, 2.ª ed., tomo 7, p. 44",
+     "t": "Vieillot 1817, Nouveau dictionnaire d'histoire naturelle, 2.ª ed., tomo 7, p. 44-45",
      "u": "https://www.biodiversitylibrary.org/item/60105#page/52/mode/1up",
-     "v": false
+     "v": true
+    },
+    {
+     "t": "Rivas-Fuenzalida et al. 2026, Tropical Horned Owl (Bubo nacurutu), v. 1.0, Birds of the World",
+     "u": "https://doi.org/10.2173/bow.grhowl19.01",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1844",
+   "tipo": "sinonimo",
+   "nombre": "Bubo magellanicus",
+   "carril": "B. magellanicus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "George Robert Gray",
+   "decision": "1844",
+   "resumen": {
+    "es": "El catálogo del Museo Británico lo reúne con el búho de Magallanes en una sola especie, *Bubo magellanicus*.",
+    "en": "The British Museum catalogue places it with the owl of Magallanes in a single species, *Bubo magellanicus*.",
+    "pt": "O catálogo do Museu Britânico o reúne com a coruja de Magalhães em uma só espécie, *Bubo magellanicus*."
+   },
+   "detalle": {
+    "es": "Gray pone a *Strix nacurutu* entre los sinónimos de *Bubo magellanicus* y mantiene aparte al de Norteamérica, *Bubo virginianus*. No sabemos si fue el primero. D'Orbigny y Lafresnaye ya escribían *Bubo magellanicus* en 1837, y d'Orbigny también puso a *nacurutu* entre sus sinónimos en su *Voyage*, publicado entre 1835 y 1844, pero no conocemos el año en que salió esa página.",
+    "en": "Gray lists *Strix nacurutu* among the synonyms of *Bubo magellanicus* and keeps the North American owl, *Bubo virginianus*, separate. We do not know whether he was the first. D'Orbigny and Lafresnaye already wrote *Bubo magellanicus* in 1837, and d'Orbigny also listed *nacurutu* among its synonyms in his *Voyage*, published between 1835 and 1844, but we do not know the year in which that page appeared.",
+    "pt": "Gray põe *Strix nacurutu* entre os sinônimos de *Bubo magellanicus* e mantém à parte a da América do Norte, *Bubo virginianus*. Não sabemos se foi o primeiro. D'Orbigny e Lafresnaye já escreviam *Bubo magellanicus* em 1837, e d'Orbigny também pôs *nacurutu* entre seus sinônimos em seu *Voyage*, publicado entre 1835 e 1844, mas não conhecemos o ano em que saiu essa página."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La página de Gray da solo nombres, citas y ejemplares, sin explicar por qué los reúne.",
+    "en": "Gray's page gives only names, citations and specimens, without explaining why he brings them together.",
+    "pt": "A página de Gray dá apenas nomes, citações e exemplares, sem explicar por que os reúne."
+   },
+   "docs": [
+    {
+     "t": "Gray 1844, List of the specimens of birds in the collection of the British Museum, part I, Accipitres, p. 46",
+     "u": "https://www.biodiversitylibrary.org/bibliography/21658",
+     "v": true
+    },
+    {
+     "t": "Sharpe 1875, Catalogue of the Birds in the British Museum, vol. 2, p. 29-30",
+     "u": "https://archive.org/details/catalogueofbirds02brit",
+     "v": true
+    },
+    {
+     "t": "d'Orbigny 1835-1844, Voyage dans l'Amérique méridionale, tomo 4, parte 3, Oiseaux, p. 137-140",
+     "u": "https://archive.org/details/voyagedanslameri43orbi",
+     "v": true
+    },
+    {
+     "t": "d'Orbigny & Lafresnaye 1837, Synopsis avium, Magasin de Zoologie 7, p. 9",
+     "u": "https://darwin-online.org.uk/converted/pdf/1837_Orbigny_Synopsis_avium_A5418.pdf",
+     "v": true
     }
    ]
   },
@@ -100,17 +155,17 @@
    },
    "decision": "1873",
    "hermanas": [
-    "Strix nacurutu"
+    "Bubo magellanicus"
    ],
    "resumen": {
-    "es": "Los búhos con «orejas» de toda América pasan a ser una sola especie, con el nombre del de Norteamérica.",
-    "en": "The horned owls of all the Americas become a single species, under the name of the North American one.",
-    "pt": "As corujas com «orelhas» de toda a América passam a ser uma só espécie, com o nome da da América do Norte."
+    "es": "Los búhos con «orejas» de toda América pasan a una sola especie, con el nombre del de Norteamérica.",
+    "en": "The horned owls of all the Americas are placed in a single species, under the name of the North American one.",
+    "pt": "As corujas com «orelhas» de toda a América passam a uma só espécie, com o nome da da América do Norte."
    },
    "detalle": {
-    "es": "Su lista de las aves neotropicales tiene una sola especie de *Bubo* para toda la región: *Bubo virginianus*. En 1869 ya habían usado ese nombre para un ejemplar de Tinta, Perú. Es la unión más antigua que encontramos. Para entonces ya no se usaba *Strix* para los búhos con «orejas»: no sabemos quién hizo ese cambio con esta especie.",
-    "en": "Their list of Neotropical birds has a single species of *Bubo* for the whole region: *Bubo virginianus*. In 1869 they had already used that name for a specimen from Tinta, Peru. It is the earliest merger we found. By then *Strix* was no longer used for the horned owls: we do not know who made that change for this species.",
-    "pt": "Sua lista das aves neotropicais tem uma só espécie de *Bubo* para toda a região: *Bubo virginianus*. Em 1869 já haviam usado esse nome para um exemplar de Tinta, Peru. É a união mais antiga que encontramos. Nessa época já não se usava *Strix* para as corujas com «orelhas»: não sabemos quem fez essa mudança com esta espécie."
+    "es": "Su lista de las aves neotropicales tiene una sola especie de *Bubo* para toda la región: *Bubo virginianus*. En 1869 ya habían usado ese nombre para un ejemplar de Tinta, Perú. La lista de 1873 es la obra más antigua que encontramos con ese nombre para toda la región, pero no la primera que los une. En su *Voyage*, publicado entre 1835 y 1844, d'Orbigny contaba que ya se los juntaba en una misma especie. Él notó diferencias constantes entre el del norte y el del sur, pero los trató como variedades de *Bubo magellanicus*, con *Strix nacurutu* y *Strix virginiana* entre los sinónimos. En 1868, Philippi escribió que el de Chile y el de Norteamérica eran la misma ave, y también la llamó *magellanicus*.",
+    "en": "Their list of Neotropical birds has a single species of *Bubo* for the whole region: *Bubo virginianus*. In 1869 they had already used that name for a specimen from Tinta, Peru. The 1873 list is the earliest work we found with that name for the whole region, but not the first to unite them. In his *Voyage*, published between 1835 and 1844, d'Orbigny reported that they were already being placed in one species. He noted constant differences between the northern and southern ones, but treated them as varieties of *Bubo magellanicus*, with *Strix nacurutu* and *Strix virginiana* among the synonyms. In 1868, Philippi wrote that the owl of Chile and that of North America were the same bird, and also called it *magellanicus*.",
+    "pt": "Sua lista das aves neotropicais tem uma só espécie de *Bubo* para toda a região: *Bubo virginianus*. Em 1869 já haviam usado esse nome para um exemplar de Tinta, Peru. A lista de 1873 é a obra mais antiga que encontramos com esse nome para toda a região, mas não a primeira que as une. Em seu *Voyage*, publicado entre 1835 e 1844, d'Orbigny contava que já eram juntadas em uma mesma espécie. Ele notou diferenças constantes entre a do norte e a do sul, mas as tratou como variedades de *Bubo magellanicus*, com *Strix nacurutu* e *Strix virginiana* entre os sinônimos. Em 1868, Philippi escreveu que a do Chile e a da América do Norte eram a mesma ave, e também a chamou de *magellanicus*."
    },
    "motivo": null,
    "sinMotivo": {
@@ -130,13 +185,24 @@
      "v": true
     },
     {
-     "t": "Sharpe 1875, Catalogue of the Birds in the British Museum, vol. 2, p. 29",
+     "t": "Sharpe 1875, Catalogue of the Birds in the British Museum, vol. 2, p. 29-30",
      "u": "https://archive.org/details/catalogueofbirds02brit",
      "v": true
     },
     {
      "t": "Sclater & Salvin 1869, Proceedings of the Zoological Society of London, p. 155",
-     "v": false
+     "u": "https://collections.lib.utah.edu/details?id=243589",
+     "v": true
+    },
+    {
+     "t": "d'Orbigny 1835-1844, Voyage dans l'Amérique méridionale, tomo 4, parte 3, Oiseaux, p. 137-140",
+     "u": "https://archive.org/details/voyagedanslameri43orbi",
+     "v": true
+    },
+    {
+     "t": "Philippi 1868, Catálogo de las aves chilenas, Anales de la Universidad de Chile 31, p. 246 y 326-327",
+     "u": "https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0069914.pdf",
+     "v": true
     }
    ]
   },
@@ -156,9 +222,9 @@
     "pt": "Outros autores separam as corujas da América do Sul das do norte, mas chamam todas de *magellanicus*, o nome da da Patagônia."
    },
    "detalle": {
-    "es": "El uso venía de antes: Sharpe cita *Bubo magellanicus* en Gray, de 1844, y pone a *Strix nacurutu* entre los sinónimos. A principios del siglo XX convivieron tres nombres: *Bubo nacurutu* como especie (Brabourne y Chubb, 1912), *Bubo virginianus magellanicus* (Cory, 1918) y *Bubo virginianus nacurutu* (Chapman, 1921).",
-    "en": "The use was older: Sharpe cites *Bubo magellanicus* in Gray, from 1844, and lists *Strix nacurutu* among the synonyms. In the early 20th century three names coexisted: *Bubo nacurutu* as a species (Brabourne and Chubb, 1912), *Bubo virginianus magellanicus* (Cory, 1918) and *Bubo virginianus nacurutu* (Chapman, 1921).",
-    "pt": "O uso vinha de antes: Sharpe cita *Bubo magellanicus* em Gray, de 1844, e põe *Strix nacurutu* entre os sinônimos. No início do século XX conviveram três nomes: *Bubo nacurutu* como espécie (Brabourne e Chubb, 1912), *Bubo virginianus magellanicus* (Cory, 1918) e *Bubo virginianus nacurutu* (Chapman, 1921)."
+    "es": "Sharpe mantiene el nombre que ya usaba Gray en 1844, con *Strix nacurutu* entre los sinónimos, y trata aparte a *Bubo virginianus*. A principios del siglo XX convivieron tres nombres: *Bubo nacurutu* como especie (Brabourne y Chubb, 1912), *Bubo virginianus magellanicus* (Cory, 1918) y *Bubo virginianus nacurutu* (Chapman, 1921).",
+    "en": "Sharpe keeps the name Gray was already using in 1844, with *Strix nacurutu* among the synonyms, and treats *Bubo virginianus* separately. In the early 20th century three names coexisted: *Bubo nacurutu* as a species (Brabourne and Chubb, 1912), *Bubo virginianus magellanicus* (Cory, 1918) and *Bubo virginianus nacurutu* (Chapman, 1921).",
+    "pt": "Sharpe mantém o nome que Gray já usava em 1844, com *Strix nacurutu* entre os sinônimos, e trata *Bubo virginianus* à parte. No início do século XX conviveram três nomes: *Bubo nacurutu* como espécie (Brabourne e Chubb, 1912), *Bubo virginianus magellanicus* (Cory, 1918) e *Bubo virginianus nacurutu* (Chapman, 1921)."
    },
    "motivo": null,
    "sinMotivo": {
@@ -168,7 +234,7 @@
    },
    "docs": [
     {
-     "t": "Sharpe 1875, Catalogue of the Birds in the British Museum, vol. 2, p. 29",
+     "t": "Sharpe 1875, Catalogue of the Birds in the British Museum, vol. 2, p. 19 y 29-30",
      "u": "https://archive.org/details/catalogueofbirds02brit",
      "v": true
     },
@@ -185,6 +251,11 @@
     {
      "t": "Brabourne & Chubb 1912, The Birds of South America, vol. 1, p. 74",
      "u": "https://archive.org/details/birdsofsouthamer01brab",
+     "v": true
+    },
+    {
+     "t": "Gray 1844, List of the specimens of birds in the collection of the British Museum, part I, Accipitres, p. 46",
+     "u": "https://www.biodiversitylibrary.org/bibliography/21658",
      "v": true
     }
    ]
@@ -266,9 +337,9 @@
     "pt": "Clements, que já contava a coruja do sul como outra espécie, volta a uni-la. Todas as da América ficam juntas outra vez."
    },
    "detalle": {
-    "es": "König y sus colegas habían propuesto separar a *magellanicus* en 1996 y varias obras los siguieron. Ese año el SACC votó la propuesta 328 para hacerlo y la rechazó, con un solo voto a favor. El NACC también había rechazado un cambio así, alrededor del año 2000. Clements aclaró que seguía al SACC.",
-    "en": "König and colleagues had proposed separating *magellanicus* in 1996 and several works followed them. That year SACC voted on proposal 328 to do so and rejected it, with a single vote in favor. NACC had also rejected such a change, around the year 2000. Clements stated that it was following SACC.",
-    "pt": "König e seus colegas haviam proposto separar *magellanicus* em 1996 e várias obras os seguiram. Nesse ano o SACC votou a proposta 328 para fazê-lo e a rejeitou, com um só voto a favor. O NACC também havia rejeitado uma mudança assim, por volta do ano 2000. Clements esclareceu que seguia o SACC."
+    "es": "König y sus colegas habían propuesto separar a *magellanicus* en 1996 y varias obras los siguieron. En 2008 el SACC votó la propuesta 328 para hacerlo y la rechazó, con un solo voto a favor. El NACC también había evaluado esa separación, y en 2000 informó que todavía no la aceptaba. Clements aclaró que seguía al SACC.",
+    "en": "König and colleagues had proposed separating *magellanicus* in 1996 and several works followed them. In 2008 SACC voted on proposal 328 to do so and rejected it, with a single vote in favor. NACC had also considered that split, and in 2000 reported that it did not yet accept it. Clements stated that it was following SACC.",
+    "pt": "König e seus colegas haviam proposto separar *magellanicus* em 1996 e várias obras os seguiram. Em 2008 o SACC votou a proposta 328 para fazê-lo e a rejeitou, com um só voto a favor. O NACC também havia avaliado essa separação, e em 2000 informou que ainda não a aceitava. Clements esclareceu que seguia o SACC."
    },
    "motivo": {
     "es": "Según la propuesta, faltaba información sobre el norte de Perú, donde unas grabaciones parecían mezclar los dos cantos, y los datos genéticos publicados no decían qué aves se habían comparado.",
@@ -328,6 +399,15 @@
       "pt": "SACC, lista base, notas sobre as corujas"
      },
      "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "NACC, 42.º suplemento (2000), The Auk 117: 847-858, p. 856",
+      "en": "NACC, 42nd supplement (2000), The Auk 117: 847-858, p. 856",
+      "pt": "NACC, 42.º suplemento (2000), The Auk 117: 847-858, p. 856"
+     },
+     "u": "https://americanornithology.org/wp-content/uploads/2022/08/NACC_Supplements_2000_2022.pdf",
      "v": true
     }
    ]

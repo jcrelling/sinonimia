@@ -1,0 +1,395 @@
+{
+ "slug": "patagioenas-fasciata",
+ "nombre": "Patagioenas fasciata",
+ "otrosNombres": [
+  "Columba monilis",
+  "Columba tucumana"
+ ],
+ "comunes": {
+  "en": "Band-tailed Pigeon",
+  "es": "Paloma torcaza",
+  "es_AR": "Paloma Nuca Blanca",
+  "es_BO": "Paloma Nuca Blanca",
+  "es_CR": "Paloma Collareja",
+  "es_EC": "Paloma (Torcaza) Collareja",
+  "es_ES": "Paloma torcaza",
+  "es_HN": "Paloma Nuca Blanca",
+  "es_MX": "Paloma Encinera",
+  "es_PA": "Paloma Collareja",
+  "es_PE": "Paloma de Nuca Blanca",
+  "es_PY": "Paloma torcaza",
+  "es_UY": "Paloma Nuca Blanca",
+  "es_VE": "Paloma Gargantilla",
+  "pt_BR": "pomba-de-coleira",
+  "pt_PT": "Pomba-de-coleira-branca",
+  "fr": "Pigeon à queue barrée",
+  "de": "Bandtaube"
+ },
+ "familia": "Columbidae",
+ "imagen": "patagioenas-fasciata.webp",
+ "aprobada": true,
+ "revisada": "2026-12-30",
+ "vigencia": "v2026",
+ "carriles": [
+  "Patagioenas",
+  "Columba",
+  "Chloroenas"
+ ],
+ "cambios": [
+  {
+   "anio": "1822",
+   "tipo": "original",
+   "nombre": "Columba fasciata",
+   "carril": "Columba",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Thomas Say",
+   "decision": "1822",
+   "resumen": {
+    "es": "Say la describe con un ave cazada cerca de las montañas Rocosas, en los Estados Unidos.",
+    "en": "Say describes it from a bird shot near the Rocky Mountains, in the United States.",
+    "pt": "Say a descreve com uma ave caçada perto das montanhas Rochosas, nos Estados Unidos."
+   },
+   "detalle": {
+    "es": "Salió en una nota del relato de la expedición de Stephen Long. AviList la fecha en 1822; la portada dice 1823. *Fasciata* quiere decir con bandas.",
+    "en": "It appeared in a note in the account of Stephen Long's expedition. AviList dates it to 1822; the title page says 1823. *Fasciata* means banded.",
+    "pt": "Saiu em uma nota do relato da expedição de Stephen Long. A AviList a data de 1822; a folha de rosto diz 1823. *Fasciata* quer dizer com faixas."
+   },
+   "motivo": {
+    "es": "Se parecía a la paloma de Jamaica, *Columba caribaea*, pero tenía otro color de patas y de pico, y le faltaba el bulto sobre el pico.",
+    "en": "It resembled the Ring-tailed Pigeon of Jamaica, *Columba caribaea*, but its legs and bill were a different color and it lacked the knob on the bill.",
+    "pt": "Parecia-se com a pomba da Jamaica, *Columba caribaea*, mas tinha outra cor de patas e de bico, e lhe faltava a saliência sobre o bico."
+   },
+   "docs": [
+    {
+     "t": "Say, en James 1823, Account of an Expedition from Pittsburgh to the Rocky Mountains, vol. 2, p. 10",
+     "u": "https://archive.org/details/accountofexpedit02jame",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 442",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 442",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 442"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1854",
+   "tipo": "genero",
+   "nombre": "Chloroenas fasciata",
+   "carril": "Chloroenas",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1854",
+   "resumen": {
+    "es": "Bonaparte la pone en *Chloroenas*, el género de once palomas americanas. No se impuso.",
+    "en": "Bonaparte places it in *Chloroenas*, a genus of eleven American pigeons. It did not take hold.",
+    "pt": "Bonaparte a põe em *Chloroenas*, um gênero de onze pombas americanas. Não se impôs."
+   },
+   "detalle": {
+    "es": "Reichenbach había creado el género en 1852, en la misma página que *Patagioenas*, con un ave a la que llamaba *monilis*. Bonaparte advirtió que era la misma *fasciata*. Robert Ridgway volvió a usar *Chloroenas* en 1916. Peters, en 1937, siguió con *Columba*.",
+    "en": "Reichenbach had created the genus in 1852, on the same page as *Patagioenas*, with a bird he called *monilis*. Bonaparte pointed out that it was the same as *fasciata*. Robert Ridgway used *Chloroenas* again in 1916. Peters, in 1937, kept *Columba*.",
+    "pt": "Reichenbach havia criado o gênero em 1852, na mesma página que *Patagioenas*, com uma ave que chamava de *monilis*. Bonaparte advertiu que era a mesma *fasciata*. Robert Ridgway voltou a usar *Chloroenas* em 1916. Peters, em 1937, continuou com *Columba*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Bonaparte no explica por qué separa el género de *Columba*.",
+    "en": "Bonaparte does not explain why he separates the genus from *Columba*.",
+    "pt": "Bonaparte não explica por que separa o gênero de *Columba*."
+   },
+   "docs": [
+    {
+     "t": "Bonaparte 1854, Comptes rendus de l'Académie des sciences 39, p. 1108",
+     "u": "https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1854-12-11_39_24",
+     "v": true
+    },
+    {
+     "t": "Reichenbach 1852, Avium systema naturale, p. XXV",
+     "u": "https://archive.org/details/aviumsystemanatu00reic",
+     "v": true
+    },
+    {
+     "t": "Ridgway 1916, The Birds of North and Middle America, vol. 7, p. 283-288",
+     "u": "https://archive.org/details/bulletinunitedst5071916unit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 430, 442",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 430, 442",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 430, 442"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 67",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1942",
+   "tipo": "lump",
+   "nombre": "Columba fasciata",
+   "carril": "Columba",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "Charles Hellmayr y Boardman Conover",
+    "en": "Charles Hellmayr and Boardman Conover",
+    "pt": "Charles Hellmayr e Boardman Conover"
+   },
+   "decision": "1942",
+   "hermanas": [
+    "Columba albilinea"
+   ],
+   "resumen": {
+    "es": "Hellmayr y Conover le unen las palomas de Costa Rica, Panamá y Sudamérica, que eran otra especie: *Columba albilinea*.",
+    "en": "Hellmayr and Conover merge with it the pigeons of Costa Rica, Panama and South America, which were another species: *Columba albilinea*.",
+    "pt": "Hellmayr e Conover lhe unem as pombas da Costa Rica, do Panamá e da América do Sul, que eram outra espécie: *Columba albilinea*."
+   },
+   "detalle": {
+    "es": "Bonaparte había descrito a *albilinea* en 1854. Las aves de la Argentina se llamaban así, o *Columba tucumana*, un nombre que Salvadori dio en 1895 a un ave joven de Tucumán. La idea no era nueva: Baird, Brewer y Ridgway ya la contaban como variedad de *fasciata* en 1874. En 1937, Peters decía que quizá fueran una sola especie, y sumaba a la paloma araucana, que hoy sigue aparte.",
+    "en": "Bonaparte had described *albilinea* in 1854. The birds of Argentina were called that, or *Columba tucumana*, a name Salvadori gave in 1895 to a young bird from Tucumán. The idea was not new: Baird, Brewer and Ridgway already counted it as a variety of *fasciata* in 1874. In 1937 Peters said they might be a single species, and included the Chilean Pigeon, which remains separate today.",
+    "pt": "Bonaparte havia descrito *albilinea* em 1854. As aves da Argentina se chamavam assim, ou *Columba tucumana*, um nome que Salvadori deu em 1895 a uma ave jovem de Tucumán. A ideia não era nova: Baird, Brewer e Ridgway já a contavam como variedade de *fasciata* em 1874. Em 1937, Peters dizia que talvez fossem uma só espécie, e somava a pomba-araucana, que hoje continua à parte."
+   },
+   "motivo": {
+    "es": "Las aves de Costa Rica tienen un color intermedio entre las del norte y las del sur.",
+    "en": "The birds of Costa Rica are intermediate in color between those of the north and those of the south.",
+    "pt": "As aves da Costa Rica têm uma cor intermediária entre as do norte e as do sul."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 442-447",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 442-447",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 442-447"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Bonaparte 1854, Comptes rendus de l'Académie des sciences 39, p. 1108",
+     "u": "https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1854-12-11_39_24",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 67-68",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": "Ridgway 1916, The Birds of North and Middle America, vol. 7, p. 294",
+     "u": "https://archive.org/details/bulletinunitedst5071916unit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2003",
+   "tipo": "genero",
+   "nombre": "Patagioenas fasciata",
+   "carril": "Patagioenas",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "NACC y SACC, cada uno con su decisión",
+    "en": "NACC and SACC, each with its own decision",
+    "pt": "NACC e SACC, cada um com sua decisão"
+   },
+   "decision": "2003",
+   "entrada": {
+    "es": "*Patagioenas* ya figura en la 6.ª edición de Clements (2007); falta confirmar en qué edición entró",
+    "en": "*Patagioenas* already appears in the 6th edition of Clements (2007); the edition in which it entered remains to be confirmed",
+    "pt": "*Patagioenas* já figura na 6.ª edição de Clements (2007); falta confirmar em que edição entrou"
+   },
+   "resumen": {
+    "es": "Las palomas americanas salen de *Columba* y pasan a *Patagioenas*. Es el nombre que tiene hoy.",
+    "en": "The American pigeons leave *Columba* and move to *Patagioenas*. It is the name used today.",
+    "pt": "As pombas americanas saem de *Columba* e passam a *Patagioenas*. É o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "El comité de América del Norte lo publicó el 7 de agosto de 2003. El SACC lo aprobó por 9 a 0, con una propuesta de julio. Son dos decisiones separadas. Las dos citaron también datos de anatomía, sangre y conducta.",
+    "en": "The North American committee published it on 7 August 2003. The SACC approved it 9 to 0, with a proposal from July. They are two separate decisions. Both also cited data on anatomy, blood and behavior.",
+    "pt": "O comitê da América do Norte o publicou em 7 de agosto de 2003. O SACC o aprovou por 9 a 0, com uma proposta de julho. São duas decisões separadas. As duas citaram também dados de anatomia, sangue e comportamento."
+   },
+   "motivo": {
+    "es": "Los estudios de ADN mostraron que las palomas americanas y las del Viejo Mundo no forman un grupo propio: las del Viejo Mundo están más cerca de las tórtolas *Streptopelia*. *Columba* quedó para ellas.",
+    "en": "DNA studies showed that the American pigeons and those of the Old World do not form a group of their own: the Old World ones are closer to the *Streptopelia* doves. *Columba* was kept for those.",
+    "pt": "Os estudos de DNA mostraram que as pombas americanas e as do Velho Mundo não formam um grupo próprio: as do Velho Mundo estão mais próximas das rolas *Streptopelia*. *Columba* ficou para elas."
+   },
+   "docs": [
+    {
+     "t": "American Ornithologists' Union 2003, The Auk 120, p. 923-931",
+     "u": "https://americanornithology.org/wp-content/uploads/2022/08/NACC_Supplements_2000_2022.pdf",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 47",
+      "en": "SACC, proposal 47",
+      "pt": "SACC, proposta 47"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop47.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, tabla de votos 1-99",
+      "en": "SACC, vote chart 1-99",
+      "pt": "SACC, tabela de votos 1-99"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccpropchart1-99.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre las palomas",
+      "en": "SACC, baseline list, part 2, notes on the pigeons and doves",
+      "pt": "SACC, lista base, parte 2, notas sobre as pombas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de octubre de 2007",
+      "en": "Clements, corrections of October 2007",
+      "pt": "Clements, correções de outubro de 2007"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/oct07overview/",
+     "v": true
+    },
+    {
+     "t": "Johnson & Clayton 2000, Molecular Phylogenetics and Evolution 14: 141-151",
+     "v": false
+    },
+    {
+     "t": "Johnson et al. 2001, The Auk 118: 874-887",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "2014",
+   "tipo": "split",
+   "nombre": "Patagioenas fasciata",
+   "carril": "Patagioenas",
+   "paralelo": true,
+   "estado": "disputa",
+   "autoridad": {
+    "es": "Josep del Hoyo y Nigel Collar, con BirdLife International",
+    "en": "Josep del Hoyo and Nigel Collar, with BirdLife International",
+    "pt": "Josep del Hoyo e Nigel Collar, com a BirdLife International"
+   },
+   "decision": "2014",
+   "entrada": {
+    "es": "No entró: eBird/Clements y AviList v2026 mantienen una sola especie",
+    "en": "Not adopted: eBird/Clements and AviList v2026 keep a single species",
+    "pt": "Não entrou: eBird/Clements e AviList v2026 mantêm uma só espécie"
+   },
+   "hermanas": [
+    "Patagioenas albilinea"
+   ],
+   "resumen": {
+    "es": "BirdLife vuelve a separar a las aves de Costa Rica, Panamá y Sudamérica como *Patagioenas albilinea*. Las demás listas mantienen una sola especie.",
+    "en": "BirdLife again separates the birds of Costa Rica, Panama and South America as *Patagioenas albilinea*. The other lists keep a single species.",
+    "pt": "A BirdLife volta a separar as aves da Costa Rica, do Panamá e da América do Sul como *Patagioenas albilinea*. As demais listas mantêm uma só espécie."
+   },
+   "detalle": {
+    "es": "Según BirdLife, las aves de la Argentina son *albilinea*. En 2022, el comité de América del Norte lo rechazó por unanimidad y ningún miembro del grupo que preparaba AviList votó por separarlas: es la decisión 2025-0399. La discusión sigue. Según el SACC, Dyer y Howell las separaron en 2023, y un estudio de 2024 dio razones para mantenerlas juntas.",
+    "en": "According to BirdLife, the birds of Argentina are *albilinea*. In 2022 the North American committee rejected it unanimously and no member of the group preparing AviList voted to separate them: it is decision 2025-0399. The discussion continues. According to the SACC, Dyer and Howell separated them in 2023, and a 2024 study gave reasons for keeping them together.",
+    "pt": "Segundo a BirdLife, as aves da Argentina são *albilinea*. Em 2022, o comitê da América do Norte o rejeitou por unanimidade e nenhum membro do grupo que preparava a AviList votou por separá-las: é a decisão 2025-0399. A discussão continua. Segundo o SACC, Dyer e Howell as separaram em 2023, e um estudo de 2024 deu razões para mantê-las juntas."
+   },
+   "motivo": {
+    "es": "BirdLife se basó en el color del pico, todo amarillo en el sur y con la punta negra en el norte, en el plumaje más oscuro y en el canto.",
+    "en": "BirdLife relied on the bill color, all yellow in the south and black-tipped in the north, on the darker plumage and on the song.",
+    "pt": "A BirdLife se baseou na cor do bico, todo amarelo no sul e com a ponta preta no norte, na plumagem mais escura e no canto."
+   },
+   "versiones": [
+    {
+     "q": {
+      "es": "Una sola especie, *Patagioenas fasciata* (AviList, eBird/Clements y SACC)",
+      "en": "A single species, *Patagioenas fasciata* (AviList, eBird/Clements and SACC)",
+      "pt": "Uma só espécie, *Patagioenas fasciata* (AviList, eBird/Clements e SACC)"
+     },
+     "t": {
+      "es": "Según AviList, las aves de Costa Rica y Panamá son intermedias en plumaje y en voz. Faltan estudios.",
+      "en": "According to AviList, the birds of Costa Rica and Panama are intermediate in plumage and voice. More studies are needed.",
+      "pt": "Segundo a AviList, as aves da Costa Rica e do Panamá são intermediárias em plumagem e voz. Faltam estudos."
+     }
+    },
+    {
+     "q": {
+      "es": "Dos especies, *Patagioenas fasciata* y *Patagioenas albilinea* (BirdLife)",
+      "en": "Two species, *Patagioenas fasciata* and *Patagioenas albilinea* (BirdLife)",
+      "pt": "Duas espécies, *Patagioenas fasciata* e *Patagioenas albilinea* (BirdLife)"
+     },
+     "t": {
+      "es": "El pico, el plumaje y el canto distinguen a las del norte de las del sur.",
+      "en": "Bill, plumage and song tell the northern birds from the southern ones.",
+      "pt": "O bico, a plumagem e o canto distinguem as do norte das do sul."
+     }
+    }
+   ],
+   "docs": [
+    {
+     "t": {
+      "es": "AviList, caso 399 de 2025: separar Patagioenas albilinea",
+      "en": "AviList, 2025 case 399: split Patagioenas albilinea",
+      "pt": "AviList, caso 399 de 2025: separar Patagioenas albilinea"
+     },
+     "u": "https://github.com/aviantaxonomy/Proposals-Public/blob/main/v2025/taxonomic/issues/399.md",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: resumen de la decisión 2025-0399",
+      "en": "AviList v2026, explorer: summary of decision 2025-0399",
+      "pt": "AviList v2026, explorador: resumo da decisão 2025-0399"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre las palomas",
+      "en": "SACC, baseline list, part 2, notes on the pigeons and doves",
+      "pt": "SACC, lista base, parte 2, notas sobre as pombas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Avibase: lista de Trinidad según BirdLife",
+      "en": "Avibase: Trinidad checklist following BirdLife",
+      "pt": "Avibase: lista de Trinidad segundo a BirdLife"
+     },
+     "v": false
+    },
+    {
+     "t": "del Hoyo & Collar 2014, HBW and BirdLife International Illustrated Checklist, vol. 1",
+     "v": false
+    }
+   ]
+  }
+ ]
+}
