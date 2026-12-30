@@ -1,0 +1,519 @@
+{
+ "slug": "saltator-aurantiirostris",
+ "nombre": "Saltator aurantiirostris",
+ "otrosNombres": [
+  "Pitylus albociliaris",
+  "Saltator albociliaris",
+  "Saltator laticlavius"
+ ],
+ "comunes": {
+  "en": "Golden-billed Saltator",
+  "es": "Pepitero piquigualdo",
+  "es_AR": "Pepitero de Collar",
+  "es_BO": "Saltator Pico Dorado",
+  "es_CL": "Pepitero",
+  "es_EC": "Saltador de Pico Dorado",
+  "es_ES": "Pepitero piquigualdo",
+  "es_MX": "Pepitero piquigualdo",
+  "es_PE": "Saltador de Pico Dorado",
+  "es_PY": "Pepitero de collar",
+  "es_UY": "Rey del Bosque Común",
+  "pt_BR": "bico-duro",
+  "fr": "Saltator à bec orange",
+  "de": "Goldschnabelsaltator"
+ },
+ "familia": "Thraupidae",
+ "imagen": "saltator-aurantiirostris.webp",
+ "aprobada": true,
+ "revisada": "2026-12-30",
+ "vigencia": "v2026",
+ "carriles": [
+  "Saltator"
+ ],
+ "cambios": [
+  {
+   "anio": "1817",
+   "tipo": "original",
+   "nombre": "Saltator aurantiirostris",
+   "carril": "Saltator",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Louis Pierre Vieillot",
+   "decision": "1817",
+   "resumen": {
+    "es": "Vieillot le da nombre científico a un ave que Félix de Azara había descrito en Paraguay. Desde entonces, la especie se llama igual.",
+    "en": "Vieillot gives a scientific name to a bird that Félix de Azara had described in Paraguay. The species has kept that name ever since.",
+    "pt": "Vieillot dá nome científico a uma ave que Félix de Azara havia descrito no Paraguai. Desde então, a espécie tem o mesmo nome."
+   },
+   "detalle": {
+    "es": "La llamó en francés «habia de pico naranja» y contó que se acercaba a las casas de campo para comer la carne puesta a secar. Se basó en el ave número 83 de Azara. La localidad tipo es Paraguay, aunque Hellmayr señaló en 1938 que probablemente corresponda a Corrientes, en Argentina. En 1927 Chapman notó que la mancha blanca de la cola descrita por Azara casi no aparece en las aves de la zona que él indicaba, desde Paraguay hacia el sur. Advirtió que no era seguro que el nombre les correspondiera, pero prefirió mantener el uso establecido.",
+    "en": "He called it in French the “orange-billed habia” and said that it approached country houses to eat meat hung out to dry. He relied on Azara's bird number 83. The type locality is Paraguay, although Hellmayr noted in 1938 that it probably corresponds to Corrientes, in Argentina. In 1927 Chapman noticed that the white tail patch described by Azara hardly appears in the birds of the area Azara indicated, from Paraguay southwards. He warned that it was not certain that the name belonged to them, but preferred to keep the established usage.",
+    "pt": "Chamou-a em francês de “habia de bico laranja” e contou que se aproximava das casas de campo para comer a carne posta para secar. Baseou-se na ave número 83 de Azara. A localidade-tipo é o Paraguai, embora Hellmayr tenha observado em 1938 que provavelmente corresponda a Corrientes, na Argentina. Em 1927 Chapman notou que a mancha branca da cauda descrita por Azara quase não aparece nas aves da área que ele indicava, do Paraguai para o sul. Advertiu que não era certo que o nome correspondesse a elas, mas preferiu manter o uso estabelecido."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Vieillot describe el ave, pero no explica por qué la considera una especie distinta.",
+    "en": "Vieillot describes the bird but does not explain why he considers it a distinct species.",
+    "pt": "Vieillot descreve a ave, mas não explica por que a considera uma espécie distinta."
+   },
+   "docs": [
+    {
+     "t": "Vieillot 1817, Nouveau dictionnaire d'histoire naturelle, nouvelle édition, vol. 14, p. 102-103",
+     "u": "https://archive.org/details/bub_gb_s-ejVlJ2Bm0C",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr 1938, Catalogue of Birds of the Americas, parte XI, p. 30",
+      "en": "Hellmayr 1938, Catalogue of Birds of the Americas, part XI, p. 30",
+      "pt": "Hellmayr 1938, Catalogue of Birds of the Americas, parte XI, p. 30"
+     },
+     "u": "https://archive.org/details/catalogueofbirdso1311hell",
+     "v": true
+    },
+    {
+     "t": "Chapman 1927, American Museum Novitates 261, p. 1-19",
+     "u": "http://hdl.handle.net/2246/4100",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: Saltator aurantiirostris",
+      "en": "AviList v2026, explorer: Saltator aurantiirostris",
+      "pt": "AviList v2026, explorador: Saltator aurantiirostris"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1912",
+   "tipo": "lump",
+   "nombre": "Saltator aurantiirostris",
+   "carril": "Saltator",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Hans von Berlepsch",
+   "decision": "1912",
+   "hermanas": [
+    "Saltator albociliaris"
+   ],
+   "resumen": {
+    "es": "Berlepsch une a esta especie las aves de los Andes de Perú, que tenían nombre propio. Pasan a ser una subespecie.",
+    "en": "Berlepsch merges into this species the birds of the Peruvian Andes, which had a name of their own. They become a subspecies.",
+    "pt": "Berlepsch une a esta espécie as aves dos Andes do Peru, que tinham nome próprio. Elas passam a ser uma subespécie."
+   },
+   "detalle": {
+    "es": "Philippi y Landbeck las habían descrito en 1861 como *Pitylus albociliaris*, con un ejemplar de Socoroma, que entonces se consideraba de Perú y hoy es de Chile, y Sclater y Salvin en 1869 como *Saltator laticlavius*, con aves de Tinta. Berlepsch reunió los dos nombres en *Saltator aurantiirostris albociliaris*. Según Hellmayr, Chapman todavía usaba *Saltator albociliaris* en 1921. En 1927 ya la trataba como subespecie, y encontró en Perú aves intermedias entre ella y la forma vecina del norte. AviList mantiene esa subespecie.",
+    "en": "Philippi and Landbeck had described them in 1861 as *Pitylus albociliaris*, from a specimen from Socoroma, then considered part of Peru and now in Chile, and Sclater and Salvin in 1869 as *Saltator laticlavius*, from birds from Tinta. Berlepsch brought both names together under *Saltator aurantiirostris albociliaris*. According to Hellmayr, Chapman was still using *Saltator albociliaris* in 1921. By 1927 he treated it as a subspecies, and found birds in Peru that were intermediate between it and the neighbouring form to the north. AviList keeps that subspecies.",
+    "pt": "Philippi e Landbeck as haviam descrito em 1861 como *Pitylus albociliaris*, com um exemplar de Socoroma, que então se considerava do Peru e hoje é do Chile, e Sclater e Salvin em 1869 como *Saltator laticlavius*, com aves de Tinta. Berlepsch reuniu os dois nomes em *Saltator aurantiirostris albociliaris*. Segundo Hellmayr, Chapman ainda usava *Saltator albociliaris* em 1921. Em 1927 já a tratava como subespécie, e encontrou no Peru aves intermediárias entre ela e a forma vizinha do norte. O AviList mantém essa subespécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Berlepsch compara cuánto negro tienen en la garganta las aves de distintos lugares, pero no dice por qué las une en una sola especie.",
+    "en": "Berlepsch compares how much black the birds from different places have on the throat, but does not say why he merges them into a single species.",
+    "pt": "Berlepsch compara quanto preto têm na garganta as aves de diferentes lugares, mas não diz por que as une em uma só espécie."
+   },
+   "docs": [
+    {
+     "t": "Berlepsch 1912, Verhandlungen des V. Internationalen Ornithologen-Kongresses, Berlin 1910, p. 1116, 1146-1147",
+     "u": "https://archive.org/details/proceedingsofint51910inte",
+     "v": true
+    },
+    {
+     "t": "Philippi & Landbeck 1861, Anales de la Universidad de Chile 19, p. 611-612",
+     "u": "https://archive.org/details/analesdelauniver1918univ",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr 1938, Catalogue of Birds of the Americas, parte XI, p. 34",
+      "en": "Hellmayr 1938, Catalogue of Birds of the Americas, part XI, p. 34",
+      "pt": "Hellmayr 1938, Catalogue of Birds of the Americas, parte XI, p. 34"
+     },
+     "u": "https://archive.org/details/catalogueofbirdso1311hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: Saltator aurantiirostris",
+      "en": "AviList v2026, explorer: Saltator aurantiirostris",
+      "pt": "AviList v2026, explorador: Saltator aurantiirostris"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1869, Proceedings of the Zoological Society of London, p. 151",
+     "v": false
+    },
+    {
+     "t": "Chapman 1927, American Museum Novitates 261, p. 1-19",
+     "u": "http://hdl.handle.net/2246/4100",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1938",
+   "tipo": "lump",
+   "nombre": "Saltator aurantiirostris",
+   "carril": "Saltator",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Hellmayr",
+   "decision": "1938",
+   "hermanas": [
+    "Saltator nigriceps"
+   ],
+   "resumen": {
+    "es": "Hellmayr suma como subespecie a un ave de cabeza negra del sur de Ecuador y el noroeste de Perú.",
+    "en": "Hellmayr adds, as a subspecies, a black-headed bird from southern Ecuador and northwestern Peru.",
+    "pt": "Hellmayr acrescenta como subespécie uma ave de cabeça preta do sul do Equador e do noroeste do Peru."
+   },
+   "detalle": {
+    "es": "Chapman la había descrito en 1914 como *Pitylus nigriceps*, con localidad tipo en Loja, y en 1927 ya la llamaba *Saltator nigriceps*, aunque a veces seguía usando el nombre anterior. La dejó con nombre de especie, sin decir por qué. La veía como el equivalente de *Saltator aurantiirostris* más al norte, pero sus diferencias le resultaban inexplicables y dejó abierta la cuestión de su origen. Paynter mantuvo la unión en la Check-list de 1970.",
+    "en": "Chapman had described it in 1914 as *Pitylus nigriceps*, with its type locality in Loja, and by 1927 he was calling it *Saltator nigriceps*, although he sometimes still used the earlier name. He left it under a species name, without saying why. He saw it as the counterpart of *Saltator aurantiirostris* farther north, but found its differences inexplicable and left the question of its origin open. Paynter kept the merger in the 1970 Check-list.",
+    "pt": "Chapman a havia descrito em 1914 como *Pitylus nigriceps*, com localidade-tipo em Loja, e em 1927 já a chamava de *Saltator nigriceps*, embora às vezes ainda usasse o nome anterior. Deixou-a com nome de espécie, sem dizer por quê. Via-a como a equivalente de *Saltator aurantiirostris* mais ao norte, mas suas diferenças lhe pareciam inexplicáveis e deixou em aberto a questão de sua origem. Paynter manteve a união na Check-list de 1970."
+   },
+   "motivo": {
+    "es": "Para Hellmayr, sus rasgos eran diferencias de grado. Además, en la zona de *albociliaris* aparecían a veces aves de garganta negra, y él mismo había visto una de cerca de Cuzco. De ahí concluyó que era una forma más de esta especie, propia del oeste andino.",
+    "en": "For Hellmayr, its features were differences of degree. In addition, black-throated birds sometimes appeared within the range of *albociliaris*, and he had seen one himself from near Cuzco. From this he concluded that it was one more form of this species, found on the western side of the Andes.",
+    "pt": "Para Hellmayr, seus traços eram diferenças de grau. Além disso, na área de *albociliaris* apareciam às vezes aves de garganta preta, e ele mesmo tinha visto uma de perto de Cuzco. Daí concluiu que era mais uma forma desta espécie, própria do oeste andino."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr 1938, Catalogue of Birds of the Americas, parte XI, p. 35-36",
+      "en": "Hellmayr 1938, Catalogue of Birds of the Americas, part XI, p. 35-36",
+      "pt": "Hellmayr 1938, Catalogue of Birds of the Americas, parte XI, p. 35-36"
+     },
+     "u": "https://archive.org/details/catalogueofbirdso1311hell",
+     "v": true
+    },
+    {
+     "t": "Paynter 1970, Check-list of Birds of the World, vol. 13, p. 233-235",
+     "u": "https://archive.org/details/checklistofbirds131970pete",
+     "v": true
+    },
+    {
+     "t": "Chapman 1914, Bulletin of the American Museum of Natural History 33, p. 322",
+     "u": "http://hdl.handle.net/2246/819",
+     "v": false
+    },
+    {
+     "t": "Chapman 1927, American Museum Novitates 261, p. 1-19",
+     "u": "http://hdl.handle.net/2246/4100",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1966",
+   "tipo": "split",
+   "nombre": "Saltator aurantiirostris",
+   "carril": "Saltator",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Rodolphe Meyer de Schauensee",
+   "decision": "1966",
+   "hermanas": [
+    "Saltator nigriceps"
+   ],
+   "resumen": {
+    "es": "Meyer de Schauensee vuelve a separar el ave de cabeza negra como especie. Así sigue hoy.",
+    "en": "Meyer de Schauensee separates the black-headed bird as a species again. It remains so today.",
+    "pt": "Meyer de Schauensee volta a separar a ave de cabeça preta como espécie. Assim continua hoje."
+   },
+   "detalle": {
+    "es": "No hubo acuerdo inmediato. En 1970 Paynter la mantuvo como subespecie: veía en ella el extremo de una tendencia hacia la cabeza oscura, ya avanzada en *albociliaris*. Short, en 1975, las trató como especies distintas. La mayoría de las clasificaciones posteriores siguió a Meyer de Schauensee, según el SACC. Hoy el SACC y AviList las tratan como dos especies. Además, *Saltator nigriceps* no resultó ser el pariente más cercano de esta especie en tres estudios genéticos: dos que cita el SACC, de 2007 y 2013, y otro de 2014.",
+    "en": "There was no immediate agreement. In 1970 Paynter kept it as a subspecies: he saw in it the extreme of a trend towards a dark head, already advanced in *albociliaris*. Short, in 1975, treated them as separate species. Most later classifications followed Meyer de Schauensee, according to SACC. Today SACC and AviList treat them as two species. In addition, *Saltator nigriceps* did not turn out to be the closest relative of this species in three genetic studies: two cited by SACC, from 2007 and 2013, and another from 2014.",
+    "pt": "Não houve acordo imediato. Em 1970 Paynter a manteve como subespécie: via nela o extremo de uma tendência para a cabeça escura, já avançada em *albociliaris*. Short, em 1975, as tratou como espécies distintas. A maioria das classificações posteriores seguiu Meyer de Schauensee, segundo o SACC. Hoje o SACC e o AviList as tratam como duas espécies. Além disso, *Saltator nigriceps* não se mostrou o parente mais próximo desta espécie em três estudos genéticos: dois citados pelo SACC, de 2007 e 2013, e outro de 2014."
+   },
+   "motivo": {
+    "es": "Según el SACC, se las separa por diferencias en la forma del pico y de la cola y en el tamaño del cuerpo.",
+    "en": "According to SACC, they are separated because of differences in bill and tail shape and in body size.",
+    "pt": "Segundo o SACC, elas são separadas por diferenças na forma do bico e da cauda e no tamanho do corpo."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, lista base, nota 169",
+      "en": "SACC, baseline list, note 169",
+      "pt": "SACC, lista base, nota 169"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline11.htm",
+     "v": true
+    },
+    {
+     "t": "Paynter 1970, Check-list of Birds of the World, vol. 13, p. 233-235",
+     "u": "https://archive.org/details/checklistofbirds131970pete",
+     "v": true
+    },
+    {
+     "t": "Short 1975, Bulletin of the American Museum of Natural History 154 (3), p. 308-309",
+     "u": "https://digitallibrary.amnh.org/handle/2246/608",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 593",
+      "en": "SACC, proposal 593",
+      "pt": "SACC, proposta 593"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop593.htm",
+     "v": true
+    },
+    {
+     "t": "Burns et al. 2014, Molecular Phylogenetics and Evolution 75, p. 56, 64",
+     "u": "https://doi.org/10.1016/j.ympev.2014.02.006",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: Saltator aurantiirostris y Saltator nigriceps",
+      "en": "AviList v2026, explorer: Saltator aurantiirostris and Saltator nigriceps",
+      "pt": "AviList v2026, explorador: Saltator aurantiirostris e Saltator nigriceps"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Meyer de Schauensee 1966, The Species of Birds of South America",
+     "v": false
+    },
+    {
+     "t": "Klicka, Burns & Spellman 2007, Molecular Phylogenetics and Evolution 45, p. 1014-1032",
+     "v": false
+    },
+    {
+     "t": "Chaves, Hidalgo & Klicka 2013, Journal of Biogeography 40, p. 2180-2190",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1990",
+   "tipo": "revision",
+   "nombre": "Saltator aurantiirostris",
+   "carril": "Saltator",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "José Maria Cardoso da Silva",
+   "decision": "1990",
+   "resumen": {
+    "es": "Silva describe una subespecie parecida a otra especie vecina, *Saltator maxillosus*, y revisa si son la misma. Concluye que no.",
+    "en": "Silva describes a subspecies that resembles a neighbouring species, *Saltator maxillosus*, and examines whether they are the same. He concludes that they are not.",
+    "pt": "Silva descreve uma subespécie parecida com outra espécie vizinha, *Saltator maxillosus*, e avalia se são a mesma. Conclui que não."
+   },
+   "detalle": {
+    "es": "La nueva subespecie, *Saltator aurantiirostris parkesi*, vive en Entre Ríos, Uruguay y Rio Grande do Sul. Hellmayr ya había señalado en 1938 el parentesco con *Saltator maxillosus*: mantuvo las dos especies, pero creía posible que fueran formas geográficas de una sola. El SACC, en cambio, dice que Hellmayr las unía. En 1975 Short informó, por un dato de Kenneth Parkes, que las dos se cruzaban mucho en Corrientes. En otra parte del mismo trabajo habló de cruces de menor alcance y sumó la zona vecina de Paraguay y Rio Grande do Sul. En Rio Grande do Sul, Silva no encontró pruebas de mezcla. Aun así, Short las dejó como especies distintas, a la espera de entender mejor esos cruces. Un estudio genético de 2014 las ubicó como las parientes más cercanas entre sí. AviList y el SACC las mantienen separadas.",
+    "en": "The new subspecies, *Saltator aurantiirostris parkesi*, lives in Entre Ríos, Uruguay and Rio Grande do Sul. Hellmayr had already pointed out in 1938 the relationship with *Saltator maxillosus*: he kept the two species but thought they might be geographical forms of a single one. SACC, by contrast, says that Hellmayr merged them. In 1975 Short reported, on information from Kenneth Parkes, that the two hybridized a great deal in Corrientes. Elsewhere in the same work he described more limited hybridization and added the neighbouring part of Paraguay and Rio Grande do Sul. In Rio Grande do Sul, Silva found no evidence of mixing. Even so, Short left them as separate species, waiting for that hybridization to be better understood. A 2014 genetic study placed them as each other's closest relatives. AviList and SACC keep them separate.",
+    "pt": "A nova subespécie, *Saltator aurantiirostris parkesi*, vive em Entre Ríos, no Uruguai e no Rio Grande do Sul. Hellmayr já havia apontado em 1938 o parentesco com *Saltator maxillosus*: manteve as duas espécies, mas achava possível que fossem formas geográficas de uma só. O SACC, por sua vez, diz que Hellmayr as unia. Em 1975 Short relatou, com base em um dado de Kenneth Parkes, que as duas se cruzavam muito em Corrientes. Em outra parte do mesmo trabalho falou de cruzamentos de menor alcance e acrescentou a área vizinha do Paraguai e o Rio Grande do Sul. No Rio Grande do Sul, Silva não encontrou provas de mistura. Ainda assim, Short as deixou como espécies distintas, à espera de entender melhor esses cruzamentos. Um estudo genético de 2014 as colocou como parentes mais próximas uma da outra. O AviList e o SACC as mantêm separadas."
+   },
+   "motivo": {
+    "es": "La nueva forma se mezcla con las aves del norte de esta especie, pero no encontró pruebas de que lo haga con *Saltator maxillosus*. En Rio Grande do Sul viven en zonas y ambientes distintos: una en áreas abiertas del sur, la otra en bosques del norte. Aclaró que, si aparecieran aves intermedias, algo que creía improbable, habría que unirlas.",
+    "en": "The new form intergrades with this species' birds to the north, but he found no evidence that it does so with *Saltator maxillosus*. In Rio Grande do Sul they live in different areas and habitats: one in open country in the south, the other in forests in the north. He noted that, if intermediate birds were found, which he thought unlikely, they would have to be merged.",
+    "pt": "A nova forma se mistura com as aves do norte desta espécie, mas ele não encontrou provas de que o faça com *Saltator maxillosus*. No Rio Grande do Sul vivem em áreas e ambientes diferentes: uma em áreas abertas do sul, a outra em florestas do norte. Observou que, se aparecessem aves intermediárias, algo que achava improvável, seria preciso uni-las."
+   },
+   "docs": [
+    {
+     "t": "Silva 1990, Bulletin of the British Ornithologists' Club 110 (4), p. 171-175",
+     "u": "https://archive.org/details/biostor-105082",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr 1938, Catalogue of Birds of the Americas, parte XI, p. 29-32",
+      "en": "Hellmayr 1938, Catalogue of Birds of the Americas, part XI, p. 29-32",
+      "pt": "Hellmayr 1938, Catalogue of Birds of the Americas, parte XI, p. 29-32"
+     },
+     "u": "https://archive.org/details/catalogueofbirdso1311hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, nota 168",
+      "en": "SACC, baseline list, note 168",
+      "pt": "SACC, lista base, nota 168"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline11.htm",
+     "v": true
+    },
+    {
+     "t": "Burns et al. 2014, Molecular Phylogenetics and Evolution 75, p. 56, 64",
+     "u": "https://doi.org/10.1016/j.ympev.2014.02.006",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: Saltator aurantiirostris",
+      "en": "AviList v2026, explorer: Saltator aurantiirostris",
+      "pt": "AviList v2026, explorador: Saltator aurantiirostris"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Short 1975, Bulletin of the American Museum of Natural History 154 (3), p. 308-309, 344",
+     "u": "https://digitallibrary.amnh.org/handle/2246/608",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2008",
+   "tipo": "revision",
+   "nombre": "Saltator aurantiirostris",
+   "carril": "Saltator",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "SACC",
+   "decision": {
+    "es": "31 de marzo de 2008",
+    "en": "31 March 2008",
+    "pt": "31 de março de 2008"
+   },
+   "entrada": {
+    "es": "Clements, diciembre de 2009: pasó directamente a Thraupidae",
+    "en": "Clements, December 2009: moved directly to Thraupidae",
+    "pt": "Clements, dezembro de 2009: passou diretamente para Thraupidae"
+   },
+   "resumen": {
+    "es": "Todo el género *Saltator* sale de la familia de los cardenales. El nombre de la especie no cambia.",
+    "en": "The whole genus *Saltator* leaves the cardinal family. The species name does not change.",
+    "pt": "Todo o gênero *Saltator* sai da família dos cardeais. O nome da espécie não muda."
+   },
+   "detalle": {
+    "es": "El SACC sacó a *Saltator* de Cardinalidae y lo dejó sin familia asignada (propuesta 321). Otra propuesta para llevarlo a Thraupidae, la familia de las tangaras, dividió al comité y no se aprobó (351). Clements lo pasó a Thraupidae en 2009, de manera provisional, y citó las dos propuestas. La idea no era nueva: Berlepsch ya lo incluía entre las tangaras en 1912.",
+    "en": "SACC removed *Saltator* from Cardinalidae and left it with no assigned family (proposal 321). Another proposal to take it to Thraupidae, the tanager family, divided the committee and did not pass (351). Clements moved it to Thraupidae in 2009, provisionally, citing both proposals. The idea was not new: Berlepsch already included it among the tanagers in 1912.",
+    "pt": "O SACC tirou *Saltator* de Cardinalidae e o deixou sem família definida (proposta 321). Outra proposta para levá-lo a Thraupidae, a família dos sanhaços, dividiu o comitê e não foi aprovada (351). O Clements o passou para Thraupidae em 2009, de forma provisória, e citou as duas propostas. A ideia não era nova: Berlepsch já o incluía entre os sanhaços em 1912."
+   },
+   "motivo": {
+    "es": "Un estudio de ADN mitocondrial publicado en 2007 ubicó a *Saltator* junto a las tangaras y no con los cardenales, aunque sus autores no descartaban del todo ese otro parentesco. Van Remsen, que redactó la propuesta, recomendó no asignarle familia todavía, porque la ubicación dependía de un solo estudio.",
+    "en": "A mitochondrial DNA study published in 2007 placed *Saltator* with the tanagers and not with the cardinals, although its authors did not entirely rule out that other relationship. Van Remsen, who wrote the proposal, recommended not assigning it a family yet, because the placement depended on a single study.",
+    "pt": "Um estudo de DNA mitocondrial publicado em 2007 colocou *Saltator* junto aos sanhaços e não com os cardeais, embora seus autores não descartassem de todo esse outro parentesco. Van Remsen, que redigiu a proposta, recomendou não lhe atribuir uma família ainda, porque a posição dependia de um único estudo."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 321",
+      "en": "SACC, proposal 321",
+      "pt": "SACC, proposta 321"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop321.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 351",
+      "en": "SACC, proposal 351",
+      "pt": "SACC, proposta 351"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop351.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, cambios recientes",
+      "en": "SACC, recent changes",
+      "pt": "SACC, mudanças recentes"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCRecentChanges.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de diciembre de 2009",
+      "en": "Clements, updates and corrections, December 2009",
+      "pt": "Clements, correções de dezembro de 2009"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/dec09overview/dec09/",
+     "v": true
+    },
+    {
+     "t": "Berlepsch 1912, Verhandlungen des V. Internationalen Ornithologen-Kongresses, Berlin 1910, p. 1116, 1146-1147",
+     "u": "https://archive.org/details/proceedingsofint51910inte",
+     "v": true
+    },
+    {
+     "t": "Klicka, Burns & Spellman 2007, Molecular Phylogenetics and Evolution 45, p. 1014-1032",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "2016",
+   "tipo": "revision",
+   "nombre": "Saltator aurantiirostris",
+   "carril": "Saltator",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "SACC",
+   "decision": {
+    "es": "4 de agosto de 2016",
+    "en": "4 August 2016",
+    "pt": "4 de agosto de 2016"
+   },
+   "resumen": {
+    "es": "El SACC ubica a *Saltator* en la familia de las tangaras, Thraupidae, donde está hoy.",
+    "en": "SACC places *Saltator* in the tanager family, Thraupidae, where it is today.",
+    "pt": "O SACC coloca *Saltator* na família dos sanhaços, Thraupidae, onde está hoje."
+   },
+   "detalle": {
+    "es": "La propuesta 704 cerró el período sin familia asignada que había empezado en 2008. Clements ya lo tenía en Thraupidae desde 2009. AviList usa la misma familia.",
+    "en": "Proposal 704 ended the period without an assigned family that had begun in 2008. Clements had already had it in Thraupidae since 2009. AviList uses the same family.",
+    "pt": "A proposta 704 encerrou o período sem família definida que havia começado em 2008. O Clements já o tinha em Thraupidae desde 2009. O AviList usa a mesma família."
+   },
+   "motivo": {
+    "es": "Un estudio de 2014 reunió a casi todas las tangaras, con ADN mitocondrial y, para una parte de ellas, también genes nucleares. Los *Saltator* quedaron bien adentro de esa familia.",
+    "en": "A 2014 study covered almost all tanagers, using mitochondrial DNA and, for some of them, nuclear genes as well. The *Saltator* species came out well inside that family.",
+    "pt": "Um estudo de 2014 reuniu quase todos os sanhaços, com DNA mitocondrial e, para uma parte deles, também genes nucleares. Os *Saltator* ficaram bem dentro dessa família."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 704",
+      "en": "SACC, proposal 704",
+      "pt": "SACC, proposta 704"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop704.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, cambios recientes",
+      "en": "SACC, recent changes",
+      "pt": "SACC, mudanças recentes"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCRecentChanges.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de diciembre de 2009",
+      "en": "Clements, updates and corrections, December 2009",
+      "pt": "Clements, correções de dezembro de 2009"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/dec09overview/dec09/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: Saltator aurantiirostris",
+      "en": "AviList v2026, explorer: Saltator aurantiirostris",
+      "pt": "AviList v2026, explorador: Saltator aurantiirostris"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Burns et al. 2014, Molecular Phylogenetics and Evolution 75, p. 41-42, 64",
+     "u": "https://doi.org/10.1016/j.ympev.2014.02.006",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

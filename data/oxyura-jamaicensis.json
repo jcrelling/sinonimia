@@ -1,0 +1,636 @@
+{
+ "slug": "oxyura-jamaicensis",
+ "nombre": "Oxyura jamaicensis",
+ "otrosNombres": [
+  "Erismatura rubida",
+  "Oxyura rubida",
+  "Rhynchaspis jamaicensis",
+  "Fuligula rubida",
+  "Biziura rubida",
+  "Cerconectes rubida",
+  "Erismatura ferruginea",
+  "Erismatura aequatorialis",
+  "Oxyura aequatorialis",
+  "Erismatura alleni"
+ ],
+ "comunes": {
+  "en": "Ruddy Duck",
+  "es": "Malvasía canela",
+  "es_BO": "Pato Rana Norteamericano",
+  "es_CL": "Malvasía canela",
+  "es_CR": "Pato Cariblanco",
+  "es_CU": "Pato Chorizo",
+  "es_DO": "Pato Espinoso",
+  "es_EC": "Pato Rojizo",
+  "es_ES": "Malvasía canela",
+  "es_HN": "Pato Rojizo",
+  "es_MX": "Pato Tepalcate",
+  "es_PE": "Pato Rana Norteamericano",
+  "es_PR": "Pato Chorizo",
+  "es_PY": "Malvasía canela",
+  "es_UY": "Malvasía canela",
+  "pt_BR": "pato-rabo-alçado-americano",
+  "pt_PT": "Pato-rabo-alçado-americano",
+  "fr": "Érismature rousse",
+  "de": "Schwarzkopf-Ruderente",
+  "it": "Gobbo della Giamaica"
+ },
+ "familia": "Anatidae",
+ "imagen": "oxyura-jamaicensis.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Oxyura",
+  "Erismatura",
+  "Anas"
+ ],
+ "cambios": [
+  {
+   "anio": "1789",
+   "tipo": "original",
+   "nombre": "Anas jamaicensis",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Johann Friedrich Gmelin",
+   "decision": "1789",
+   "resumen": {
+    "es": "Gmelin le pone nombre científico a un pato de Jamaica que Latham había descrito en inglés.",
+    "en": "Gmelin gives a scientific name to a duck from Jamaica that Latham had described in English.",
+    "pt": "Gmelin dá nome científico a um pato da Jamaica que Latham havia descrito em inglês."
+   },
+   "detalle": {
+    "es": "Se basó en el «Jamaica Shoveler» de Latham, de 1785, que lo tomaba por un pato cuchara. En 1824, Stephens lo pasó al género de los patos cuchara, como *Rhynchaspis jamaicensis*.",
+    "en": "It was based on Latham's \"Jamaica Shoveler\" of 1785, who took it for a shoveler. In 1824 Stephens moved it to the shoveler genus, as *Rhynchaspis jamaicensis*.",
+    "pt": "Baseou-se no «Jamaica Shoveler» de Latham, de 1785, que o tomava por um pato-colhereiro. Em 1824, Stephens o passou para o gênero dos patos-colhereiros, como *Rhynchaspis jamaicensis*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Gmelin repite la descripción de Latham, sin explicar el nombre.",
+    "en": "Gmelin repeats Latham's description without explaining the name.",
+    "pt": "Gmelin repete a descrição de Latham, sem explicar o nome."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Gmelin 1789, Systema naturae, 13.ª ed., tomo 1, parte 2, p. 519",
+      "en": "Gmelin 1789, Systema naturae, 13th ed., vol. 1, part 2, p. 519",
+      "pt": "Gmelin 1789, Systema naturae, 13.ª ed., tomo 1, parte 2, p. 519"
+     },
+     "u": "https://archive.org/details/mobot31753002832563",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 445",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 401",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 401",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 401"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1814",
+   "tipo": "sinonimo",
+   "nombre": "Anas rubidus",
+   "carril": "Anas",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Alexander Wilson",
+   "decision": "1814",
+   "resumen": {
+    "es": "Wilson la nombra de nuevo con aves de los Estados Unidos. Fue el nombre que usaron muchos autores del siglo XIX.",
+    "en": "Wilson names it again from birds from the United States. Many 19th-century authors used this name.",
+    "pt": "Wilson a nomeia de novo com aves dos Estados Unidos. Foi o nome que usaram muitos autores do século XIX."
+   },
+   "detalle": {
+    "es": "Bonaparte creó *Oxyura* en 1828 para esta ave. Diez años después la llamaba *Erismatura rubida*, el nombre que también usaron Eyton en 1838 y Sclater y Salvin en 1873. Algunas listas mantuvieron a *rubida* como subespecie de Norteamérica.",
+    "en": "Bonaparte created *Oxyura* in 1828 for this bird. Ten years later he was calling it *Erismatura rubida*, the name also used by Eyton in 1838 and Sclater and Salvin in 1873. Some lists kept *rubida* as the North American subspecies.",
+    "pt": "Bonaparte criou *Oxyura* em 1828 para esta ave. Dez anos depois a chamava de *Erismatura rubida*, o nome que também usaram Eyton em 1838 e Sclater e Salvin em 1873. Algumas listas mantiveram *rubida* como subespécie da América do Norte."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el libro de Wilson.",
+    "en": "We have not opened Wilson's book.",
+    "pt": "Não abrimos o livro de Wilson."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 399-400",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 399-400",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 399-400"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 445-446",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Eyton 1838, A Monograph on the Anatidae, p. 171",
+     "u": "https://archive.org/details/monographonanati00eyto",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1873, Nomenclator avium neotropicalium, p. 131",
+     "u": "https://archive.org/details/Nomenclatoraviu00n",
+     "v": true
+    },
+    {
+     "t": "Wilson 1814, American Ornithology, vol. 8, p. 128-130",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1895",
+   "tipo": "genero",
+   "nombre": "Erismatura jamaicensis",
+   "carril": "Erismatura",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Tommaso Salvadori",
+   "decision": "1895",
+   "resumen": {
+    "es": "Salvadori junta el nombre de Gmelin, que era el más antiguo, con *Erismatura*, el género que se usaba para los patos zambullidores.",
+    "en": "Salvadori combines Gmelin's name, which was the oldest, with *Erismatura*, the genus then used for the stiff-tailed ducks.",
+    "pt": "Salvadori junta o nome de Gmelin, que era o mais antigo, com *Erismatura*, o gênero que se usava para os patos de cauda rígida."
+   },
+   "detalle": {
+    "es": "Trata al ave de los Andes como otra especie, *Erismatura ferruginea*, descrita por Eyton en 1838, y suma una de Ecuador, *Erismatura aequatorialis*. La lista de Norteamérica todavía usaba *Erismatura* en 1931.",
+    "en": "He treats the Andean bird as another species, *Erismatura ferruginea*, described by Eyton in 1838, and adds one from Ecuador, *Erismatura aequatorialis*. The North American list was still using *Erismatura* in 1931.",
+    "pt": "Trata a ave dos Andes como outra espécie, *Erismatura ferruginea*, descrita por Eyton em 1838, e soma uma do Equador, *Erismatura aequatorialis*. A lista da América do Norte ainda usava *Erismatura* em 1931."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "En la parte que leímos, Salvadori no explica el cambio.",
+    "en": "In the part we read, Salvadori does not explain the change.",
+    "pt": "Na parte que lemos, Salvadori não explica a mudança."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 445, 449-450",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Eyton 1838, A Monograph on the Anatidae, p. 170",
+     "u": "https://archive.org/details/monographonanati00eyto",
+     "v": true
+    },
+    {
+     "t": "American Ornithologists' Union 1931, Check-list of North American Birds, 4.ª ed.",
+     "u": "https://archive.org/details/checklistofnorth1931amer",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1912",
+   "tipo": "genero",
+   "nombre": "Oxyura jamaicensis",
+   "carril": "Oxyura",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": {
+    "es": "Lord Brabourne y Charles Chubb",
+    "en": "Lord Brabourne and Charles Chubb",
+    "pt": "Lord Brabourne e Charles Chubb"
+   },
+   "decision": "1912",
+   "resumen": {
+    "es": "Vuelve *Oxyura*, el género que Bonaparte había creado en 1828. Es el nombre que tiene hoy.",
+    "en": "*Oxyura* returns, the genus Bonaparte had created in 1828. This is the name it has today.",
+    "pt": "Volta *Oxyura*, o gênero que Bonaparte havia criado em 1828. É o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "El dato sale de la lista de nombres de Phillips, que usó *Oxyura* en 1926. También lo hizo Peters en 1931.",
+    "en": "This comes from Phillips's list of names; he used *Oxyura* in 1926, as did Peters in 1931.",
+    "pt": "O dado vem da lista de nomes de Phillips, que usou *Oxyura* em 1926. Peters também o fez em 1931."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el libro de Brabourne y Chubb.",
+    "en": "We have not opened Brabourne and Chubb's book.",
+    "pt": "Não abrimos o livro de Brabourne e Chubb."
+   },
+   "docs": [
+    {
+     "t": "Phillips 1926, A Natural History of the Ducks, vol. 4, p. 159",
+     "u": "https://archive.org/details/naturalhistoryd4phil",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 184-185",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 399",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 399",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 399"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Brabourne & Chubb 1912, The Birds of South America, vol. 1, p. 58",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1965",
+   "tipo": "lump",
+   "nombre": "Oxyura jamaicensis",
+   "carril": "Oxyura",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Paul A. Johnsgard",
+   "decision": "1965",
+   "hermanas": [
+    "Oxyura ferruginea"
+   ],
+   "resumen": {
+    "es": "Johnsgard une a los patos zambullidores de los Andes, *ferruginea*, con los de Norteamérica y el Caribe.",
+    "en": "Johnsgard merges the Andean birds, *ferruginea*, with those of North America and the Caribbean.",
+    "pt": "Johnsgard une as aves dos Andes, *ferruginea*, com as da América do Norte e do Caribe."
+   },
+   "detalle": {
+    "es": "En 1946, Lehmann había descrito a las aves de Colombia, *andina*, como subespecie de *jamaicensis*. Antes, en 1945, Delacour y Mayr habían puesto a *ferruginea* en otra especie, *Oxyura australis*. Johnsgard repitió su clasificación en la lista mundial de 1979, y la de Norteamérica la siguió en 1983.",
+    "en": "In 1946 Lehmann had described the Colombian birds, *andina*, as a subspecies of *jamaicensis*. Earlier, in 1945, Delacour and Mayr had placed *ferruginea* in another species, *Oxyura australis*. Johnsgard repeated his classification in the world list of 1979, and the North American list followed it in 1983.",
+    "pt": "Em 1946, Lehmann havia descrito as aves da Colômbia, *andina*, como subespécie de *jamaicensis*. Antes, em 1945, Delacour e Mayr haviam posto *ferruginea* em outra espécie, *Oxyura australis*. Johnsgard repetiu sua classificação na lista mundial de 1979, e a da América do Norte a seguiu em 1983."
+   },
+   "motivo": {
+    "es": "Según la propuesta del comité de Norteamérica, Johnsgard veía un cambio gradual en los machos, de la cara blanca del norte a la cabeza negra del sur.",
+    "en": "According to the North American committee's proposal, Johnsgard saw a gradual change in the males, from white-cheeked in the north to black-headed in the south.",
+    "pt": "Segundo a proposta do comitê da América do Norte, Johnsgard via uma mudança gradual nos machos, da cara branca no norte à cabeça preta no sul."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "NACC, propuesta 2021-B-10",
+      "en": "NACC, proposal 2021-B-10",
+      "pt": "NACC, proposta 2021-B-10"
+     },
+     "u": "https://americanornithology.org/wp-content/uploads/2021/07/2021-B-final.pdf",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 502-503",
+      "en": "Check-list of Birds of the World, vol. 1, 2nd ed., 1979, p. 502-503",
+      "pt": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 502-503"
+     },
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": "American Ornithologists' Union 1983, Check-list of North American Birds, 6.ª ed., p. 97",
+     "u": "https://archive.org/details/checklistofnorth1983amer",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 403",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 403",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 403"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Delacour & Mayr 1945, The Wilson Bulletin 57, p. 35",
+     "u": "https://archive.org/details/biostor-199532",
+     "v": true
+    },
+    {
+     "t": "Johnsgard 1965, Handbook of Waterfowl Behavior",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1997",
+   "tipo": "split",
+   "nombre": "Oxyura jamaicensis",
+   "carril": "Oxyura",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "American Ornithologists' Union",
+   "decision": "1997",
+   "hermanas": [
+    "Oxyura ferruginea"
+   ],
+   "resumen": {
+    "es": "La lista de Norteamérica vuelve a separar al pato zambullidor de los Andes, *Oxyura ferruginea*.",
+    "en": "The North American list again separates the Andean Duck, *Oxyura ferruginea*.",
+    "pt": "A lista da América do Norte volta a separar a ave dos Andes, *Oxyura ferruginea*."
+   },
+   "detalle": {
+    "es": "Está en el suplemento 41 y pasó a la séptima edición de la lista, de 1998. Cita trabajos de Siegfried, de 1976, y de Fjeldså, de 1986. Livezey, en 1995, también había recomendado no unirlas: para él, *ferruginea* estaba más cerca del pato zambullidor chico, *Oxyura vittata*. El SACC las mantuvo unidas. Clements también llegó a separarlas, pero no sabemos desde cuándo.",
+    "en": "It is in the 41st supplement and passed into the seventh edition of the list, of 1998. It cites papers by Siegfried, of 1976, and Fjeldså, of 1986. Livezey had also recommended in 1995 not merging them: for him, *ferruginea* was closer to the Lake Duck, *Oxyura vittata*. SACC kept them merged. Clements also came to separate them, but we do not know since when.",
+    "pt": "Está no suplemento 41 e passou para a sétima edição da lista, de 1998. Cita trabalhos de Siegfried, de 1976, e de Fjeldså, de 1986. Livezey, em 1995, também havia recomendado não uni-las: para ele, *ferruginea* estava mais perto de *Oxyura vittata*. O SACC as manteve unidas. O Clements também chegou a separá-las, mas não sabemos desde quando."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El suplemento cita dos trabajos, pero no resume sus argumentos.",
+    "en": "The supplement cites two papers but does not summarize their arguments.",
+    "pt": "O suplemento cita dois trabalhos, mas não resume seus argumentos."
+   },
+   "docs": [
+    {
+     "t": "American Ornithologists' Union 1997, The Auk 114: 542-552",
+     "u": "https://digitalcommons.usf.edu/auk/vol114/iss3/22",
+     "v": true
+    },
+    {
+     "t": "Livezey 1995, The Wilson Bulletin 107, p. 216, 222",
+     "u": "https://archive.org/details/biostor-200622",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "NACC, propuesta 2021-B-10",
+      "en": "NACC, proposal 2021-B-10",
+      "pt": "NACC, proposta 2021-B-10"
+     },
+     "u": "https://americanornithology.org/wp-content/uploads/2021/07/2021-B-final.pdf",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on the ducks and geese",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de diciembre de 2008",
+      "en": "Clements, corrections of December 2008",
+      "pt": "Clements, correções de dezembro de 2008"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/dec08overview/dec08/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2008",
+   "tipo": "lump",
+   "nombre": "Oxyura jamaicensis",
+   "carril": "Oxyura",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Clements",
+   "decision": {
+    "es": "Diciembre de 2008",
+    "en": "December 2008",
+    "pt": "Dezembro de 2008"
+   },
+   "entrada": {
+    "es": "Clements, diciembre de 2008",
+    "en": "Clements, December 2008",
+    "pt": "Clements, dezembro de 2008"
+   },
+   "hermanas": [
+    "Oxyura ferruginea"
+   ],
+   "resumen": {
+    "es": "Clements vuelve a unirlas en una sola especie, como hacía el comité sudamericano.",
+    "en": "Clements merges them again into one species, as the South American committee did.",
+    "pt": "O Clements volta a uni-las em uma só espécie, como fazia o comitê sul-americano."
+   },
+   "detalle": {
+    "es": "Un estudio de ADN de McCracken y Sorenson, de 2005, contradecía a Livezey: *ferruginea* resultaba pariente muy cercana de *jamaicensis*, y no de *vittata*. El SACC lo cita para mantenerlas unidas.",
+    "en": "A 2005 DNA study by McCracken and Sorenson contradicted Livezey: *ferruginea* turned out to be a very close relative of *jamaicensis*, not of *vittata*. SACC cites it for keeping them merged.",
+    "pt": "Um estudo de DNA de McCracken e Sorenson, de 2005, contradizia Livezey: *ferruginea* era parente muito próxima de *jamaicensis*, e não de *vittata*. O SACC o cita para mantê-las unidas."
+   },
+   "motivo": {
+    "es": "Clements dice que sigue al SACC, sin dar otro argumento.",
+    "en": "Clements says it follows SACC, with no further argument.",
+    "pt": "O Clements diz que segue o SACC, sem dar outro argumento."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Clements, correcciones de diciembre de 2008",
+      "en": "Clements, corrections of December 2008",
+      "pt": "Clements, correções de dezembro de 2008"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/dec08overview/dec08/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on the ducks and geese",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "NACC, propuesta 2021-B-10",
+      "en": "NACC, proposal 2021-B-10",
+      "pt": "NACC, proposta 2021-B-10"
+     },
+     "u": "https://americanornithology.org/wp-content/uploads/2021/07/2021-B-final.pdf",
+     "v": true
+    },
+    {
+     "t": "McCracken & Sorenson 2005, Systematic Biology 54: 35-55",
+     "u": "https://doi.org/10.1080/10635150590910249",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "2018",
+   "tipo": "split",
+   "nombre": "Oxyura jamaicensis",
+   "carril": "Oxyura",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "eBird/Clements",
+   "decision": {
+    "es": "Agosto de 2018",
+    "en": "August 2018",
+    "pt": "Agosto de 2018"
+   },
+   "entrada": {
+    "es": "eBird/Clements v2018, agosto de 2018",
+    "en": "eBird/Clements v2018, August 2018",
+    "pt": "eBird/Clements v2018, agosto de 2018"
+   },
+   "hermanas": [
+    "Oxyura ferruginea"
+   ],
+   "resumen": {
+    "es": "eBird y Clements las separan otra vez, ahora de acuerdo con la lista de Norteamérica.",
+    "en": "eBird and Clements separate them once more, now in accord with the North American list.",
+    "pt": "O eBird e o Clements as separam outra vez, agora de acordo com a lista da América do Norte."
+   },
+   "detalle": {
+    "es": "*Oxyura ferruginea* queda con dos subespecies, *ferruginea* y *andina*, la de Colombia.",
+    "en": "*Oxyura ferruginea* has two subspecies, *ferruginea* and *andina*, the Colombian one.",
+    "pt": "*Oxyura ferruginea* fica com duas subespécies, *ferruginea* e *andina*, a da Colômbia."
+   },
+   "motivo": {
+    "es": "Clements dice que sigue a la lista de Norteamérica de 1998, sin dar otro argumento.",
+    "en": "Clements says it follows the North American list of 1998, with no further argument.",
+    "pt": "O Clements diz que segue a lista da América do Norte de 1998, sem dar outro argumento."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Clements, correcciones de agosto de 2018",
+      "en": "Clements, corrections of August 2018",
+      "pt": "Clements, correções de agosto de 2018"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/august-2018/updates-corrections-2018/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2025",
+   "tipo": "lump",
+   "nombre": "Oxyura jamaicensis",
+   "carril": "Oxyura",
+   "estado": "disputa",
+   "autoridad": "AviList",
+   "decision": {
+    "es": "Publicada en la v2025, de junio de 2025. Se había discutido entre 2020 y 2021",
+    "en": "Published in v2025, June 2025. It had been discussed between 2020 and 2021",
+    "pt": "Publicada na v2025, de junho de 2025. Havia sido discutida entre 2020 e 2021"
+   },
+   "entrada": {
+    "es": "AviList v2025, junio de 2025",
+    "en": "AviList v2025, June 2025",
+    "pt": "AviList v2025, junho de 2025"
+   },
+   "hermanas": [
+    "Oxyura ferruginea"
+   ],
+   "resumen": {
+    "es": "AviList las une en una sola especie. eBird todavía las cuenta por separado: para eBird, la que vive en la Argentina es *Oxyura ferruginea*.",
+    "en": "AviList merges them into one species. eBird still counts them separately: for eBird, the bird living in Argentina is *Oxyura ferruginea*.",
+    "pt": "O AviList as une em uma só espécie. O eBird ainda as conta separadas: para o eBird, a que vive na Argentina é *Oxyura ferruginea*."
+   },
+   "detalle": {
+    "es": "Es la decisión 2025-0052. El comité de Norteamérica ya las había unido en 2021, y el SACC ya las trataba como una sola. En el debate de AviList hubo votos a favor de separarlas, por las diferencias en el plumaje y el cortejo. eBird prefiere esperar una nueva revisión antes de cambiar.",
+    "en": "This is decision 2025-0052. The North American committee had already merged them in 2021, and SACC already treated them as one. In the AviList discussion there were votes for separating them, because of differences in plumage and courtship. eBird prefers to wait for another review before changing.",
+    "pt": "É a decisão 2025-0052. O comitê da América do Norte já as havia unido em 2021, e o SACC já as tratava como uma só. No debate do AviList houve votos a favor de separá-las, pelas diferenças na plumagem e na corte. O eBird prefere esperar uma nova revisão antes de mudar."
+   },
+   "motivo": {
+    "es": "El ADN mitocondrial de las dos es muy parecido y comparten variantes. Además, las aves de Colombia, que viven entre unas y otras, son producto de la mezcla de ambas. AviList lo deja abierto a nuevos estudios.",
+    "en": "The mitochondrial DNA of the two is very similar and they share variants. Moreover, the Colombian birds, which live between the two, are the product of a mixture of both. AviList leaves it open to further research.",
+    "pt": "O DNA mitocondrial das duas é muito parecido e elas compartilham variantes. Além disso, as aves da Colômbia, que vivem entre umas e outras, são produto da mistura de ambas. O AviList deixa a questão aberta a novos estudos."
+   },
+   "versiones": [
+    {
+     "q": {
+      "es": "Una sola especie, *Oxyura jamaicensis* (AviList, SACC y NACC)",
+      "en": "One species, *Oxyura jamaicensis* (AviList, SACC and NACC)",
+      "pt": "Uma só espécie, *Oxyura jamaicensis* (AviList, SACC e NACC)"
+     },
+     "t": {
+      "es": "El ADN mitocondrial es casi igual, y en Colombia vive una población intermedia que viene de la mezcla de las dos.",
+      "en": "Mitochondrial DNA is almost the same, and an intermediate population derived from the mixture of both lives in Colombia.",
+      "pt": "O DNA mitocondrial é quase igual, e na Colômbia vive uma população intermediária que vem da mistura das duas."
+     }
+    },
+    {
+     "q": {
+      "es": "Dos especies, *Oxyura jamaicensis* y *Oxyura ferruginea* (eBird/Clements)",
+      "en": "Two species, *Oxyura jamaicensis* and *Oxyura ferruginea* (eBird/Clements)",
+      "pt": "Duas espécies, *Oxyura jamaicensis* e *Oxyura ferruginea* (eBird/Clements)"
+     },
+     "t": {
+      "es": "Es un caso difícil, sin una respuesta clara. eBird no quiere unirlas y tener que separarlas de nuevo si la decisión cambia.",
+      "en": "It is a difficult case with no clear answer. eBird does not want to merge them and then have to separate them again if the decision changes.",
+      "pt": "É um caso difícil, sem uma resposta clara. O eBird não quer uni-las e ter de separá-las de novo se a decisão mudar."
+     }
+    }
+   ],
+   "docs": [
+    {
+     "t": {
+      "es": "AviList v2026, explorador: resumen de la decisión 2025-0052",
+      "en": "AviList v2026, explorer: summary of decision 2025-0052",
+      "pt": "AviList v2026, explorador: resumo da decisão 2025-0052"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList, caso 52 de 2025: Oxyura jamaicensis",
+      "en": "AviList, 2025 case 52: Oxyura jamaicensis",
+      "pt": "AviList, caso 52 de 2025: Oxyura jamaicensis"
+     },
+     "u": "https://github.com/aviantaxonomy/Proposals-Public/blob/main/v2025/taxonomic/issues/52.md",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "NACC, propuesta 2021-B-10",
+      "en": "NACC, proposal 2021-B-10",
+      "pt": "NACC, proposta 2021-B-10"
+     },
+     "u": "https://americanornithology.org/wp-content/uploads/2021/07/2021-B-final.pdf",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "eBird, taxonomía v2026: diferencias con AviList",
+      "en": "eBird, taxonomy v2026: differences from AviList",
+      "pt": "eBird, taxonomia v2026: diferenças em relação ao AviList"
+     },
+     "u": "https://science.ebird.org/use-ebird-data/the-ebird-taxonomy",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on the ducks and geese",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": "Chesser et al. 2021, Ornithology 138: ukab037",
+     "u": "https://doi.org/10.1093/ornithology/ukab037",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

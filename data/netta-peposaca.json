@@ -1,0 +1,254 @@
+{
+ "slug": "netta-peposaca",
+ "nombre": "Netta peposaca",
+ "otrosNombres": [
+  "Fuligula metopias",
+  "Fuligula albipennis",
+  "Anas albipennis",
+  "Fuligula peposaca",
+  "Metopias peposaca"
+ ],
+ "comunes": {
+  "en": "Rosy-billed Pochard",
+  "es": "Pato picazo",
+  "es_AR": "Pato Picazo",
+  "es_BO": "Pato Picazo",
+  "es_CL": "Pato negro",
+  "es_EC": "Pato Picazo",
+  "es_ES": "Pato picazo",
+  "es_MX": "Pato picazo",
+  "es_PE": "Pato Picazo",
+  "es_PY": "Cresta rosa",
+  "es_UY": "Pato Picazo",
+  "pt_BR": "marrecão",
+  "pt_PT": "Marrecão",
+  "fr": "Nette demi-deuil",
+  "de": "Rosenschnabelente",
+  "it": "Fistione beccorosa"
+ },
+ "familia": "Anatidae",
+ "imagen": "netta-peposaca.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Netta",
+  "Metopiana",
+  "Anas"
+ ],
+ "cambios": [
+  {
+   "anio": "1816",
+   "tipo": "original",
+   "nombre": "Anas peposaca",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Louis Pierre Vieillot",
+   "decision": "1816",
+   "resumen": {
+    "es": "Vieillot le pone nombre científico a un pato del Paraguay y de Buenos Aires que Azara ya había descrito.",
+    "en": "Vieillot gives a scientific name to a duck of Paraguay and Buenos Aires that Azara had already described.",
+    "pt": "Vieillot dá nome científico a um pato do Paraguai e de Buenos Aires que Azara já havia descrito."
+   },
+   "detalle": {
+    "es": "Es el n.º 430 de Azara, el «pato negrizco ala blanca». Vieillot destaca que tiene el pico mucho más grueso en la base que los otros patos.",
+    "en": "It is Azara's no. 430, the \"blackish white-winged duck\". Vieillot points out that its bill is much thicker at the base than that of other ducks.",
+    "pt": "É o n.º 430 de Azara, o «pato enegrecido de asa branca». Vieillot destaca que tem o bico muito mais grosso na base que os outros patos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Vieillot describe el ave, pero no dice por qué eligió el nombre.",
+    "en": "Vieillot describes the bird but does not say why he chose the name.",
+    "pt": "Vieillot descreve a ave, mas não diz por que escolheu o nome."
+   },
+   "docs": [
+    {
+     "t": "Vieillot 1816, Nouveau dictionnaire d'histoire naturelle, nueva ed., tomo 5, p. 132",
+     "u": "https://archive.org/details/b33488022_0005",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 366",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 366",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 366"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1829",
+   "tipo": "sinonimo",
+   "nombre": "Anas metopias",
+   "carril": "Anas",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Eduard Poeppig",
+   "decision": "1829",
+   "resumen": {
+    "es": "Poeppig la nombra de nuevo en Chile, donde le pareció muy rara.",
+    "en": "Poeppig names it again in Chile, where it seemed very rare to him.",
+    "pt": "Poeppig a nomeia de novo no Chile, onde lhe pareceu muito rara."
+   },
+   "detalle": {
+    "es": "En la descripción se detiene en la frente pelada, hinchada y roja. Hacia 1834, Meyen publicó otro nombre más, *Anas albipennis*.",
+    "en": "His description dwells on the bare, swollen red forehead. Around 1834 Meyen published yet another name, *Anas albipennis*.",
+    "pt": "Na descrição, detém-se na testa pelada, inchada e vermelha. Por volta de 1834, Meyen publicou mais um nome, *Anas albipennis*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Poeppig no la compara con la de Vieillot.",
+    "en": "Poeppig does not compare it with Vieillot's bird.",
+    "pt": "Poeppig não a compara com a de Vieillot."
+   },
+   "docs": [
+    {
+     "t": "Poeppig 1829, Notizen aus dem Gebiete der Natur- und Heilkunde 25, n.º 529, col. 9-10",
+     "u": "https://archive.org/details/notizenausdemgeb2527weim",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 366",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 366",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 366"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Phillips 1925, A Natural History of the Ducks, vol. 3, p. 114",
+     "u": "https://archive.org/details/naturalhistoryof31925phil",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1856",
+   "tipo": "genero",
+   "nombre": "Metopiana peposaca",
+   "carril": "Metopiana",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1856",
+   "resumen": {
+    "es": "Bonaparte le crea un género propio, *Metopiana*. Se usó hasta mediados del siglo XX.",
+    "en": "Bonaparte creates a genus of its own for it, *Metopiana*. It was used until the mid-20th century.",
+    "pt": "Bonaparte cria para ela um gênero próprio, *Metopiana*. Foi usado até meados do século XX."
+   },
+   "detalle": {
+    "es": "Lo usaron Salvadori en 1895, Phillips en 1925, Peters en 1931 y Hellmayr y Conover en 1948. Schlegel, en 1866, prefirió *Fuligula peposaca*.",
+    "en": "It was used by Salvadori in 1895, Phillips in 1925, Peters in 1931 and Hellmayr and Conover in 1948. Schlegel preferred *Fuligula peposaca* in 1866.",
+    "pt": "Usaram-no Salvadori em 1895, Phillips em 1925, Peters em 1931 e Hellmayr e Conover em 1948. Schlegel, em 1866, preferiu *Fuligula peposaca*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el trabajo de Bonaparte.",
+    "en": "We have not opened Bonaparte's paper.",
+    "pt": "Não abrimos o trabalho de Bonaparte."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 365-366",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 365-366",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 365-366"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 332-333",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Phillips 1925, A Natural History of the Ducks, vol. 3, p. 114",
+     "u": "https://archive.org/details/naturalhistoryof31925phil",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 173",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": "Bonaparte 1856, Comptes rendus de l'Académie des sciences 43, p. 649",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1945",
+   "tipo": "genero",
+   "nombre": "Netta peposaca",
+   "carril": "Netta",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Jean Delacour & Ernst Mayr",
+   "decision": "1945",
+   "resumen": {
+    "es": "Delacour y Mayr la suman a *Netta*, junto con otras dos especies. Es el nombre que tiene hoy.",
+    "en": "Delacour and Mayr add it to *Netta*, together with two other species. This is the name it has today.",
+    "pt": "Delacour e Mayr a somam a *Netta*, junto com outras duas espécies. É o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "Las otras dos son el pato castaño, *Netta erythrophthalma*, y *Netta rufina*, de Europa y Asia. En 1948, Hellmayr y Conover todavía usaban *Metopiana*.",
+    "en": "The other two are the Southern Pochard, *Netta erythrophthalma*, and *Netta rufina*, of Europe and Asia. In 1948 Hellmayr and Conover were still using *Metopiana*.",
+    "pt": "As outras duas são a paturi-preta, *Netta erythrophthalma*, e *Netta rufina*, da Europa e da Ásia. Em 1948, Hellmayr e Conover ainda usavam *Metopiana*."
+   },
+   "motivo": {
+    "es": "Ven a las tres como un paso intermedio entre los patos de río y los porrones: menos hechas para bucear, de cuerpo más largo, patas más largas y finas y pico más angosto.",
+    "en": "They see the three as an intermediate step between the river ducks and the pochards of *Aythya*: less adapted to diving, with a longer body, longer and slimmer legs and a narrower bill.",
+    "pt": "Veem as três como um passo intermediário entre os patos de rio e os zarros de *Aythya*: menos adaptadas a mergulhar, de corpo mais longo, patas mais longas e finas e bico mais estreito."
+   },
+   "docs": [
+    {
+     "t": "Delacour & Mayr 1945, The Wilson Bulletin 57, p. 25-26, 42",
+     "u": "https://archive.org/details/biostor-199532",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 366",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 366",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 366"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on the ducks and geese",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

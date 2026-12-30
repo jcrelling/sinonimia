@@ -1,0 +1,485 @@
+{
+ "slug": "anas-bahamensis",
+ "nombre": "Anas bahamensis",
+ "otrosNombres": [
+  "Anas ilathera",
+  "Mareca bahamensis",
+  "Anas urophasianus",
+  "Dafila urophasianus",
+  "Anas fimbriata",
+  "Phasianurus vigorsii"
+ ],
+ "comunes": {
+  "en": "White-cheeked Pintail",
+  "es": "Ánade gargantillo",
+  "es_AR": "Pato Gargantilla",
+  "es_BO": "Pato Gargantilla",
+  "es_CL": "Pato gargantillo",
+  "es_CR": "Pato Gargantilla",
+  "es_CU": "Pato de Bahamas",
+  "es_DO": "Pato de la Orilla",
+  "es_EC": "Ánade Cariblanco",
+  "es_ES": "Ánade gargantillo",
+  "es_MX": "Ánade gargantillo",
+  "es_PA": "Ánade Gargantillo",
+  "es_PE": "Pato Gargantillo",
+  "es_PR": "Pato Quijada Colorada",
+  "es_PY": "Pato gargantilla",
+  "es_UY": "Pato Gargantilla",
+  "es_VE": "Pato Malibú",
+  "pt_BR": "marreca-toicinho",
+  "pt_PT": "Arrabio-de-faces-brancas",
+  "fr": "Canard des Bahamas",
+  "de": "Bahamaente",
+  "it": "Codone delle Bahamas"
+ },
+ "familia": "Anatidae",
+ "imagen": "anas-bahamensis.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Anas",
+  "Dafila",
+  "Paecilonitta"
+ ],
+ "cambios": [
+  {
+   "anio": "1758",
+   "tipo": "original",
+   "nombre": "Anas bahamensis",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "Carlos Linneo",
+    "en": "Carl Linnaeus",
+    "pt": "Carlos Lineu"
+   },
+   "decision": "1758",
+   "resumen": {
+    "es": "Linneo la nombra a partir de un pato de las Bahamas que Mark Catesby había dibujado.",
+    "en": "Linnaeus names it from a duck of the Bahamas that Mark Catesby had drawn.",
+    "pt": "Lineu a nomeia a partir de um pato das Bahamas que Mark Catesby havia desenhado."
+   },
+   "detalle": {
+    "es": "Da como único lugar las Bahamas. Destaca el pico color plomo, con una mancha leonada a los costados.",
+    "en": "The only place he gives is the Bahamas. He highlights the lead-colored bill, with a tawny patch at the sides.",
+    "pt": "Dá como único lugar as Bahamas. Destaca o bico cor de chumbo, com uma mancha fulva nos lados."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Linneo describe el ave, pero no explica el nombre.",
+    "en": "Linnaeus describes the bird but does not explain the name.",
+    "pt": "Lineu descreve a ave, mas não explica o nome."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Linneo 1758, Systema naturae, 10.ª ed., tomo 1, p. 124",
+      "en": "Linnaeus 1758, Systema naturae, 10th ed., vol. 1, p. 124",
+      "pt": "Lineu 1758, Systema naturae, 10.ª ed., tomo 1, p. 124"
+     },
+     "u": "https://archive.org/details/mobot31753000798865",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 361",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 361",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 361"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 282",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1816",
+   "tipo": "sinonimo",
+   "nombre": "Anas rubrirostris",
+   "carril": "Anas",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Louis Pierre Vieillot",
+   "decision": "1816",
+   "resumen": {
+    "es": "Vieillot nombra como otra especie al ave de Buenos Aires que Azara había descrito. Hoy es el nombre de la subespecie del sur.",
+    "en": "Vieillot names as another species the bird of Buenos Aires that Azara had described. Today it is the name of the southern subspecies.",
+    "pt": "Vieillot nomeia como outra espécie a ave de Buenos Aires que Azara havia descrito. Hoje é o nome da subespécie do sul."
+   },
+   "detalle": {
+    "es": "Es el «Pato pico aplomado y roxo», n.º 433 de Azara. Outram Bangs la distinguió por su tamaño en 1918, ya como subespecie. Hubo otros nombres: *Anas ilathera*, de Bonnaterre, en 1791, y *Anas urophasianus*, de Vigors, en 1829.",
+    "en": "It is Azara's no. 433, “Pato pico aplomado y roxo”. Outram Bangs distinguished it by size in 1918, already as a subspecies. There were other names: *Anas ilathera*, by Bonnaterre, in 1791, and *Anas urophasianus*, by Vigors, in 1829.",
+    "pt": "É o «Pato pico aplomado y roxo», n.º 433 de Azara. Outram Bangs a distinguiu pelo tamanho em 1918, já como subespécie. Houve outros nomes: *Anas ilathera*, de Bonnaterre, em 1791, e *Anas urophasianus*, de Vigors, em 1829."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Vieillot la describe sin compararla con la de Linneo.",
+    "en": "Vieillot describes it without comparing it with Linnaeus's.",
+    "pt": "Vieillot a descreve sem compará-la com a de Lineu."
+   },
+   "docs": [
+    {
+     "t": "Vieillot 1816, Nouveau dictionnaire d'histoire naturelle, nueva ed., tomo 5, p. 108",
+     "u": "https://archive.org/details/b33488022_0005",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 361-362",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 361-362",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 361-362"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 282",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Hellmayr 1932, The Birds of Chile, p. 328",
+     "u": "https://archive.org/details/birdsofchile191hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1838",
+   "tipo": "genero",
+   "nombre": "Paecilonitta bahamensis",
+   "carril": "Paecilonitta",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Thomas Campbell Eyton",
+   "decision": "1838",
+   "resumen": {
+    "es": "Eyton crea para ella y para un pato africano parecido el género *Paecilonitta*.",
+    "en": "Eyton creates the genus *Paecilonitta* for it and for a similar African duck.",
+    "pt": "Eyton cria para ela e para um pato africano parecido o gênero *Paecilonitta*."
+   },
+   "detalle": {
+    "es": "El otro era *Anas erythrorhyncha*. En 1824, Stephens la había puesto en *Mareca*. En su mismo libro, Eyton repite al ave en otro género, como *Dafila urophasianus*.",
+    "en": "The other was *Anas erythrorhyncha*. In 1824 Stephens had placed it in *Mareca*. In the same book, Eyton lists the bird again in another genus, as *Dafila urophasianus*.",
+    "pt": "O outro era *Anas erythrorhyncha*. Em 1824, Stephens a havia posto em *Mareca*. No mesmo livro, Eyton repete a ave em outro gênero, como *Dafila urophasianus*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Eyton dice que, por su aspecto general, el género parece cercano a *Dafila*, pero no explica por qué lo separa.",
+    "en": "Eyton says that, from its general structure, the genus seems close to *Dafila*, but does not explain why he separates it.",
+    "pt": "Eyton diz que, pelo aspecto geral, o gênero parece próximo de *Dafila*, mas não explica por que o separa."
+   },
+   "docs": [
+    {
+     "t": "Eyton 1838, A Monograph on the Anatidae, p. 32, 112, 116",
+     "u": "https://archive.org/details/monographonanati00eyto",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 356",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 356",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 356"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 282",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1844",
+   "tipo": "genero",
+   "nombre": "Dafila bahamensis",
+   "carril": "Dafila",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "George Robert Gray",
+   "decision": "1844",
+   "resumen": {
+    "es": "Pasa a *Dafila*, el género de los patos de cola larga y puntiaguda.",
+    "en": "It moves to *Dafila*, the genus of ducks with long, pointed tails.",
+    "pt": "Passa para *Dafila*, o gênero dos patos de cauda longa e pontuda."
+   },
+   "detalle": {
+    "es": "Es el nombre que usaron Sclater y Salvin en 1873 y Sclater y Hudson en 1889. Hellmayr y Conover lo retomaron en 1948.",
+    "en": "It is the name used by Sclater and Salvin in 1873 and Sclater and Hudson in 1889. Hellmayr and Conover took it up again in 1948.",
+    "pt": "É o nome que usaram Sclater e Salvin em 1873 e Sclater e Hudson em 1889. Hellmayr e Conover o retomaram em 1948."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la lista de Gray.",
+    "en": "We have not opened Gray's list.",
+    "pt": "Não abrimos a lista de Gray."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 282-283",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Phillips 1923, A Natural History of the Ducks, vol. 2, p. 344",
+     "u": "https://archive.org/details/naturalhistoryof02phil",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1873, Nomenclator avium neotropicalium, p. 130",
+     "u": "https://archive.org/details/Nomenclatoraviu00n",
+     "v": true
+    },
+    {
+     "t": "Sclater & Hudson 1889, Argentine Ornithology, vol. 2, p. 135",
+     "u": "https://archive.org/details/argentineornitho02sclarich",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 361-362",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 361-362",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 361-362"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Gray 1844, List of the Specimens of Birds in the British Museum, parte 3, p. 135",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1895",
+   "tipo": "genero",
+   "nombre": "Poecilonetta bahamensis",
+   "carril": "Paecilonitta",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Tommaso Salvadori",
+   "decision": "1895",
+   "resumen": {
+    "es": "Salvadori vuelve al género de Eyton, con otra ortografía.",
+    "en": "Salvadori returns to Eyton's genus, with a different spelling.",
+    "pt": "Salvadori volta ao gênero de Eyton, com outra ortografia."
+   },
+   "detalle": {
+    "es": "Reichenbach ya había usado esta combinación en 1845. El género se escribió de varias formas: *Paecilonitta*, *Poecilonitta*, *Poecilonetta*. Hellmayr usó *Paecilonitta* para las aves de Chile en 1932.",
+    "en": "Reichenbach had already used this combination in 1845. The genus was spelled in several ways: *Paecilonitta*, *Poecilonitta*, *Poecilonetta*. Hellmayr used *Paecilonitta* for the birds of Chile in 1932.",
+    "pt": "Reichenbach já havia usado esta combinação em 1845. O gênero foi escrito de várias formas: *Paecilonitta*, *Poecilonitta*, *Poecilonetta*. Hellmayr usou *Paecilonitta* para as aves do Chile em 1932."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Salvadori no explica el cambio en la parte que leímos.",
+    "en": "Salvadori does not explain the change in the part we read.",
+    "pt": "Salvadori não explica a mudança na parte que lemos."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 282-283",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Phillips 1923, A Natural History of the Ducks, vol. 2, p. 344",
+     "u": "https://archive.org/details/naturalhistoryof02phil",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 356, 361-362",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 356, 361-362",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 356, 361-362"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Hellmayr 1932, The Birds of Chile, p. 328",
+     "u": "https://archive.org/details/birdsofchile191hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1923",
+   "tipo": "genero",
+   "nombre": "Anas bahamensis",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "John C. Phillips",
+   "decision": "1923",
+   "resumen": {
+    "es": "Phillips la devuelve a *Anas*, el género en el que la había puesto Linneo. Es el nombre que tiene hoy.",
+    "en": "Phillips returns it to *Anas*, the genus in which Linnaeus had placed it. It is the name it has today.",
+    "pt": "Phillips a devolve a *Anas*, o gênero em que Lineu a havia posto. É o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "Peters lo siguió en 1931. En 1948, Hellmayr y Conover volvieron a *Dafila*, pero según el SACC la mayoría siguió a Peters. En 2017, cuando *Anas* se dividió, esta especie quedó en *Anas*. Según Delacour y Mayr, la idea de reunir a los patos de río en un solo *Anas* fue de Hartert.",
+    "en": "Peters followed him in 1931. In 1948 Hellmayr and Conover returned to *Dafila*, but according to SACC most authors followed Peters. In 2017, when *Anas* was divided, this species stayed in *Anas*. According to Delacour and Mayr, the idea of bringing the river ducks together in a single *Anas* was Hartert's.",
+    "pt": "Peters o seguiu em 1931. Em 1948, Hellmayr e Conover voltaram a *Dafila*, mas segundo o SACC a maioria seguiu Peters. Em 2017, quando *Anas* foi dividido, esta espécie ficou em *Anas*. Segundo Delacour e Mayr, a ideia de reunir os patos de rio em um só *Anas* foi de Hartert."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Phillips no explica el cambio en la parte que leímos.",
+    "en": "Phillips does not explain the change in the part we read.",
+    "pt": "Phillips não explica a mudança na parte que lemos."
+   },
+   "docs": [
+    {
+     "t": "Phillips 1923, A Natural History of the Ducks, vol. 2, p. 344, 350",
+     "u": "https://archive.org/details/naturalhistoryof02phil",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 158, 167",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 361-362",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 361-362",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 361-362"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on the ducks and geese",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de agosto de 2017",
+      "en": "Clements, corrections of August 2017",
+      "pt": "Clements, correções de agosto de 2017"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/august-2017/updates-corrections-august-2017/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Delacour & Mayr 1945, The Wilson Bulletin 57, p. 17",
+     "u": "https://archive.org/details/biostor-199532",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1945",
+   "tipo": "lump",
+   "nombre": "Anas bahamensis",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Jean Delacour & Ernst Mayr",
+   "decision": "1945",
+   "hermanas": [
+    "Anas galapagensis"
+   ],
+   "resumen": {
+    "es": "El pato de las islas Galápagos deja de ser una especie aparte y se suma a esta.",
+    "en": "The duck of the Galápagos Islands stops being a separate species and is added to this one.",
+    "pt": "O pato das ilhas Galápagos deixa de ser uma espécie à parte e se soma a esta."
+   },
+   "detalle": {
+    "es": "Ridgway lo había descrito hacia 1890. Salvadori, Phillips y Peters lo trataban como especie. Hellmayr y Conover también lo pusieron como subespecie en 1948, y así figura en AviList.",
+    "en": "Ridgway had described it around 1890. Salvadori, Phillips and Peters treated it as a species. Hellmayr and Conover also made it a subspecies in 1948, and so it appears in AviList.",
+    "pt": "Ridgway o havia descrito por volta de 1890. Salvadori, Phillips e Peters o tratavam como espécie. Hellmayr e Conover também o puseram como subespécie em 1948, e assim figura no AviList."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Delacour y Mayr lo dan como subespecie sin explicar por qué.",
+    "en": "Delacour and Mayr give it as a subspecies without explaining why.",
+    "pt": "Delacour e Mayr o dão como subespécie sem explicar por quê."
+   },
+   "docs": [
+    {
+     "t": "Delacour & Mayr 1945, The Wilson Bulletin 57, p. 19, 38",
+     "u": "https://archive.org/details/biostor-199532",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 284",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 167",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 363",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 363",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 363"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 475",
+      "en": "Check-list of Birds of the World, vol. 1, 2nd ed., 1979, p. 475",
+      "pt": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 475"
+     },
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

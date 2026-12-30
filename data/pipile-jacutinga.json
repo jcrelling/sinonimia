@@ -1,0 +1,458 @@
+{
+ "slug": "pipile-jacutinga",
+ "nombre": "Pipile jacutinga",
+ "otrosNombres": [
+  "Penelope nigrifrons",
+  "Penelope leucoptera",
+  "Pipile nigrifrons",
+  "Pipile leucolophos"
+ ],
+ "comunes": {
+  "en": "Black-fronted Piping Guan",
+  "es": "Pava yacutinga",
+  "es_AR": "Yacutinga",
+  "es_BO": "Yacutinga",
+  "es_EC": "Yacutinga",
+  "es_ES": "Pava yacutinga",
+  "es_MX": "Pava yacutinga",
+  "es_PY": "Yacutinga",
+  "es_UY": "Yacutinga",
+  "pt_BR": "jacutinga",
+  "pt_PT": "Jacutinga",
+  "fr": "Pénélope à front noir",
+  "de": "Schwarzmaskenguan"
+ },
+ "familia": "Cracidae",
+ "imagen": "pipile-jacutinga.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Pipile",
+  "Penelope",
+  "Aburria"
+ ],
+ "cambios": [
+  {
+   "anio": "1825",
+   "tipo": "original",
+   "nombre": "Penelope jacutinga",
+   "carril": "Penelope",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Johann Baptist von Spix",
+   "decision": "1825",
+   "resumen": {
+    "es": "Spix la describe con aves de las selvas entre Bahía y Río de Janeiro, y usa como nombre el que tiene en Brasil.",
+    "en": "Spix describes it from birds from the forests between Bahia and Rio de Janeiro, and uses its Brazilian name.",
+    "pt": "Spix a descreve com aves das matas entre a Bahia e o Rio de Janeiro, e usa como nome o que tem no Brasil."
+   },
+   "detalle": {
+    "es": "Azara ya la había descrito en el Paraguay, como «yacú-apetí». Le siguieron otros nombres: *Penelope nigrifrons*, de Lesson, en 1831, y *Penelope leucoptera*, que Wied había mencionado en 1820 y describió en 1833.",
+    "en": "Azara had already described it from Paraguay, as \"yacú-apetí\". Other names followed: *Penelope nigrifrons*, by Lesson, in 1831, and *Penelope leucoptera*, which Wied had mentioned in 1820 and described in 1833.",
+    "pt": "Azara já a havia descrito no Paraguai, como «yacú-apetí». Seguiram-se outros nomes: *Penelope nigrifrons*, de Lesson, em 1831, e *Penelope leucoptera*, que Wied havia mencionado em 1820 e descreveu em 1833."
+   },
+   "motivo": {
+    "es": "Le encontró parecido con *Penelope pipile*. La distinguió de *Penelope cumanensis*, que Temminck había unido con esa, por el color, el copete, la cara y la garganta.",
+    "en": "He found it similar to *Penelope pipile*. He distinguished it from *Penelope cumanensis*, which Temminck had united with that one, by color, crest, face and throat.",
+    "pt": "Achou-a parecida com *Penelope pipile*. Distinguiu-a de *Penelope cumanensis*, que Temminck havia unido com essa, pela cor, a crista, a cara e a garganta."
+   },
+   "docs": [
+    {
+     "t": "Spix 1825, Avium species novae, vol. 2, p. 53-54",
+     "u": "https://archive.org/details/AviumspeciesnovIISpix",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 190",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 190",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 190"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1870, Proceedings of the Zoological Society of London, p. 530",
+     "u": "https://archive.org/details/biostor-99930",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1830",
+   "tipo": "lump",
+   "nombre": "Penelope pipile",
+   "carril": "Penelope",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Johann Georg Wagler",
+   "decision": "1830",
+   "hermanas": [
+    "Penelope pipile"
+   ],
+   "resumen": {
+    "es": "Wagler no la reconoce como especie propia y la incluye en *Penelope pipile*. Otros autores también usaron ese nombre.",
+    "en": "Wagler does not recognize it as a species of its own and includes it in *Penelope pipile*. Other authors also used that name.",
+    "pt": "Wagler não a reconhece como espécie própria e a inclui em *Penelope pipile*. Outros autores também usaram esse nome."
+   },
+   "detalle": {
+    "es": "Es el nombre que también le dieron Burmeister en 1856 y Pelzeln en 1858. En 1870, Pelzeln la llamaba de nuevo *Penelope jacutinga*.",
+    "en": "This is also the name given to it by Burmeister in 1856 and Pelzeln in 1858. In 1870 Pelzeln was again calling it *Penelope jacutinga*.",
+    "pt": "É o nome que também lhe deram Burmeister em 1856 e Pelzeln em 1858. Em 1870, Pelzeln a chamava de novo de *Penelope jacutinga*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el trabajo de Wagler.",
+    "en": "We have not opened Wagler's paper.",
+    "pt": "Não abrimos o trabalho de Wagler."
+   },
+   "docs": [
+    {
+     "t": "Sclater & Salvin 1870, Proceedings of the Zoological Society of London, p. 507, 530",
+     "u": "https://archive.org/details/biostor-99930",
+     "v": true
+    },
+    {
+     "t": "Ogilvie-Grant 1893, Catalogue of the Birds in the British Museum, vol. 22, p. 518",
+     "u": "https://archive.org/details/catalogueofbirds22brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 190",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 190",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 190"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Wagler 1830, Isis von Oken, col. 1109",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1870",
+   "tipo": "genero",
+   "nombre": "Pipile jacutinga",
+   "carril": "Pipile",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Philip Sclater & Osbert Salvin",
+   "decision": "1870",
+   "resumen": {
+    "es": "Sclater y Salvin revisan toda la familia. La reconocen como especie y la ponen en *Pipile*, el nombre que tiene hoy.",
+    "en": "Sclater and Salvin review the whole family. They recognize it as a species and place it in *Pipile*, the name it has today.",
+    "pt": "Sclater e Salvin revisam toda a família. Reconhecem-na como espécie e a põem em *Pipile*, o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "Bonaparte había creado *Pipile* en 1856 y la llamaba *Pipile nigrifrons*. Peters y Hellmayr y Conover la mantuvieron como especie. En 1967, Vaurie revisó el género: la encontró bien diferenciada de las demás y la mantuvo como especie. Según el SACC, otros autores reunieron a todas las *Pipile* en una sola, *Pipile pipile*, como Hilty y Brown en 1986.",
+    "en": "Bonaparte had created *Pipile* in 1856 and called it *Pipile nigrifrons*. Peters and Hellmayr and Conover kept it as a species. In 1967 Vaurie reviewed the genus: he found it well differentiated from the others and kept it as a species. According to SACC, other authors have united all *Pipile* in one species, *Pipile pipile*, such as Hilty and Brown in 1986.",
+    "pt": "Bonaparte havia criado *Pipile* em 1856 e a chamava de *Pipile nigrifrons*. Peters e Hellmayr e Conover a mantiveram como espécie. Em 1967, Vaurie revisou o gênero: encontrou-a bem diferenciada das demais e a manteve como espécie. Segundo o SACC, outros autores reuniram todas as *Pipile* em uma só, *Pipile pipile*, como Hilty e Brown em 1986."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La distinguen con una descripción, sin explicar el cambio de género en la parte que leímos.",
+    "en": "They distinguish it with a description, without explaining the change of genus in the part we read.",
+    "pt": "Distinguem-na com uma descrição, sem explicar a mudança de gênero na parte que lemos."
+   },
+   "docs": [
+    {
+     "t": "Sclater & Salvin 1870, Proceedings of the Zoological Society of London, p. 530",
+     "u": "https://archive.org/details/biostor-99930",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 188, 190",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 188, 190",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 188, 190"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Peters 1934, Check-list of Birds of the World, vol. 2, p. 22",
+     "u": "https://archive.org/details/checklistofbirds21934pete",
+     "v": true
+    },
+    {
+     "t": "Vaurie 1967, American Museum Novitates 2296, p. 1-9",
+     "u": "https://archive.org/details/systematicnotes2296vaur",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los crácidos",
+      "en": "SACC, baseline list, notes on the guans and curassows",
+      "pt": "SACC, lista base, notas sobre os cracídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1965",
+   "tipo": "genero",
+   "nombre": "Penelope jacutinga",
+   "carril": "Penelope",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "François Vuilleumier",
+   "decision": "1965",
+   "resumen": {
+    "es": "Vuilleumier propone volver a poner a todas estas pavas en *Penelope*. Nadie lo siguió.",
+    "en": "Vuilleumier proposes returning all these guans to *Penelope*. No one followed him.",
+    "pt": "Vuilleumier propõe voltar a pôr todos esses jacus em *Penelope*. Ninguém o seguiu."
+   },
+   "detalle": {
+    "es": "Unía en *Penelope* a *Pipile* y a *Aburria*. El SACC dice que ningún autor posterior aceptó el cambio.",
+    "en": "He merged *Pipile* and *Aburria* into *Penelope*. SACC says no later author accepted the change.",
+    "pt": "Unia em *Penelope* os gêneros *Pipile* e *Aburria*. O SACC diz que nenhum autor posterior aceitou a mudança."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el trabajo de Vuilleumier.",
+    "en": "We have not opened Vuilleumier's paper.",
+    "pt": "Não abrimos o trabalho de Vuilleumier."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los crácidos",
+      "en": "SACC, baseline list, notes on the guans and curassows",
+      "pt": "SACC, lista base, notas sobre os cracídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": "Vuilleumier 1965, Bulletin of the Museum of Comparative Zoology 134: 1-27",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1973",
+   "tipo": "genero",
+   "nombre": "Aburria jacutinga",
+   "carril": "Aburria",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": {
+    "es": "Jean Delacour y Dean Amadon",
+    "en": "Jean Delacour and Dean Amadon",
+    "pt": "Jean Delacour e Dean Amadon"
+   },
+   "decision": "1973",
+   "resumen": {
+    "es": "Delacour y Amadon juntan *Pipile* con *Aburria*, el género de una pava de los Andes. La idea sigue en discusión.",
+    "en": "Delacour and Amadon merge *Pipile* with *Aburria*, the genus of an Andean guan. The idea is still debated.",
+    "pt": "Delacour e Amadon juntam *Pipile* com *Aburria*, o gênero de um jacu dos Andes. A ideia continua em discussão."
+   },
+   "detalle": {
+    "es": "Algunos autores lo aceptaron, como Haverschmidt y Mees en 1994. La mayoría de las listas mantuvo *Pipile*.",
+    "en": "Some authors accepted it, such as Haverschmidt and Mees in 1994. Most lists kept *Pipile*.",
+    "pt": "Alguns autores o aceitaram, como Haverschmidt e Mees em 1994. A maioria das listas manteve *Pipile*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el libro de Delacour y Amadon.",
+    "en": "We have not opened Delacour and Amadon's book.",
+    "pt": "Não abrimos o livro de Delacour e Amadon."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los crácidos",
+      "en": "SACC, baseline list, notes on the guans and curassows",
+      "pt": "SACC, lista base, notas sobre os cracídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 277",
+      "en": "SACC, proposal 277",
+      "pt": "SACC, proposta 277"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop277.htm",
+     "v": true
+    },
+    {
+     "t": "Delacour & Amadon 1973, Curassows and Related Birds",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "2007",
+   "tipo": "propuesta",
+   "nombre": "Aburria jacutinga",
+   "carril": "Aburria",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "SACC",
+   "decision": {
+    "es": "Julio de 2007",
+    "en": "July 2007",
+    "pt": "Julho de 2007"
+   },
+   "entrada": {
+    "es": "No entró: se mantuvo *Pipile jacutinga*",
+    "en": "Not adopted: *Pipile jacutinga* was kept",
+    "pt": "Não entrou: manteve-se *Pipile jacutinga*"
+   },
+   "resumen": {
+    "es": "El comité sudamericano vota si pasarla a *Aburria*, el género de otra pava de los Andes. Lo rechaza.",
+    "en": "The South American committee votes on moving it to *Aburria*, the genus of another guan of the Andes. It rejects the change.",
+    "pt": "O comitê sul-americano vota se deve passá-la para *Aburria*, o gênero de outro jacu dos Andes. Rejeita a mudança."
+   },
+   "detalle": {
+    "es": "Un estudio de Grau y otros, de 2005, encontró que *Aburria aburri* estaría más cerca de las demás *Pipile* que la yacutinga. En ese caso, *Pipile* no podría seguir sin *Aburria*.",
+    "en": "A 2005 study by Grau and others found that *Aburria aburri* might be closer to the other *Pipile* than this species is. In that case *Pipile* could not stand without *Aburria*.",
+    "pt": "Um estudo de Grau e outros, de 2005, encontrou que *Aburria aburri* estaria mais perto das demais *Pipile* do que a jacutinga. Nesse caso, *Pipile* não poderia continuar sem *Aburria*."
+   },
+   "motivo": {
+    "es": "Van Remsen, que presentó la propuesta, recomendó rechazarla: el resultado tenía poco respaldo estadístico y se basaba en un solo ejemplar de cada *Pipile*, de criadero, que nadie podía volver a examinar.",
+    "en": "Van Remsen, who submitted the proposal, recommended rejecting it: the result had weak statistical support and rested on a single captive bird of each *Pipile*, which no one could re-examine.",
+    "pt": "Van Remsen, que apresentou a proposta, recomendou rejeitá-la: o resultado tinha pouco respaldo estatístico e se baseava em um só exemplar de cada *Pipile*, de cativeiro, que ninguém podia voltar a examinar."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 277",
+      "en": "SACC, proposal 277",
+      "pt": "SACC, proposta 277"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop277.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, listado de propuestas",
+      "en": "SACC, list of proposals",
+      "pt": "SACC, lista de propostas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCproproster.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los crácidos",
+      "en": "SACC, baseline list, notes on the guans and curassows",
+      "pt": "SACC, lista base, notas sobre os cracídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": "Grau et al. 2005, Molecular Phylogenetics and Evolution 35: 637-645",
+     "v": false
+    },
+    {
+     "t": {
+      "es": "SACC, cambios recientes",
+      "en": "SACC, recent changes",
+      "pt": "SACC, mudanças recentes"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCRecentChanges.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2012",
+   "tipo": "propuesta",
+   "nombre": "Aburria jacutinga",
+   "carril": "Aburria",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "SACC",
+   "decision": {
+    "es": "Propuesta de octubre de 2012; no encontramos la fecha del resultado",
+    "en": "Proposal of October 2012; we did not find the date of the result",
+    "pt": "Proposta de outubro de 2012; não encontramos a data do resultado"
+   },
+   "entrada": {
+    "es": "No entró: se mantuvo *Pipile jacutinga*",
+    "en": "Not adopted: *Pipile jacutinga* was kept",
+    "pt": "Não entrou: manteve-se *Pipile jacutinga*"
+   },
+   "resumen": {
+    "es": "El tema vuelve a votarse, con más estudios. El comité lo rechaza de nuevo.",
+    "en": "The question is put to the vote again, with more studies. The committee rejects it once more.",
+    "pt": "O tema volta a ser votado, com mais estudos. O comitê o rejeita de novo."
+   },
+   "detalle": {
+    "es": "Sumaba el estudio de Frank-Hoeflich y otros, de 2007, a favor de unirlas. Los trabajos posteriores no coinciden: en 2021, Chen y otros encontraron a la yacutinga junto a otra *Pipile*; en 2026, Tomotani y otros recomendaron otra vez usar *Aburria*. El SACC dice que hace falta una nueva propuesta.",
+    "en": "It added the 2007 study by Frank-Hoeflich and others, in favor of merging. Later papers disagree: in 2021 Chen and others found this species together with another *Pipile*; in 2026 Tomotani and others again recommended using *Aburria*. SACC says a new proposal is needed.",
+    "pt": "Somava o estudo de Frank-Hoeflich e outros, de 2007, a favor de uni-las. Os trabalhos posteriores não coincidem: em 2021, Chen e outros encontraram a jacutinga junto a outra *Pipile*; em 2026, Tomotani e outros recomendaram outra vez usar *Aburria*. O SACC diz que é necessária uma nova proposta."
+   },
+   "motivo": {
+    "es": "Los que votaron en contra señalaron que la voz, el plumaje y el ambiente de *Aburria* son muy distintos, y que el resultado genético dependía casi solo de un gen mitocondrial.",
+    "en": "Those who voted against pointed out that the voice, plumage and habitat of *Aburria* are very different, and that the genetic result depended almost entirely on one mitochondrial gene.",
+    "pt": "Os que votaram contra assinalaram que a voz, a plumagem e o ambiente de *Aburria* são muito diferentes, e que o resultado genético dependia quase só de um gene mitocondrial."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 564",
+      "en": "SACC, proposal 564",
+      "pt": "SACC, proposta 564"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop564.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, listado de propuestas",
+      "en": "SACC, list of proposals",
+      "pt": "SACC, lista de propostas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCproproster.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los crácidos",
+      "en": "SACC, baseline list, notes on the guans and curassows",
+      "pt": "SACC, lista base, notas sobre os cracídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": "Frank-Hoeflich et al. 2007, Journal of Zoological Systematics and Evolutionary Research 45: 242-254",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

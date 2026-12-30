@@ -1,0 +1,392 @@
+{
+ "slug": "nomonyx-dominicus",
+ "nombre": "Nomonyx dominicus",
+ "otrosNombres": [
+  "Fuligula dominica",
+  "Cerconectes spinosa",
+  "Erismatura spinosa",
+  "Erismatura ortygoides",
+  "Biziura dominica",
+  "Nomonyx dominica"
+ ],
+ "comunes": {
+  "en": "Masked Duck",
+  "es": "Malvasía enmascarada",
+  "es_AR": "Pato Fierro",
+  "es_BO": "Pato Enmascarado",
+  "es_CR": "Pato Enmascarado",
+  "es_CU": "Pato Agostero",
+  "es_DO": "Pato Criollo",
+  "es_EC": "Pato Enmascarado",
+  "es_ES": "Malvasía enmascarada",
+  "es_HN": "Pato Enmascarado",
+  "es_MX": "Pato Enmascarado",
+  "es_PA": "Pato Enmascarado",
+  "es_PE": "Pato Enmascarado",
+  "es_PR": "Pato Dominico",
+  "es_PY": "Pato enmascarado",
+  "es_UY": "Pato Fierro",
+  "es_VE": "Patico Enmascarado",
+  "pt_BR": "marreca-caucau",
+  "pt_PT": "Marreca-de-bico-roxo",
+  "fr": "Érismature routoutou",
+  "de": "Maskenruderente"
+ },
+ "familia": "Anatidae",
+ "imagen": "nomonyx-dominicus.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Nomonyx",
+  "Oxyura",
+  "Erismatura",
+  "Anas"
+ ],
+ "cambios": [
+  {
+   "anio": "1766",
+   "tipo": "original",
+   "nombre": "Anas dominica",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Carl Linnaeus",
+   "decision": "1766",
+   "resumen": {
+    "es": "Linneo le pone nombre a un pato que Brisson había descrito en Santo Domingo, la isla que da origen a *dominica*.",
+    "en": "Linnaeus names a duck Brisson had described from Santo Domingo, the island behind the name *dominica*.",
+    "pt": "Lineu dá nome a um pato que Brisson havia descrito em São Domingos, a ilha que deu origem a *dominica*."
+   },
+   "detalle": {
+    "es": "Lo describe rojizo, con la cara negruzca, un espejo blanco en el ala y los cañones de la cola muy negros. Da como lugar América del Sur, pero la ilustración que cita es la de Santo Domingo.",
+    "en": "He describes it as reddish, with a blackish face, a white wing patch and very black tail shafts. He gives South America as the locality, but the plate he cites is of the Santo Domingo bird.",
+    "pt": "Descreve-o avermelhado, com a cara enegrecida, um espelho branco na asa e as raques da cauda muito pretas. Dá como lugar a América do Sul, mas a ilustração que cita é a de São Domingos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Linneo da una descripción muy corta y no explica el nombre.",
+    "en": "Linnaeus gives a very short description and does not explain the name.",
+    "pt": "Lineu dá uma descrição muito curta e não explica o nome."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Linneo 1766, Systema naturae, 12.ª ed., tomo 1, p. 201",
+      "en": "Linnaeus 1766, Systema naturae, 12th ed., vol. 1, p. 201",
+      "pt": "Lineu 1766, Systema naturae, 12.ª ed., tomo 1, p. 201"
+     },
+     "u": "https://archive.org/details/carolialinnequit11linn",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 398",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 398",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 398"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 184",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1789",
+   "tipo": "sinonimo",
+   "nombre": "Anas spinosa",
+   "carril": "Anas",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Johann Friedrich Gmelin",
+   "decision": "1789",
+   "resumen": {
+    "es": "Gmelin nombra de nuevo a la especie con un ave de Cayena, conocida por sus plumas de la cola duras como espinas.",
+    "en": "Gmelin names the species again from a bird from Cayenne, known for its spine-like tail feathers.",
+    "pt": "Gmelin nomeia de novo a espécie com uma ave de Caiena, conhecida por suas penas da cauda duras como espinhos."
+   },
+   "detalle": {
+    "es": "Se basó en la «sarcelle à queue épineuse» de Buffon. El nombre tuvo uso en el siglo XIX: Wagler la llamó *Cerconectes spinosa* en 1832.",
+    "en": "It was based on Buffon's \"sarcelle à queue épineuse\". The name was used in the 19th century: Wagler called it *Cerconectes spinosa* in 1832.",
+    "pt": "Baseou-se na «sarcelle à queue épineuse» de Buffon. O nome teve uso no século XIX: Wagler a chamou de *Cerconectes spinosa* em 1832."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El texto de Gmelin que consultamos no se lee bien en esa página.",
+    "en": "The copy of Gmelin's text we consulted is not legible on that page.",
+    "pt": "O texto de Gmelin que consultamos não é legível nessa página."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 398",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 398",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 398"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 438-439",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Phillips 1926, A Natural History of the Ducks, vol. 4, p. 143",
+     "u": "https://archive.org/details/naturalhistoryd4phil",
+     "v": true
+    },
+    {
+     "t": "Gmelin 1789, Systema naturae, 13.ª ed., tomo 1, parte 2, p. 522",
+     "u": "https://archive.org/details/mobot31753002832563",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1838",
+   "tipo": "genero",
+   "nombre": "Erismatura dominica",
+   "carril": "Erismatura",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Thomas Campbell Eyton",
+   "decision": "1838",
+   "resumen": {
+    "es": "Eyton la reúne con los demás patos zambullidores de cola dura, en *Erismatura*.",
+    "en": "Eyton groups it with the other stiff-tailed ducks, in *Erismatura*.",
+    "pt": "Eyton a reúne com os demais patos de cauda rígida, em *Erismatura*."
+   },
+   "detalle": {
+    "es": "*Erismatura* es otro nombre de *Oxyura*. Eyton lo prefería porque creía que *Oxyura* ya se había usado para otras aves, aunque en la lámina del libro aparece como *Oxyura dominica*. En 1824, Stephens la había puesto en *Fuligula*.",
+    "en": "*Erismatura* is another name for *Oxyura*. Eyton preferred it because he believed *Oxyura* had already been used for other birds, although the plate in the book reads *Oxyura dominica*. In 1824 Stephens had placed it in *Fuligula*.",
+    "pt": "*Erismatura* é outro nome de *Oxyura*. Eyton o preferia porque acreditava que *Oxyura* já havia sido usado para outras aves, embora na prancha do livro apareça como *Oxyura dominica*. Em 1824, Stephens a havia posto em *Fuligula*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Eyton explica por qué usa *Erismatura*, pero no por qué incluye a esta especie.",
+    "en": "Eyton explains why he uses *Erismatura*, but not why he includes this species.",
+    "pt": "Eyton explica por que usa *Erismatura*, mas não por que inclui esta espécie."
+   },
+   "docs": [
+    {
+     "t": "Eyton 1838, A Monograph on the Anatidae, p. 74, 172-173",
+     "u": "https://archive.org/details/monographonanati00eyto",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 439",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Phillips 1926, A Natural History of the Ducks, vol. 4, p. 143",
+     "u": "https://archive.org/details/naturalhistoryd4phil",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1880",
+   "tipo": "genero",
+   "nombre": "Nomonyx dominicus",
+   "carril": "Nomonyx",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Robert Ridgway",
+   "decision": "1880",
+   "resumen": {
+    "es": "Ridgway le crea un género propio, *Nomonyx*. Es el nombre que tiene hoy, aunque durante décadas muchas listas no lo usaron.",
+    "en": "Ridgway creates a genus of its own for it, *Nomonyx*. This is the name it has today, although many lists did not use it for decades.",
+    "pt": "Ridgway cria para ela um gênero próprio, *Nomonyx*. É o nome que tem hoje, embora durante décadas muitas listas não o tenham usado."
+   },
+   "detalle": {
+    "es": "La terminación cambia a *dominicus* porque *Nomonyx* es masculino. Lo siguieron Salvadori en 1895, Phillips en 1926, Peters en 1931 y Hellmayr y Conover en 1948.",
+    "en": "The ending changes to *dominicus* because *Nomonyx* is masculine. It was followed by Salvadori in 1895, Phillips in 1926, Peters in 1931 and Hellmayr and Conover in 1948.",
+    "pt": "A terminação muda para *dominicus* porque *Nomonyx* é masculino. Seguiram-no Salvadori em 1895, Phillips em 1926, Peters em 1931 e Hellmayr e Conover em 1948."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el trabajo de Ridgway.",
+    "en": "We have not opened Ridgway's paper.",
+    "pt": "Não abrimos o trabalho de Ridgway."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 398",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 398",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 398"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 438",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Phillips 1926, A Natural History of the Ducks, vol. 4, p. 143",
+     "u": "https://archive.org/details/naturalhistoryd4phil",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 183-184",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": "Ridgway 1880, Proceedings of the United States National Museum 3, p. 15",
+     "u": "https://www.biodiversitylibrary.org/item/51639#page/27/mode/1up",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1945",
+   "tipo": "genero",
+   "nombre": "Oxyura dominica",
+   "carril": "Oxyura",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Jean Delacour & Ernst Mayr",
+   "decision": "1945",
+   "resumen": {
+    "es": "Delacour y Mayr no ven razones para un género aparte y la pasan a *Oxyura*, con los demás patos zambullidores.",
+    "en": "Delacour and Mayr see no reason for a separate genus and move it to *Oxyura*, with the other stiff-tailed ducks.",
+    "pt": "Delacour e Mayr não veem razões para um gênero à parte e a passam para *Oxyura*, com os demais patos de cauda rígida."
+   },
+   "detalle": {
+    "es": "James Bond ya la había puesto ahí en 1936. La lista de Norteamérica usó *Oxyura dominica* en 1957 y en 1983.",
+    "en": "James Bond had already placed it there in 1936. The North American list used *Oxyura dominica* in 1957 and 1983.",
+    "pt": "James Bond já a havia posto ali em 1936. A lista da América do Norte usou *Oxyura dominica* em 1957 e em 1983."
+   },
+   "motivo": {
+    "es": "Decían que nadie había señalado una característica válida que justificara *Nomonyx*.",
+    "en": "They said no one had ever pointed out a valid character to justify *Nomonyx*.",
+    "pt": "Diziam que ninguém havia apontado uma característica válida que justificasse *Nomonyx*."
+   },
+   "docs": [
+    {
+     "t": "Delacour & Mayr 1945, The Wilson Bulletin 57, p. 35, 42",
+     "u": "https://archive.org/details/biostor-199532",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 399",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 399",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 399"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "American Ornithologists' Union 1957, Check-list of North American Birds, 5.ª ed.",
+     "u": "https://archive.org/details/checklistofnort00amer",
+     "v": true
+    },
+    {
+     "t": "American Ornithologists' Union 1983, Check-list of North American Birds, 6.ª ed., p. 97",
+     "u": "https://archive.org/details/checklistofnorth1983amer",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on the ducks and geese",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1995",
+   "tipo": "genero",
+   "nombre": "Nomonyx dominicus",
+   "carril": "Nomonyx",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Bradley Livezey",
+   "decision": "1995",
+   "resumen": {
+    "es": "Un estudio de la anatomía respalda separarla de *Oxyura* y usar el nombre de Ridgway, el que tiene hoy.",
+    "en": "A study of its anatomy supports separating it from *Oxyura* and using Ridgway's name, the one it has today.",
+    "pt": "Um estudo da anatomia apoia separá-la de *Oxyura* e usar o nome de Ridgway, o que tem hoje."
+   },
+   "detalle": {
+    "es": "Woolfenden, en 1961, y el propio Livezey, en 1986, ya habían usado *Nomonyx*. La lista de Norteamérica lo adoptó en 1997, con ese estudio como fundamento. Clements ya usaba el género en 2009, pero escrito *Nomonyx dominica*: en diciembre de ese año corrigió la terminación.",
+    "en": "Woolfenden, in 1961, and Livezey himself, in 1986, had already used *Nomonyx*. The North American list adopted it in 1997, on the basis of that study. Clements was already using the genus in 2009, but spelled *Nomonyx dominica*: in December of that year it corrected the ending.",
+    "pt": "Woolfenden, em 1961, e o próprio Livezey, em 1986, já haviam usado *Nomonyx*. A lista da América do Norte o adotou em 1997, com esse estudo como fundamento. O Clements já usava o gênero em 2009, mas escrito *Nomonyx dominica*: em dezembro desse ano corrigiu a terminação."
+   },
+   "motivo": {
+    "es": "Según Livezey, el pariente más cercano de *Oxyura* no es esta especie sino *Biziura*, el pato almizclero de Australia. Si *Biziura* es un género aparte, esta especie también tiene que serlo.",
+    "en": "According to Livezey, the closest relative of *Oxyura* is not this species but *Biziura*, the Musk Duck of Australia. If *Biziura* is a separate genus, this species must be one too.",
+    "pt": "Segundo Livezey, o parente mais próximo de *Oxyura* não é esta espécie, e sim *Biziura*, o pato-almiscarado da Austrália. Se *Biziura* é um gênero à parte, esta espécie também tem de ser."
+   },
+   "docs": [
+    {
+     "t": "Livezey 1995, The Wilson Bulletin 107, p. 215-216, 221-222",
+     "u": "https://archive.org/details/biostor-200622",
+     "v": true
+    },
+    {
+     "t": "American Ornithologists' Union 1997, The Auk 114: 542-552",
+     "u": "https://digitalcommons.usf.edu/auk/vol114/iss3/22",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de diciembre de 2009",
+      "en": "Clements, corrections of December 2009",
+      "pt": "Clements, correções de dezembro de 2009"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/dec09overview/dec09/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on the ducks and geese",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Livezey 1986, The Auk 103: 737-754",
+     "v": false
+    },
+    {
+     "t": "Woolfenden 1961, Bulletin of the Florida State Museum 6: 1-129",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

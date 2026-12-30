@@ -1,0 +1,602 @@
+{
+ "slug": "spatula-puna",
+ "nombre": "Spatula puna",
+ "otrosNombres": [
+  "Querquedula versicolor",
+  "Adelonetta puna"
+ ],
+ "comunes": {
+  "en": "Puna Teal",
+  "es": "Cerceta de la puna",
+  "es_AR": "Pato Puneño",
+  "es_BO": "Pato Puneño",
+  "es_CL": "Pato puna",
+  "es_EC": "Pato de la Puna",
+  "es_ES": "Cerceta de la puna",
+  "es_MX": "Cerceta de la puna",
+  "es_PE": "Pato de la Puna",
+  "es_PY": "Cerceta de la puna",
+  "es_UY": "Pato Puneño",
+  "fr": "Sarcelle de la puna",
+  "de": "Punaente"
+ },
+ "familia": "Anatidae",
+ "imagen": "spatula-puna.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Spatula",
+  "Anas",
+  "A. versicolor",
+  "Querquedula",
+  "Punanetta"
+ ],
+ "cambios": [
+  {
+   "anio": "1844",
+   "tipo": "original",
+   "nombre": "Anas puna",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Johann Jakob von Tschudi",
+   "decision": "1844",
+   "resumen": {
+    "es": "Tschudi la describe con aves de Perú.",
+    "en": "Tschudi describes it from birds from Peru.",
+    "pt": "Tschudi a descreve com aves do Peru."
+   },
+   "detalle": {
+    "es": "Toma un nombre sin publicar de Lichtenstein, del museo de Berlín. La ubica en *Querquedula*, que para él era una división de *Anas*.",
+    "en": "He takes an unpublished name of Lichtenstein's, from the Berlin museum. He places it in *Querquedula*, which for him was a division of *Anas*.",
+    "pt": "Toma um nome não publicado de Lichtenstein, do museu de Berlim. Coloca-a em *Querquedula*, que para ele era uma divisão de *Anas*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Tschudi describe el ave, pero no explica el nombre.",
+    "en": "Tschudi describes the bird but does not explain the name.",
+    "pt": "Tschudi descreve a ave, mas não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "Tschudi 1844, Archiv für Naturgeschichte 10, tomo 1, p. 315-316",
+     "u": "https://archive.org/details/archivfrnaturg1001berl",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 355",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 355",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 355"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1845",
+   "tipo": "genero",
+   "nombre": "Querquedula puna",
+   "carril": "Querquedula",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "George Robert Gray",
+   "decision": "1845",
+   "resumen": {
+    "es": "Pasa a *Querquedula*, un género de patos chicos. Es el nombre que usaron Sclater y Salvin en 1873 y Salvadori en 1895.",
+    "en": "It moves to *Querquedula*, a genus of small ducks. This is the name used by Sclater and Salvin in 1873 and Salvadori in 1895.",
+    "pt": "Passa para *Querquedula*, um gênero de patos pequenos. É o nome que usaram Sclater e Salvin em 1873 e Salvadori em 1895."
+   },
+   "detalle": {
+    "es": "En 1869, Sclater y Salvin publicaron una lámina y contaron que al principio la habían tomado por una especie sin nombre. La consideraban la más cercana a *versicolor*, pero fácil de distinguir.",
+    "en": "In 1869 Sclater and Salvin published a plate and reported that they had at first taken it for an unnamed species. They considered it closest to *versicolor*, but easy to tell apart.",
+    "pt": "Em 1869, Sclater e Salvin publicaram uma prancha e contaram que a princípio a haviam tomado por uma espécie sem nome. Consideravam-na a mais próxima de *versicolor*, mas fácil de distinguir."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el libro de Gray.",
+    "en": "We have not opened Gray's book.",
+    "pt": "Não abrimos o livro de Gray."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 293",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Phillips 1923, A Natural History of the Ducks, vol. 2, p. 408",
+     "u": "https://archive.org/details/naturalhistoryof02phil",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1873, Nomenclator avium neotropicalium, p. 129",
+     "u": "https://archive.org/details/Nomenclatoraviu00n",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1869, Exotic Ornithology, p. 197-198, lám. 99",
+     "u": "https://archive.org/details/Exoticornitholo00Scla",
+     "v": true
+    },
+    {
+     "t": "Gray 1845, The Genera of Birds, vol. 3, p. 616",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1856",
+   "tipo": "sinonimo",
+   "nombre": "Punanetta leucogenys",
+   "carril": "Punanetta",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": {
+    "es": "Charles Lucien Bonaparte",
+    "en": "Charles Lucien Bonaparte",
+    "pt": "Charles Lucien Bonaparte"
+   },
+   "decision": "1856",
+   "resumen": {
+    "es": "Bonaparte crea para ella el género *Punanetta*, pero se equivoca de especie: usa el nombre de otro pato.",
+    "en": "Bonaparte creates the genus *Punanetta* for it, but gets the species name wrong: he uses the name of another duck.",
+    "pt": "Bonaparte cria para ela o gênero *Punanetta*, mas erra a espécie: usa o nome de outro pato."
+   },
+   "detalle": {
+    "es": "Tschudi había llamado *Anas leucogenis* a un pato de torrente de Perú, que hoy es una subespecie de *Merganetta armata*. Gray la corrigió a *Punanetta puna* en 1871, y en 1890 Heine propuso otro género, *Adelonetta*.",
+    "en": "Tschudi had named a torrent duck from Peru *Anas leucogenis*, today a subspecies of *Merganetta armata*. Gray corrected it to *Punanetta puna* in 1871, and in 1890 Heine proposed another genus, *Adelonetta*.",
+    "pt": "Tschudi havia chamado de *Anas leucogenis* um pato-das-torrentes do Peru, que hoje é uma subespécie de *Merganetta armata*. Gray a corrigiu para *Punanetta puna* em 1871, e em 1890 Heine propôs outro gênero, *Adelonetta*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el trabajo de Bonaparte.",
+    "en": "We have not opened Bonaparte's paper.",
+    "pt": "Não abrimos o trabalho de Bonaparte."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 353, 355",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 353, 355",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 353, 355"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 293",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Bonaparte 1856, Comptes Rendus de l'Académie des Sciences 43, p. 649",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1923",
+   "tipo": "genero",
+   "nombre": "Anas puna",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "John C. Phillips",
+   "decision": "1923",
+   "resumen": {
+    "es": "Phillips la devuelve a *Anas*, el género grande de los patos.",
+    "en": "Phillips returns it to *Anas*, the large duck genus.",
+    "pt": "Phillips a devolve a *Anas*, o grande gênero dos patos."
+   },
+   "detalle": {
+    "es": "La considera una especie muy cercana a *Anas versicolor*. Según Delacour y Mayr, la idea de reunir a los patos de río en un solo *Anas* fue de Hartert.",
+    "en": "He considers it a species very close to *Anas versicolor*. According to Delacour and Mayr, the idea of bringing the river ducks together in a single *Anas* was Hartert's.",
+    "pt": "Considera-a uma espécie muito próxima de *Anas versicolor*. Segundo Delacour e Mayr, a ideia de reunir os patos de rio em um só *Anas* foi de Hartert."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Phillips no explica el cambio de género en la parte que leímos.",
+    "en": "Phillips does not explain the change of genus in the part we read.",
+    "pt": "Phillips não explica a mudança de gênero na parte que lemos."
+   },
+   "docs": [
+    {
+     "t": "Phillips 1923, A Natural History of the Ducks, vol. 2, p. 408-409",
+     "u": "https://archive.org/details/naturalhistoryof02phil",
+     "v": true
+    },
+    {
+     "t": "Delacour & Mayr 1945, The Wilson Bulletin 57, p. 17",
+     "u": "https://archive.org/details/biostor-199532",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1931",
+   "tipo": "lump",
+   "nombre": "Anas versicolor",
+   "carril": "A. versicolor",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1931",
+   "hermanas": [
+    "Anas puna"
+   ],
+   "resumen": {
+    "es": "Deja de ser una especie: Peters la trata como una forma del pato capuchino.",
+    "en": "It stops being a species: Peters treats it as a form of the Silver Teal.",
+    "pt": "Deixa de ser uma espécie: Peters a trata como uma forma da marreca-cricri."
+   },
+   "detalle": {
+    "es": "Queda como *Anas versicolor puna*. Hellmayr hizo lo mismo en 1932, aunque anotó que es más grande, con el pico más robusto y sin la mancha anaranjada en la base.",
+    "en": "It becomes *Anas versicolor puna*. Hellmayr did the same in 1932, although he noted that it is larger, with a stouter bill that lacks the orange patch at the base.",
+    "pt": "Fica como *Anas versicolor puna*. Hellmayr fez o mesmo em 1932, embora tenha anotado que é maior, com o bico mais robusto e sem a mancha alaranjada na base."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La lista de Peters no explica por qué las une.",
+    "en": "Peters's list does not explain why it unites them.",
+    "pt": "A lista de Peters não explica por que as une."
+   },
+   "docs": [
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 165",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": "Hellmayr 1932, The Birds of Chile, p. 330-331",
+     "u": "https://archive.org/details/birdsofchile191hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 356",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 356",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 356"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1948",
+   "tipo": "split",
+   "nombre": "Punanetta puna",
+   "carril": "Punanetta",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "Charles Hellmayr y Boardman Conover",
+    "en": "Charles Hellmayr and Boardman Conover",
+    "pt": "Charles Hellmayr e Boardman Conover"
+   },
+   "decision": "1948",
+   "hermanas": [
+    "Punanetta versicolor"
+   ],
+   "resumen": {
+    "es": "Hellmayr y Conover la vuelven a contar como especie, dentro del género *Punanetta*.",
+    "en": "Hellmayr and Conover count it as a species again, within the genus *Punanetta*.",
+    "pt": "Hellmayr e Conover voltam a contá-la como espécie, dentro do gênero *Punanetta*."
+   },
+   "detalle": {
+    "es": "Alastair Morrison ya había dicho en 1939 que el ave del lago Junín, en Perú, no era una forma de la otra. Hellmayr y Conover ponen a las dos en *Punanetta*, un género que Bonaparte había creado en 1856, porque los pichones, la tráquea y el pico no son como los de los demás patos de *Querquedula*.",
+    "en": "Alastair Morrison had already said in 1939 that the bird of Lake Junín, in Peru, was not a form of the other. Hellmayr and Conover place both in *Punanetta*, a genus Bonaparte had created in 1856, because the downy young, the windpipe and the bill are not like those of the other ducks in *Querquedula*.",
+    "pt": "Alastair Morrison já havia dito em 1939 que a ave do lago Junín, no Peru, não era uma forma da outra. Hellmayr e Conover põem as duas em *Punanetta*, um gênero que Bonaparte havia criado em 1856, porque os filhotes, a traqueia e o bico não são como os dos outros patos de *Querquedula*."
+   },
+   "motivo": {
+    "es": "Las dos se diferencian en el color, y en la puneña el macho y la hembra tienen distinto plumaje, mientras que en la capuchina son iguales. También los pichones son diferentes.",
+    "en": "The two differ in color, and in the Puna Teal male and female have different plumage, whereas in the Silver Teal they are the same. The downy young also differ.",
+    "pt": "As duas se diferenciam na cor, e na da puna o macho e a fêmea têm plumagem distinta, enquanto na outra são iguais. Os filhotes também são diferentes."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 353-356",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 353-356",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 353-356"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Morrison 1939, Ibis, p. 649",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1979",
+   "tipo": "lump",
+   "nombre": "Anas versicolor",
+   "carril": "A. versicolor",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Paul A. Johnsgard",
+   "decision": "1979",
+   "hermanas": [
+    "Anas puna"
+   ],
+   "resumen": {
+    "es": "La segunda edición de la lista mundial de Peters vuelve a contar a las dos como una sola especie. Otras listas las mantienen separadas.",
+    "en": "The second edition of Peters's world list again counts the two as a single species. Other lists keep them separate.",
+    "pt": "A segunda edição da lista mundial de Peters volta a contar as duas como uma só espécie. Outras listas as mantêm separadas."
+   },
+   "detalle": {
+    "es": "Según el SACC, Meyer de Schauensee en 1970 y Blake en 1977 las trataban como dos especies. Carboneras en 1992 y Dickinson en 2003 las unieron.",
+    "en": "According to SACC, Meyer de Schauensee in 1970 and Blake in 1977 treated them as two species. Carboneras in 1992 and Dickinson in 2003 united them.",
+    "pt": "Segundo o SACC, Meyer de Schauensee em 1970 e Blake em 1977 as tratavam como duas espécies. Carboneras em 1992 e Dickinson em 2003 as uniram."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La lista no explica por qué las une.",
+    "en": "The list does not explain why it unites them.",
+    "pt": "A lista não explica por que as une."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 475-476",
+      "en": "Check-list of Birds of the World, vol. 1, 2nd ed., 1979, p. 475-476",
+      "pt": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 475-476"
+     },
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on the ducks and geese",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "antes de 2008",
+   "tipo": "genero",
+   "nombre": "Anas puna",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": {
+    "es": "No sabemos quién fue el primero",
+    "en": "We do not know who was first",
+    "pt": "Não sabemos quem foi o primeiro"
+   },
+   "decision": {
+    "es": "Sin fecha conocida",
+    "en": "Date unknown",
+    "pt": "Sem data conhecida"
+   },
+   "resumen": {
+    "es": "Vuelve a *Anas*, el género grande de los patos, como especie aparte.",
+    "en": "It returns to *Anas*, the large duck genus, as a separate species.",
+    "pt": "Volta a *Anas*, o grande gênero dos patos, como espécie à parte."
+   },
+   "detalle": {
+    "es": "Es el nombre que usaba el SACC en mayo de 2008, cuando se propuso unir de nuevo a las dos especies. Peters ya las había puesto en *Anas* en 1931, pero juntas.",
+    "en": "It is the name SACC was using in May 2008, when it was proposed to unite the two species again. Peters had already placed them in *Anas* in 1931, but together.",
+    "pt": "É o nome que o SACC usava em maio de 2008, quando se propôs unir de novo as duas espécies. Peters já as havia posto em *Anas* em 1931, mas juntas."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Falta ubicar quién las trató primero como dos especies dentro de *Anas* después de 1948, y por qué.",
+    "en": "It remains to be found who first treated them as two species within *Anas* after 1948, and why.",
+    "pt": "Falta localizar quem as tratou primeiro como duas espécies dentro de *Anas* depois de 1948, e por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 357",
+      "en": "SACC, proposal 357",
+      "pt": "SACC, proposta 357"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop357.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on the ducks and geese",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2008",
+   "tipo": "propuesta",
+   "nombre": "Anas versicolor",
+   "carril": "A. versicolor",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "SACC",
+   "decision": {
+    "es": "Rechazada. La propuesta es de mayo de 2008; no encontramos la fecha del resultado",
+    "en": "Rejected. The proposal is from May 2008; we did not find the date of the result",
+    "pt": "Rejeitada. A proposta é de maio de 2008; não encontramos a data do resultado"
+   },
+   "entrada": {
+    "es": "No entró: eBird/Clements mantuvo *Anas puna*",
+    "en": "Not adopted: eBird/Clements kept *Anas puna*",
+    "pt": "Não entrou: eBird/Clements manteve *Anas puna*"
+   },
+   "resumen": {
+    "es": "El comité sudamericano vota si hay que volver a unirla con el pato capuchino. Decide que no.",
+    "en": "The South American committee votes on whether to unite it again with the Silver Teal. It decides not to.",
+    "pt": "O comitê sul-americano vota se é preciso voltar a uni-la à marreca-cricri. Decide que não."
+   },
+   "detalle": {
+    "es": "Van Remsen presentó la propuesta 357, pero recomendó votar en contra. Los ocho votos fueron negativos.",
+    "en": "Van Remsen submitted proposal 357 but recommended voting against it. All eight votes were negative.",
+    "pt": "Van Remsen apresentou a proposta 357, mas recomendou votar contra. Os oito votos foram negativos."
+   },
+   "motivo": {
+    "es": "Remsen no conocía patos de una misma especie con picos de colores tan distintos, ni una justificación publicada para unirlas. Otros miembros sumaron las diferencias genéticas, y Jaramillo, las de tamaño, ambiente y altura a la que viven.",
+    "en": "Remsen knew of no ducks of a single species with such different bill colors, nor of any published justification for uniting them. Other members added the genetic differences, and Jaramillo those in size, habitat and elevation.",
+    "pt": "Remsen não conhecia patos de uma mesma espécie com bicos de cores tão diferentes, nem uma justificativa publicada para uni-las. Outros membros acrescentaram as diferenças genéticas, e Jaramillo, as de tamanho, ambiente e altitude em que vivem."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 357",
+      "en": "SACC, proposal 357",
+      "pt": "SACC, proposta 357"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop357.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, tabla de votos de las propuestas 300 a 426",
+      "en": "SACC, vote chart for proposals 300 to 426",
+      "pt": "SACC, tabela de votos das propostas 300 a 426"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccpropchart300-426.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on the ducks and geese",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de agosto de 2017",
+      "en": "Clements, corrections of August 2017",
+      "pt": "Clements, correções de agosto de 2017"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/august-2017/updates-corrections-august-2017/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2013",
+   "tipo": "genero",
+   "nombre": "Spatula puna",
+   "carril": "Spatula",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "Edward Dickinson y J. V. Remsen",
+    "en": "Edward Dickinson and J. V. Remsen",
+    "pt": "Edward Dickinson e J. V. Remsen"
+   },
+   "decision": "2013",
+   "entrada": {
+    "es": "eBird/Clements v2017, agosto de 2017",
+    "en": "eBird/Clements v2017, August 2017",
+    "pt": "eBird/Clements v2017, agosto de 2017"
+   },
+   "resumen": {
+    "es": "El ADN muestra que los patos de *Anas* no formaban un solo grupo, y el género se divide. Esta especie queda en *Spatula*, el nombre que tiene hoy.",
+    "en": "DNA shows that the ducks in *Anas* did not form a single group, and the genus is divided. This species is placed in *Spatula*, the name it has today.",
+    "pt": "O DNA mostra que os patos de *Anas* não formavam um só grupo, e o gênero é dividido. Esta espécie fica em *Spatula*, o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "Es la cuarta edición de Howard y Moore; consultamos su versión en línea. El comité de Norteamérica (NACC) dividió *Anas* en 2017, y Clements lo hizo en agosto de ese año, de acuerdo con el NACC. El SACC aprobó el cambio el 21 de junio de 2018 (propuesta 787). AviList usa el mismo nombre.",
+    "en": "This is the fourth edition of Howard and Moore; we consulted its online version. The North American committee (NACC) divided *Anas* in 2017, and Clements did so in August of that year, in accord with NACC. SACC approved the change on June 21, 2018 (proposal 787). AviList uses the same name.",
+    "pt": "É a quarta edição de Howard e Moore; consultamos sua versão on-line. O comitê da América do Norte (NACC) dividiu *Anas* em 2017, e o Clements o fez em agosto desse ano, de acordo com o NACC. O SACC aprovou a mudança em 21 de junho de 2018 (proposta 787). O AviList usa o mesmo nome."
+   },
+   "motivo": {
+    "es": "Howard y Moore remite a las distancias genéticas de un estudio de Gonzalez y otros, de 2009. La propuesta del SACC lo explica: según ese estudio, para dejar a estas especies en *Anas* habría que sumar también a los quetros y a otros patos sudamericanos muy distintos.",
+    "en": "Howard and Moore refers to the genetic distances in a 2009 study by Gonzalez and others. The SACC proposal explains it: according to that study, keeping these species in *Anas* would also require adding the steamer-ducks and other very different South American ducks.",
+    "pt": "Howard e Moore remete às distâncias genéticas de um estudo de Gonzalez e outros, de 2009. A proposta do SACC explica: segundo esse estudo, para manter estas espécies em *Anas* seria preciso incluir também os patos-vapor e outros patos sul-americanos muito diferentes."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "The Howard & Moore Complete Checklist of the Birds of the World, 4.ª ed., versión en línea: Anatidae",
+      "en": "The Howard & Moore Complete Checklist of the Birds of the World, 4th ed., online version: Anatidae",
+      "pt": "The Howard & Moore Complete Checklist of the Birds of the World, 4.ª ed., versão on-line: Anatidae"
+     },
+     "u": "https://www.aviansystematics.org/checklist?viewfamilies=14",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de agosto de 2017",
+      "en": "Clements, corrections of August 2017",
+      "pt": "Clements, correções de agosto de 2017"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/august-2017/updates-corrections-august-2017/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 787",
+      "en": "SACC, proposal 787",
+      "pt": "SACC, proposta 787"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop787.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on the ducks and geese",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Chesser et al. 2017, The Auk 134: 751-773",
+     "u": "https://doi.org/10.1642/AUK-17-72.1",
+     "v": false
+    },
+    {
+     "t": "Gonzalez, Düttmann & Wink 2009, Journal of Zoology 279: 310-318",
+     "u": "https://doi.org/10.1111/j.1469-7998.2009.00622.x",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

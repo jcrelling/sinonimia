@@ -1,0 +1,402 @@
+{
+ "slug": "merganetta-armata",
+ "nombre": "Merganetta armata",
+ "otrosNombres": [
+  "Merganetta chilensis",
+  "Biziura armata",
+  "Merganetta berlepschi",
+  "Merganetta andina",
+  "Rhaphipterus armatus"
+ ],
+ "comunes": {
+  "en": "Torrent Duck",
+  "es": "Pato torrentero",
+  "es_AR": "Pato de Torrente",
+  "es_BO": "Pato de los Torrentes",
+  "es_CL": "Pato cortacorrientes",
+  "es_EC": "Pato Torrentero",
+  "es_ES": "Pato torrentero",
+  "es_MX": "Pato torrentero",
+  "es_PE": "Pato de los Torrentes",
+  "es_PY": "Pato torrentero",
+  "es_UY": "Pato de Torrente",
+  "es_VE": "Pato de Torrentes",
+  "fr": "Merganette des torrents",
+  "de": "Sturzbachente"
+ },
+ "familia": "Anatidae",
+ "imagen": "merganetta-armata.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Merganetta",
+  "Raphipterus"
+ ],
+ "cambios": [
+  {
+   "anio": "1842",
+   "tipo": "original",
+   "nombre": "Merganetta armata",
+   "carril": "Merganetta",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "John Gould",
+   "decision": "1842",
+   "resumen": {
+    "es": "Gould presenta en Londres un pato de los ríos de los Andes de Chile que nadie había descrito, y crea para él un género propio.",
+    "en": "In London, Gould presents a duck from the rivers of the Andes of Chile that no one had described, and creates a genus of its own for it.",
+    "pt": "Gould apresenta em Londres um pato dos rios dos Andes do Chile que ninguém havia descrito, e cria para ele um gênero próprio."
+   },
+   "detalle": {
+    "es": "Lo había enviado el colector Thomas Bridges, que lo puso con dudas en *Anas*. El tomo es de 1841, pero esa parte se publicó en marzo de 1842.",
+    "en": "It had been sent by the collector Thomas Bridges, who placed it with doubt in *Anas*. The volume is for 1841, but that part was published in March 1842.",
+    "pt": "Havia sido enviado pelo coletor Thomas Bridges, que o pôs com dúvida em *Anas*. O volume é de 1841, mas essa parte foi publicada em março de 1842."
+   },
+   "motivo": {
+    "es": "Se parecía a los patos, pero también a los mergos, por la cola larga y dura y el pico angosto. Lo separaba de los dos un espolón fuerte en el ala, que tienen el macho y la hembra.",
+    "en": "It resembled the ducks, but also the mergansers, in its long stiff tail and narrow bill. What set it apart from both was a strong spur on the wing, present in male and female.",
+    "pt": "Parecia-se com os patos, mas também com os mergansos, pela cauda longa e dura e o bico estreito. O que o separava dos dois era um esporão forte na asa, presente no macho e na fêmea."
+   },
+   "docs": [
+    {
+     "t": "Gould 1842, Proceedings of the Zoological Society of London 9 (1841), p. 95-96",
+     "u": "https://archive.org/details/per_proceedings-of-the-zoological-society-of-londo_proceedings-of-the-zoological-society-o_1841",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 409, 414",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 409, 414",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 409, 414"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1844",
+   "tipo": "sinonimo",
+   "nombre": "Raphipterus chilensis",
+   "carril": "Raphipterus",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Claudio Gay",
+   "decision": "1844",
+   "resumen": {
+    "es": "Gay le pone otro nombre en su atlas de la historia natural de Chile. No prosperó.",
+    "en": "Gay gives it another name in his atlas of the natural history of Chile. It did not catch on.",
+    "pt": "Gay lhe dá outro nome em seu atlas da história natural do Chile. Não prosperou."
+   },
+   "detalle": {
+    "es": "Des Murs juntó los dos nombres en 1845, como *Merganetta chilensis*. En 1866, Schlegel la llamó *Biziura armata*.",
+    "en": "Des Murs combined the two names in 1845, as *Merganetta chilensis*. In 1866, Schlegel called it *Biziura armata*.",
+    "pt": "Des Murs juntou os dois nomes em 1845, como *Merganetta chilensis*. Em 1866, Schlegel a chamou de *Biziura armata*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el atlas de Gay.",
+    "en": "We have not opened Gay's atlas.",
+    "pt": "Não abrimos o atlas de Gay."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 409",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 409",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 409"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 457-458",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Hellmayr 1932, The Birds of Chile, p. 340",
+     "u": "https://archive.org/details/birdsofchile191hell",
+     "v": true
+    },
+    {
+     "t": "Gay 1844, Historia física y política de Chile, atlas, Zoología, lám. 12",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1895",
+   "tipo": "split",
+   "nombre": "Merganetta armata",
+   "carril": "Merganetta",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Tommaso Salvadori",
+   "decision": "1895",
+   "hermanas": [
+    "Merganetta fraenata"
+   ],
+   "resumen": {
+    "es": "Salvadori cree que en Chile hay dos especies de pato de torrente y separa una nueva.",
+    "en": "Salvadori believes there are two species of torrent duck in Chile and separates a new one.",
+    "pt": "Salvadori acredita que no Chile há duas espécies de pato-das-torrentes e separa uma nova."
+   },
+   "detalle": {
+    "es": "La describe con un macho del centro de Chile. En su catálogo, el género tiene seis especies, de Colombia a Chile. En 1909, Hartert sumó otra, *Merganetta berlepschi*, con un ave de los alrededores de Tucumán, en la Argentina.",
+    "en": "He describes it from a male from central Chile. In his catalogue the genus has six species, from Colombia to Chile. In 1909 Hartert added another, *Merganetta berlepschi*, from a bird from near Tucumán, in Argentina.",
+    "pt": "Descreve-a com um macho do centro do Chile. Em seu catálogo, o gênero tem seis espécies, da Colômbia ao Chile. Em 1909, Hartert acrescentou outra, *Merganetta berlepschi*, com uma ave dos arredores de Tucumán, na Argentina."
+   },
+   "motivo": {
+    "es": "El macho tenía una banda negra delante y encima del ojo, unida al negro de la corona, las partes de abajo de un rojizo más pálido y rayas negras más anchas.",
+    "en": "The male had a black band in front of and above the eye, joined to the black of the crown, paler reddish underparts and broader black stripes.",
+    "pt": "O macho tinha uma faixa preta na frente e acima do olho, unida ao preto da coroa, as partes de baixo de um avermelhado mais pálido e listras pretas mais largas."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 457-462",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 413",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 413",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 413"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1926",
+   "tipo": "lump",
+   "nombre": "Merganetta armata",
+   "carril": "Merganetta",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "John C. Phillips",
+   "decision": "1926",
+   "hermanas": [
+    "Merganetta fraenata"
+   ],
+   "resumen": {
+    "es": "El ave que Salvadori había separado pasa a ser una subespecie. Después se la descartó del todo.",
+    "en": "The bird Salvadori had separated becomes a subspecies. It was later dropped altogether.",
+    "pt": "A ave que Salvadori havia separado passa a ser uma subespécie. Depois foi descartada por completo."
+   },
+   "detalle": {
+    "es": "En 1932, Hellmayr revisó los ejemplares del Museo Británico y atribuyó las diferencias a cada individuo. Conover llegó a lo mismo en 1943, con doce machos adultos.",
+    "en": "In 1932 Hellmayr examined the British Museum specimens and attributed the differences to individual birds. Conover reached the same conclusion in 1943, with twelve adult males.",
+    "pt": "Em 1932, Hellmayr examinou os exemplares do Museu Britânico e atribuiu as diferenças a cada indivíduo. Conover chegou ao mesmo em 1943, com doze machos adultos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Phillips describe las dos subespecies, pero no explica por qué las une.",
+    "en": "Phillips describes the two subspecies but does not explain why he unites them.",
+    "pt": "Phillips descreve as duas subespécies, mas não explica por que as une."
+   },
+   "docs": [
+    {
+     "t": "Phillips 1926, A Natural History of the Ducks, vol. 4, p. 211-215",
+     "u": "https://archive.org/details/naturalhistoryd4phil",
+     "v": true
+    },
+    {
+     "t": "Hellmayr 1932, The Birds of Chile, p. 340-341",
+     "u": "https://archive.org/details/birdsofchile191hell",
+     "v": true
+    },
+    {
+     "t": "Conover 1943, Field Museum of Natural History, Zoological Series 24, n.º 31, p. 353",
+     "u": "https://archive.org/details/studyoftorrentdu2431cono",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1930",
+   "tipo": "lump",
+   "nombre": "Merganetta armata",
+   "carril": "Merganetta",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "John T. Zimmer",
+   "decision": "1930",
+   "hermanas": [
+    "Merganetta colombiana",
+    "Merganetta leucogenis",
+    "Merganetta turneri",
+    "Merganetta garleppi"
+   ],
+   "resumen": {
+    "es": "Zimmer propone que todos los patos de torrente, de Venezuela a Chile, son una sola especie.",
+    "en": "Zimmer proposes that all the torrent ducks, from Venezuela to Chile, are a single species.",
+    "pt": "Zimmer propõe que todos os patos-das-torrentes, da Venezuela ao Chile, são uma só espécie."
+   },
+   "detalle": {
+    "es": "Entran como subespecies las aves de Colombia y Ecuador, de Perú y de Bolivia. Peters usó ese orden en 1931, con siete subespecies, y sumó a la de Tucumán, *berlepschi*, que Zimmer no menciona.",
+    "en": "The birds of Colombia and Ecuador, of Peru and of Bolivia come in as subspecies. Peters used that arrangement in 1931, with seven subspecies, and added the Tucumán one, *berlepschi*, which Zimmer does not mention.",
+    "pt": "Entram como subespécies as aves da Colômbia e do Equador, do Peru e da Bolívia. Peters usou essa ordem em 1931, com sete subespécies, e acrescentou a de Tucumán, *berlepschi*, que Zimmer não menciona."
+   },
+   "motivo": {
+    "es": "Phillips había notado que las aves de Junín, en Perú, variaban mucho entre sí, y sugirió que todas podían ser formas de una misma especie. Zimmer lo toma como la interpretación correcta.",
+    "en": "Phillips had noticed that the birds of Junín, in Peru, varied a great deal among themselves, and suggested that all might be forms of one species. Zimmer takes this as the correct interpretation.",
+    "pt": "Phillips havia notado que as aves de Junín, no Peru, variavam muito entre si, e sugeriu que todas podiam ser formas de uma mesma espécie. Zimmer toma isso como a interpretação correta."
+   },
+   "docs": [
+    {
+     "t": "Zimmer 1930, Field Museum of Natural History, Zoological Series 17, n.º 7, p. 244-245",
+     "u": "https://archive.org/details/birdsofmarshallf177zimm",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 188-189",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 410-414",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 410-414",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 410-414"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1943",
+   "tipo": "split",
+   "nombre": "Merganetta armata",
+   "carril": "Merganetta",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Boardman Conover",
+   "decision": {
+    "es": "20 de noviembre de 1943",
+    "en": "November 20, 1943",
+    "pt": "20 de novembro de 1943"
+   },
+   "hermanas": [
+    "Merganetta colombiana",
+    "Merganetta leucogenis"
+   ],
+   "resumen": {
+    "es": "Conover la divide en tres especies: una del norte de los Andes, otra del centro y esta, del sur.",
+    "en": "Conover divides it into three species: one from the northern Andes, another from the centre and this one, from the south.",
+    "pt": "Conover a divide em três espécies: uma do norte dos Andes, outra do centro e esta, do sul."
+   },
+   "detalle": {
+    "es": "Estudió 144 ejemplares. La del centro incluía a las aves del noroeste de la Argentina. Con Hellmayr, mantuvo las tres especies en 1948.",
+    "en": "He studied 144 specimens. The central one included the birds of northwestern Argentina. With Hellmayr, he kept the three species in 1948.",
+    "pt": "Estudou 144 exemplares. A do centro incluía as aves do noroeste da Argentina. Com Hellmayr, manteve as três espécies em 1948."
+   },
+   "motivo": {
+    "es": "Los grupos del norte y del sur se diferencian más entre sí y del central que las cuatro formas centrales entre ellas, y parecía haber huecos grandes entre las áreas donde viven. En el macho del sur cambia además el dibujo de la cara y la garganta.",
+    "en": "The northern and southern groups differ more from each other and from the central one than the four central forms do among themselves, and there seemed to be large gaps between their ranges. In the southern male the pattern of the face and throat is also different.",
+    "pt": "Os grupos do norte e do sul se diferenciam mais entre si e do central do que as quatro formas centrais entre elas, e parecia haver grandes vazios entre as áreas onde vivem. No macho do sul muda também o desenho da face e da garganta."
+   },
+   "docs": [
+    {
+     "t": "Conover 1943, Field Museum of Natural History, Zoological Series 24, n.º 31, p. 345-346, 353-354",
+     "u": "https://archive.org/details/studyoftorrentdu2431cono",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 409-414",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 409-414",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 409-414"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1945",
+   "tipo": "lump",
+   "nombre": "Merganetta armata",
+   "carril": "Merganetta",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Jean Delacour & Ernst Mayr",
+   "decision": "1945",
+   "hermanas": [
+    "Merganetta colombiana",
+    "Merganetta leucogenis"
+   ],
+   "resumen": {
+    "es": "Delacour y Mayr vuelven a unir las tres. Desde entonces, la mayoría de las listas cuenta una sola especie.",
+    "en": "Delacour and Mayr unite the three again. Since then, most lists have counted a single species.",
+    "pt": "Delacour e Mayr voltam a unir as três. Desde então, a maioria das listas conta uma só espécie."
+   },
+   "detalle": {
+    "es": "La segunda edición de la lista de Peters, de 1979, también la trata como una sola, y el SACC dice que así lo hacen casi todas las clasificaciones recientes. AviList reconoce seis subespecies.",
+    "en": "The second edition of Peters's list, from 1979, also treats it as one, and SACC says most recent classifications do the same. AviList recognizes six subspecies.",
+    "pt": "A segunda edição da lista de Peters, de 1979, também a trata como uma só, e o SACC diz que assim fazem quase todas as classificações recentes. O AviList reconhece seis subespécies."
+   },
+   "motivo": {
+    "es": "Reconocen el trabajo de Conover, pero no ven diferencias suficientes para tres especies. Dicen seguir a Hellmayr, Hartert y Peters.",
+    "en": "They acknowledge Conover's work but do not see enough differences for three species. They say they follow Hellmayr, Hartert and Peters.",
+    "pt": "Reconhecem o trabalho de Conover, mas não veem diferenças suficientes para três espécies. Dizem seguir Hellmayr, Hartert e Peters."
+   },
+   "docs": [
+    {
+     "t": "Delacour & Mayr 1945, The Wilson Bulletin 57, p. 36, 41",
+     "u": "https://archive.org/details/biostor-199532",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 459-460",
+      "en": "Check-list of Birds of the World, vol. 1, 2nd ed., 1979, p. 459-460",
+      "pt": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 459-460"
+     },
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on the ducks and geese",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

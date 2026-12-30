@@ -23,6 +23,7 @@
 "familia":"Troglodytidae",
 "imagen":"troglodytes-musculus.webp",
 "aprobada":true,
+"revisada":"2026-12-30",
 "vigencia":"v2026",
 "carriles":["T. musculus", "T. aedon"],
 "cambios":[
@@ -35,19 +36,19 @@
 "autoridad":"Johann Friedrich Naumann",
 "decision":"1823",
 "resumen":{
- "es":"Naumann le pone nombre en una tabla comparativa y la ubica en Bahía, Brasil.",
- "en":"Naumann names it in a comparison table and places it in Bahia, Brazil.",
- "pt":"Naumann lhe dá nome em uma tabela comparativa e a situa na Bahia, Brasil."},
+ "es":"El nombre aparece en una tabla comparativa publicada por Naumann, que ubica al ave en Bahía, Brasil.",
+ "en":"The name appears in a comparison table published by Naumann, which places the bird in Bahia, Brazil.",
+ "pt":"O nome aparece em uma tabela comparativa publicada por Naumann, que situa a ave na Bahia, Brasil."},
 "detalle":{
- "es":"El nombre está en el tercer volumen de una obra sobre las aves de Alemania, en una tabla desplegable frente a la página 724 que compara ocho especies del género. El libro lleva el nombre de su padre, Johann Andreas, pero la portada aclara que Johann Friedrich lo rehízo y lo publicó. Algunas fuentes nombran al padre. Es el mismo nombre que usa hoy.",
- "en":"The name is in the third volume of a work on the birds of Germany, in a foldout table facing page 724 that compares eight species of the genus. The book bears the name of his father, Johann Andreas, but the title page states that Johann Friedrich reworked and published it. Some sources name the father. It is the same name used today.",
- "pt":"O nome está no terceiro volume de uma obra sobre as aves da Alemanha, em uma tabela dobrável em frente à página 724 que compara oito espécies do gênero. O livro leva o nome de seu pai, Johann Andreas, mas a folha de rosto esclarece que Johann Friedrich o refez e publicou. Algumas fontes citam o pai. É o mesmo nome usado hoje."},
+ "es":"El nombre está en el tercer volumen de una obra sobre las aves de Alemania, en una tabla desplegable frente a la página 724 que compara ocho especies del género. Naumann aclara en una nota al pie que la tabla se la debe al profesor Lichtenstein: se la pidió porque no podía consultar él mismo el museo de Berlín cuando estaba por empezar la impresión. Junto a *musculus*, la tabla pone una «L.» sin aclarar de quién es, y remite al ave número 150 de Azara. El libro lleva el nombre de su padre, Johann Andreas, pero la portada aclara que Johann Friedrich lo rehízo y lo publicó. Algunas fuentes nombran al padre. Es el mismo nombre que usa hoy.",
+ "en":"The name is in the third volume of a work on the birds of Germany, in a foldout table facing page 724 that compares eight species of the genus. Naumann states in a footnote that he owes the table to Professor Lichtenstein: he asked him for it because he could not consult the Berlin museum himself when printing was about to begin. Next to *musculus*, the table has an “L.” without saying whose it is, and refers to Azara's bird number 150. The book bears the name of his father, Johann Andreas, but the title page states that Johann Friedrich reworked and published it. Some sources name the father. It is the same name used today.",
+ "pt":"O nome está no terceiro volume de uma obra sobre as aves da Alemanha, em uma tabela dobrável em frente à página 724 que compara oito espécies do gênero. Naumann esclarece em uma nota de rodapé que deve a tabela ao professor Lichtenstein: pediu-a porque não podia consultar ele mesmo o museu de Berlim quando a impressão estava para começar. Junto a *musculus*, a tabela traz um “L.” sem esclarecer de quem é, e remete à ave número 150 de Azara. O livro leva o nome de seu pai, Johann Andreas, mas a folha de rosto esclarece que Johann Friedrich o refez e publicou. Algumas fontes citam o pai. É o mesmo nome usado hoje."},
 "motivo":null,
 "sinMotivo":{
- "es":"La tabla compara medidas y plumaje, sin explicar el nombre. Falta leer el texto que la acompaña.",
- "en":"The table compares measurements and plumage without explaining the name. The accompanying text has yet to be read.",
- "pt":"A tabela compara medidas e plumagem, sem explicar o nome. Falta ler o texto que a acompanha."},
-"docs":[{"t": "Naumann 1823, Naturgeschichte der Vögel Deutschlands, vol. 3", "u": "https://www.biodiversitylibrary.org/page/33763649", "v": true}, {"t": {"es": "AviList v2026: datos de la descripción original", "en": "AviList v2026: original description data", "pt": "AviList v2026: dados da descrição original"}, "u": "https://doi.org/10.2173/avilist.v2026", "v": true}, {"t": {"es": "AviList: discusión de la decisión 93 (v2026), que nombra al autor", "en": "AviList: discussion of decision 93 (v2026), which names the author", "pt": "AviList: discussão da decisão 93 (v2026), que nomeia o autor"}, "u": "https://github.com/aviantaxonomy/Proposals-Public/blob/main/v2026/taxonomic/issues/93.md", "v": true}]},
+ "es":"Ni la tabla ni la introducción del género (p. 723-725) explican por qué se eligió el nombre. Falta una fuente que lo explique.",
+ "en":"Neither the table nor the introduction to the genus (pp. 723–725) explains why the name was chosen. A source that explains it is still needed.",
+ "pt":"Nem a tabela nem a introdução do gênero (p. 723-725) explicam por que o nome foi escolhido. Falta uma fonte que o explique."},
+"docs":[{"t": "Naumann 1823, Naturgeschichte der Vögel Deutschlands, vol. 3", "u": "https://www.biodiversitylibrary.org/page/33763649", "v": true}, {"t": {"es": "Naumann 1823, vol. 3, p. 723-725: introducción del género y nota al pie sobre el origen de la tabla", "en": "Naumann 1823, vol. 3, pp. 723–725: introduction to the genus and footnote on the origin of the table", "pt": "Naumann 1823, vol. 3, p. 723-725: introdução do gênero e nota de rodapé sobre a origem da tabela"}, "u": "https://archive.org/details/johannandreasnau03naum/page/724/mode/1up", "v": true}, {"t": {"es": "AviList v2026: datos de la descripción original", "en": "AviList v2026: original description data", "pt": "AviList v2026: dados da descrição original"}, "u": "https://doi.org/10.2173/avilist.v2026", "v": true}, {"t": {"es": "AviList: discusión de la decisión 93 (v2026), que nombra al autor", "en": "AviList: discussion of decision 93 (v2026), which names the author", "pt": "AviList: discussão da decisão 93 (v2026), que nomeia o autor"}, "u": "https://github.com/aviantaxonomy/Proposals-Public/blob/main/v2026/taxonomic/issues/93.md", "v": true}]},
 {"anio":"1904",
 "tipo":"revision",
 "nombre":"Troglodytes musculus",
@@ -178,6 +179,6 @@
  "es":"Varios miembros destacaron que son dos linajes genéticos sin señales de cruza entre ellos. Remsen y Robbins votaron a favor con reservas: sin la decisión previa del NACC habrían votado en contra. Dan Lane votó en contra porque la zona de México donde podrían encontrarse está poco estudiada y porque le parecieron débiles las diferencias de voz y de aspecto.",
  "en":"Several members stressed that they are two genetic lineages with no sign of interbreeding. Remsen and Robbins voted in favor with reservations: without the earlier NACC decision they would have voted against. Dan Lane voted against because the area of Mexico where they might meet is poorly studied and because he found the differences in voice and appearance weak.",
  "pt":"Vários membros destacaram que são duas linhagens genéticas sem sinais de cruzamento entre elas. Remsen e Robbins votaram a favor com ressalvas: sem a decisão anterior do NACC, teriam votado contra. Dan Lane votou contra porque a região do México onde poderiam se encontrar é pouco estudada e porque considerou fracas as diferenças de voz e de aparência."},
-"docs":[{"t": {"es": "SACC, propuesta 1056", "en": "SACC, proposal 1056", "pt": "SACC, proposta 1056"}, "u": "https://www.museum.lsu.edu/~Remsen/SACCprop1056.htm", "v": true}, {"t": {"es": "SACC: listado de propuestas, con el resultado de la 1056", "en": "SACC: proposal list, with the result of 1056", "pt": "SACC: lista de propostas, com o resultado da 1056"}, "u": "https://www.museum.lsu.edu/~Remsen/SACCproproster.htm", "v": false}]}
+"docs":[{"t": {"es": "SACC, propuesta 1056", "en": "SACC, proposal 1056", "pt": "SACC, proposta 1056"}, "u": "https://www.museum.lsu.edu/~Remsen/SACCprop1056.htm", "v": true}, {"t": {"es": "SACC: listado de propuestas, con el resultado de la 1056", "en": "SACC: proposal list, with the result of 1056", "pt": "SACC: lista de propostas, com o resultado da 1056"}, "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php", "v": true}]}
 ]
 }

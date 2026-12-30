@@ -28,6 +28,7 @@
  "familia": "Ardeidae",
  "imagen": "ardea-ibis.webp",
  "aprobada": true,
+ "revisada": "2026-12-30",
  "vigencia": "v2026",
  "carriles": [
   "Egretta",
@@ -95,7 +96,7 @@
    "nombre": "Bubulcus ibis",
    "carril": "Bubulcus",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Charles Lucien Bonaparte",
    "decision": "1855",
    "resumen": {
@@ -104,15 +105,15 @@
     "pt": "Recebe um gênero próprio, *Bubulcus*."
    },
    "detalle": {
-    "es": "Bonaparte publicó el nombre, pero lo tomó de un manuscrito de Pucheran. Siguió en uso en Clements y eBird hasta 2024, aunque varios autores la pusieron en otros géneros.",
-    "en": "Bonaparte published the name, but took it from a manuscript by Pucheran. It remained in use in Clements and eBird until 2024, although several authors placed the bird in other genera.",
-    "pt": "Bonaparte publicou o nome, mas o tomou de um manuscrito de Pucheran. Continuou em uso em Clements e no eBird até 2024, embora vários autores a tenham colocado em outros gêneros."
+    "es": "Bonaparte publicó el género en un cuadro de las garzas, pero tomó el nombre de un manuscrito de Pucheran. Ahí puso a *ibis* y, como otras especies, a la garcita de Asia y, con dudas, a *ruficrista*, que ubicaba en Madagascar. En 1854 ya había nombrado *Bubulcus* en una lista de géneros, sin describirlo ni decir qué especies incluía. El género siguió en uso en Clements y eBird hasta 2024, aunque varios autores pusieron a *ibis* en otros géneros.",
+    "en": "Bonaparte published the genus in a table of the herons, but took the name from a manuscript by Pucheran. There he placed *ibis* and, as other species, the cattle egret of Asia and, with doubts, *ruficrista*, which he located in Madagascar. In 1854 he had already named *Bubulcus* in a list of genera, without describing it or saying which species it included. The genus remained in use in Clements and eBird until 2024, although several authors placed *ibis* in other genera.",
+    "pt": "Bonaparte publicou o gênero em um quadro das garças, mas tomou o nome de um manuscrito de Pucheran. Ali colocou *ibis* e, como outras espécies, a garça-vaqueira da Ásia e, com dúvidas, *ruficrista*, que situava em Madagascar. Em 1854 já havia nomeado *Bubulcus* em uma lista de gêneros, sem descrevê-lo nem dizer que espécies incluía. O gênero continuou em uso em Clements e no eBird até 2024, embora vários autores tenham colocado *ibis* em outros gêneros."
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación de Bonaparte. Según el SACC, el género se mantuvo por el comportamiento y la forma del ave, distintos de los de otras garzas.",
-    "en": "We have not opened Bonaparte's publication. According to SACC, the genus was kept because of the bird's behavior and form, distinct from those of other herons.",
-    "pt": "Não abrimos a publicação de Bonaparte. Segundo o SACC, o gênero foi mantido pelo comportamento e pela forma da ave, distintos dos de outras garças."
+    "es": "Bonaparte no dice por qué separa el género. Al presentar los cuadros avisa que no da todos los detalles, para no abusar del tiempo de la Academia ni del espacio de la publicación. En su *Conspectus* da solo los rasgos: pico corto y algo curvo, y color blanco teñido de rojizo. Según el SACC, el género se mantuvo por el comportamiento y la forma del ave, distintos de los de otras garzas.",
+    "en": "Bonaparte does not say why he separates the genus. In introducing the tables he notes that he does not give every detail, so as not to overuse the Academy's time or the publication's space. In his *Conspectus* he gives only the features: a short, slightly curved bill and white color tinged with rufous. According to SACC, the genus was kept because of the bird's behavior and form, distinct from those of other herons.",
+    "pt": "Bonaparte não diz por que separa o gênero. Ao apresentar os quadros, avisa que não dá todos os detalhes, para não abusar do tempo da Academia nem do espaço da publicação. Em seu *Conspectus* dá apenas os traços: bico curto e um pouco curvo, e cor branca tingida de ruivo. Segundo o SACC, o gênero foi mantido pelo comportamento e pela forma da ave, distintos dos de outras garças."
    },
    "docs": [
     {
@@ -140,8 +141,19 @@
      "v": true
     },
     {
-     "t": "Bonaparte 1855, Comptes Rendus de l'Académie des Sciences 40, p. 722",
-     "v": false
+     "t": "Bonaparte 1855, Comptes Rendus de l'Académie des Sciences 40, p. 718-725",
+     "u": "https://www.biodiversitylibrary.org/item/26391",
+     "v": true
+    },
+    {
+     "t": "Bonaparte 1855, Conspectus generum avium, vol. 2, p. 124-125",
+     "u": "https://archive.org/details/conspectusg1218501865bona",
+     "v": true
+    },
+    {
+     "t": "Bonaparte 1854, Conspectus systematis ornithologiae, Annales des Sciences Naturelles, Zoologie (4) 1, p. 141",
+     "u": "https://www.biodiversitylibrary.org/page/13470557",
+     "v": true
     }
    ]
   },
@@ -284,27 +296,31 @@
    "carril": "Egretta",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": {
     "es": "Robert Payne y Christopher Risley",
     "en": "Robert Payne and Christopher Risley",
     "pt": "Robert Payne e Christopher Risley"
    },
-   "decision": "1976",
+   "decision": {
+    "es": "13 de agosto de 1976",
+    "en": "August 13, 1976",
+    "pt": "13 de agosto de 1976"
+   },
    "resumen": {
     "es": "Otro estudio la lleva a *Egretta*, el género de varias garzas blancas. Tampoco dura.",
     "en": "Another study moves it to *Egretta*, the genus of several white egrets. This does not last either.",
     "pt": "Outro estudo a leva a *Egretta*, o gênero de várias garças brancas. Também não dura."
    },
    "detalle": {
-    "es": "Payne la mantuvo ahí en la segunda edición de la Check-list, de 1979. En el estudio de 1976, los autores también advirtieron que las formas de África y de la India eran tan distintas en época de cría que quizá fueran dos especies.",
-    "en": "Payne kept it there in the second edition of the Check-list, from 1979. In the 1976 study the authors also noted that the African and Indian forms were so different in the breeding season that they might be two species.",
-    "pt": "Payne a manteve ali na segunda edição da Check-list, de 1979. No estudo de 1976, os autores também advertiram que as formas da África e da Índia eram tão distintas na época de reprodução que talvez fossem duas espécies."
+    "es": "Payne la mantuvo ahí en la segunda edición de la Check-list, de 1979. En el estudio de 1976, los autores también advirtieron que las formas de África y de la India eran tan distintas en época de cría que quizá convenía tratarlas como dos especies, aunque casi no hallaron diferencias entre sus esqueletos.",
+    "en": "Payne kept it there in the second edition of the Check-list, from 1979. In the 1976 study the authors also noted that the African and Indian forms were so different in the breeding season that they might better be treated as two species, although they found almost no differences between their skeletons.",
+    "pt": "Payne a manteve ali na segunda edição da Check-list, de 1979. No estudo de 1976, os autores também advertiram que as formas da África e da Índia eram tão distintas na época de reprodução que talvez conviesse tratá-las como duas espécies, embora quase não tenham encontrado diferenças entre seus esqueletos."
    },
    "motivo": {
-    "es": "Según el SACC, se basaron sobre todo en medidas del esqueleto y del cuerpo. Los primeros estudios genéticos no apoyaron esa ubicación.",
-    "en": "According to SACC, they relied mainly on measurements of skeleton and body. The first genetic studies did not support that placement.",
-    "pt": "Segundo o SACC, basearam-se sobretudo em medidas do esqueleto e do corpo. Os primeiros estudos genéticos não apoiaram essa posição."
+    "es": "Los autores concluyeron que el esqueleto no la separa de las demás garzas de *Egretta*, y señalaron que comparte con ellas varias conductas. La consideraron una de ellas, especializada en comer en tierra. Descartaron *Ardeola* por diferencias de esqueleto, proporciones y plumaje. Según el SACC, los primeros estudios genéticos no apoyaron su ubicación en *Egretta*.",
+    "en": "The authors concluded that the skeleton does not set it apart from the other herons of *Egretta*, and noted that it shares several behaviors with them. They considered it one of them, specialized for feeding on land. They rejected *Ardeola* because of differences in skeleton, proportions and plumage. According to SACC, the first genetic studies did not support placing it in *Egretta*.",
+    "pt": "Os autores concluíram que o esqueleto não a separa das demais garças de *Egretta*, e apontaram que compartilha com elas vários comportamentos. Consideraram-na uma delas, especializada em se alimentar em terra. Descartaram *Ardeola* por diferenças de esqueleto, proporções e plumagem. Segundo o SACC, os primeiros estudos genéticos não apoiaram sua colocação em *Egretta*."
    },
    "docs": [
     {
@@ -331,8 +347,9 @@
      "v": true
     },
     {
-     "t": "Payne & Risley 1976, Miscellaneous Publications, Museum of Zoology, University of Michigan 150",
-     "v": false
+     "t": "Payne & Risley 1976, Miscellaneous Publications, Museum of Zoology, University of Michigan 150, p. 77, 81-83, 106",
+     "u": "https://hdl.handle.net/2027.42/56394",
+     "v": true
     }
    ]
   },
@@ -503,9 +520,9 @@
     "pt": "O AviList a tem em *Ardea* desde sua primeira versão, de 2025. O SACC aprovou a mudança em 29 de novembro de 2025 (proposta 1049, 6 votos a 3). Kushlan e Hancock já a colocavam em *Ardea* em 2005. A alternativa era conservar *Bubulcus* e tirar outras garças de *Ardea*, como *Ardea alba*, para levá-las a *Casmerodius*. Nisso as listas coincidem; a diferença que continua aberta é a do split de 2023."
    },
    "motivo": {
-    "es": "Hruska y su equipo (2023) compararon el ADN de la mayoría de las garzas y la encontraron en medio de *Ardea*. Si seguía en *Bubulcus*, *Ardea* dejaba de ser un grupo natural. El ADN mitocondrial dio un resultado menos claro: la puso al lado de *Ardea*, no adentro.",
-    "en": "Hruska and colleagues (2023) compared the DNA of most herons and found it nested within *Ardea*. If it stayed in *Bubulcus*, *Ardea* was no longer a natural group. Mitochondrial DNA gave a less clear result: it placed it beside *Ardea*, not inside.",
-    "pt": "Hruska e sua equipe (2023) compararam o DNA da maioria das garças e a encontraram no meio de *Ardea*. Se continuasse em *Bubulcus*, *Ardea* deixava de ser um grupo natural. O DNA mitocondrial deu um resultado menos claro: colocou-a ao lado de *Ardea*, não dentro."
+    "es": "Hruska y su equipo (2023) compararon el ADN de la mayoría de las garzas y la encontraron en medio de *Ardea*. Según ese resultado, si seguía en *Bubulcus*, *Ardea* dejaba de ser un grupo natural. El ADN mitocondrial dio un resultado menos claro: la puso al lado de *Ardea*, no adentro. Los autores recomiendan incluirla en *Ardea* por su parentesco cercano, aunque admiten que su posición exacta sigue en duda.",
+    "en": "Hruska and colleagues (2023) compared the DNA of most herons and found it nested within *Ardea*. Under that result, if it stayed in *Bubulcus*, *Ardea* was no longer a natural group. Mitochondrial DNA gave a less clear result: it placed it beside *Ardea*, not inside. The authors recommend including it in *Ardea* because the two are closely related, although they admit that its exact position remains in doubt.",
+    "pt": "Hruska e sua equipe (2023) compararam o DNA da maioria das garças e a encontraram no meio de *Ardea*. Segundo esse resultado, se continuasse em *Bubulcus*, *Ardea* deixava de ser um grupo natural. O DNA mitocondrial deu um resultado menos claro: colocou-a ao lado de *Ardea*, não dentro. Os autores recomendam incluí-la em *Ardea* pelo parentesco próximo, embora admitam que sua posição exata continua em dúvida."
    },
    "docs": [
     {
@@ -572,9 +589,9 @@
      "v": true
     },
     {
-     "t": "Hruska et al. 2023, Ornithology 140: ukad005",
+     "t": "Hruska et al. 2023, Ornithology 140: ukad005, p. 10-11, 15-16, 18-19",
      "u": "https://doi.org/10.1093/ornithology/ukad005",
-     "v": false
+     "v": true
     }
    ]
   }

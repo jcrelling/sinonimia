@@ -7,6 +7,7 @@
   "Phalacrocoracidae": "#e8b7a0",
   "Rheidae": "#a9c6d3",
   "Strigidae": "#b7b3d6",
+  "Thraupidae": {"color": "#e0a3ad", "silueta": "pajaro"},
   "Tinamidae": {"color": "#c3cda6", "silueta": "tinamido"},
   "Troglodytidae": {"color": "#74401f", "silueta": "pajaro"}
 }

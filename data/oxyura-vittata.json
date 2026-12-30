@@ -1,0 +1,294 @@
+{
+ "slug": "oxyura-vittata",
+ "nombre": "Oxyura vittata",
+ "otrosNombres": [
+  "Biziura ferruginea",
+  "Erismatura cyanorhyncha"
+ ],
+ "comunes": {
+  "en": "Lake Duck",
+  "es": "Malvasía argentina",
+  "es_AR": "Pato Zambullidor Chico",
+  "es_BO": "Pato Rana Chico",
+  "es_CL": "Pato rana de pico delgado",
+  "es_EC": "Pato rana de pico delgado",
+  "es_ES": "Malvasía argentina",
+  "es_MX": "Malvasía argentina",
+  "es_PY": "Pato zambullidor",
+  "es_UY": "Pato Zambullidor",
+  "pt_BR": "marreca-rabo-de-espinho",
+  "pt_PT": "Marreca-pé-na-bunda",
+  "fr": "Érismature ornée",
+  "de": "Bindenruderente"
+ },
+ "familia": "Anatidae",
+ "imagen": "oxyura-vittata.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Oxyura",
+  "Erismatura"
+ ],
+ "cambios": [
+  {
+   "anio": "1860",
+   "tipo": "original",
+   "nombre": "Erismatura vittata",
+   "carril": "Erismatura",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Rodulfo Amando Philippi",
+   "decision": "1860",
+   "resumen": {
+    "es": "Philippi describe un pato zambullidor de Chile con una banda clara debajo del ojo. En el mismo tomo se arrepiente.",
+    "en": "Philippi describes a stiff-tailed duck from Chile with a pale band under the eye. In the same volume he changes his mind.",
+    "pt": "Philippi descreve um pato de cauda rígida do Chile com uma faixa clara debaixo do olho. No mesmo volume, muda de ideia."
+   },
+   "detalle": {
+    "es": "El ejemplar era joven. Más adelante, Philippi escribió que probablemente era solo *Erismatura ferruginea*, la especie que había descrito Eyton, en plumaje de invierno o de segundo año. Muchos autores llamaban *ferruginea* a las dos.",
+    "en": "The specimen was a young bird. Later on, Philippi wrote that it was probably just *Erismatura ferruginea*, the species described by Eyton, in winter or second-year plumage. Many authors called both birds *ferruginea*.",
+    "pt": "O exemplar era jovem. Mais adiante, Philippi escreveu que provavelmente era só *Erismatura ferruginea*, a espécie descrita por Eyton, em plumagem de inverno ou de segundo ano. Muitos autores chamavam as duas de *ferruginea*."
+   },
+   "motivo": {
+    "es": "La comparó con las *ferruginea* jóvenes: tenía el pico más corto y una banda blanca debajo del ojo.",
+    "en": "He compared it with young *ferruginea*: it had a shorter bill and a white band under the eye.",
+    "pt": "Comparou-a com as *ferruginea* jovens: tinha o bico mais curto e uma faixa branca debaixo do olho."
+   },
+   "docs": [
+    {
+     "t": "Philippi 1860, Archiv für Naturgeschichte 26 (1), p. 26-27, 284",
+     "u": "https://archive.org/details/archivfrnaturg2601berl",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 403",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 403",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 403"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 450",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1895",
+   "tipo": "revision",
+   "nombre": "Erismatura vittata",
+   "carril": "Erismatura",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Tommaso Salvadori",
+   "decision": "1895",
+   "resumen": {
+    "es": "Salvadori ordena la confusión: confirma que son dos especies y dice cómo distinguirlas.",
+    "en": "Salvadori sorts out the confusion: he confirms that they are two species and says how to tell them apart.",
+    "pt": "Salvadori organiza a confusão: confirma que são duas espécies e diz como distingui-las."
+   },
+   "detalle": {
+    "es": "Pasa a *vittata* muchas citas de Chile, la Argentina y Uruguay que otros autores habían publicado como *ferruginea*.",
+    "en": "He transfers to *vittata* many records from Chile, Argentina and Uruguay that other authors had published as *ferruginea*.",
+    "pt": "Passa para *vittata* muitas citações do Chile, da Argentina e do Uruguai que outros autores haviam publicado como *ferruginea*."
+   },
+   "motivo": {
+    "es": "*Ferruginea* tiene el pico mucho más ancho y grande. La hembra de *vittata* tiene una banda clara debajo del ojo que a la otra le falta.",
+    "en": "*Ferruginea* has a much broader and larger bill. The female of *vittata* has a pale band under the eye that the other lacks.",
+    "pt": "*Ferruginea* tem o bico muito mais largo e grande. A fêmea de *vittata* tem uma faixa clara debaixo do olho que falta à outra."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 449-451",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1912",
+   "tipo": "genero",
+   "nombre": "Oxyura vittata",
+   "carril": "Oxyura",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": {
+    "es": "Lord Brabourne y Charles Chubb",
+    "en": "Lord Brabourne and Charles Chubb",
+    "pt": "Lord Brabourne e Charles Chubb"
+   },
+   "decision": "1912",
+   "resumen": {
+    "es": "Pasa a *Oxyura*, el nombre más antiguo del género. Es el que tiene hoy.",
+    "en": "It moves to *Oxyura*, the older name of the genus. This is the name it has today.",
+    "pt": "Passa para *Oxyura*, o nome mais antigo do gênero. É o que tem hoje."
+   },
+   "detalle": {
+    "es": "El dato sale de la lista de nombres de Phillips, que usó *Oxyura* en 1926.",
+    "en": "This comes from Phillips's list of names; he used *Oxyura* in 1926.",
+    "pt": "O dado vem da lista de nomes de Phillips, que usou *Oxyura* em 1926."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el libro de Brabourne y Chubb.",
+    "en": "We have not opened Brabourne and Chubb's book.",
+    "pt": "Não abrimos o livro de Brabourne e Chubb."
+   },
+   "docs": [
+    {
+     "t": "Phillips 1926, A Natural History of the Ducks, vol. 4, p. 187",
+     "u": "https://archive.org/details/naturalhistoryd4phil",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 399, 403",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 399, 403",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 399, 403"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Brabourne & Chubb 1912, The Birds of South America, vol. 1, p. 58",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1945",
+   "tipo": "lump",
+   "nombre": "Oxyura australis",
+   "carril": "Oxyura",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Jean Delacour & Ernst Mayr",
+   "decision": "1945",
+   "hermanas": [
+    "Oxyura australis",
+    "Oxyura maccoa",
+    "Oxyura ferruginea"
+   ],
+   "resumen": {
+    "es": "Delacour y Mayr la unen con patos parecidos de Australia, África y los Andes, en una sola especie.",
+    "en": "Delacour and Mayr merge it with similar ducks from Australia, Africa and the Andes into a single species.",
+    "pt": "Delacour e Mayr a unem com patos parecidos da Austrália, da África e dos Andes em uma só espécie."
+   },
+   "detalle": {
+    "es": "La especie toma el nombre *australis*, que es el más antiguo.",
+    "en": "The species takes the name *australis*, which is the oldest.",
+    "pt": "A espécie toma o nome *australis*, que é o mais antigo."
+   },
+   "motivo": {
+    "es": "Los encontraban tan parecidos que debían ser subespecies, y creían que *vittata* y *ferruginea* no convivían en la época de cría.",
+    "en": "They found them so alike that they had to be subspecies, and believed that *vittata* and *ferruginea* did not live together in the breeding season.",
+    "pt": "Achavam-nos tão parecidos que deviam ser subespécies, e acreditavam que *vittata* e *ferruginea* não conviviam na época de reprodução."
+   },
+   "docs": [
+    {
+     "t": "Delacour & Mayr 1945, The Wilson Bulletin 57, p. 35, 41",
+     "u": "https://archive.org/details/biostor-199532",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1948",
+   "tipo": "split",
+   "nombre": "Oxyura vittata",
+   "carril": "Oxyura",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "Charles Hellmayr y Boardman Conover",
+    "en": "Charles Hellmayr and Boardman Conover",
+    "pt": "Charles Hellmayr e Boardman Conover"
+   },
+   "decision": "1948",
+   "hermanas": [
+    "Oxyura australis",
+    "Oxyura ferruginea"
+   ],
+   "resumen": {
+    "es": "Hellmayr y Conover vuelven a contarla como especie aparte, con el nombre que tiene hoy.",
+    "en": "Hellmayr and Conover count it again as a separate species, with the name it has today.",
+    "pt": "Hellmayr e Conover voltam a contá-la como espécie à parte, com o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "El catálogo trata solo aves de América. Una nota va contra lo que creían Delacour y Mayr: según una carta de otro R. A. Philippi, *vittata* y *ferruginea* anidan en las mismas lagunas de Chile y sus huevos son de tamaño muy distinto. En 1995, Livezey las puso como parientes cercanas; el ADN, en 2005, mostró que *ferruginea* está más cerca de *jamaicensis*.",
+    "en": "The catalogue covers only birds of the Americas. A note goes against what Delacour and Mayr believed: according to a letter from another R. A. Philippi, *vittata* and *ferruginea* nest on the same lakes in Chile and their eggs are very different in size. In 1995 Livezey placed them as close relatives; DNA, in 2005, showed that *ferruginea* is closer to *jamaicensis*.",
+    "pt": "O catálogo trata só de aves da América. Uma nota vai contra o que acreditavam Delacour e Mayr: segundo uma carta de outro R. A. Philippi, *vittata* e *ferruginea* nidificam nas mesmas lagoas do Chile e seus ovos são de tamanho muito diferente. Em 1995, Livezey as pôs como parentes próximas; o DNA, em 2005, mostrou que *ferruginea* está mais perto de *jamaicensis*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo las separa sin presentar esa nota como la razón.",
+    "en": "The catalogue separates them without presenting that note as the reason.",
+    "pt": "O catálogo as separa sem apresentar essa nota como a razão."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 402-404",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 402-404",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 402-404"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Livezey 1995, The Wilson Bulletin 107, p. 222",
+     "u": "https://archive.org/details/biostor-200622",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "NACC, propuesta 2021-B-10",
+      "en": "NACC, proposal 2021-B-10",
+      "pt": "NACC, proposta 2021-B-10"
+     },
+     "u": "https://americanornithology.org/wp-content/uploads/2021/07/2021-B-final.pdf",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on the ducks and geese",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

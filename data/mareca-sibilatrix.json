@@ -1,0 +1,430 @@
+{
+ "slug": "mareca-sibilatrix",
+ "nombre": "Mareca sibilatrix",
+ "otrosNombres": [
+  "Anas parvirostris",
+  "Sarkidiornis sibilatrix",
+  "Chaulelasmus chiloensis"
+ ],
+ "comunes": {
+  "en": "Chiloe Wigeon",
+  "es": "Silbón overo",
+  "es_AR": "Pato Overo",
+  "es_BO": "Pato Overo",
+  "es_CL": "Pato real",
+  "es_EC": "Pato Overo",
+  "es_ES": "Silbón overo",
+  "es_MX": "Silbón overo",
+  "es_PE": "Pato Overo",
+  "es_PY": "Silbón overo",
+  "es_UY": "Pato Overo",
+  "pt_BR": "marreca-oveira",
+  "pt_PT": "Piadeira-chilena",
+  "fr": "Canard de Chiloé",
+  "de": "Chilepfeifente",
+  "it": "Fischione del Cile"
+ },
+ "familia": "Anatidae",
+ "imagen": "mareca-sibilatrix.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Mareca",
+  "Anas"
+ ],
+ "cambios": [
+  {
+   "anio": "1829",
+   "tipo": "original",
+   "nombre": "Anas sibilatrix",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Eduard Poeppig",
+   "decision": "1829",
+   "resumen": {
+    "es": "Poeppig la describe durante su viaje por Chile, donde le pareció común en todo el país. Anota que su voz es un silbido.",
+    "en": "Poeppig describes it during his journey through Chile, where he found it common throughout the country. He notes that its voice is a whistle.",
+    "pt": "Poeppig a descreve durante sua viagem pelo Chile, onde lhe pareceu comum em todo o país. Anota que sua voz é um assobio."
+   },
+   "detalle": {
+    "es": "Advierte que no hay que confundirla con *Anas regia*, un ave de Molina que en Chile tenía un nombre parecido, «pato real». Hellmayr y Conover dan como lugar Talcahuano.",
+    "en": "He warns that it should not be confused with *Anas regia*, a bird of Molina's that had a similar name in Chile, “pato real”. Hellmayr and Conover give Talcahuano as the locality.",
+    "pt": "Adverte que não se deve confundi-la com *Anas regia*, uma ave de Molina que no Chile tinha um nome parecido, «pato real». Hellmayr e Conover dão Talcahuano como lugar."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Poeppig no dice de dónde viene el nombre.",
+    "en": "Poeppig does not say where the name comes from.",
+    "pt": "Poeppig não diz de onde vem o nome."
+   },
+   "docs": [
+    {
+     "t": "Poeppig 1829, Notizen aus dem Gebiete der Natur- und Heilkunde 25, n.º 529, col. 10",
+     "u": "https://archive.org/details/notizenausdemgeb2527weim",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 343",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 343",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 343"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1831",
+   "tipo": "sinonimo",
+   "nombre": "Anas chiloensis",
+   "carril": "Anas",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Phillip Parker King",
+   "decision": "1831",
+   "resumen": {
+    "es": "King la describe de nuevo con aves de la isla de Chiloé. Ese nombre se siguió usando durante décadas.",
+    "en": "King describes it again from birds from the island of Chiloé. That name remained in use for decades.",
+    "pt": "King a descreve de novo com aves da ilha de Chiloé. Esse nome continuou em uso por décadas."
+   },
+   "detalle": {
+    "es": "En 1841, Merrem sumó otro nombre, *Anas parvirostris*, a partir del «Pato pico pequeño» de Azara.",
+    "en": "In 1841 Merrem added another name, *Anas parvirostris*, based on Azara's “Pato pico pequeño”.",
+    "pt": "Em 1841, Merrem acrescentou outro nome, *Anas parvirostris*, a partir do «Pato pico pequeño» de Azara."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "King da la descripción sin mencionar a Poeppig.",
+    "en": "King gives the description without mentioning Poeppig.",
+    "pt": "King dá a descrição sem mencionar Poeppig."
+   },
+   "docs": [
+    {
+     "t": "King 1831, Proceedings of the Committee of Science and Correspondence of the Zoological Society of London 1, p. 15",
+     "u": "https://archive.org/details/proceedingsofcom183032zool",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 343",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 343",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 343"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 236-237",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1838",
+   "tipo": "genero",
+   "nombre": "Mareca chiloensis",
+   "carril": "Mareca",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Thomas Campbell Eyton",
+   "decision": "1838",
+   "resumen": {
+    "es": "Pasa a *Mareca*, el género de los silbones, con el nombre de King.",
+    "en": "It moves to *Mareca*, the genus of the wigeons, with King's name.",
+    "pt": "Passa para *Mareca*, o gênero dos piadeiros, com o nome de King."
+   },
+   "detalle": {
+    "es": "Todavía lo usaban Sclater y Salvin en 1873. En 1845, Gray la había puesto entre los patos crestudos, como *Sarkidiornis sibilatrix*.",
+    "en": "Sclater and Salvin were still using it in 1873. In 1845 Gray had placed it among the comb ducks, as *Sarkidiornis sibilatrix*.",
+    "pt": "Sclater e Salvin ainda o usavam em 1873. Em 1845, Gray a havia posto entre os patos-de-crista, como *Sarkidiornis sibilatrix*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Eyton no explica por qué la ubica en *Mareca* en la parte que leímos.",
+    "en": "Eyton does not explain why he places it in *Mareca* in the part we read.",
+    "pt": "Eyton não explica por que a coloca em *Mareca* na parte que lemos."
+   },
+   "docs": [
+    {
+     "t": "Eyton 1838, A Monograph on the Anatidae, p. 116-117",
+     "u": "https://archive.org/details/monographonanati00eyto",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 236-237",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1873, Nomenclator avium neotropicalium, p. 130",
+     "u": "https://archive.org/details/Nomenclatoraviu00n",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1876",
+   "tipo": "genero",
+   "nombre": "Mareca sibilatrix",
+   "carril": "Mareca",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": {
+    "es": "Philip Lutley Sclater y Osbert Salvin",
+    "en": "Philip Lutley Sclater and Osbert Salvin",
+    "pt": "Philip Lutley Sclater e Osbert Salvin"
+   },
+   "decision": "1876",
+   "resumen": {
+    "es": "Vuelve el nombre de Poeppig, ahora en *Mareca*. Es la misma combinación que tiene hoy.",
+    "en": "Poeppig's name returns, now in *Mareca*. It is the same combination it has today.",
+    "pt": "Volta o nome de Poeppig, agora em *Mareca*. É a mesma combinação que tem hoje."
+   },
+   "detalle": {
+    "es": "Lo usaron Sclater y Hudson en 1889, Salvadori en 1895 y Hellmayr y Conover en 1948. Peters mantuvo *Mareca* en 1931 porque los silbones le parecían un grupo chico y bien definido.",
+    "en": "It was used by Sclater and Hudson in 1889, Salvadori in 1895 and Hellmayr and Conover in 1948. Peters kept *Mareca* in 1931 because the wigeons seemed to him a small, well-defined group.",
+    "pt": "Usaram-no Sclater e Hudson em 1889, Salvadori em 1895 e Hellmayr e Conover em 1948. Peters manteve *Mareca* em 1931 porque os piadeiros lhe pareciam um grupo pequeno e bem definido."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el trabajo de Sclater y Salvin.",
+    "en": "We have not opened Sclater and Salvin's paper.",
+    "pt": "Não abrimos o trabalho de Sclater e Salvin."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 237",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Phillips 1923, A Natural History of the Ducks, vol. 2, p. 203",
+     "u": "https://archive.org/details/naturalhistoryof02phil",
+     "v": true
+    },
+    {
+     "t": "Sclater & Hudson 1889, Argentine Ornithology, vol. 2, p. 135",
+     "u": "https://archive.org/details/argentineornitho02sclarich",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 158, 168",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 343-344",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 343-344",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 343-344"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1876, Proceedings of the Zoological Society of London, p. 395",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1923",
+   "tipo": "genero",
+   "nombre": "Anas sibilatrix",
+   "carril": "Anas",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "John C. Phillips",
+   "decision": "1923",
+   "resumen": {
+    "es": "Phillips la pone en *Anas*, el género grande de los patos. Las listas de esos años la dejan en *Mareca*.",
+    "en": "Phillips places it in *Anas*, the large duck genus. The lists of those years leave it in *Mareca*.",
+    "pt": "Phillips a põe em *Anas*, o grande gênero dos patos. As listas desses anos a deixam em *Mareca*."
+   },
+   "detalle": {
+    "es": "Peters, en 1931, siguió a Phillips en casi todo el género *Anas*, pero no en esto. Según Delacour y Mayr, la idea de reunir a los patos de río en un solo *Anas* fue de Hartert.",
+    "en": "In 1931 Peters followed Phillips in almost all of the genus *Anas*, but not in this. According to Delacour and Mayr, the idea of bringing the river ducks together in a single *Anas* was Hartert's.",
+    "pt": "Peters, em 1931, seguiu Phillips em quase todo o gênero *Anas*, mas não nisto. Segundo Delacour e Mayr, a ideia de reunir os patos de rio em um só *Anas* foi de Hartert."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Phillips no explica el cambio en la parte que leímos.",
+    "en": "Phillips does not explain the change in the part we read.",
+    "pt": "Phillips não explica a mudança na parte que lemos."
+   },
+   "docs": [
+    {
+     "t": "Phillips 1923, A Natural History of the Ducks, vol. 2, p. 203",
+     "u": "https://archive.org/details/naturalhistoryof02phil",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 158, 168",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": "Delacour & Mayr 1945, The Wilson Bulletin 57, p. 17",
+     "u": "https://archive.org/details/biostor-199532",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1945",
+   "tipo": "genero",
+   "nombre": "Anas sibilatrix",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Jean Delacour & Ernst Mayr",
+   "decision": "1945",
+   "resumen": {
+    "es": "Delacour y Mayr eliminan *Mareca* y pasan los silbones a *Anas*.",
+    "en": "Delacour and Mayr drop *Mareca* and move the wigeons to *Anas*.",
+    "pt": "Delacour e Mayr eliminam *Mareca* e passam os piadeiros para *Anas*."
+   },
+   "detalle": {
+    "es": "Reconocen que los silbones son un grupo bastante aislado, con un cortejo propio. La segunda edición de la lista de Peters, de 1979, también usa *Anas sibilatrix*.",
+    "en": "They acknowledge that the wigeons are a fairly isolated group, with a courtship of their own. The second edition of Peters's list, from 1979, also uses *Anas sibilatrix*.",
+    "pt": "Reconhecem que os piadeiros são um grupo bastante isolado, com um cortejo próprio. A segunda edição da lista de Peters, de 1979, também usa *Anas sibilatrix*."
+   },
+   "motivo": {
+    "es": "Los grupos de patos de río están muy emparentados y unidos por formas intermedias. O se reconocen catorce géneros o uno solo, dicen, y no les parece coherente separar solo a los silbones.",
+    "en": "The groups of river ducks are closely related and linked by intermediate forms. Either fourteen genera are recognized or just one, they say, and separating only the wigeons does not seem consistent to them.",
+    "pt": "Os grupos de patos de rio são muito aparentados e ligados por formas intermediárias. Ou se reconhecem catorze gêneros ou um só, dizem, e não lhes parece coerente separar só os piadeiros."
+   },
+   "docs": [
+    {
+     "t": "Delacour & Mayr 1945, The Wilson Bulletin 57, p. 16-17, 21-22, 39",
+     "u": "https://archive.org/details/biostor-199532",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 460, 463",
+      "en": "Check-list of Birds of the World, vol. 1, 2nd ed., 1979, p. 460, 463",
+      "pt": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 460, 463"
+     },
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on the ducks and geese",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2013",
+   "tipo": "genero",
+   "nombre": "Mareca sibilatrix",
+   "carril": "Mareca",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "Edward Dickinson y J. V. Remsen",
+    "en": "Edward Dickinson and J. V. Remsen",
+    "pt": "Edward Dickinson e J. V. Remsen"
+   },
+   "decision": "2013",
+   "entrada": {
+    "es": "eBird/Clements v2017, agosto de 2017",
+    "en": "eBird/Clements v2017, August 2017",
+    "pt": "eBird/Clements v2017, agosto de 2017"
+   },
+   "resumen": {
+    "es": "El ADN lleva a dividir *Anas*, el género grande de los patos. Los silbones vuelven a *Mareca*, el nombre que esta especie tiene hoy.",
+    "en": "DNA leads to the division of *Anas*, the large duck genus. The wigeons return to *Mareca*, the name this species has today.",
+    "pt": "O DNA leva a dividir *Anas*, o grande gênero dos patos. Os piadeiros voltam a *Mareca*, o nome que esta espécie tem hoje."
+   },
+   "detalle": {
+    "es": "Es la cuarta edición de Howard y Moore; consultamos su versión en línea. El comité de Norteamérica (NACC) dividió *Anas* en 2017, y Clements lo hizo en agosto de ese año, de acuerdo con el NACC. El SACC aprobó el cambio el 21 de junio de 2018 (propuesta 787). AviList usa el mismo nombre. Es un regreso: ya había llevado ese nombre desde 1876 hasta mediados del siglo XX.",
+    "en": "This is the fourth edition of Howard and Moore; we consulted its online version. The North American committee (NACC) divided *Anas* in 2017, and Clements did so in August of that year, in accord with NACC. SACC approved the change on June 21, 2018 (proposal 787). AviList uses the same name. It is a return: it had already borne that name from 1876 until the mid-20th century.",
+    "pt": "É a quarta edição de Howard e Moore; consultamos sua versão on-line. O comitê da América do Norte (NACC) dividiu *Anas* em 2017, e o Clements o fez em agosto desse ano, de acordo com o NACC. O SACC aprovou a mudança em 21 de junho de 2018 (proposta 787). O AviList usa o mesmo nome. É um retorno: já havia levado esse nome desde 1876 até meados do século XX."
+   },
+   "motivo": {
+    "es": "Howard y Moore remite a las distancias genéticas de un estudio de Gonzalez y otros, de 2009. La propuesta del SACC aclara que separar *Mareca* no era obligatorio para ordenar *Anas*: lo recomienda porque sus especies se distinguen por la forma y porque así los géneros quedan con una antigüedad parecida.",
+    "en": "Howard and Moore refers to the genetic distances in a 2009 study by Gonzalez and others. The SACC proposal makes clear that separating *Mareca* was not required to put *Anas* in order: it recommends it because its species are distinctive in form and because the genera then have a similar age.",
+    "pt": "Howard e Moore remete às distâncias genéticas de um estudo de Gonzalez e outros, de 2009. A proposta do SACC esclarece que separar *Mareca* não era obrigatório para ordenar *Anas*: recomenda-o porque suas espécies se distinguem pela forma e porque assim os gêneros ficam com uma antiguidade parecida."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "The Howard & Moore Complete Checklist of the Birds of the World, 4.ª ed., versión en línea: Anatidae",
+      "en": "The Howard & Moore Complete Checklist of the Birds of the World, 4th ed., online version: Anatidae",
+      "pt": "The Howard & Moore Complete Checklist of the Birds of the World, 4.ª ed., versão on-line: Anatidae"
+     },
+     "u": "https://www.aviansystematics.org/checklist?viewfamilies=14",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de agosto de 2017",
+      "en": "Clements, corrections of August 2017",
+      "pt": "Clements, correções de agosto de 2017"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/august-2017/updates-corrections-august-2017/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 787",
+      "en": "SACC, proposal 787",
+      "pt": "SACC, proposta 787"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop787.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on the ducks and geese",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Chesser et al. 2017, The Auk 134: 751-773",
+     "u": "https://doi.org/10.1642/AUK-17-72.1",
+     "v": false
+    },
+    {
+     "t": "Gonzalez, Düttmann & Wink 2009, Journal of Zoology 279: 310-318",
+     "u": "https://doi.org/10.1111/j.1469-7998.2009.00622.x",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

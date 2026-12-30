@@ -1,0 +1,384 @@
+{
+ "slug": "netta-erythrophthalma",
+ "nombre": "Netta erythrophthalma",
+ "otrosNombres": [
+  "Nyroca nationi",
+  "Marila nationi",
+  "Nyroca brunnea",
+  "Phoeoaythia erythrophthalma"
+ ],
+ "comunes": {
+  "en": "Southern Pochard",
+  "es": "Pato morado",
+  "es_AR": "Pato Castaño",
+  "es_BO": "Pato Morado",
+  "es_CL": "Pato castaño",
+  "es_EC": "Porrón Sureño",
+  "es_ES": "Pato morado",
+  "es_MX": "Pato morado",
+  "es_PE": "Pato Morado",
+  "es_PY": "Pato morado",
+  "es_UY": "Pato Castaño",
+  "es_VE": "Pato Negro",
+  "pt_BR": "paturi-preta",
+  "pt_PT": "Zarro-meridional",
+  "fr": "Nette brune",
+  "de": "Rotaugenente"
+ },
+ "familia": "Anatidae",
+ "imagen": "netta-erythrophthalma.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Netta",
+  "Nyroca",
+  "Anas",
+  "Fuligula",
+  "Phaeonetta",
+  "Aythya"
+ ],
+ "cambios": [
+  {
+   "anio": "1833",
+   "tipo": "original",
+   "nombre": "Anas erythrophthalma",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Maximilian zu Wied-Neuwied",
+   "decision": "1833",
+   "resumen": {
+    "es": "El príncipe de Wied describe un pato de ojos rojos que sus cazadores mataron en una laguna del este de Brasil.",
+    "en": "The Prince of Wied describes a red-eyed duck shot by his hunters on a lagoon in eastern Brazil.",
+    "pt": "O príncipe de Wied descreve um pato de olhos vermelhos que seus caçadores mataram em uma lagoa do leste do Brasil."
+   },
+   "detalle": {
+    "es": "Tenía solo una pareja, de la Lagoa do Braço, en Belmonte, y no volvió a encontrar la especie. Otras listas fechan la obra en 1832.",
+    "en": "He had only one pair, from the Lagoa do Braço, at Belmonte, and never found the species again. Other lists date the work to 1832.",
+    "pt": "Tinha só um casal, da Lagoa do Braço, em Belmonte, e não voltou a encontrar a espécie. Outras listas datam a obra de 1832."
+   },
+   "motivo": {
+    "es": "Pensó que podía ser el pato cabeza negra de Azara, pero al compararlos vio que el pico, las patas y el dedo de atrás eran distintos.",
+    "en": "He thought it might be Azara's black-headed duck, but on comparing them he found that the bill, legs and hind toe were different.",
+    "pt": "Pensou que podia ser o pato de cabeça preta de Azara, mas ao compará-los viu que o bico, as patas e o dedo de trás eram diferentes."
+   },
+   "docs": [
+    {
+     "t": "Wied 1833, Beiträge zur Naturgeschichte von Brasilien, vol. 4, p. 929-933",
+     "u": "https://archive.org/details/10076188bsb",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 370",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 370",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 370"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1877",
+   "tipo": "sinonimo",
+   "nombre": "Fuligula nationi",
+   "carril": "Fuligula",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Philip Sclater & Osbert Salvin",
+   "decision": "1877",
+   "resumen": {
+    "es": "Un ejemplar de Lima recibe otro nombre. Tardó casi veinte años en aparecer la sospecha de que era la misma especie.",
+    "en": "A specimen from Lima receives another name. It took almost twenty years for the suspicion to arise that it was the same species.",
+    "pt": "Um exemplar de Lima recebe outro nome. Levou quase vinte anos para surgir a suspeita de que era a mesma espécie."
+   },
+   "detalle": {
+    "es": "Mientras tanto, a las aves de África se las llamaba *Nyroca brunnea*, por Eyton, que las había descrito en 1838.",
+    "en": "Meanwhile the African birds were called *Nyroca brunnea*, after Eyton, who had described them in 1838.",
+    "pt": "Enquanto isso, as aves da África eram chamadas de *Nyroca brunnea*, por Eyton, que as havia descrito em 1838."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el trabajo de Sclater y Salvin.",
+    "en": "We have not opened Sclater and Salvin's paper.",
+    "pt": "Não abrimos o trabalho de Sclater e Salvin."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 370",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 370",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 370"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 353",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Eyton 1838, A Monograph on the Anatidae, p. 161-162",
+     "u": "https://archive.org/details/monographonanati00eyto",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1877, Proceedings of the Zoological Society of London, p. 522",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1895",
+   "tipo": "genero",
+   "nombre": "Nyroca erythrophthalma",
+   "carril": "Nyroca",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Tommaso Salvadori",
+   "decision": "1895",
+   "resumen": {
+    "es": "Salvadori la pasa a *Nyroca*, el género de los porrones, y sospecha que las aves de Brasil, Perú y África son una sola especie.",
+    "en": "Salvadori moves it to *Nyroca*, the pochard genus, and suspects that the birds of Brazil, Peru and Africa are a single species.",
+    "pt": "Salvadori a passa para *Nyroca*, o gênero dos zarros, e suspeita que as aves do Brasil, do Peru e da África são uma só espécie."
+   },
+   "detalle": {
+    "es": "Lo dice en una nota al pie. En el catálogo, las de Perú y las de África siguen como especies aparte.",
+    "en": "He says so in a footnote. In the catalogue itself, the Peruvian and African birds remain separate species.",
+    "pt": "Ele o diz em uma nota de rodapé. No catálogo, as do Peru e as da África continuam como espécies à parte."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Explica la sospecha: un ave de Perú era igual a algunas de África, y hay otros patos que viven en los dos continentes. No explica el cambio de género.",
+    "en": "He explains the suspicion: a bird from Peru looked the same as some from Africa, and there are other ducks that live on both continents. He does not explain the change of genus.",
+    "pt": "Explica a suspeita: uma ave do Peru era igual a algumas da África, e há outros patos que vivem nos dois continentes. Não explica a mudança de gênero."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 351-353",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 371",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 371",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 371"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1925",
+   "tipo": "lump",
+   "nombre": "Nyroca erythrophthalma",
+   "carril": "Nyroca",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "John C. Phillips",
+   "decision": "1925",
+   "hermanas": [
+    "Nyroca brunnea",
+    "Nyroca nationi"
+   ],
+   "resumen": {
+    "es": "Phillips une en una sola especie a las aves de Sudamérica y de África.",
+    "en": "Phillips merges the birds of South America and Africa into one species.",
+    "pt": "Phillips une em uma só espécie as aves da América do Sul e da África."
+   },
+   "detalle": {
+    "es": "Peters hizo lo mismo en 1931. Hoy las africanas son la subespecie *brunnea*.",
+    "en": "Peters did the same in 1931. Today the African birds are the subspecies *brunnea*.",
+    "pt": "Peters fez o mesmo em 1931. Hoje as africanas são a subespécie *brunnea*."
+   },
+   "motivo": {
+    "es": "Comparó aves de los dos continentes en varios museos. Con el plumaje fresco no pudo distinguirlas: las diferencias que otros veían venían de comparar aves jóvenes o de plumas gastadas.",
+    "en": "He compared birds from both continents in several museums. In fresh plumage he could not tell them apart: the differences others saw came from comparing young birds or worn feathers.",
+    "pt": "Comparou aves dos dois continentes em vários museus. Com a plumagem fresca não conseguiu distingui-las: as diferenças que outros viam vinham de comparar aves jovens ou de penas gastas."
+   },
+   "docs": [
+    {
+     "t": "Phillips 1925, A Natural History of the Ducks, vol. 3, p. 220-222",
+     "u": "https://archive.org/details/naturalhistoryof31925phil",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 175",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1936",
+   "tipo": "genero",
+   "nombre": "Phaeonetta erythrophthalma",
+   "carril": "Phaeonetta",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Jean Delacour",
+   "decision": "1936",
+   "resumen": {
+    "es": "Delacour le crea un género propio. Él mismo lo abandonó nueve años después.",
+    "en": "Delacour creates a genus of its own for it. He abandoned it himself nine years later.",
+    "pt": "Delacour cria para ela um gênero próprio. Ele mesmo o abandonou nove anos depois."
+   },
+   "detalle": {
+    "es": "En 1937 lo cambió por *Phoeoaythia*, porque otro autor ya había usado *Phaeonetta*.",
+    "en": "In 1937 he replaced it with *Phoeoaythia*, because another author had already used *Phaeonetta*.",
+    "pt": "Em 1937 trocou-o por *Phoeoaythia*, porque outro autor já havia usado *Phaeonetta*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el trabajo de Delacour.",
+    "en": "We have not opened Delacour's paper.",
+    "pt": "Não abrimos o trabalho de Delacour."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 481",
+      "en": "Check-list of Birds of the World, vol. 1, 2nd ed., 1979, p. 481",
+      "pt": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 481"
+     },
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": "Delacour 1936, L'Oiseau et la Revue française d'ornithologie 6, p. 377",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1945",
+   "tipo": "genero",
+   "nombre": "Netta erythrophthalma",
+   "carril": "Netta",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Jean Delacour & Ernst Mayr",
+   "decision": "1945",
+   "resumen": {
+    "es": "Delacour y Mayr la reúnen con el pato picazo y con *Netta rufina*, de Europa y Asia, en un mismo género. *Netta* es el nombre que tiene hoy.",
+    "en": "Delacour and Mayr group it with the Rosy-billed Pochard and *Netta rufina*, of Europe and Asia, in one genus. *Netta* is the name it has today.",
+    "pt": "Delacour e Mayr a reúnem com o marrecão e com *Netta rufina*, da Europa e da Ásia, em um mesmo gênero. *Netta* é o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "Hellmayr y Conover no lo siguieron: en 1948 la llamaron *Aythya erythrophthalma*.",
+    "en": "Hellmayr and Conover did not follow them: in 1948 they called it *Aythya erythrophthalma*.",
+    "pt": "Hellmayr e Conover não os seguiram: em 1948 a chamaram de *Aythya erythrophthalma*."
+   },
+   "motivo": {
+    "es": "Creían que se la ponía con los porrones solo por el parecido de color. Por las proporciones y el dibujo del plumaje la veían más cerca del pato picazo.",
+    "en": "They believed it had been placed with the other pochards only because of similar color. In proportions and plumage pattern they saw it as closer to the Rosy-billed Pochard.",
+    "pt": "Acreditavam que era posta com os outros zarros só pela semelhança de cor. Pelas proporções e pelo desenho da plumagem, viam-na mais perto do marrecão."
+   },
+   "docs": [
+    {
+     "t": "Delacour & Mayr 1945, The Wilson Bulletin 57, p. 25-26",
+     "u": "https://archive.org/details/biostor-199532",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 370",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 370",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 370"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on the ducks and geese",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1948",
+   "tipo": "genero",
+   "nombre": "Aythya erythrophthalma",
+   "carril": "Aythya",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "Charles Hellmayr y Boardman Conover",
+    "en": "Charles Hellmayr and Boardman Conover",
+    "pt": "Charles Hellmayr e Boardman Conover"
+   },
+   "decision": "1948",
+   "resumen": {
+    "es": "Hellmayr y Conover la dejan con los demás porrones, en *Aythya*. No prosperó.",
+    "en": "Hellmayr and Conover leave it with the other pochards, in *Aythya*. It did not catch on.",
+    "pt": "Hellmayr e Conover a deixam com os demais zarros, em *Aythya*. Não prosperou."
+   },
+   "detalle": {
+    "es": "*Aythya* es el mismo género que antes llamaban *Nyroca*: se lo cambió porque el nombre es más antiguo.",
+    "en": "*Aythya* is the same genus earlier called *Nyroca*: it was changed because the name is older.",
+    "pt": "*Aythya* é o mesmo gênero que antes chamavam de *Nyroca*: foi trocado porque o nome é mais antigo."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No explican por qué no aceptan *Netta*.",
+    "en": "They do not explain why they do not accept *Netta*.",
+    "pt": "Não explicam por que não aceitam *Netta*."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 366, 370-371",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 366, 370-371",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 366, 370-371"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Delacour & Mayr 1945, The Wilson Bulletin 57, p. 25",
+     "u": "https://archive.org/details/biostor-199532",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

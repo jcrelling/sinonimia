@@ -1,0 +1,383 @@
+{
+ "slug": "spatula-discors",
+ "nombre": "Spatula discors",
+ "otrosNombres": [
+  "Cyanopterus inornatus"
+ ],
+ "comunes": {
+  "en": "Blue-winged Teal",
+  "es": "Cerceta aliazul",
+  "es_AR": "Pato Media Luna",
+  "es_BO": "Pato Ala Azul",
+  "es_CL": "Pato de alas azules",
+  "es_CR": "Cerceta Aliazul",
+  "es_CU": "Pato de la Florida",
+  "es_DO": "Pato de la Florida",
+  "es_EC": "Cerceta Aliazul",
+  "es_ES": "Cerceta aliazul",
+  "es_HN": "Yaguasa Ala Azul",
+  "es_MX": "Cerceta Alas Azules",
+  "es_PA": "Cerceta Aliazul",
+  "es_PE": "Pato de Ala Azul",
+  "es_PR": "Pato Zarcel",
+  "es_PY": "Pato media luna",
+  "es_UY": "Pato Media Luna",
+  "es_VE": "Barraquete Aliazul",
+  "pt_BR": "marreca-de-asa-azul",
+  "pt_PT": "Marreca-d'asa-azul",
+  "fr": "Sarcelle à ailes bleues",
+  "de": "Blauflügelente",
+  "it": "Marzaiola americana"
+ },
+ "familia": "Anatidae",
+ "imagen": "spatula-discors.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Spatula",
+  "Anas",
+  "Querquedula",
+  "Cyanopterus"
+ ],
+ "cambios": [
+  {
+   "anio": "1766",
+   "tipo": "original",
+   "nombre": "Anas discors",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "Carlos Linneo",
+    "en": "Carl Linnaeus",
+    "pt": "Carlos Lineu"
+   },
+   "decision": "1766",
+   "resumen": {
+    "es": "Linneo la nombra a partir de láminas y descripciones de otros autores, sobre todo las de Mark Catesby, y da como lugar Norteamérica.",
+    "en": "Linnaeus names it from plates and descriptions by other authors, above all Mark Catesby, and gives North America as its place.",
+    "pt": "Lineu a nomeia a partir de pranchas e descrições de outros autores, sobretudo as de Mark Catesby, e dá como lugar a América do Norte."
+   },
+   "detalle": {
+    "es": "Catesby había publicado al macho y a la hembra por separado, y Linneo los reúne. Destaca el celeste del ala y la franja blanca en la cara del macho.",
+    "en": "Catesby had published the male and the female separately, and Linnaeus brings them together. He highlights the blue in the wing and the white band on the male's face.",
+    "pt": "Catesby havia publicado o macho e a fêmea em separado, e Lineu os reúne. Destaca o azul da asa e a faixa branca na face do macho."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Linneo describe el ave, pero no explica el nombre.",
+    "en": "Linnaeus describes the bird but does not explain the name.",
+    "pt": "Lineu descreve a ave, mas não explica o nome."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Linneo 1766, Systema naturae, 12.ª ed., tomo 1, p. 205",
+      "en": "Linnaeus 1766, Systema naturae, 12th ed., vol. 1, p. 205",
+      "pt": "Lineu 1766, Systema naturae, 12.ª ed., tomo 1, p. 205"
+     },
+     "u": "https://archive.org/details/carolialinnequit11linn",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 333",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 333",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 333"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 299",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1824",
+   "tipo": "genero",
+   "nombre": "Querquedula discors",
+   "carril": "Querquedula",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "James Francis Stephens",
+   "decision": "1824",
+   "resumen": {
+    "es": "Pasa a *Querquedula*, un género de patos chicos. Es el nombre que todavía usaba Salvadori en 1895.",
+    "en": "It moves to *Querquedula*, a genus of small ducks. It is the name Salvadori was still using in 1895.",
+    "pt": "Passa para *Querquedula*, um gênero de patos pequenos. É o nome que Salvadori ainda usava em 1895."
+   },
+   "detalle": {
+    "es": "También lo usaron Sclater y Salvin en 1873. En 1847, Gosse describió a una hembra de Jamaica como *Cyanopterus inornatus*.",
+    "en": "Sclater and Salvin also used it in 1873. In 1847 Gosse described a female from Jamaica as *Cyanopterus inornatus*.",
+    "pt": "Sclater e Salvin também o usaram em 1873. Em 1847, Gosse descreveu uma fêmea da Jamaica como *Cyanopterus inornatus*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el libro de Stephens.",
+    "en": "We have not opened Stephens's book.",
+    "pt": "Não abrimos o livro de Stephens."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 299",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1873, Nomenclator avium neotropicalium, p. 129",
+     "u": "https://archive.org/details/Nomenclatoraviu00n",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 333",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 333",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 333"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Stephens 1824, General Zoology, vol. 12, parte 2, p. 149",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1838",
+   "tipo": "genero",
+   "nombre": "Cyanopterus discors",
+   "carril": "Cyanopterus",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Thomas Campbell Eyton",
+   "decision": "1838",
+   "resumen": {
+    "es": "Eyton crea un género para los patos de alas celestes. No prosperó.",
+    "en": "Eyton creates a genus for the blue-winged ducks. It did not catch on.",
+    "pt": "Eyton cria um gênero para os patos de asas azuis. Não prosperou."
+   },
+   "detalle": {
+    "es": "El nombre *Cyanopterus* ya se había usado en 1835, según Hellmayr y Conover.",
+    "en": "The name *Cyanopterus* had already been used in 1835, according to Hellmayr and Conover.",
+    "pt": "O nome *Cyanopterus* já havia sido usado em 1835, segundo Hellmayr e Conover."
+   },
+   "motivo": {
+    "es": "Los reúne por el celeste del ala y por la forma de la punta del pico.",
+    "en": "He groups them by the blue in the wing and the shape of the tip of the bill.",
+    "pt": "Reúne-os pelo azul da asa e pela forma da ponta do bico."
+   },
+   "docs": [
+    {
+     "t": "Eyton 1838, A Monograph on the Anatidae, p. 38-39, 131-132",
+     "u": "https://archive.org/details/monographonanati00eyto",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 333",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 333",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 333"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1886",
+   "tipo": "genero",
+   "nombre": "Anas discors",
+   "carril": "Anas",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "American Ornithologists' Union",
+   "decision": "1886",
+   "resumen": {
+    "es": "La primera lista oficial de aves de Norteamérica la pone en *Anas*. Otros autores siguen con *Querquedula*.",
+    "en": "The first official list of North American birds places it in *Anas*. Other authors continue with *Querquedula*.",
+    "pt": "A primeira lista oficial de aves da América do Norte a põe em *Anas*. Outros autores continuam com *Querquedula*."
+   },
+   "detalle": {
+    "es": "Conserva *Querquedula* como una división dentro de *Anas*.",
+    "en": "It keeps *Querquedula* as a division within *Anas*.",
+    "pt": "Conserva *Querquedula* como uma divisão dentro de *Anas*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La lista no explica el cambio en la parte que leímos.",
+    "en": "The list does not explain the change in the part we read.",
+    "pt": "A lista não explica a mudança na parte que lemos."
+   },
+   "docs": [
+    {
+     "t": "American Ornithologists' Union 1886, The Code of Nomenclature and Check-list of North American Birds, p. 116",
+     "u": "https://archive.org/details/codeofnomenclatu00amer",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 299",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1923",
+   "tipo": "genero",
+   "nombre": "Anas discors",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "John C. Phillips",
+   "decision": "1923",
+   "resumen": {
+    "es": "Phillips la pone en *Anas*, el género grande de los patos, donde queda durante noventa años.",
+    "en": "Phillips places it in *Anas*, the large duck genus, where it stays for ninety years.",
+    "pt": "Phillips a põe em *Anas*, o grande gênero dos patos, onde fica por noventa anos."
+   },
+   "detalle": {
+    "es": "Phillips notaba su parecido con los patos cuchara, pero le parecía exagerado juntarlos en un mismo género. Peters la dejó en *Anas* en 1931. En 1945, Delacour y Mayr sumaron también a los patos cuchara. Hellmayr y Conover volvieron a *Querquedula* en 1948. Según Delacour y Mayr, la idea de reunir a los patos de río en un solo *Anas* fue de Hartert.",
+    "en": "Phillips noted its resemblance to the shovelers but thought it excessive to put them in the same genus. Peters left it in *Anas* in 1931. In 1945 Delacour and Mayr added the shovelers too. Hellmayr and Conover returned to *Querquedula* in 1948. According to Delacour and Mayr, the idea of bringing the river ducks together in a single *Anas* was Hartert's.",
+    "pt": "Phillips notava sua semelhança com os patos-colhereiros, mas achava exagerado juntá-los em um mesmo gênero. Peters a deixou em *Anas* em 1931. Em 1945, Delacour e Mayr incluíram também os patos-colhereiros. Hellmayr e Conover voltaram a *Querquedula* em 1948. Segundo Delacour e Mayr, a ideia de reunir os patos de rio em um só *Anas* foi de Hartert."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Phillips no explica por qué deja *Querquedula* en la parte que leímos.",
+    "en": "Phillips does not explain why he abandons *Querquedula* in the part we read.",
+    "pt": "Phillips não explica por que deixa *Querquedula* na parte que lemos."
+   },
+   "docs": [
+    {
+     "t": "Phillips 1923, A Natural History of the Ducks, vol. 2, p. 373-380",
+     "u": "https://archive.org/details/naturalhistoryof02phil",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 162",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": "Delacour & Mayr 1945, The Wilson Bulletin 57, p. 17, 22, 39",
+     "u": "https://archive.org/details/biostor-199532",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 333",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 333",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 333"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2013",
+   "tipo": "genero",
+   "nombre": "Spatula discors",
+   "carril": "Spatula",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "Edward Dickinson y J. V. Remsen",
+    "en": "Edward Dickinson and J. V. Remsen",
+    "pt": "Edward Dickinson e J. V. Remsen"
+   },
+   "decision": "2013",
+   "entrada": {
+    "es": "eBird/Clements v2017, agosto de 2017",
+    "en": "eBird/Clements v2017, August 2017",
+    "pt": "eBird/Clements v2017, agosto de 2017"
+   },
+   "resumen": {
+    "es": "El ADN muestra que los patos de *Anas* no formaban un solo grupo, y el género se divide. Esta especie queda en *Spatula*, el nombre que tiene hoy.",
+    "en": "DNA shows that the ducks in *Anas* did not form a single group, and the genus is divided. This species is placed in *Spatula*, the name it has today.",
+    "pt": "O DNA mostra que os patos de *Anas* não formavam um só grupo, e o gênero é dividido. Esta espécie fica em *Spatula*, o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "Es la cuarta edición de Howard y Moore; consultamos su versión en línea. El comité de Norteamérica (NACC) dividió *Anas* en 2017, y Clements lo hizo en agosto de ese año, de acuerdo con el NACC. El SACC aprobó el cambio el 21 de junio de 2018 (propuesta 787). AviList usa el mismo nombre. Así quedó, casi un siglo después, en el mismo género que los patos cuchara.",
+    "en": "This is the fourth edition of Howard and Moore; we consulted its online version. The North American committee (NACC) divided *Anas* in 2017, and Clements did so in August of that year, in accord with NACC. SACC approved the change on June 21, 2018 (proposal 787). AviList uses the same name. Thus, almost a century later, it ended up in the same genus as the shovelers.",
+    "pt": "É a quarta edição de Howard e Moore; consultamos sua versão on-line. O comitê da América do Norte (NACC) dividiu *Anas* em 2017, e o Clements o fez em agosto desse ano, de acordo com o NACC. O SACC aprovou a mudança em 21 de junho de 2018 (proposta 787). O AviList usa o mesmo nome. Assim ficou, quase um século depois, no mesmo gênero que os patos-colhereiros."
+   },
+   "motivo": {
+    "es": "Howard y Moore remite a las distancias genéticas de un estudio de Gonzalez y otros, de 2009. La propuesta del SACC lo explica: según ese estudio, para dejar a estas especies en *Anas* habría que sumar también a los quetros y a otros patos sudamericanos muy distintos.",
+    "en": "Howard and Moore refers to the genetic distances in a 2009 study by Gonzalez and others. The SACC proposal explains it: according to that study, keeping these species in *Anas* would also require adding the steamer-ducks and other very different South American ducks.",
+    "pt": "Howard e Moore remete às distâncias genéticas de um estudo de Gonzalez e outros, de 2009. A proposta do SACC explica: segundo esse estudo, para manter estas espécies em *Anas* seria preciso incluir também os patos-vapor e outros patos sul-americanos muito diferentes."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "The Howard & Moore Complete Checklist of the Birds of the World, 4.ª ed., versión en línea: Anatidae",
+      "en": "The Howard & Moore Complete Checklist of the Birds of the World, 4th ed., online version: Anatidae",
+      "pt": "The Howard & Moore Complete Checklist of the Birds of the World, 4.ª ed., versão on-line: Anatidae"
+     },
+     "u": "https://www.aviansystematics.org/checklist?viewfamilies=14",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de agosto de 2017",
+      "en": "Clements, corrections of August 2017",
+      "pt": "Clements, correções de agosto de 2017"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/august-2017/updates-corrections-august-2017/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 787",
+      "en": "SACC, proposal 787",
+      "pt": "SACC, proposta 787"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop787.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on the ducks and geese",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Chesser et al. 2017, The Auk 134: 751-773",
+     "u": "https://doi.org/10.1642/AUK-17-72.1",
+     "v": false
+    },
+    {
+     "t": "Gonzalez, Düttmann & Wink 2009, Journal of Zoology 279: 310-318",
+     "u": "https://doi.org/10.1111/j.1469-7998.2009.00622.x",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

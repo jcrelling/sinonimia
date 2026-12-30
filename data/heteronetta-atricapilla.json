@@ -1,0 +1,273 @@
+{
+ "slug": "heteronetta-atricapilla",
+ "nombre": "Heteronetta atricapilla",
+ "otrosNombres": [
+  "Anas nigriceps",
+  "Fuligula melanocephala",
+  "Nyroca melanocephala"
+ ],
+ "comunes": {
+  "en": "Black-headed Duck",
+  "es": "Pato rinconero",
+  "es_AR": "Pato Cabeza Negra",
+  "es_BO": "Pato Cabeza Negra",
+  "es_CL": "Pato rinconero",
+  "es_EC": "Pato rinconero",
+  "es_ES": "Pato rinconero",
+  "es_MX": "Pato rinconero",
+  "es_PY": "Pato cabeza negra",
+  "es_UY": "Pato Cabeza Negra",
+  "pt_BR": "marreca-de-cabeça-preta",
+  "pt_PT": "Marreca-de-cabeça-preta",
+  "fr": "Hétéronette à tête noire",
+  "de": "Kuckucksente"
+ },
+ "familia": "Anatidae",
+ "imagen": "heteronetta-atricapilla.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Heteronetta",
+  "Anas"
+ ],
+ "cambios": [
+  {
+   "anio": "1816",
+   "tipo": "original",
+   "nombre": "Anas melanocephala",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Louis Pierre Vieillot",
+   "decision": "1816",
+   "resumen": {
+    "es": "Vieillot le pone nombre científico al «pato cabeza negra» que Azara había descrito en Buenos Aires.",
+    "en": "Vieillot gives a scientific name to the \"black-headed duck\" Azara had described from Buenos Aires.",
+    "pt": "Vieillot dá nome científico ao «pato de cabeça preta» que Azara havia descrito em Buenos Aires."
+   },
+   "detalle": {
+    "es": "Es el n.º 438 de Azara. Ese nombre ya lo había usado Gmelin en 1789 para otra ave, así que no servía. Por eso AviList toma como descripción original la de Merrem, de 1841.",
+    "en": "It is Azara's no. 438. Gmelin had already used that name in 1789 for another bird, so it could not be kept. That is why AviList takes Merrem's, of 1841, as the original description.",
+    "pt": "É o n.º 438 de Azara. Gmelin já havia usado esse nome em 1789 para outra ave, então não servia. Por isso o AviList toma como descrição original a de Merrem, de 1841."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Vieillot describe el ave, pero no dice por qué eligió el nombre.",
+    "en": "Vieillot describes the bird but does not say why he chose the name.",
+    "pt": "Vieillot descreve a ave, mas não diz por que escolheu o nome."
+   },
+   "docs": [
+    {
+     "t": "Vieillot 1816, Nouveau dictionnaire d'histoire naturelle, nueva ed., tomo 5, p. 163",
+     "u": "https://archive.org/details/b33488022_0005",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 364",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 364",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 364"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 501",
+      "en": "Check-list of Birds of the World, vol. 1, 2nd ed., 1979, p. 501",
+      "pt": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 501"
+     },
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1841",
+   "tipo": "sinonimo",
+   "nombre": "Anas atricapilla",
+   "carril": "Anas",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Blasius Merrem",
+   "decision": "1841",
+   "resumen": {
+    "es": "Merrem le pone otro nombre a la misma ave de Azara. Medio siglo después sería el definitivo.",
+    "en": "Merrem gives another name to the same bird of Azara's. Half a century later it would become the lasting one.",
+    "pt": "Merrem dá outro nome à mesma ave de Azara. Meio século depois seria o definitivo."
+   },
+   "detalle": {
+    "es": "La mayoría de los autores que cita Salvadori siguió con *melanocephala*. En 1854, Lichtenstein sumó otro nombre, *Anas nigriceps*.",
+    "en": "Most of the authors Salvadori cites kept using *melanocephala*. In 1854 Lichtenstein added another name, *Anas nigriceps*.",
+    "pt": "A maioria dos autores que Salvadori cita continuou com *melanocephala*. Em 1854, Lichtenstein somou outro nome, *Anas nigriceps*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el texto de Merrem.",
+    "en": "We have not opened Merrem's text.",
+    "pt": "Não abrimos o texto de Merrem."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 364",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 364",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 364"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 325",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Merrem 1841, en Ersch & Gruber, Allgemeine Encyclopädie der Wissenschaften und Künste, sección 1, tomo 35, p. 26",
+     "u": "https://gdz.sub.uni-goettingen.de/id/PPN351177612",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1866",
+   "tipo": "genero",
+   "nombre": "Heteronetta melanocephala",
+   "carril": "Heteronetta",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Tommaso Salvadori",
+   "decision": "1866",
+   "resumen": {
+    "es": "Salvadori le crea un género propio, *Heteronetta*. Sigue siendo la única especie que lo integra.",
+    "en": "Salvadori creates a genus of its own for it, *Heteronetta*. It is still the only species in it.",
+    "pt": "Salvadori cria para ela um gênero próprio, *Heteronetta*. Continua sendo a única espécie que o integra."
+   },
+   "detalle": {
+    "es": "Otras listas fechan el trabajo en 1865. En 1866, Schlegel la puso en *Fuligula*, y en 1869 Eyton la pasó a *Nyroca*.",
+    "en": "Other lists date the paper to 1865. In 1866 Schlegel placed it in *Fuligula*, and in 1869 Eyton moved it to *Nyroca*.",
+    "pt": "Outras listas datam o trabalho de 1865. Em 1866, Schlegel a pôs em *Fuligula*, e em 1869 Eyton a passou para *Nyroca*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el trabajo de Salvadori.",
+    "en": "We have not opened Salvadori's paper.",
+    "pt": "Não abrimos o trabalho de Salvadori."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 325",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 364",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 364",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 364"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos del género",
+      "en": "AviList v2026, explorer: genus data",
+      "pt": "AviList v2026, explorador: dados do gênero"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1866, Atti della Società Italiana di Scienze Naturali 8, p. 374",
+     "u": "https://www.biodiversitylibrary.org/item/40862#page/384/mode/1up",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1895",
+   "tipo": "sinonimo",
+   "nombre": "Heteronetta atricapilla",
+   "carril": "Heteronetta",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Tommaso Salvadori",
+   "decision": "1895",
+   "resumen": {
+    "es": "Salvadori recupera el nombre de Merrem, porque el de Vieillot ya era de otra ave. Es el que lleva hoy.",
+    "en": "Salvadori brings back Merrem's name, because Vieillot's already belonged to another bird. It is the name used today.",
+    "pt": "Salvadori recupera o nome de Merrem, porque o de Vieillot já era de outra ave. É o que leva hoje."
+   },
+   "detalle": {
+    "es": "Seis años antes, Sclater y Hudson todavía la llamaban *Heteronetta melanocephala*. Delacour y Mayr la pusieron en 1945, como especie aberrante, entre los patos zambullidores, *Oxyura* y afines. El estudio de Livezey, de 1995, la confirmó como pariente de ese grupo.",
+    "en": "Six years earlier Sclater and Hudson were still calling it *Heteronetta melanocephala*. In 1945 Delacour and Mayr placed it, as an aberrant species, among the stiff-tailed ducks, *Oxyura* and allies. Livezey's 1995 study confirmed it as related to that group.",
+    "pt": "Seis anos antes, Sclater e Hudson ainda a chamavam de *Heteronetta melanocephala*. Delacour e Mayr a puseram em 1945, como espécie aberrante, entre os patos de cauda rígida, *Oxyura* e afins. O estudo de Livezey, de 1995, confirmou-a como parente desse grupo."
+   },
+   "motivo": {
+    "es": "Salvadori anota que el *Anas melanocephala* de Vieillot no es el de Gmelin, que era anterior y nombraba a otra ave.",
+    "en": "Salvadori notes that Vieillot's *Anas melanocephala* is not Gmelin's, which was earlier and named another bird.",
+    "pt": "Salvadori anota que o *Anas melanocephala* de Vieillot não é o de Gmelin, que era anterior e nomeava outra ave."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 325",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Sclater & Hudson 1889, Argentine Ornithology, vol. 2, p. 130",
+     "u": "https://archive.org/details/argentineornitho02sclarich",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 364",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 364",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 364"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Delacour & Mayr 1945, The Wilson Bulletin 57, p. 36, 42",
+     "u": "https://archive.org/details/biostor-199532",
+     "v": true
+    },
+    {
+     "t": "Livezey 1995, The Wilson Bulletin 107, p. 214, 218-219",
+     "u": "https://archive.org/details/biostor-200622",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

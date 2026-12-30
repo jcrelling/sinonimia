@@ -1,0 +1,312 @@
+{
+ "slug": "penelope-bridgesi",
+ "nombre": "Penelope bridgesi",
+ "comunes": {
+  "en": "Yungas Guan",
+  "es": "Pava de los yungas",
+  "es_AR": "Pava de Monte Yungueña",
+  "es_BO": "Pava Yungeña",
+  "es_EC": "Pava de Monte Yungueña",
+  "es_ES": "Pava de los yungas",
+  "es_MX": "Pava de los yungas",
+  "es_PY": "Pava de los yungas",
+  "es_UY": "Pava de Monte Yungueña",
+  "fr": "Pénélope des yungas",
+  "de": "Yungasguan"
+ },
+ "familia": "Cracidae",
+ "imagen": "penelope-bridgesi.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "P. bridgesi",
+  "P. obscura"
+ ],
+ "cambios": [
+  {
+   "anio": "1860",
+   "tipo": "original",
+   "nombre": "Penelope bridgesi",
+   "carril": "P. bridgesi",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "George Robert Gray",
+   "decision": "1860",
+   "resumen": {
+    "es": "Gray la describe con un ave de Bolivia del Museo Británico. El nombre recuerda a Thomas Bridges, que la consiguió.",
+    "en": "Gray describes it from a bird from Bolivia in the British Museum. The name recalls Thomas Bridges, who collected it.",
+    "pt": "Gray a descreve com uma ave da Bolívia do Museu Britânico. O nome lembra Thomas Bridges, que a coletou."
+   },
+   "detalle": {
+    "es": "Está en un resumen de todo el género *Penelope*, en el que Gray nombró cuatro especies nuevas. Destaca los bordes blancos en la frente, el pecho y las alas.",
+    "en": "It appears in a synopsis of the whole genus *Penelope*, in which Gray named four new species. He notes the white edges on the forehead, breast and wings.",
+    "pt": "Está em um resumo de todo o gênero *Penelope*, no qual Gray nomeou quatro espécies novas. Destaca as bordas brancas na testa, no peito e nas asas."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Gray da solo una descripción corta en latín, sin compararla con otras.",
+    "en": "Gray gives only a short Latin description, without comparing it with others.",
+    "pt": "Gray dá só uma descrição curta em latim, sem compará-la com outras."
+   },
+   "docs": [
+    {
+     "t": "Gray 1860, Proceedings of the Zoological Society of London 28, p. 270",
+     "u": "https://archive.org/details/lietuvostsrmoksl60liet",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1870, Proceedings of the Zoological Society of London, p. 510",
+     "u": "https://archive.org/details/biostor-99930",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 875",
+      "en": "SACC, proposal 875",
+      "pt": "SACC, proposta 875"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop875.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 140",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 140",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 140"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1870",
+   "tipo": "lump",
+   "nombre": "Penelope obscura",
+   "carril": "P. obscura",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Philip Sclater & Osbert Salvin",
+   "decision": "1870",
+   "hermanas": [
+    "Penelope obscura"
+   ],
+   "resumen": {
+    "es": "Sclater y Salvin comparan el ejemplar de Gray con aves del Paraguay y concluyen que es la misma especie, *Penelope obscura*.",
+    "en": "Sclater and Salvin compare Gray's specimen with birds from Paraguay and conclude that it is the same species, *Penelope obscura*.",
+    "pt": "Sclater e Salvin comparam o exemplar de Gray com aves do Paraguai e concluem que é a mesma espécie, *Penelope obscura*."
+   },
+   "detalle": {
+    "es": "El estudio de 2018 y la propuesta 875 del SACC atribuyen la unión a Ogilvie-Grant, en 1893, pero Sclater y Salvin ya la habían publicado 23 años antes.",
+    "en": "The 2018 study and SACC proposal 875 attribute the merger to Ogilvie-Grant, in 1893, but Sclater and Salvin had already published it 23 years earlier.",
+    "pt": "O estudo de 2018 e a proposta 875 do SACC atribuem a união a Ogilvie-Grant, em 1893, mas Sclater e Salvin já a haviam publicado 23 anos antes."
+   },
+   "motivo": {
+    "es": "Tenían cuatro ejemplares de los ríos Bermejo y Paraguay. Al verlos junto a los de Gray notaron que los bordes blancos de la cabeza varían mucho, y que Gray se había apoyado demasiado en ese rasgo.",
+    "en": "They had four specimens from the Bermejo and Paraguay rivers. On seeing them beside Gray's they noticed that the white edges on the head vary a lot, and that Gray had relied too heavily on that feature.",
+    "pt": "Tinham quatro exemplares dos rios Bermejo e Paraguai. Ao vê-los junto aos de Gray, notaram que as bordas brancas da cabeça variam muito e que Gray havia se apoiado demais nesse traço."
+   },
+   "docs": [
+    {
+     "t": "Sclater & Salvin 1870, Proceedings of the Zoological Society of London, p. 510, 525",
+     "u": "https://archive.org/details/biostor-99930",
+     "v": true
+    },
+    {
+     "t": "Ogilvie-Grant 1893, Catalogue of the Birds in the British Museum, vol. 22, p. 497",
+     "u": "https://archive.org/details/catalogueofbirds22brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 140",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 140",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 140"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 875",
+      "en": "SACC, proposal 875",
+      "pt": "SACC, proposta 875"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop875.htm",
+     "v": true
+    },
+    {
+     "t": "Evangelista-Vargas & Silveira 2018, Zoologia 35: e12993",
+     "u": "https://doi.org/10.3897/zoologia.35.e12993",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1909",
+   "tipo": "revision",
+   "nombre": "Penelope obscura",
+   "carril": "P. obscura",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "Ernst Hartert y Santiago Venturi",
+    "en": "Ernst Hartert and Santiago Venturi",
+    "pt": "Ernst Hartert e Santiago Venturi"
+   },
+   "decision": "1909",
+   "resumen": {
+    "es": "Con aves de Tucumán, Hartert y Venturi muestran que es bien distinta de las del este. La reconocen como subespecie, no como especie.",
+    "en": "With birds from Tucumán, Hartert and Venturi show that it is quite distinct from the eastern birds. They recognize it as a subspecies, not a species.",
+    "pt": "Com aves de Tucumán, Hartert e Venturi mostram que é bem distinta das do leste. Reconhecem-na como subespécie, não como espécie."
+   },
+   "detalle": {
+    "es": "La llaman *Penelope obscura bridgesi*. Así quedó durante más de un siglo en las listas de Peters, Hellmayr y Conover, y Vaurie.",
+    "en": "They call it *Penelope obscura bridgesi*. It stayed that way for more than a century, in the lists of Peters, Hellmayr and Conover, and Vaurie.",
+    "pt": "Chamam-na de *Penelope obscura bridgesi*. Assim ficou por mais de um século, nas listas de Peters, Hellmayr e Conover, e Vaurie."
+   },
+   "motivo": {
+    "es": "Los bordes blancos de las alas son mucho más anchos, y las plumas de la frente tienen bordes anchos, de un gris claro.",
+    "en": "The white edges on the wings are much broader, and the forehead feathers have broad pale gray edges.",
+    "pt": "As bordas brancas das asas são muito mais largas, e as penas da testa têm bordas cinza-claras largas."
+   },
+   "docs": [
+    {
+     "t": "Hartert & Venturi 1909, Novitates Zoologicae 16, p. 263",
+     "u": "https://archive.org/details/biostor-85132",
+     "v": true
+    },
+    {
+     "t": "Peters 1934, Check-list of Birds of the World, vol. 2, p. 15",
+     "u": "https://archive.org/details/checklistofbirds21934pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 140-141",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 140-141",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 140-141"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Vaurie 1966, American Museum Novitates 2250, p. 1",
+     "u": "https://archive.org/details/systematicnotes2250vaur",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2018",
+   "tipo": "split",
+   "nombre": "Penelope bridgesi",
+   "carril": "P. bridgesi",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "Oscar Evangelista-Vargas y Luís Fábio Silveira",
+    "en": "Oscar Evangelista-Vargas and Luís Fábio Silveira",
+    "pt": "Oscar Evangelista-Vargas e Luís Fábio Silveira"
+   },
+   "decision": {
+    "es": "Publicado en 2018. El SACC lo aprobó el 13 de diciembre de 2020",
+    "en": "Published in 2018. SACC approved it on December 13, 2020",
+    "pt": "Publicado em 2018. O SACC o aprovou em 13 de dezembro de 2020"
+   },
+   "entrada": {
+    "es": "eBird/Clements v2021, 24 de agosto de 2021",
+    "en": "eBird/Clements v2021, August 24, 2021",
+    "pt": "eBird/Clements v2021, 24 de agosto de 2021"
+   },
+   "hermanas": [
+    "Penelope obscura"
+   ],
+   "resumen": {
+    "es": "Un estudio con ejemplares de museo la separa de *Penelope obscura*. Recupera el nombre de Gray, que es el que tiene hoy.",
+    "en": "A study of museum specimens separates it from *Penelope obscura*. It regains Gray's name, the one it has today.",
+    "pt": "Um estudo com exemplares de museu a separa de *Penelope obscura*. Recupera o nome de Gray, que é o que tem hoje."
+   },
+   "detalle": {
+    "es": "Mark Pearman y Nacho Areta llevaron el caso al SACC con la propuesta 875, que sumó diferencias en la voz y más datos de tamaño. Se aprobó; un miembro dijo que era reparar un error histórico. El SACC señala que nadie había publicado razones para mantenerlas unidas.",
+    "en": "Mark Pearman and Nacho Areta took the case to SACC in proposal 875, which added differences in voice and further size data. It passed; one member described it as repairing a historical mistake. SACC notes that no one had published reasons for keeping them together.",
+    "pt": "Mark Pearman e Nacho Areta levaram o caso ao SACC com a proposta 875, que somou diferenças na voz e mais dados de tamanho. Foi aprovada; um membro a descreveu como a correção de um erro histórico. O SACC assinala que ninguém havia publicado razões para mantê-las unidas."
+   },
+   "motivo": {
+    "es": "Compararon 104 ejemplares, algunos solo por fotos. *Bridgesi* es castaña, sin el tono verdoso de *obscura*, y tiene bordes blancos anchos en las alas. Las dos viven aisladas: una en las Yungas y la otra en el este del continente.",
+    "en": "They compared 104 specimens, some only from photographs. *Bridgesi* is chestnut, without the greenish tone of *obscura*, and has broad white edges on the wings. The two are isolated: one in the Yungas and the other in the east of the continent.",
+    "pt": "Compararam 104 exemplares, alguns só por fotos. *Bridgesi* é castanha, sem o tom esverdeado de *obscura*, e tem bordas brancas largas nas asas. As duas vivem isoladas: uma nas Yungas e a outra no leste do continente."
+   },
+   "docs": [
+    {
+     "t": "Evangelista-Vargas & Silveira 2018, Zoologia 35: e12993",
+     "u": "https://doi.org/10.3897/zoologia.35.e12993",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 875",
+      "en": "SACC, proposal 875",
+      "pt": "SACC, proposta 875"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop875.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, listado de propuestas",
+      "en": "SACC, list of proposals",
+      "pt": "SACC, lista de propostas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCproproster.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los crácidos",
+      "en": "SACC, baseline list, notes on the guans and curassows",
+      "pt": "SACC, lista base, notas sobre os cracídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "eBird, informe de la actualización de 2021",
+      "en": "eBird, 2021 update report",
+      "pt": "eBird, relatório da atualização de 2021"
+     },
+     "u": "https://science.ebird.org/use-ebird-data/the-ebird-taxonomy/2021-ebird-taxonomy-update",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, resumen de agosto de 2021",
+      "en": "Clements, overview of August 2021",
+      "pt": "Clements, resumo de agosto de 2021"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/august-2021/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,378 @@
+{
+ "slug": "anas-georgica",
+ "nombre": "Anas georgica",
+ "otrosNombres": [
+  "Anas spinicauda",
+  "Dafila spinicauda",
+  "Paecilonitta spinicauda",
+  "Anas oxyura",
+  "Dafila georgica",
+  "Dafila niceforoi",
+  "Tadorna georgica"
+ ],
+ "comunes": {
+  "en": "Yellow-billed Pintail",
+  "es": "Ánade maicero",
+  "es_AR": "Pato Maicero",
+  "es_BO": "Pato Jergón",
+  "es_CL": "Pato jergón grande",
+  "es_EC": "Ánade Piquiamarillo",
+  "es_ES": "Ánade maicero",
+  "es_MX": "Ánade maicero",
+  "es_PE": "Pato Jergón",
+  "es_PY": "Pato maicero",
+  "es_UY": "Pato Maicero",
+  "pt_BR": "marreca-parda",
+  "pt_PT": "Marreca-parda",
+  "fr": "Canard à queue pointue",
+  "de": "Spitzschwanzente"
+ },
+ "familia": "Anatidae",
+ "imagen": "anas-georgica.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Anas",
+  "Nettion",
+  "Querquedula"
+ ],
+ "cambios": [
+  {
+   "anio": "1789",
+   "tipo": "original",
+   "nombre": "Anas georgica",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Johann Friedrich Gmelin",
+   "decision": "1789",
+   "resumen": {
+    "es": "Gmelin nombra a un pato de las islas Georgias del Sur. El del continente todavía no tenía nombre.",
+    "en": "Gmelin names a duck from the island of South Georgia. The mainland one still had no name.",
+    "pt": "Gmelin nomeia um pato das ilhas Geórgia do Sul. O do continente ainda não tinha nome."
+   },
+   "detalle": {
+    "es": "Se basó en el «Georgia Duck» que Latham había publicado en 1785.",
+    "en": "He relied on the “Georgia Duck” Latham had published in 1785.",
+    "pt": "Baseou-se no «Georgia Duck» que Latham havia publicado em 1785."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Gmelin da la descripción, pero no explica el nombre.",
+    "en": "Gmelin gives the description but does not explain the name.",
+    "pt": "Gmelin dá a descrição, mas não explica o nome."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Gmelin 1789, Systema naturae, 13.ª ed., tomo 1, parte 2, p. 516",
+      "en": "Gmelin 1789, Systema naturae, 13th ed., vol. 1, part 2, p. 516",
+      "pt": "Gmelin 1789, Systema naturae, 13.ª ed., tomo 1, parte 2, p. 516"
+     },
+     "u": "https://archive.org/details/mobot31753002832563",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 474",
+      "en": "Check-list of Birds of the World, vol. 1, 2nd ed., 1979, p. 474",
+      "pt": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 474"
+     },
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 264",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1888",
+   "tipo": "sinonimo",
+   "nombre": "Querquedula antarctica",
+   "carril": "Querquedula",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Jean Cabanis",
+   "decision": "1888",
+   "resumen": {
+    "es": "Cabanis describe otra vez al pato de las Georgias del Sur. No prosperó.",
+    "en": "Cabanis describes the South Georgia duck again. It did not catch on.",
+    "pt": "Cabanis descreve outra vez o pato da Geórgia do Sul. Não prosperou."
+   },
+   "detalle": {
+    "es": "En 1824, Stephens la había puesto en *Tadorna*, y en 1844 apareció en el libro póstumo de Forster como *Anas xanthorhyncha*.",
+    "en": "In 1824 Stephens had placed it in *Tadorna*, and in 1844 it appeared in Forster's posthumous book as *Anas xanthorhyncha*.",
+    "pt": "Em 1824, Stephens a havia posto em *Tadorna*, e em 1844 apareceu no livro póstumo de Forster como *Anas xanthorhyncha*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el trabajo de Cabanis.",
+    "en": "We have not opened Cabanis's paper.",
+    "pt": "Não abrimos o trabalho de Cabanis."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 360",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 360",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 360"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 264",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Phillips 1923, A Natural History of the Ducks, vol. 2, p. 281",
+     "u": "https://archive.org/details/naturalhistoryof02phil",
+     "v": true
+    },
+    {
+     "t": "Cabanis 1888, Journal für Ornithologie 36, p. 118",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1895",
+   "tipo": "genero",
+   "nombre": "Nettion georgicum",
+   "carril": "Nettion",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Tommaso Salvadori",
+   "decision": "1895",
+   "resumen": {
+    "es": "Salvadori la pasa a *Nettion*, un género de patos chicos.",
+    "en": "Salvadori moves it to *Nettion*, a genus of small ducks.",
+    "pt": "Salvadori a passa para *Nettion*, um gênero de patos pequenos."
+   },
+   "detalle": {
+    "es": "En el mismo catálogo, el pato del continente está en otro género, como *Dafila spinicauda*.",
+    "en": "In the same catalogue the mainland duck is in another genus, as *Dafila spinicauda*.",
+    "pt": "No mesmo catálogo, o pato do continente está em outro gênero, como *Dafila spinicauda*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Salvadori no explica el cambio en la parte que leímos.",
+    "en": "Salvadori does not explain the change in the part we read.",
+    "pt": "Salvadori não explica a mudança na parte que lemos."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 264, 279",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 360-361",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 360-361",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 360-361"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1923",
+   "tipo": "genero",
+   "nombre": "Anas georgica",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "John C. Phillips",
+   "decision": "1923",
+   "resumen": {
+    "es": "Phillips la devuelve a *Anas*, el género grande de los patos.",
+    "en": "Phillips returns it to *Anas*, the large duck genus.",
+    "pt": "Phillips a devolve a *Anas*, o grande gênero dos patos."
+   },
+   "detalle": {
+    "es": "Nota que se parece al pato del continente, *Anas spinicauda*, pero más chica y más oscura. Los mantiene como dos especies, igual que Peters en 1931. Según Delacour y Mayr, la idea de reunir a los patos de río en un solo *Anas* fue de Hartert.",
+    "en": "He notes that it resembles the mainland duck, *Anas spinicauda*, but is smaller and darker. He keeps them as two species, as Peters did in 1931. According to Delacour and Mayr, the idea of bringing the river ducks together in a single *Anas* was Hartert's.",
+    "pt": "Nota que se parece com o pato do continente, *Anas spinicauda*, mas é menor e mais escura. Mantém-nos como duas espécies, assim como Peters em 1931. Segundo Delacour e Mayr, a ideia de reunir os patos de rio em um só *Anas* foi de Hartert."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Phillips no explica el cambio de género en la parte que leímos.",
+    "en": "Phillips does not explain the change of genus in the part we read.",
+    "pt": "Phillips não explica a mudança de gênero na parte que lemos."
+   },
+   "docs": [
+    {
+     "t": "Phillips 1923, A Natural History of the Ducks, vol. 2, p. 281, 330",
+     "u": "https://archive.org/details/naturalhistoryof02phil",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 166",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": "Delacour & Mayr 1945, The Wilson Bulletin 57, p. 17",
+     "u": "https://archive.org/details/biostor-199532",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1945",
+   "tipo": "lump",
+   "nombre": "Anas georgica",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Jean Delacour & Ernst Mayr",
+   "decision": "1945",
+   "hermanas": [
+    "Anas spinicauda"
+   ],
+   "resumen": {
+    "es": "Delacour y Mayr unen al pato de las islas con el del continente, *Anas spinicauda*. Queda el nombre más antiguo, así que el pato común de Sudamérica pasa a llamarse *georgica*.",
+    "en": "Delacour and Mayr unite the island duck with the mainland one, *Anas spinicauda*. The older name stands, so the common duck of South America comes to be called *georgica*.",
+    "pt": "Delacour e Mayr unem o pato das ilhas com o do continente, *Anas spinicauda*. Fica o nome mais antigo, de modo que o pato comum da América do Sul passa a se chamar *georgica*."
+   },
+   "detalle": {
+    "es": "Vieillot había nombrado *Anas spinicauda* en 1816, con el «Pato cola aguda» de Azara, de Buenos Aires. Desde 1856 también se la llamó *Dafila spinicauda*. El SACC le atribuye la unión a Meyer de Schauensee, en 1966, pero ya figura en este trabajo de 1945. El SACC y Howard y Moore dicen que nunca se publicaron las razones. Hellmayr y Conover las mantuvieron separadas en 1948.",
+    "en": "Vieillot had named *Anas spinicauda* in 1816, from Azara's “Pato cola aguda” of Buenos Aires. From 1856 it was also called *Dafila spinicauda*. SACC attributes the union to Meyer de Schauensee, in 1966, but it already appears in this 1945 paper. SACC and Howard and Moore say that the reasons were never published. Hellmayr and Conover kept them separate in 1948.",
+    "pt": "Vieillot havia nomeado *Anas spinicauda* em 1816, com o «Pato cola aguda» de Azara, de Buenos Aires. Desde 1856 também foi chamada de *Dafila spinicauda*. O SACC atribui a união a Meyer de Schauensee, em 1966, mas ela já figura neste trabalho de 1945. O SACC e Howard e Moore dizem que as razões nunca foram publicadas. Hellmayr e Conover as mantiveram separadas em 1948."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Solo dicen que el de las islas es muy similar, más chico y algo más oscuro. El SACC cree que hace falta una propuesta para revisarlo.",
+    "en": "They only say that the island duck is very similar, smaller and slightly darker. SACC believes a proposal is needed to review it.",
+    "pt": "Só dizem que o das ilhas é muito semelhante, menor e um pouco mais escuro. O SACC acredita que é preciso uma proposta para revisá-lo."
+   },
+   "docs": [
+    {
+     "t": "Delacour & Mayr 1945, The Wilson Bulletin 57, p. 19, 39",
+     "u": "https://archive.org/details/biostor-199532",
+     "v": true
+    },
+    {
+     "t": "Vieillot 1816, Nouveau dictionnaire d'histoire naturelle, nueva ed., tomo 5, p. 135",
+     "u": "https://archive.org/details/b33488022_0005",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 358-360",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 358-360",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 358-360"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 279",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on the ducks and geese",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "The Howard & Moore Complete Checklist of the Birds of the World, 4.ª ed., versión en línea: Anatidae",
+      "en": "The Howard & Moore Complete Checklist of the Birds of the World, 4th ed., online version: Anatidae",
+      "pt": "The Howard & Moore Complete Checklist of the Birds of the World, 4.ª ed., versão on-line: Anatidae"
+     },
+     "u": "https://www.aviansystematics.org/checklist?viewfamilies=14",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1966",
+   "tipo": "lump",
+   "nombre": "Anas georgica",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Rodolphe Meyer de Schauensee",
+   "decision": "1966",
+   "hermanas": [
+    "Anas niceforoi"
+   ],
+   "resumen": {
+    "es": "Se suma como subespecie un pato oscuro de los Andes de Colombia, descrito veinte años antes. Hoy está extinto.",
+    "en": "A dark duck from the Andes of Colombia, described twenty years earlier, is added as a subspecies. It is now extinct.",
+    "pt": "Soma-se como subespécie um pato escuro dos Andes da Colômbia, descrito vinte anos antes. Hoje está extinto."
+   },
+   "detalle": {
+    "es": "Wetmore y Borrero lo habían descrito como *Anas niceforoi* en 1946: creían que no se mezclaba con *spinicauda* y que tenía el pico más largo y de otra forma. La segunda edición de la lista de Peters, de 1979, también lo da como subespecie. AviList ubica su extinción hacia 1952.",
+    "en": "Wetmore and Borrero had described it as *Anas niceforoi* in 1946: they believed it did not intergrade with *spinicauda* and that its bill was longer and of a different shape. The second edition of Peters's list, from 1979, also gives it as a subspecies. AviList places its extinction around 1952.",
+    "pt": "Wetmore e Borrero o haviam descrito como *Anas niceforoi* em 1946: acreditavam que não se misturava com *spinicauda* e que tinha o bico mais longo e de outra forma. A segunda edição da lista de Peters, de 1979, também o dá como subespécie. O AviList situa sua extinção por volta de 1952."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el libro de Meyer de Schauensee.",
+    "en": "We have not opened Meyer de Schauensee's book.",
+    "pt": "Não abrimos o livro de Meyer de Schauensee."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on the ducks and geese",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": "Wetmore & Borrero 1946, Caldasia 4 (16), p. 67-71",
+     "u": "https://archive.org/details/caldasia-32572-32578",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 474",
+      "en": "Check-list of Birds of the World, vol. 1, 2nd ed., 1979, p. 474",
+      "pt": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 474"
+     },
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Meyer de Schauensee 1966, The Species of Birds of South America",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

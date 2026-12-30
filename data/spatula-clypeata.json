@@ -1,0 +1,396 @@
+{
+ "slug": "spatula-clypeata",
+ "nombre": "Spatula clypeata",
+ "otrosNombres": [
+  "Anas rufigaster"
+ ],
+ "comunes": {
+  "en": "Northern Shoveler",
+  "es": "Cuchara común",
+  "es_AR": "Pato Cuchara Boreal",
+  "es_BO": "Pato Cuchara Norteño",
+  "es_CL": "Pato cuchara boreal",
+  "es_CR": "Pato Cuchara",
+  "es_CU": "Pato Cuchareta",
+  "es_DO": "Pato Cuchareta",
+  "es_EC": "Pato Cuchara Norteño",
+  "es_ES": "Cuchara común",
+  "es_HN": "Pato Pico Espátula",
+  "es_MX": "Pato Cucharón Norteño",
+  "es_PA": "Pato Cuchara Norteño",
+  "es_PE": "Pato Cuchara Norteño",
+  "es_PR": "Pato Cuchareta",
+  "es_PY": "Cuchara común",
+  "es_UY": "Pato Cuchara Boreal",
+  "es_VE": "Pato Cuchareta",
+  "pt_BR": "pato-colhereiro",
+  "pt_PT": "Pato-colhereiro",
+  "fr": "Canard souchet",
+  "de": "Löffelente",
+  "it": "Mestolone"
+ },
+ "familia": "Anatidae",
+ "imagen": "spatula-clypeata.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Spatula",
+  "Anas",
+  "Rhynchaspis"
+ ],
+ "cambios": [
+  {
+   "anio": "1758",
+   "tipo": "original",
+   "nombre": "Anas clypeata",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "Carlos Linneo",
+    "en": "Carl Linnaeus",
+    "pt": "Carlos Lineu"
+   },
+   "decision": "1758",
+   "resumen": {
+    "es": "Linneo la incluye en la obra que da comienzo a los nombres científicos de los animales. La reconoce por la punta del pico, ancha y redondeada.",
+    "en": "Linnaeus includes it in the work that marks the start of animal scientific names. He recognizes it by the tip of the bill, broad and rounded.",
+    "pt": "Lineu a inclui na obra que dá início aos nomes científicos dos animais. Reconhece-a pela ponta do bico, larga e arredondada."
+   },
+   "detalle": {
+    "es": "Se apoya sobre todo en su propio libro de la fauna de Suecia. Da como lugar las costas de Europa, que después se restringieron al sur de Suecia.",
+    "en": "He relies mainly on his own book on the fauna of Sweden. He gives the coasts of Europe as its place, later restricted to southern Sweden.",
+    "pt": "Apoia-se sobretudo em seu próprio livro da fauna da Suécia. Dá como lugar as costas da Europa, depois restritas ao sul da Suécia."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Linneo describe el pico, pero no explica el nombre.",
+    "en": "Linnaeus describes the bill but does not explain the name.",
+    "pt": "Lineu descreve o bico, mas não explica o nome."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Linneo 1758, Systema naturae, 10.ª ed., tomo 1, p. 124-125",
+      "en": "Linnaeus 1758, Systema naturae, 10th ed., vol. 1, p. 124-125",
+      "pt": "Lineu 1758, Systema naturae, 10.ª ed., tomo 1, p. 124-125"
+     },
+     "u": "https://archive.org/details/mobot31753000798865",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 337",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 337",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 337"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 306",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1789",
+   "tipo": "sinonimo",
+   "nombre": "Anas mexicana",
+   "carril": "Anas",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Johann Friedrich Gmelin",
+   "decision": "1789",
+   "resumen": {
+    "es": "Gmelin trata como otra especie al pato cuchara de México. No prosperó.",
+    "en": "Gmelin treats the shoveler of Mexico as another species. It did not catch on.",
+    "pt": "Gmelin trata como outra espécie o pato-colhereiro do México. Não prosperou."
+   },
+   "detalle": {
+    "es": "Se basa en Brisson, que a su vez tomaba una descripción de Francisco Hernández. Latham había sumado otro nombre en 1787, *Anas rufigaster*.",
+    "en": "He relies on Brisson, who in turn drew on a description by Francisco Hernández. Latham had added another name in 1787, *Anas rufigaster*.",
+    "pt": "Baseia-se em Brisson, que por sua vez tomava uma descrição de Francisco Hernández. Latham havia acrescentado outro nome em 1787, *Anas rufigaster*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Gmelin copia la descripción, pero no dice por qué la separa.",
+    "en": "Gmelin copies the description but does not say why he separates it.",
+    "pt": "Gmelin copia a descrição, mas não diz por que a separa."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Gmelin 1789, Systema naturae, 13.ª ed., tomo 1, parte 2, p. 519",
+      "en": "Gmelin 1789, Systema naturae, 13th ed., vol. 1, part 2, p. 519",
+      "pt": "Gmelin 1789, Systema naturae, 13.ª ed., tomo 1, parte 2, p. 519"
+     },
+     "u": "https://archive.org/details/mobot31753002832563",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 337",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 337",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 337"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 307",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1822",
+   "tipo": "genero",
+   "nombre": "Spatula clypeata",
+   "carril": "Spatula",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Friedrich Boie",
+   "decision": "1822",
+   "resumen": {
+    "es": "Boie crea para ella el género *Spatula*. Se la llamó así durante más de un siglo.",
+    "en": "Boie creates the genus *Spatula* for it. It was called that for more than a century.",
+    "pt": "Boie cria para ela o gênero *Spatula*. Assim foi chamada por mais de um século."
+   },
+   "detalle": {
+    "es": "Es la única especie que cita en el género. Usaron ese nombre la primera lista oficial de Norteamérica, en 1886, Salvadori en 1895, Peters en 1931 y Hellmayr y Conover en 1948.",
+    "en": "It is the only species he cites in the genus. The name was used by the first official North American list, in 1886, Salvadori in 1895, Peters in 1931 and Hellmayr and Conover in 1948.",
+    "pt": "É a única espécie que cita no gênero. Usaram esse nome a primeira lista oficial da América do Norte, em 1886, Salvadori em 1895, Peters em 1931 e Hellmayr e Conover em 1948."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Es una lista de aves: no explica el género nuevo.",
+    "en": "It is a list of birds: it does not explain the new genus.",
+    "pt": "É uma lista de aves: não explica o gênero novo."
+   },
+   "docs": [
+    {
+     "t": "Boie 1822, Isis von Oken, col. 564",
+     "u": "https://archive.org/details/isisvonoken1822oken",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 337-338",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 337-338",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 337-338"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "American Ornithologists' Union 1886, The Code of Nomenclature and Check-list of North American Birds, p. 117",
+     "u": "https://archive.org/details/codeofnomenclatu00amer",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 306-307",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 169",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1838",
+   "tipo": "genero",
+   "nombre": "Rhynchaspis clypeata",
+   "carril": "Rhynchaspis",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Thomas Campbell Eyton",
+   "decision": "1838",
+   "resumen": {
+    "es": "Eyton usa otro género para los patos cuchara. No prosperó.",
+    "en": "Eyton uses another genus for the shovelers. It did not catch on.",
+    "pt": "Eyton usa outro gênero para os patos-colhereiros. Não prosperou."
+   },
+   "detalle": {
+    "es": "Stephens había publicado *Rhynchaspis* en 1824, dos años después de *Spatula*.",
+    "en": "Stephens had published *Rhynchaspis* in 1824, two years after *Spatula*.",
+    "pt": "Stephens havia publicado *Rhynchaspis* em 1824, dois anos depois de *Spatula*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Eyton no menciona *Spatula* en la parte que leímos.",
+    "en": "Eyton does not mention *Spatula* in the part we read.",
+    "pt": "Eyton não menciona *Spatula* na parte que lemos."
+   },
+   "docs": [
+    {
+     "t": "Eyton 1838, A Monograph on the Anatidae, p. 134-135",
+     "u": "https://archive.org/details/monographonanati00eyto",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 337",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 337",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 337"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1945",
+   "tipo": "genero",
+   "nombre": "Anas clypeata",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Jean Delacour & Ernst Mayr",
+   "decision": "1945",
+   "resumen": {
+    "es": "Delacour y Mayr eliminan *Spatula* y pasan los patos cuchara a *Anas*.",
+    "en": "Delacour and Mayr drop *Spatula* and move the shovelers to *Anas*.",
+    "pt": "Delacour e Mayr eliminam *Spatula* e passam os patos-colhereiros para *Anas*."
+   },
+   "detalle": {
+    "es": "La lista oficial de Norteamérica hizo el mismo cambio en 1973 y citó su trabajo. La segunda edición de la lista de Peters, de 1979, también usa *Anas clypeata*.",
+    "en": "The official North American list made the same change in 1973 and cited their paper. The second edition of Peters's list, from 1979, also uses *Anas clypeata*.",
+    "pt": "A lista oficial da América do Norte fez a mesma mudança em 1973 e citou o trabalho deles. A segunda edição da lista de Peters, de 1979, também usa *Anas clypeata*."
+   },
+   "motivo": {
+    "es": "Los patos cuchara y los patos chicos de alas celestes tienen el ala casi igual y se parecen en el cortejo y en la forma de comer. Lo que los separa es el tamaño del cuerpo y del pico, y para Delacour y Mayr la forma del pico engaña. Creían que los patos cuchara ni siquiera formaban un grupo natural.",
+    "en": "The shovelers and the small blue-winged ducks have almost the same wing and are alike in courtship and feeding. What separates them is the size of the body and bill, and for Delacour and Mayr bill shape is misleading. They believed the shovelers were not even a natural group.",
+    "pt": "Os patos-colhereiros e os patos pequenos de asas azuis têm a asa quase igual e se parecem no cortejo e na forma de comer. O que os separa é o tamanho do corpo e do bico, e para Delacour e Mayr a forma do bico engana. Acreditavam que os patos-colhereiros nem sequer formavam um grupo natural."
+   },
+   "docs": [
+    {
+     "t": "Delacour & Mayr 1945, The Wilson Bulletin 57, p. 17, 22, 39",
+     "u": "https://archive.org/details/biostor-199532",
+     "v": true
+    },
+    {
+     "t": "American Ornithologists' Union 1973, The Auk 90: 411-419",
+     "u": "https://digitalcommons.usf.edu/auk/vol90/iss2/17",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 460, 479",
+      "en": "Check-list of Birds of the World, vol. 1, 2nd ed., 1979, p. 460, 479",
+      "pt": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 460, 479"
+     },
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2013",
+   "tipo": "genero",
+   "nombre": "Spatula clypeata",
+   "carril": "Spatula",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "Edward Dickinson y J. V. Remsen",
+    "en": "Edward Dickinson and J. V. Remsen",
+    "pt": "Edward Dickinson e J. V. Remsen"
+   },
+   "decision": "2013",
+   "entrada": {
+    "es": "eBird/Clements v2017, agosto de 2017",
+    "en": "eBird/Clements v2017, August 2017",
+    "pt": "eBird/Clements v2017, agosto de 2017"
+   },
+   "resumen": {
+    "es": "El ADN muestra que los patos de *Anas* no formaban un solo grupo, y el género se divide. Esta especie queda en *Spatula*, el nombre que tiene hoy.",
+    "en": "DNA shows that the ducks in *Anas* did not form a single group, and the genus is divided. This species is placed in *Spatula*, the name it has today.",
+    "pt": "O DNA mostra que os patos de *Anas* não formavam um só grupo, e o gênero é dividido. Esta espécie fica em *Spatula*, o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "Es la cuarta edición de Howard y Moore; consultamos su versión en línea. El comité de Norteamérica (NACC) dividió *Anas* en 2017, y Clements lo hizo en agosto de ese año, de acuerdo con el NACC. El SACC aprobó el cambio el 21 de junio de 2018 (propuesta 787). AviList usa el mismo nombre. Es un regreso: ya había llevado ese nombre desde 1822 hasta mediados del siglo XX.",
+    "en": "This is the fourth edition of Howard and Moore; we consulted its online version. The North American committee (NACC) divided *Anas* in 2017, and Clements did so in August of that year, in accord with NACC. SACC approved the change on June 21, 2018 (proposal 787). AviList uses the same name. It is a return: it had already borne that name from 1822 until the mid-20th century.",
+    "pt": "É a quarta edição de Howard e Moore; consultamos sua versão on-line. O comitê da América do Norte (NACC) dividiu *Anas* em 2017, e o Clements o fez em agosto desse ano, de acordo com o NACC. O SACC aprovou a mudança em 21 de junho de 2018 (proposta 787). O AviList usa o mesmo nome. É um retorno: já havia levado esse nome desde 1822 até meados do século XX."
+   },
+   "motivo": {
+    "es": "Howard y Moore remite a las distancias genéticas de un estudio de Gonzalez y otros, de 2009. La propuesta del SACC lo explica: según ese estudio, para dejar a estas especies en *Anas* habría que sumar también a los quetros y a otros patos sudamericanos muy distintos.",
+    "en": "Howard and Moore refers to the genetic distances in a 2009 study by Gonzalez and others. The SACC proposal explains it: according to that study, keeping these species in *Anas* would also require adding the steamer-ducks and other very different South American ducks.",
+    "pt": "Howard e Moore remete às distâncias genéticas de um estudo de Gonzalez e outros, de 2009. A proposta do SACC explica: segundo esse estudo, para manter estas espécies em *Anas* seria preciso incluir também os patos-vapor e outros patos sul-americanos muito diferentes."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "The Howard & Moore Complete Checklist of the Birds of the World, 4.ª ed., versión en línea: Anatidae",
+      "en": "The Howard & Moore Complete Checklist of the Birds of the World, 4th ed., online version: Anatidae",
+      "pt": "The Howard & Moore Complete Checklist of the Birds of the World, 4.ª ed., versão on-line: Anatidae"
+     },
+     "u": "https://www.aviansystematics.org/checklist?viewfamilies=14",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de agosto de 2017",
+      "en": "Clements, corrections of August 2017",
+      "pt": "Clements, correções de agosto de 2017"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/august-2017/updates-corrections-august-2017/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 787",
+      "en": "SACC, proposal 787",
+      "pt": "SACC, proposta 787"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop787.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on the ducks and geese",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Chesser et al. 2017, The Auk 134: 751-773",
+     "u": "https://doi.org/10.1642/AUK-17-72.1",
+     "v": false
+    },
+    {
+     "t": "Gonzalez, Düttmann & Wink 2009, Journal of Zoology 279: 310-318",
+     "u": "https://doi.org/10.1111/j.1469-7998.2009.00622.x",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

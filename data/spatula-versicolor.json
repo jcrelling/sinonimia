@@ -1,0 +1,582 @@
+{
+ "slug": "spatula-versicolor",
+ "nombre": "Spatula versicolor",
+ "otrosNombres": [
+  "Anas muralis",
+  "Cyanopterus fretensis",
+  "Cyanopterus maculirostris",
+  "Querquedula maculirostris",
+  "Pterocyanea maculirostris"
+ ],
+ "comunes": {
+  "en": "Silver Teal",
+  "es": "Cerceta capuchina",
+  "es_AR": "Pato Capuchino",
+  "es_BO": "Pato Capuchino",
+  "es_CL": "Pato capuchino",
+  "es_EC": "Pato capuchino",
+  "es_ES": "Cerceta capuchina",
+  "es_MX": "Cerceta capuchina",
+  "es_PY": "Pato capuchino",
+  "es_UY": "Pato Capuchino",
+  "pt_BR": "marreca-cricri",
+  "pt_PT": "Marreca-cricri",
+  "fr": "Sarcelle bariolée",
+  "de": "Silberente",
+  "it": "Alzavola argentata"
+ },
+ "familia": "Anatidae",
+ "imagen": "spatula-versicolor.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Spatula",
+  "Anas",
+  "Querquedula",
+  "Punanetta"
+ ],
+ "cambios": [
+  {
+   "anio": "1816",
+   "tipo": "original",
+   "nombre": "Anas versicolor",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Louis Pierre Vieillot",
+   "decision": "1816",
+   "resumen": {
+    "es": "Vieillot le pone nombre científico al «Pato pico de tres colores» que Azara había descrito en el Paraguay.",
+    "en": "Vieillot gives a scientific name to the “Pato pico de tres colores” (three-colored-bill duck) that Azara had described in Paraguay.",
+    "pt": "Vieillot dá nome científico ao «Pato pico de tres colores» (pato de bico de três cores) que Azara havia descrito no Paraguai."
+   },
+   "detalle": {
+    "es": "Es el n.º 440 de Azara. En francés la llama «canard à bec versicolor»: describe el pico celeste, anaranjado cerca de las narinas y negro en la base y la punta.",
+    "en": "It is Azara's no. 440. In French he calls it “canard à bec versicolor”: he describes the bill as sky blue, orange near the nostrils and black at the base and tip.",
+    "pt": "É o n.º 440 de Azara. Em francês a chama de «canard à bec versicolor»: descreve o bico azul-celeste, alaranjado perto das narinas e preto na base e na ponta."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Vieillot describe el ave, pero no dice por qué eligió el nombre.",
+    "en": "Vieillot describes the bird but does not say why he chose the name.",
+    "pt": "Vieillot descreve a ave, mas não diz por que escolheu o nome."
+   },
+   "docs": [
+    {
+     "t": "Vieillot 1816, Nouveau dictionnaire d'histoire naturelle, nueva ed., tomo 5, p. 109-110",
+     "u": "https://archive.org/details/b33488022_0005",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 354",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 354",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 354"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 291",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1823",
+   "tipo": "sinonimo",
+   "nombre": "Anas maculirostris",
+   "carril": "Anas",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Hinrich Lichtenstein",
+   "decision": "1823",
+   "resumen": {
+    "es": "Lichtenstein la nombra de nuevo con aves de Montevideo. El nombre se siguió usando durante décadas.",
+    "en": "Lichtenstein names it again from birds from Montevideo. The name remained in use for decades.",
+    "pt": "Lichtenstein a nomeia de novo com aves de Montevidéu. O nome continuou em uso por décadas."
+   },
+   "detalle": {
+    "es": "Gray la llamó *Querquedula maculirostris* en 1844. En 1841, Merrem había agregado otro nombre, *Anas muralis*, también a partir de Azara.",
+    "en": "Gray called it *Querquedula maculirostris* in 1844. In 1841 Merrem had added another name, *Anas muralis*, also based on Azara.",
+    "pt": "Gray a chamou de *Querquedula maculirostris* em 1844. Em 1841, Merrem havia acrescentado outro nome, *Anas muralis*, também a partir de Azara."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el catálogo de Lichtenstein.",
+    "en": "We have not opened Lichtenstein's catalogue.",
+    "pt": "Não abrimos o catálogo de Lichtenstein."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 354",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 354",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 354"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 291",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Lichtenstein 1823, Verzeichniss der Doubletten des zoologischen Museums, p. 84",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1831",
+   "tipo": "sinonimo",
+   "nombre": "Anas fretensis",
+   "carril": "Anas",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Phillip Parker King",
+   "decision": "1831",
+   "resumen": {
+    "es": "King describe como otra especie a las aves del estrecho de Magallanes. Hoy son la subespecie del sur.",
+    "en": "King describes the birds of the Strait of Magellan as another species. Today they are the southern subspecies.",
+    "pt": "King descreve como outra espécie as aves do estreito de Magalhães. Hoje são a subespécie do sul."
+   },
+   "detalle": {
+    "es": "Eyton la pasó a *Cyanopterus* en 1838. Hellmayr y Conover cuentan que Wetmore, en 1926, y Morrison, en 1940, mostraron que las aves del sur son más oscuras y más grandes.",
+    "en": "Eyton moved it to *Cyanopterus* in 1838. Hellmayr and Conover report that Wetmore, in 1926, and Morrison, in 1940, showed that southern birds are darker and larger.",
+    "pt": "Eyton a passou para *Cyanopterus* em 1838. Hellmayr e Conover contam que Wetmore, em 1926, e Morrison, em 1940, mostraram que as aves do sul são mais escuras e maiores."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "King la describe sin compararla con la de Vieillot.",
+    "en": "King describes it without comparing it with Vieillot's.",
+    "pt": "King a descreve sem compará-la com a de Vieillot."
+   },
+   "docs": [
+    {
+     "t": "King 1831, Proceedings of the Committee of Science and Correspondence of the Zoological Society of London 1, p. 15-16",
+     "u": "https://archive.org/details/proceedingsofcom183032zool",
+     "v": true
+    },
+    {
+     "t": "Eyton 1838, A Monograph on the Anatidae, p. 131",
+     "u": "https://archive.org/details/monographonanati00eyto",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 354-355",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 354-355",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 354-355"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1856",
+   "tipo": "genero",
+   "nombre": "Querquedula versicolor",
+   "carril": "Querquedula",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "John Cassin",
+   "decision": "1856",
+   "resumen": {
+    "es": "Pasa a *Querquedula*, un género de patos chicos, con el nombre de Vieillot.",
+    "en": "It moves to *Querquedula*, a genus of small ducks, with Vieillot's name.",
+    "pt": "Passa para *Querquedula*, um gênero de patos pequenos, com o nome de Vieillot."
+   },
+   "detalle": {
+    "es": "Es el nombre que usaron Sclater y Salvin en 1873, Sclater y Hudson en 1889 y Salvadori en 1895.",
+    "en": "It is the name used by Sclater and Salvin in 1873, Sclater and Hudson in 1889 and Salvadori in 1895.",
+    "pt": "É o nome que usaram Sclater e Salvin em 1873, Sclater e Hudson em 1889 e Salvadori em 1895."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el trabajo de Cassin.",
+    "en": "We have not opened Cassin's paper.",
+    "pt": "Não abrimos o trabalho de Cassin."
+   },
+   "docs": [
+    {
+     "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 291",
+     "u": "https://archive.org/details/catalogueofbirds27brit",
+     "v": true
+    },
+    {
+     "t": "Phillips 1923, A Natural History of the Ducks, vol. 2, p. 402",
+     "u": "https://archive.org/details/naturalhistoryof02phil",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1873, Nomenclator avium neotropicalium, p. 129",
+     "u": "https://archive.org/details/Nomenclatoraviu00n",
+     "v": true
+    },
+    {
+     "t": "Sclater & Hudson 1889, Argentine Ornithology, vol. 2, p. 131",
+     "u": "https://archive.org/details/argentineornitho02sclarich",
+     "v": true
+    },
+    {
+     "t": "Cassin 1856, U.S. Naval Astronomical Expedition, vol. 2, p. 203",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1923",
+   "tipo": "genero",
+   "nombre": "Anas versicolor",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "John C. Phillips",
+   "decision": "1923",
+   "resumen": {
+    "es": "Phillips la devuelve a *Anas*, el género grande de los patos.",
+    "en": "Phillips returns it to *Anas*, the large duck genus.",
+    "pt": "Phillips a devolve a *Anas*, o grande gênero dos patos."
+   },
+   "detalle": {
+    "es": "En el mismo libro trata como especie aparte al pato puneño, *Anas puna*. Según Delacour y Mayr, la idea de reunir a los patos de río en un solo *Anas* fue de Hartert.",
+    "en": "In the same book he treats the Puna Teal, *Anas puna*, as a separate species. According to Delacour and Mayr, the idea of bringing the river ducks together in a single *Anas* was Hartert's.",
+    "pt": "No mesmo livro trata como espécie à parte a marreca da puna, *Anas puna*. Segundo Delacour e Mayr, a ideia de reunir os patos de rio em um só *Anas* foi de Hartert."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Phillips no explica el cambio de género en la parte que leímos.",
+    "en": "Phillips does not explain the change of genus in the part we read.",
+    "pt": "Phillips não explica a mudança de gênero na parte que lemos."
+   },
+   "docs": [
+    {
+     "t": "Phillips 1923, A Natural History of the Ducks, vol. 2, p. 402, 408",
+     "u": "https://archive.org/details/naturalhistoryof02phil",
+     "v": true
+    },
+    {
+     "t": "Delacour & Mayr 1945, The Wilson Bulletin 57, p. 17",
+     "u": "https://archive.org/details/biostor-199532",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1931",
+   "tipo": "lump",
+   "nombre": "Anas versicolor",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1931",
+   "hermanas": [
+    "Anas puna"
+   ],
+   "resumen": {
+    "es": "Peters suma como subespecie al pato puneño, de los Andes, que era una especie aparte.",
+    "en": "Peters adds the Puna Teal, from the Andes, as a subspecies; it had been a separate species.",
+    "pt": "Peters acrescenta como subespécie a marreca da puna, dos Andes, que era uma espécie à parte."
+   },
+   "detalle": {
+    "es": "Hellmayr hizo lo mismo en 1932, pero dentro de *Querquedula*.",
+    "en": "Hellmayr did the same in 1932, but within *Querquedula*.",
+    "pt": "Hellmayr fez o mesmo em 1932, mas dentro de *Querquedula*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La lista de Peters no explica por qué las une.",
+    "en": "Peters's list does not explain why it unites them.",
+    "pt": "A lista de Peters não explica por que as une."
+   },
+   "docs": [
+    {
+     "t": "Peters 1931, Check-list of Birds of the World, vol. 1, p. 165",
+     "u": "https://archive.org/details/checklistofbirds11931pete",
+     "v": true
+    },
+    {
+     "t": "Hellmayr 1932, The Birds of Chile, p. 330-331",
+     "u": "https://archive.org/details/birdsofchile191hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 356",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 356",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 356"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1948",
+   "tipo": "split",
+   "nombre": "Punanetta versicolor",
+   "carril": "Punanetta",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "Charles Hellmayr y Boardman Conover",
+    "en": "Charles Hellmayr and Boardman Conover",
+    "pt": "Charles Hellmayr e Boardman Conover"
+   },
+   "decision": "1948",
+   "hermanas": [
+    "Punanetta puna"
+   ],
+   "resumen": {
+    "es": "Hellmayr y Conover las vuelven a separar en dos especies y les dan un género propio, *Punanetta*.",
+    "en": "Hellmayr and Conover separate them again into two species and give them a genus of their own, *Punanetta*.",
+    "pt": "Hellmayr e Conover voltam a separá-las em duas espécies e lhes dão um gênero próprio, *Punanetta*."
+   },
+   "detalle": {
+    "es": "Alastair Morrison ya había dicho en 1939 que el ave del lago Junín, en Perú, no era una forma de la otra. Hellmayr y Conover ponen a las dos en *Punanetta*, un género que Bonaparte había creado en 1856, porque los pichones, la tráquea y el pico no son como los de los demás patos de *Querquedula*.",
+    "en": "Alastair Morrison had already said in 1939 that the bird of Lake Junín, in Peru, was not a form of the other. Hellmayr and Conover place both in *Punanetta*, a genus Bonaparte had created in 1856, because the downy young, the windpipe and the bill are not like those of the other ducks in *Querquedula*.",
+    "pt": "Alastair Morrison já havia dito em 1939 que a ave do lago Junín, no Peru, não era uma forma da outra. Hellmayr e Conover põem as duas em *Punanetta*, um gênero que Bonaparte havia criado em 1856, porque os filhotes, a traqueia e o bico não são como os dos outros patos de *Querquedula*."
+   },
+   "motivo": {
+    "es": "Las dos se diferencian en el color, y en la puneña el macho y la hembra tienen distinto plumaje, mientras que en la capuchina son iguales. También los pichones son diferentes.",
+    "en": "The two differ in color, and in the Puna Teal male and female have different plumage, whereas in the Silver Teal they are the same. The downy young also differ.",
+    "pt": "As duas se diferenciam na cor, e na da puna o macho e a fêmea têm plumagem distinta, enquanto na outra são iguais. Os filhotes também são diferentes."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 353-356",
+      "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, p. 353-356",
+      "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 353-356"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Morrison 1939, Ibis, p. 649",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1979",
+   "tipo": "lump",
+   "nombre": "Anas versicolor",
+   "carril": "Anas",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Paul A. Johnsgard",
+   "decision": "1979",
+   "hermanas": [
+    "Anas puna"
+   ],
+   "resumen": {
+    "es": "La segunda edición de la lista mundial de Peters vuelve a contar a las dos como una sola especie. Otras listas las mantienen separadas.",
+    "en": "The second edition of Peters's world list again counts the two as a single species. Other lists keep them separate.",
+    "pt": "A segunda edição da lista mundial de Peters volta a contar as duas como uma só espécie. Outras listas as mantêm separadas."
+   },
+   "detalle": {
+    "es": "Según el SACC, Meyer de Schauensee en 1970 y Blake en 1977 las trataban como dos especies. Carboneras en 1992 y Dickinson en 2003 las unieron.",
+    "en": "According to SACC, Meyer de Schauensee in 1970 and Blake in 1977 treated them as two species. Carboneras in 1992 and Dickinson in 2003 united them.",
+    "pt": "Segundo o SACC, Meyer de Schauensee em 1970 e Blake em 1977 as tratavam como duas espécies. Carboneras em 1992 e Dickinson em 2003 as uniram."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La lista no explica por qué las une.",
+    "en": "The list does not explain why it unites them.",
+    "pt": "A lista não explica por que as une."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 475-476",
+      "en": "Check-list of Birds of the World, vol. 1, 2nd ed., 1979, p. 475-476",
+      "pt": "Check-list of Birds of the World, vol. 1, 2.ª ed., 1979, p. 475-476"
+     },
+     "u": "https://archive.org/details/checklistofbirds12pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on the ducks and geese",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "antes de 2008",
+   "tipo": "genero",
+   "nombre": "Anas versicolor",
+   "carril": "Anas",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": {
+    "es": "No sabemos quién fue el primero",
+    "en": "We do not know who was first",
+    "pt": "Não sabemos quem foi o primeiro"
+   },
+   "decision": {
+    "es": "Sin fecha conocida",
+    "en": "Date unknown",
+    "pt": "Sem data conhecida"
+   },
+   "resumen": {
+    "es": "Vuelve a *Anas*, el género grande de los patos, como especie aparte.",
+    "en": "It returns to *Anas*, the large duck genus, as a separate species.",
+    "pt": "Volta a *Anas*, o grande gênero dos patos, como espécie à parte."
+   },
+   "detalle": {
+    "es": "Es el nombre que usaba el SACC en mayo de 2008, cuando se propuso unir de nuevo a las dos especies. Peters ya las había puesto en *Anas* en 1931, pero juntas.",
+    "en": "It is the name SACC was using in May 2008, when it was proposed to unite the two species again. Peters had already placed them in *Anas* in 1931, but together.",
+    "pt": "É o nome que o SACC usava em maio de 2008, quando se propôs unir de novo as duas espécies. Peters já as havia posto em *Anas* em 1931, mas juntas."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Falta ubicar quién las trató primero como dos especies dentro de *Anas* después de 1948, y por qué.",
+    "en": "It remains to be found who first treated them as two species within *Anas* after 1948, and why.",
+    "pt": "Falta localizar quem as tratou primeiro como duas espécies dentro de *Anas* depois de 1948, e por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 357",
+      "en": "SACC, proposal 357",
+      "pt": "SACC, proposta 357"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop357.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on the ducks and geese",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2013",
+   "tipo": "genero",
+   "nombre": "Spatula versicolor",
+   "carril": "Spatula",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "Edward Dickinson y J. V. Remsen",
+    "en": "Edward Dickinson and J. V. Remsen",
+    "pt": "Edward Dickinson e J. V. Remsen"
+   },
+   "decision": "2013",
+   "entrada": {
+    "es": "eBird/Clements v2017, agosto de 2017",
+    "en": "eBird/Clements v2017, August 2017",
+    "pt": "eBird/Clements v2017, agosto de 2017"
+   },
+   "resumen": {
+    "es": "El ADN muestra que los patos de *Anas* no formaban un solo grupo, y el género se divide. Esta especie queda en *Spatula*, el nombre que tiene hoy.",
+    "en": "DNA shows that the ducks in *Anas* did not form a single group, and the genus is divided. This species is placed in *Spatula*, the name it has today.",
+    "pt": "O DNA mostra que os patos de *Anas* não formavam um só grupo, e o gênero é dividido. Esta espécie fica em *Spatula*, o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "Es la cuarta edición de Howard y Moore; consultamos su versión en línea. El comité de Norteamérica (NACC) dividió *Anas* en 2017, y Clements lo hizo en agosto de ese año, de acuerdo con el NACC. El SACC aprobó el cambio el 21 de junio de 2018 (propuesta 787). AviList usa el mismo nombre.",
+    "en": "This is the fourth edition of Howard and Moore; we consulted its online version. The North American committee (NACC) divided *Anas* in 2017, and Clements did so in August of that year, in accord with NACC. SACC approved the change on June 21, 2018 (proposal 787). AviList uses the same name.",
+    "pt": "É a quarta edição de Howard e Moore; consultamos sua versão on-line. O comitê da América do Norte (NACC) dividiu *Anas* em 2017, e o Clements o fez em agosto desse ano, de acordo com o NACC. O SACC aprovou a mudança em 21 de junho de 2018 (proposta 787). O AviList usa o mesmo nome."
+   },
+   "motivo": {
+    "es": "Howard y Moore remite a las distancias genéticas de un estudio de Gonzalez y otros, de 2009. La propuesta del SACC lo explica: según ese estudio, para dejar a estas especies en *Anas* habría que sumar también a los quetros y a otros patos sudamericanos muy distintos.",
+    "en": "Howard and Moore refers to the genetic distances in a 2009 study by Gonzalez and others. The SACC proposal explains it: according to that study, keeping these species in *Anas* would also require adding the steamer-ducks and other very different South American ducks.",
+    "pt": "Howard e Moore remete às distâncias genéticas de um estudo de Gonzalez e outros, de 2009. A proposta do SACC explica: segundo esse estudo, para manter estas espécies em *Anas* seria preciso incluir também os patos-vapor e outros patos sul-americanos muito diferentes."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "The Howard & Moore Complete Checklist of the Birds of the World, 4.ª ed., versión en línea: Anatidae",
+      "en": "The Howard & Moore Complete Checklist of the Birds of the World, 4th ed., online version: Anatidae",
+      "pt": "The Howard & Moore Complete Checklist of the Birds of the World, 4.ª ed., versão on-line: Anatidae"
+     },
+     "u": "https://www.aviansystematics.org/checklist?viewfamilies=14",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de agosto de 2017",
+      "en": "Clements, corrections of August 2017",
+      "pt": "Clements, correções de agosto de 2017"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/august-2017/updates-corrections-august-2017/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 787",
+      "en": "SACC, proposal 787",
+      "pt": "SACC, proposta 787"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop787.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, notas sobre los anátidos",
+      "en": "SACC, baseline list, notes on the ducks and geese",
+      "pt": "SACC, lista base, notas sobre os anatídeos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Chesser et al. 2017, The Auk 134: 751-773",
+     "u": "https://doi.org/10.1642/AUK-17-72.1",
+     "v": false
+    },
+    {
+     "t": "Gonzalez, Düttmann & Wink 2009, Journal of Zoology 279: 310-318",
+     "u": "https://doi.org/10.1111/j.1469-7998.2009.00622.x",
+     "v": false
+    }
+   ]
+  }
+ ]
+}
