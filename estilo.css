@@ -26,21 +26,15 @@ p,h1,h2,h3,dl,dd,ul{margin:0}a{color:inherit;text-underline-offset:.2em}
 header,#escena,.cuerpo,footer{padding-inline:max(16px,calc((100vw - 1240px)/2),5vw)}
 header,#escena{background:var(--campo);color:var(--tinta);transition:background-color .7s,color .4s}
 
-/* Dos niveles: arriba, qué es el sitio; abajo, cómo llegar a un ave. Cada franja se aleja del color del texto, así siempre gana contraste */
-header{position:relative;z-index:3;padding-inline:0}
-.titulo-sitio,.herramientas{padding-inline:max(16px,calc((100vw - 1240px)/2),5vw)}
-.titulo-sitio{display:grid;grid-template-columns:auto minmax(0,1fr) 48px;grid-template-areas:"marca lema idiomas" "marca presentacion idiomas";align-items:center;column-gap:26px;padding-block:10px;background:color-mix(in oklab,var(--campo) 70%,var(--contra));position:relative;z-index:2}
-.marca{grid-area:marca;font-weight:700;font-size:62px;line-height:.95;letter-spacing:-.02em;text-decoration:none}
-/* El lema usa la letra de los nombres científicos: se distingue del título por forma, no solo por tamaño */
-.lema{grid-area:lema;font:italic 500 29px/1.1 Alegreya,"Cursiva de espera","Iowan Old Style",Georgia,serif}
-#presentacion{grid-area:presentacion;font-size:17px;line-height:1.3;text-wrap:pretty}
-.herramientas{display:flex;align-items:center;justify-content:space-between;gap:10px 24px;padding-block:6px;background:color-mix(in oklab,var(--campo) 86%,var(--contra));position:relative}
+header{position:relative;z-index:3;display:flex;align-items:center;gap:8px 22px;min-height:60px;padding-block:8px;background:color-mix(in oklab,var(--campo) 76%,var(--contra))}
+.marca{font-weight:700;font-size:34px;line-height:1;letter-spacing:-.015em;text-decoration:none}
+#lugar-busqueda{flex:0 1 420px;margin-right:auto}
 .oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-#form-busqueda{position:relative;flex:0 1 520px;display:grid;align-items:center}#form-busqueda>*{grid-area:1/1}
+#form-busqueda{position:relative;display:grid;align-items:center}#form-busqueda>*{grid-area:1/1}
 #form-busqueda>svg{margin-left:14px;width:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;pointer-events:none}
 #busqueda{width:100%;height:44px;border:2px solid currentColor;border-radius:22px;background:transparent;color:inherit;font:500 18px "Alegreya Sans","Sans de espera",sans-serif;padding:0 16px 0 44px}
 #busqueda{text-overflow:ellipsis}#busqueda::placeholder{color:inherit;opacity:.8}
-.idiomas{grid-area:idiomas;place-self:start end;position:relative;margin-right:-10px}
+.idiomas{flex:none;position:relative;margin:-2px -10px -2px -12px}
 .idiomas summary{position:relative;display:grid;place-items:center;width:48px;height:48px;border-radius:50%;cursor:pointer;list-style:none}
 .idiomas summary::-webkit-details-marker{display:none}
 .idiomas summary:hover,.idiomas[open] summary{background:color-mix(in oklab,currentColor 16%,transparent)}
@@ -59,24 +53,50 @@ option{background:var(--bg);color:var(--ink)}
 #sugerencias .nom{font-size:20px}#sugerencias small{display:block;font-size:15px}
 #sugerencias .nada{cursor:default;background:none!important;color:inherit!important}
 
-#escena{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,36%);grid-template-areas:"dato ave" "nombre ave" "hoy ave" "relato mandos" "mapa mapa" "notas notas";column-gap:24px;padding-block:16px 24px;container-type:inline-size}
-.dato{grid-area:dato;align-self:end}
-#aviso-borrador{width:fit-content;margin-bottom:10px;padding:3px 14px;border:2px dashed currentColor;border-radius:16px;font-size:17px;line-height:1.3;font-weight:700}
-#comun{font-size:24px;line-height:1.2;font-weight:500}#comun span{display:block;font-size:17px;font-weight:400}
-#ave{grid-area:ave;align-self:end}#ave{height:clamp(220px,36vh,400px)}#ave img{display:block;width:100%;height:100%;object-fit:contain;object-position:right bottom}
-#nombre{grid-area:nombre;font-weight:500;font-size:min(clamp(50px,min(10cqw,16vh),132px),calc(130cqw/var(--largo,10)));line-height:.92;letter-spacing:-.015em;padding-block:6px 14px;white-space:nowrap}
-#nombre .fila{display:block;position:relative;width:max-content}
-#nombre b{display:inline-block;font-weight:inherit;white-space:pre;will-change:transform}
-#nombre .sale{position:absolute;top:0}
+/* Izquierda: el nombre y su línea de tiempo. Derecha: qué pasó y por qué. Los dos a la vista, así se nota que cambian juntos */
+#escena{display:grid;grid-template-columns:minmax(0,1fr) clamp(150px,15cqw,215px) clamp(360px,35cqw,440px);grid-template-rows:auto auto minmax(0,1fr) auto auto auto;grid-template-areas:"dato ave panel" "nombre ave panel" "hoy ave panel" "mapa mapa mapa" "mandos mandos mandos" "leyenda leyenda leyenda";column-gap:0;padding-block:12px 10px}
+/* Panel abierto: ocupa toda la altura, y la línea de tiempo y el ave le dejan lugar */
+#escena.abierta{grid-template-columns:minmax(0,1fr) minmax(0,110px) clamp(360px,35cqw,440px);grid-template-rows:auto auto auto minmax(0,1fr) auto auto;grid-template-areas:"dato ave panel" "nombre ave panel" "hoy ave panel" "mapa mapa panel" "mandos mandos panel" "leyenda leyenda leyenda"}
+main{container-type:inline-size}
+.dato{grid-area:dato;align-self:start;padding-top:4px}
+#aviso-borrador{width:fit-content;margin-bottom:6px;padding:3px 14px;border:2px dashed currentColor;border-radius:16px;font-size:17px;line-height:1.3;font-weight:700}
+#comun{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 14px;font-size:23px;line-height:1.2;font-weight:500}#comun span{font-size:17px;font-weight:400}
+#ave{grid-area:ave;align-self:end;height:196px}.abierta #ave{height:104px}#ave img{display:block;width:100%;height:100%;object-fit:contain;object-position:right bottom}
+/* --largo: letras del nombre más largo de la historia. Así entra en un renglón y no cambia de tamaño de un paso a otro */
+#nombre{grid-area:nombre;font-weight:500;font-size:clamp(34px,calc((min(90cqw,1240px) - 670px)/(var(--largo,20)*.45)),min(11vh,88px));line-height:1;letter-spacing:-.015em;padding-block:4px 6px;white-space:nowrap}
+.letras .fila{display:inline-block;position:relative;margin-right:.22em}
+.letras b{display:inline-block;font-weight:inherit;white-space:pre;will-change:transform}
+.letras .sale{position:absolute;top:0}
 /* Con el mismo punto que marca el paso actual en la línea de tiempo */
 #hoy{grid-area:hoy;font-size:20px;line-height:32px;min-height:32px;font-weight:500;margin-bottom:4px}#hoy a{position:relative;display:inline-block}
 #hoy a[href]::after{content:"";position:absolute;inset:-6px -8px}#hoy i{font-size:1.06em}
 #hoy.es-actual a::before{content:"";display:inline-block;box-sizing:border-box;width:16px;height:16px;margin-right:9px;vertical-align:-2px;border:3px solid currentColor;border-radius:50%;background:var(--punto)}
-.relato{grid-area:relato;display:grid;grid-template-columns:112px minmax(0,1fr);max-width:700px;min-height:122px;padding-top:4px}
-#anio{font-weight:700;font-size:44px;line-height:1;font-variant-numeric:lining-nums}#anio small{display:block;font-size:18px;font-weight:500}#anio.largo{font-size:26px}#anio::first-letter{text-transform:uppercase}#anio[hidden]+div{grid-column:1/-1}
-#tipo{font-weight:700;line-height:1.3}#resumen{font-size:21px;line-height:1.32;overflow-wrap:break-word}#resumen i{font-size:1.04em}
-#ver,#a-buscar{display:inline-flex;align-items:center;min-height:44px;font-weight:500}
-#mapa{grid-area:mapa;position:relative;margin-top:4px}
+/* Plegado: un adelanto de altura fija. Abierto: mide lo que la columna de al lado y se desplaza por dentro. En los dos casos nada cambia de lugar entre un paso y otro */
+#panel{grid-area:panel;position:relative;margin-left:36px;height:200px;color:var(--ink)}.abierta #panel{height:auto;min-height:min(560px,calc(100svh - 140px))}
+#escena:not(.abierta) :is(#detalle,.hoja::after){display:none}#escena:not(.abierta) .hoja{cursor:pointer}#escena:not(.abierta) #lectura{overflow:hidden;padding-block:10px 0}
+#escena:not(.abierta) #resumen{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;font-size:19px;line-height:1.3;margin-top:7px}
+#reintentar{min-height:44px;margin-top:10px;padding:0 20px;border:2px solid currentColor;border-radius:23px;background:none;color:inherit;font:700 17px "Alegreya Sans","Sans de espera",sans-serif;cursor:pointer}
+#escena #lectura:has(#reintentar:not([hidden])){height:auto;padding-bottom:16px}
+#abrir-panel{flex:none;display:flex;align-items:center;justify-content:space-between;min-height:46px;padding:0 24px 0 22px;border:0;border-top:1px solid var(--linea);background:var(--bg);color:inherit;font:700 17px "Alegreya Sans","Sans de espera",sans-serif;text-align:left;cursor:pointer;outline-offset:-4px;position:relative;z-index:1}
+#abrir-panel::after{content:"";width:10px;height:10px;border:solid currentColor;border-width:0 2.5px 2.5px 0;rotate:45deg;translate:0 -3px;transition:rotate .3s}.abierta #abrir-panel::after{rotate:225deg;translate:0 3px}
+.hoja:hover #abrir-panel{text-decoration:underline;text-underline-offset:.2em}
+/* El paso de un estado al otro: cada pieza va de su tamaño anterior al nuevo (View Transitions; sin soporte, cambia de golpe) */
+.cambia #panel{view-transition-name:panel}.cambia #mapa{view-transition-name:mapa}.cambia #ave{view-transition-name:ave}
+::view-transition-group(*){animation-duration:.45s;animation-timing-function:cubic-bezier(.4,0,.1,1)}
+/* Solo se ve la versión nueva, que va cambiando de tamaño: con las dos superpuestas las letras se verían dobles */
+::view-transition-old(panel),::view-transition-old(mapa),::view-transition-old(ave){display:none}::view-transition-new(panel),::view-transition-new(mapa),::view-transition-new(ave){animation:none;height:100%;object-fit:fill}
+::view-transition-group(panel){z-index:2;overflow:clip;border-radius:12px;background:var(--bg)}::view-transition-new(panel){object-fit:none;object-position:0 0}
+/* Plegado, el estado se nombra solo si no es un original consultado: el punto ya lo muestra */
+#escena:not(.abierta) #estado.respaldo:not(.posteriores){display:none}#estado{white-space:normal}
+.hoja{position:absolute;inset:0;display:flex;flex-direction:column;background:var(--bg);border-radius:12px;overflow:hidden}
+#lectura{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:14px 22px 26px;scrollbar-width:thin;scrollbar-color:var(--suave) transparent;outline-offset:-4px}
+.hoja::after{content:"";position:absolute;inset:auto 0 46px;height:34px;background:linear-gradient(transparent,var(--bg));opacity:0;transition:opacity .2s;pointer-events:none}.hoja.hay-mas::after{opacity:1}
+.titular{display:flex;gap:16px;align-items:start}
+#anio{flex:none;font-weight:700;font-size:44px;line-height:1;font-variant-numeric:lining-nums}#anio small{display:block;font-size:17px;font-weight:500}#anio.largo{font-size:26px}#anio::first-letter{text-transform:uppercase}
+#tipo{font-size:19px;line-height:1.25;outline:0}#estado{font-size:16px;margin-top:3px}
+#resumen{font-size:21px;line-height:1.32;margin-top:12px;overflow-wrap:break-word}#resumen i{font-size:1.04em}
+#a-buscar{display:inline-flex;align-items:center;min-height:44px;font-weight:500}
+#mapa{grid-area:mapa;position:relative;align-self:center;margin-top:4px}
 #mapa svg{display:block;width:100%;overflow:visible}
 #mapa path{fill:none;stroke:currentColor;stroke-width:4;stroke-linecap:round}
 #mapa .propia{stroke-width:5}#mapa .hermana{stroke-width:2.5}
@@ -86,7 +106,7 @@ option{background:var(--bg);color:var(--ink)}
 #mapa .avance{transition:stroke-dashoffset .8s cubic-bezier(.6,0,.2,1),stroke-width .3s}
 #mapa .cerca{stroke-width:4.5}#mapa .elegida{stroke-width:5.5}.en-rama #mapa .propia{stroke-width:2.5}
 #mapa .aqui{fill:var(--punto);stroke:currentColor;stroke-width:4}
-#ver{margin-right:20px}#ave{transition:opacity .4s}.en-rama #ave{opacity:.25}
+#ave{transition:opacity .4s}.en-rama #ave{opacity:.25}
 #mapa .par{stroke-width:3;stroke-dasharray:1 8;opacity:.75}
 #mapa text{fill:currentColor;font:italic 500 17px Alegreya,"Cursiva de espera",Georgia,serif;stroke:var(--campo);stroke-width:6px;paint-order:stroke;stroke-linejoin:round;transition:stroke .7s}
 #nodos .toque{position:absolute;border:0;background:none;padding:0;color:inherit;cursor:pointer}
@@ -101,63 +121,96 @@ option{background:var(--bg);color:var(--ink)}
 #nodos span{position:absolute;left:50%;transform:translateX(-50%);font:500 16px "Alegreya Sans","Sans de espera",sans-serif;white-space:nowrap}
 #nodos small{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-size:14px;line-height:1;font-weight:400}
 #nodos [aria-current] span{font-weight:700;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}
-.mandos{grid-area:mandos;display:flex;align-items:start;justify-content:end;gap:8px;padding-top:6px}
-#notas{grid-area:notas;font-size:15px;margin-top:10px}
-.mandos button{height:46px;min-width:46px;border:2px solid currentColor;background:none;color:inherit;border-radius:23px;font:700 17px "Alegreya Sans","Sans de espera",sans-serif;cursor:pointer;padding:0 10px}
-#play{min-width:118px;background:var(--tinta);color:var(--campo);border-color:var(--tinta)}
+/* Debajo de los años, centrados: el contador a la derecha equilibra con un espacio igual a la izquierda */
+.mandos{grid-area:mandos;display:grid;grid-template-columns:1fr auto auto auto 1fr;align-items:center;gap:8px;margin-top:8px}.mandos>:first-child{grid-column:2}
+#cuenta{padding-left:8px;font-size:16px;white-space:nowrap;font-variant-numeric:lining-nums}
+.mandos button{height:44px;min-width:44px;border:2px solid currentColor;background:none;color:inherit;border-radius:23px;font:700 17px "Alegreya Sans","Sans de espera",sans-serif;cursor:pointer;padding:0 10px}
+
 .mandos svg{width:22px;display:block;margin:auto;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
 .mandos button:disabled{opacity:.35;cursor:default}
 
 .cuerpo{padding-block:clamp(36px,5vw,64px)}
 h2{font-size:clamp(28px,3.2vw,36px);line-height:1.1;font-weight:700;text-wrap:balance}
-/* El color de la familia sigue, muy diluido, detrás del detalle */
-#cambios{background:color-mix(in oklab,var(--campo) 13%,var(--bg))}
-.titular{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:end;justify-content:space-between}
-.titular h2{outline:0;font-size:clamp(38px,5vw,60px);line-height:1;font-variant-numeric:lining-nums}.titular h2 span{display:block;font-size:22px;line-height:1.3;margin-top:4px}
 /* Mismos símbolos que los puntos de la línea de tiempo */
 .estado{display:inline-flex;align-items:center;gap:9px;font-weight:700;line-height:1.3;white-space:nowrap}
 .estado::before{content:"";flex:none;box-sizing:border-box;width:18px;height:18px;border:4px solid currentColor;border-radius:50%}
-.respaldo.estado::before{background:currentColor}.posteriores.estado::before{border-radius:2px;transform:rotate(45deg) scale(.8)}.sinref.estado::before{border-style:dotted}.disputa.estado::before{background:linear-gradient(90deg,currentColor 50%,transparent 50%)}
-.nombres{display:flex;flex-wrap:wrap;gap:10px 56px;margin-top:22px}.nombres dt{color:var(--suave)}
-.nombres dd{font-size:clamp(30px,3.6vw,44px);line-height:1.15}
+.respaldo.estado::before{background:currentColor}.posteriores.estado::before{border-radius:2px;transform:rotate(45deg) scale(.8)}.sinref.estado::before{border-style:dotted}.aqui.estado::before{border-color:currentColor;background:#ffc67e}.disputa.estado::before{background:linear-gradient(90deg,currentColor 50%,transparent 50%)}
+.nombres{display:grid;gap:6px;margin-top:14px}.nombres dt{color:var(--suave);font-size:16px;line-height:1.2}.nombres dd{font-size:25px;line-height:1.15}
 mark{background:var(--campo);color:var(--tinta);padding:0 .16em .04em .1em;margin-inline:-.04em;border-radius:3px}
-.ficha{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:28px 72px;margin-top:30px}
-.ficha h3,.terminos h3{font-size:19px;line-height:1.3;font-weight:700}.ficha section+section{margin-top:20px}.ficha p{max-width:62ch}
-.datos{display:grid;gap:12px;margin-bottom:24px}.datos dt{color:var(--suave);line-height:1.3}.datos dd{font-weight:500;line-height:1.35}
-.ficha ul{padding:0;list-style:none;display:grid;gap:10px;margin-top:6px}
-.ficha li{overflow-wrap:anywhere;line-height:1.35}.ficha li small{display:block;font-size:15px;color:var(--suave)}
-.versiones{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px 32px;margin-top:6px}
-.pasar{display:flex;justify-content:space-between;gap:16px;margin-top:38px}
-.pasar button{border:0;background:none;color:inherit;font:inherit;text-align:left;padding:8px 0;min-height:44px;cursor:pointer;line-height:1.3}.pasar .sigue{text-align:right}
-.pasar small{display:block;font-size:17px;font-weight:700;text-decoration:underline;text-underline-offset:.2em}.pasar button:hover small{text-decoration-thickness:3px}
-#sin-revisar{width:fit-content;margin-bottom:18px;padding:3px 14px;border:2px dashed currentColor;border-radius:16px;font-size:17px;line-height:1.3;font-weight:700}
-.situacion{margin-top:26px;font-size:16px;color:var(--suave)}
+#detalle h3,.terminos h4{margin:0;font-size:18px;line-height:1.3;font-weight:700}#detalle section{margin-top:16px}#detalle p,#detalle li{line-height:1.4}
+#detalle details{margin-top:18px;border-top:1px solid var(--linea)}#detalle summary{min-height:48px;display:flex;align-items:center;justify-content:space-between;font-weight:700;cursor:pointer;list-style:none;outline-offset:-3px}#detalle summary::-webkit-details-marker{display:none}
+#detalle summary::after{content:"";width:9px;height:9px;margin-right:6px;border:solid currentColor;border-width:0 2.5px 2.5px 0;rotate:45deg;translate:0 -3px}#detalle [open]>summary::after{rotate:225deg;translate:0 3px}
+.datos{display:grid;gap:10px;margin-top:16px}.datos dt{color:var(--suave);line-height:1.3}.datos dd{font-weight:500;line-height:1.35}
+#detalle ul{padding:0;list-style:none;display:grid;gap:10px;margin-top:6px}
+#detalle li{overflow-wrap:anywhere;line-height:1.35}#detalle li small{display:block;font-size:15px;color:var(--suave)}
+.versiones{display:grid;gap:12px;margin-top:6px}
+/* Cierre de la ficha: su estado y lo que se puede hacer con ella */
+#cambios{display:flex;align-items:center;gap:10px 14px;padding:12px max(16px,calc((100vw - 1240px)/2),5vw);background:color-mix(in oklab,var(--campo) 76%,var(--contra));color:var(--tinta);transition:background-color .7s,color .4s}
+.situacion{margin-right:auto;font-size:16px;line-height:1.35}#sin-revisar{font-weight:700}#sin-revisar::after{content:"."}
 
 /* Mientras carga la especie: la escena ocupa la pantalla y lo que depende de los datos no se ve, así nada cambia de lugar al llegar */
-.cargando #escena{min-height:max(100svh,760px)}.cargando #cambios{min-height:900px}
-.cargando :is(.dato,#nombre,#hoy,.relato,.mandos,#mapa,#notas,#cambios){visibility:hidden}
+.cargando #escena{min-height:max(calc(100svh - 60px),600px)}
+.cargando :is(.dato,#nombre,#hoy,#panel,#mapa,.mandos,#leyenda,#cambios){visibility:hidden}
+
+/* Leyenda: solo lo que aparece en esta historia. La guía completa se abre desde ahí o desde el encabezado */
+#leyenda{grid-area:leyenda;display:flex;align-items:center;gap:2px 24px;min-height:44px;margin-top:8px;font-size:16px;line-height:1.2}
+#leyenda ul{display:flex;flex-wrap:wrap;gap:6px 24px;padding:0;list-style:none}#leyenda li{display:flex;align-items:center;gap:8px}#leyenda .estado{font-weight:400}#leyenda .estado::before{width:15px;height:15px;border-width:3px}
+.acciones{flex:none;margin-left:auto;display:flex;align-items:center;gap:4px 22px}
+.boton{font:700 16px/1.2 "Alegreya Sans","Sans de espera",sans-serif;background:none;color:inherit;cursor:pointer;flex:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 17px 0 13px;border:2px solid currentColor;border-radius:22px;text-decoration:none;white-space:nowrap}.boton:hover{background:var(--tinta);color:var(--campo);border-color:var(--tinta)}.boton svg{width:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+#leyenda button{flex:none;border:0;padding:0;background:none;color:inherit;font:700 16px "Alegreya Sans","Sans de espera",sans-serif;text-decoration:underline;text-underline-offset:.2em;min-height:44px;cursor:pointer}
+.raya{flex:none;width:44px;height:12px}.raya path{fill:none;stroke:currentColor;stroke-width:5;stroke-linecap:round}.raya.fina path{stroke-width:2.5}.raya.punteada path{stroke-width:3;stroke-dasharray:1 8}.raya.tenue path{opacity:.28}
+
+/* Guía */
+#glosario{width:min(1040px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:0;border:0;border-radius:12px;background:var(--bg);color:var(--ink);overflow:hidden}
+#glosario[open]{display:flex;flex-direction:column}#glosario::backdrop{background:#0009}
+.guia-cabeza{flex:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 16px 12px 28px;border-bottom:1px solid var(--linea)}.guia-cabeza h2{font-size:30px;outline:0}
+.cerrar{flex:none;width:46px;height:46px;border:0;border-radius:50%;background:none;color:inherit;cursor:pointer;position:relative}.cerrar:hover{background:color-mix(in oklab,currentColor 12%,transparent)}.cerrar svg{display:block;width:24px;margin:auto;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
+/* Cita de la ficha */
+#cita-ficha{width:min(640px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:0;border:0;border-radius:12px;background:var(--bg);color:var(--ink);overflow:auto}#cita-ficha::backdrop{background:#0009}
+.cuerpo-cita{padding:20px 28px 26px;display:grid;gap:16px}.cuerpo-cita .referencia{padding:16px 18px;border-radius:8px;background:color-mix(in oklab,var(--campo) 15%,var(--bg));font-size:19px;line-height:1.45}
+.cuerpo-cita .copia button{min-height:46px;padding:0 22px;border-radius:23px;background:var(--ink);color:var(--bg);text-decoration:none}.cuerpo-cita>p:last-child:not(.referencia){font-size:16px;line-height:1.4;color:var(--suave)}
+.guia-cuerpo{overflow-y:auto;overscroll-behavior:contain;padding:22px 28px 32px;display:grid;gap:34px}.guia-cuerpo h3{font-size:22px;line-height:1.2}.guia-cuerpo .terminos{margin-top:14px}
+.guia-cuerpo dt{display:flex;gap:10px;line-height:1.3}.guia-cuerpo dd{line-height:1.4}.guia-cuerpo dt .raya{margin-top:6px}.nota{margin-top:16px;color:var(--suave)}
+
+/* Portada */
+main:not(.portada) #portada,.portada :is(#escena,#vista-especies,#cambios){display:none}
+.en-portada .marca{visibility:hidden}.en-portada header{background:var(--campo)}
+#portada{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px 72px;align-items:center;min-height:calc(100svh - 60px);padding:12px max(16px,calc((100vw - 1240px)/2),5vw) 48px;background:var(--campo);color:var(--tinta)}
+#portada h1{font:700 clamp(58px,7.4vw,104px)/.95 "Alegreya Sans","Sans de espera",sans-serif;letter-spacing:-.03em;outline:0;margin-left:-.04em}
+.lema{font:italic 500 clamp(27px,2.9vw,40px)/1.15 Alegreya,"Cursiva de espera","Iowan Old Style",Georgia,serif}
+#presentacion{font-size:21px;line-height:1.4;max-width:26em;margin:20px 0 26px;text-wrap:pretty}
+#lugar-portada{max-width:480px}#lugar-portada #busqueda{height:54px;border-radius:27px;font-size:20px}
+.accesos{display:flex;flex-wrap:wrap;gap:2px 28px;margin-top:10px}.accesos a,.demo-mandos a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+#demo h2{font-size:20px;line-height:1.3}
+#demo-nombre{font:italic 500 min(46px,10.2cqw)/1.2 Alegreya,"Cursiva de espera",Georgia,serif;min-height:1.2em;margin-top:6px;white-space:nowrap}
+#demo>svg{display:block;width:100%;overflow:visible}#demo path{fill:none;stroke:currentColor;stroke-width:4;stroke-linecap:round}#demo .fondo{opacity:.25}#demo .avance{transition:stroke-dashoffset .9s cubic-bezier(.6,0,.2,1)}
+#demo circle{fill:var(--campo);stroke:currentColor;stroke-width:3.5;transition:r .35s,fill .35s}#demo .pasado{fill:currentColor}#demo .aqui{fill:var(--punto)}
+#demo text{fill:currentColor;font:italic 500 17px Alegreya,"Cursiva de espera",Georgia,serif;opacity:.55;transition:opacity .4s}#demo text.on{opacity:1}#demo text.a{font:500 15px "Alegreya Sans","Sans de espera",sans-serif}
+.demo-texto{margin-top:12px;min-height:132px;padding:14px 20px 16px;border-radius:12px;background:var(--bg);color:var(--ink)}.demo-texto h3{font-size:19px;line-height:1.3}.demo-texto p{line-height:1.4}
+.demo-mandos{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;margin-top:10px}.demo-mandos>a{margin-left:auto}
+/* Reproducir y pausar: triángulo o dos barras, según la clase "sonando" */
+.mandos .play,.play{display:grid;place-items:center;width:52px;height:52px;padding:0;border:0;border-radius:50%;background:var(--tinta);color:var(--campo);cursor:pointer}
+.play svg{display:block;width:28px;margin:0;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}.i-play{fill:currentColor;stroke-width:2}.i-pausa{fill:none;stroke-width:4}.play:not(.sonando) .i-pausa,.sonando .i-play{display:none}
+#demo-pasos{display:flex}#demo-pasos button{width:36px;height:44px;border:0;padding:0;background:none;color:inherit;font:700 17px "Alegreya Sans","Sans de espera",sans-serif;cursor:pointer}#demo-pasos [aria-current]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
 
 .pliegue summary{list-style:none;outline-offset:6px}.pliegue summary::-webkit-details-marker{display:none}
-#glosario{display:grid;gap:26px}.pliegue .terminos{margin-top:26px}
 .terminos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 48px}
 .terminos svg{width:100%;max-width:240px;margin-bottom:8px}
 .terminos path{fill:none;stroke:currentColor;stroke-width:7;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1}
 .terminos .visto path{stroke-dashoffset:0;transition:stroke-dashoffset 1.6s ease-in-out}
 .casos button{border:0;background:none;color:inherit;font:700 18px "Alegreya Sans","Sans de espera",sans-serif;text-decoration:underline;text-underline-offset:.2em;min-height:44px;padding:0 6px;cursor:pointer}
-.claves{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 72px;margin-top:28px}
-.claves dl{display:grid;gap:14px;margin-top:16px}.claves dl div{display:grid;grid-template-columns:136px minmax(0,1fr);gap:2px 20px}.claves dt{font-weight:700}.claves .estado{white-space:normal;align-items:start}
+.claves{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 48px}.claves.una{grid-template-columns:minmax(0,1fr)}.claves.una dl{margin-top:0}
+.claves dl{display:grid;gap:14px;margin-top:16px}.claves dl div{display:grid;gap:1px}.claves.una dl div{grid-template-columns:136px minmax(0,1fr);gap:2px 20px}.claves dt{font-weight:700}.claves .estado{white-space:normal;align-items:start}
 
-.cita{max-width:72ch}#cita-ficha{margin-top:26px;padding-top:20px;border-top:1px solid var(--linea)}
+.cita{max-width:72ch}
 .cita h3,.citas h3{font-size:19px;line-height:1.3;font-weight:700}.citas h3+*{margin-top:4px}.citas>div>*+h3{margin-top:22px}
 .referencia{overflow-wrap:anywhere;user-select:all}
 .copia{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px}.copia button{border:0;background:none;color:inherit;font:700 17px "Alegreya Sans","Sans de espera",sans-serif;text-decoration:underline;text-underline-offset:.2em;min-height:44px;padding:0;cursor:pointer}
-.citas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 72px;margin-top:20px}#citar{padding-top:0}
-/* Avisar de un error */
-#avisar{margin-top:18px}#avisar a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}#avisar p+p{max-width:62ch}#avisar .referencia{font-weight:500}
+.citas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 72px;margin-top:20px}
 
 /* Todas las especies: reemplaza a la escena y al detalle; el glosario y las citas quedan debajo */
-main:not(.listado) #vista-especies,.listado :is(#escena,#cambios,#otras){display:none}
-.ir-lista{flex:none;display:inline-flex;align-items:center;gap:9px;min-height:44px;font-weight:500;line-height:1.1;text-decoration:none}.ir-lista:hover span{text-decoration:underline;text-underline-offset:.2em}
+main:not(.listado) #vista-especies,.listado :is(#escena,#portada,#cambios,#otras){display:none}
+.ir-lista{border:0;padding:0;background:none;color:inherit;font:500 18px/1.1 "Alegreya Sans","Sans de espera",sans-serif;cursor:pointer;flex:none;display:inline-flex;align-items:center;gap:9px;min-height:44px;text-decoration:none}.ir-lista:hover span{text-decoration:underline;text-underline-offset:.2em}
 #nombre,#titulo-especies{outline:0}
 #titulo-especies{font:700 clamp(38px,5vw,60px)/1 "Alegreya Sans","Sans de espera",sans-serif;text-wrap:balance}
 .filtros{display:flex;flex-wrap:wrap;gap:20px 48px;margin-top:26px}
@@ -173,7 +226,6 @@ input[type=radio]{flex:none;width:20px;height:20px;margin:0;padding:0;accent-col
 #lista a{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 110px;gap:0 20px;align-items:baseline;min-height:46px;padding:8px 14px;border-bottom:1px solid var(--linea);text-decoration:none;line-height:1.3}
 #lista .nom{font-size:22px}#lista .cuantos{text-align:right;color:var(--suave);font-variant-numeric:lining-nums}
 #lista a:hover .nom{text-decoration:underline;text-underline-offset:.14em}#lista a:focus-visible{outline-offset:-3px}
-.listado #glosario{padding-top:0}
 .enlaces{display:flex;flex-wrap:wrap;gap:0 28px}
 footer .enlaces a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
 
@@ -185,25 +237,46 @@ footer .enlaces a{display:inline-flex;align-items:center;min-height:44px;font-we
 #otras a:hover img{transform:translateX(-14px)}#otras a:hover .nom{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.14em}#otras a:focus-visible{outline-offset:-6px}
 footer{padding-block:32px 44px;font-size:16px;display:grid;gap:6px;color:var(--suave)}footer p{max-width:90ch}
 
-@media(max-width:359.98px){.ir-lista{gap:7px;font-size:16px}.ir-lista span{width:min-content;min-width:64px}}
+/* Una sola columna: nombre, línea de tiempo y, enseguida, el panel */
+@media(max-width:1139.98px){
+ #escena,#escena.abierta{grid-template-columns:minmax(0,1fr) minmax(0,150px);grid-template-rows:none;grid-template-areas:"dato ave" "nombre ave" "hoy ave" "mapa mapa" "leyenda leyenda" "hueco hueco"}
+ #ave{height:140px}
+ #nombre{font-size:clamp(34px,calc((90cqw - 160px)/(var(--largo,20)*.45)),80px)}
+ /* El panel flota sobre el borde de abajo mientras la historia está en pantalla; "hueco" es el lugar donde se apoya al final */
+ #panel,.abierta #panel{grid-area:1/1/-1/-1;align-self:end;position:sticky;bottom:8px;z-index:2;margin:0;height:auto;min-height:0;filter:drop-shadow(0 4px 14px #0006)}
+ #escena::after{content:"";grid-area:hueco;height:166px}#escena.abierta::after{height:calc(min(560px,64svh) + 8px)}
+ /* al llevarla a la vista (con el teclado o al abrir el panel), la línea de tiempo para justo encima de él */
+ #mapa,#nodos .toque{scroll-margin-bottom:178px}.abierta #mapa,.abierta #nodos .toque{scroll-margin-bottom:calc(min(560px,64svh) + 18px)}.hoja{position:relative;inset:auto}.abierta .hoja{height:min(560px,64svh)}
+ /* Los controles, dentro del panel: a la izquierda del texto (moverMandos en app.js) */
+ .hoja{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto}
+ .hoja .mandos{grid-area:1/1/-1/2;align-content:center;grid-template-columns:repeat(3,auto);margin:0;padding:0 16px;border-right:1px solid var(--linea)}.hoja .mandos>:first-child{grid-column:auto}
+ .hoja .play{width:44px;height:44px;background:var(--ink);color:var(--bg)}.hoja #cuenta{grid-column:1/-1;padding:0;text-align:center}
+ .hoja:has(.mandos[hidden]){grid-template-columns:minmax(0,1fr)}
+ #escena:not(.abierta) #lectura{height:112px;flex:none}#escena:not(.abierta) #resumen{-webkit-line-clamp:2}
+ #leyenda{align-items:start}#leyenda ul{padding-top:12px}
+ #portada{gap:32px 48px}
+}
+@media(max-width:860px){.ir-lista .rotulo{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}header{gap:8px 4px}.ir-lista{position:relative;width:44px;justify-content:center}.ir-lista svg{width:26px}#lugar-busqueda{margin:0 auto 0 14px}.idiomas{margin:-2px -10px -2px -2px}
+ #portada{grid-template-columns:minmax(0,1fr);min-height:0;padding-bottom:36px}#demo-nombre{font-size:min(46px,8.6cqw)}}
 @media(max-width:700px){
- .titulo-sitio{grid-template-columns:minmax(0,1fr) 48px;grid-template-areas:"marca idiomas" "lema idiomas" "presentacion presentacion"}
- .marca{font-size:46px;justify-self:start}.lema{font-size:25px}#presentacion{font-size:16px;margin-top:6px}
- /* La lista de sugerencias ocupa todo el ancho, no solo el del buscador */
- .herramientas{gap:14px}#form-busqueda{flex:1 1 0;position:static}#sugerencias{inset-inline:max(16px,5vw)}
- #escena{grid-template-columns:minmax(0,1fr) minmax(0,42%);grid-template-areas:"dato ave" "nombre nombre" "hoy hoy" "relato relato" "mandos mandos" "mapa mapa" "notas notas"}
- #comun{padding-bottom:10px;font-size:22px}#comun span{font-size:16px}#ave{height:auto;aspect-ratio:44/38;max-height:150px;width:100%}
- #nombre{font-size:min(17.5cqw,84px,calc(205cqw/var(--largo,10)));padding-block:4px 8px}
+ header{flex-wrap:wrap}.marca{margin-right:auto;font-size:32px}
+ /* La lista de sugerencias ocupa todo el ancho */
+ #lugar-busqueda{order:1;flex:1 0 100%;margin:0}
+ .en-portada #lugar-busqueda{display:none}
+ #escena,#escena.abierta{grid-template-columns:minmax(0,1fr) 84px;grid-template-areas:"dato ave" "nombre nombre" "hoy hoy" "mapa mapa" "leyenda leyenda" "hueco hueco";padding-top:10px}
+ #ave,.abierta #ave{height:62px}#comun{font-size:20px}#comun span{font-size:16px}
+ #nombre{font-size:min(64px,calc(90cqw/(var(--largo,20)*.45)));padding-block:2px}#hoy{font-size:18px;margin-bottom:0}
  #mapa text{font-size:16px}#mapa .rama{font-size:15px}#nodos span{font-size:15px}
- .relato{grid-template-columns:88px minmax(0,1fr);min-height:166px}#anio{font-size:36px}#anio.largo{font-size:21px}#resumen{font-size:20px}
- .mandos{justify-content:start;padding:0 0 10px}#play{flex:1;max-width:200px}
- .ficha,.terminos,.claves,.citas{grid-template-columns:minmax(0,1fr)}.terminos>div{display:grid;grid-template-columns:96px minmax(0,1fr);gap:0 18px}.terminos svg{grid-row:1/9;margin-top:6px}
- .claves dl div{grid-template-columns:minmax(0,1fr)}
+ #lectura{padding:14px 16px 22px}#anio{font-size:38px}#anio.largo{font-size:22px}#resumen{font-size:20px}
+ #leyenda{display:block}.acciones{flex-wrap:wrap;margin-top:10px}#leyenda ul{gap:8px 20px}
+ #cambios{flex-wrap:wrap}.situacion{flex:1 0 100%}.cuerpo-cita{padding:16px 18px 22px}
+ .guia-cabeza{padding-left:18px}.guia-cabeza h2{font-size:25px}.guia-cuerpo{padding:18px 18px 28px;gap:28px}
+ .terminos,.claves,.citas{grid-template-columns:minmax(0,1fr)}.terminos>div{display:grid;grid-template-columns:96px minmax(0,1fr);gap:0 18px}.terminos svg{grid-row:1/9;margin-top:6px}
+ .claves.una dl div{grid-template-columns:minmax(0,1fr)}
+ #presentacion{font-size:19px;margin:14px 0 18px}#demo text{font-size:19px}#demo text.a{font-size:17px}.demo-texto{min-height:158px;padding-inline:16px}
  .grupo-familia{--alto:68px}#lista a{grid-template-columns:minmax(0,1fr) auto}#lista .nom{grid-column:1/-1}
  .filtros>label{flex-basis:100%}
- #hoy{font-size:19px;margin-bottom:0}
- /* Una lista de cuatro títulos que se abren */
- #glosario{display:block;padding-bottom:0}#citar{padding-bottom:36px}.claves{display:block;margin:0}
+ #citar{padding-block:0 36px}
  .pliegue{border-top:1px solid var(--linea)}#citar .pliegue{border-bottom:1px solid var(--linea)}
  .pliegue summary{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:60px;cursor:pointer}.pliegue h2{font-size:24px}
  .pliegue summary::after{content:"";flex:none;width:10px;height:10px;margin-right:4px;border:solid currentColor;border-width:0 2.5px 2.5px 0;rotate:45deg;translate:0 -3px;transition:rotate .25s}
@@ -217,3 +290,11 @@ footer{padding-block:32px 44px;font-size:16px;display:grid;gap:6px;color:var(--s
  #nodos .toque:focus-visible{outline-offset:-3px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.terminos path{stroke-dashoffset:0}}
+/* Notebooks: el adelanto es más bajo, para que la línea de tiempo entre en la pantalla */
+@media(min-width:1140px) and (max-height:800px){#escena:not(.abierta) #panel{height:166px}#escena:not(.abierta) #resumen{-webkit-line-clamp:2}#escena:not(.abierta) #ave{height:162px}#escena:not(.abierta) #lectura{padding-top:7px}}
+/* Sin lugar al lado, los controles van arriba del texto */
+@media(max-width:619.98px){
+ .hoja{display:flex}.hoja .mandos{flex:none;grid-template-columns:1fr auto auto auto 1fr;padding:8px 16px 6px;border-right:0;border-bottom:1px solid var(--linea)}.hoja .mandos>:first-child{grid-column:2}.hoja #cuenta{grid-column:auto;padding-left:8px;text-align:left}
+ #escena::after{height:225px}#mapa,#nodos .toque{scroll-margin-bottom:237px}
+}
+@media(max-width:359.98px){.mandos{gap:6px}}

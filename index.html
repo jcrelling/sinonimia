@@ -21,47 +21,70 @@
 <link rel="preload" href="fuentes/alegreya-500-italica-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fuentes/alegreya-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <!-- ?v= cambia con cada versión de estilo.css, textos.js y app.js: evita que el navegador mezcle archivos viejos y nuevos. Actualizarlo al modificar cualquiera de los tres. -->
-<link rel="stylesheet" href="estilo.css?v=625992ce">
+<link rel="stylesheet" href="estilo.css?v=d8bf71be">
 </head><body>
 <header>
-  <div class="titulo-sitio">
-    <a class="marca" href="#inicio">Sinonimia</a>
-    <p class="lema" data-t="lema">Historia de un nombre</p>
-    <p id="presentacion" data-t="presentacion">Los nombres científicos cambian. Acá podés ver cómo y por qué cambió el de cada ave.</p>
-    <details class="idiomas">
-      <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5.4 5-5.4 13 0 18M12 3c5.4 5 5.4 13 0 18"/></svg><span class="oculto" data-t="idiomas">Idiomas</span></summary>
-      <div>
-        <label><span data-t="sitio">Idioma del sitio</span><select id="idioma-portal"></select></label>
-        <label><span data-t="comunes">Nombres comunes</span><select id="idioma-nombres"></select></label>
-        <p data-t="ayuda">Si un ave no tiene nombre en ese idioma, aparece en inglés.</p>
-      </div>
-    </details>
-  </div>
-  <div class="herramientas">
+  <a class="marca" href="#inicio">Sinonimia</a>
+  <div id="lugar-busqueda">
     <form id="form-busqueda" role="search" autocomplete="off">
       <label for="busqueda" class="oculto" data-t="buscar">Nombre científico o común, actual o anterior</label>
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>
       <input id="busqueda" type="text" placeholder="Buscar un ave por cualquier nombre" role="combobox" aria-expanded="false" aria-controls="sugerencias" autocapitalize="off" spellcheck="false">
       <ul id="sugerencias" role="listbox" tabindex="-1" hidden></ul>
     </form>
-    <a class="ir-lista" href="#especies"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h12M9 12h12M9 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg><span data-t="todas">Todas las especies</span></a>
   </div>
+  <a class="ir-lista" href="#especies"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h12M9 12h12M9 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg><span class="rotulo" data-t="todas">Todas las especies</span></a>
+  <button id="abrir-guia" class="ir-lista" type="button" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3 4.5v13.5c4 0 7 .5 9 2 2-1.500 5-2 9-2V4.500c-4 0-7 .5-9 2zM12 6.500V20" stroke-linejoin="round"/></svg><span class="rotulo" data-t="comoLeer">Cómo leer</span></button>
+  <details class="idiomas">
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5.4 5-5.4 13 0 18M12 3c5.4 5 5.4 13 0 18"/></svg><span class="oculto" data-t="idiomas">Idiomas</span></summary>
+    <div>
+      <label><span data-t="sitio">Idioma del sitio</span><select id="idioma-portal"></select></label>
+      <label><span data-t="comunes">Nombres comunes</span><select id="idioma-nombres"></select></label>
+      <p data-t="ayuda">Si un ave no tiene nombre en ese idioma, aparece en inglés.</p>
+    </div>
+  </details>
 </header>
 <main class="cargando">
+  <section id="portada" aria-labelledby="titulo-portada">
+    <div class="bienvenida">
+      <h1 id="titulo-portada" tabindex="-1">Sinonimia</h1>
+      <p class="lema" data-t="lema">Historia de un nombre</p>
+      <p id="presentacion" data-t="presentacion">Los nombres científicos cambian. Acá podés ver cómo y por qué cambió el de cada ave.</p>
+      <div id="lugar-portada"></div>
+      <p class="accesos"><a href="#azar" data-t="alAzar">Mostrame una al azar</a><a href="#especies" data-t="todas">Todas las especies</a></p>
+    </div>
+    <div id="demo" role="group" aria-labelledby="titulo-demo">
+      <h2 id="titulo-demo" data-t="demo">Así se cuenta una historia</h2>
+      <p id="demo-nombre"></p>
+      <svg viewBox="0 0 420 184" aria-hidden="true"></svg>
+      <div class="demo-texto"><h3 id="demo-t"></h3><p id="demo-d" aria-live="polite"></p></div>
+      <div class="demo-mandos"><button id="demo-play" class="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M8 5.5v13l10.5-6.5z"/><path class="i-pausa" d="M8.5 6v12M15.5 6v12"/></svg></button><div id="demo-pasos"></div><a href="#spinus-magellanicus" data-t="demoVer">Ver la historia completa</a></div>
+    </div>
+  </section>
+
   <section id="escena" aria-label="Evolución del nombre">
     <div class="dato"><p id="aviso-borrador" data-t="avisoBorrador" hidden>Borrador, sin revisar</p><p id="comun"></p></div>
     <div id="ave" aria-hidden="true"><img alt="" hidden></div>
     <h1 id="nombre" tabindex="-1"></h1>
     <p id="hoy"><a></a></p>
-    <div class="relato"><p id="anio"></p><div><p id="tipo"></p><p id="resumen" aria-live="polite"></p>
-      <a id="ver" href="#cambios" data-t="ver">Ver motivo y documentos</a><a id="a-buscar" href="#busqueda" data-t="aBuscar" hidden>Buscar un ave</a></div></div>
+    <div id="mapa" role="group" aria-label="Línea de tiempo de los cambios"><svg aria-hidden="true"></svg><div id="nodos"></div></div>
     <div class="mandos">
       <button id="anterior" type="button" aria-label="Cambio anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
-      <button id="play" type="button">Reproducir</button>
+      <button id="play" class="play" type="button" aria-label="Reproducir"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M8 5.5v13l10.5-6.5z"/><path class="i-pausa" d="M8.5 6v12M15.5 6v12"/></svg></button>
       <button id="siguiente" type="button" aria-label="Cambio siguiente"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+      <span id="cuenta"></span>
     </div>
-    <div id="mapa" role="group" aria-label="Línea de tiempo de los cambios"><svg aria-hidden="true"></svg><div id="nodos"></div></div>
-    <p id="notas"><span data-t="escala">Las distancias entre años no están a escala.</span><span id="nota-paralelo" data-t="paralelo"> La línea punteada marca un nombre que convivió con el principal.</span><span id="nota-ramas" data-t="ramas"> Las líneas finas son otras especies: tocá una para seguirla.</span></p>
+    <article id="panel" aria-labelledby="tipo"><div class="hoja">
+      <div id="lectura">
+        <div class="titular"><p id="anio"></p><div><h2 id="tipo" tabindex="-1"></h2><span id="estado"></span></div></div>
+        <p id="resumen" aria-live="polite"></p>
+        <a id="a-buscar" href="#busqueda" data-t="aBuscar" hidden>Buscar un ave</a>
+        <button id="reintentar" type="button" data-t="reintentar" hidden>Reintentar</button>
+        <div id="detalle"></div>
+      </div>
+      <button id="abrir-panel" type="button" aria-expanded="false" aria-controls="detalle"></button>
+    </div></article>
+    <div id="leyenda"><ul></ul><div class="acciones"><button type="button" data-t="todasRef">Todas las referencias</button></div></div>
   </section>
 
   <section id="vista-especies" class="cuerpo" aria-labelledby="titulo-especies">
@@ -79,38 +102,16 @@
     <div id="lista"></div>
   </section>
 
-  <section id="cambios" class="cuerpo">
-    <p id="sin-revisar" hidden></p>
-    <div id="detalle"></div>
-    <p class="situacion"><span id="vigencia"></span> <span id="borrador" data-t="borrador">Ficha en borrador: todavía no fue revisada.</span> <span id="sin-traducir" hidden></span></p>
-    <div id="avisar" hidden><p><a data-t="avisar">Avisar de un error</a></p><p data-t="avisarSin">Se abre en tu programa de correo. Si no tenés uno configurado, escribí a esta dirección:</p><div class="copia"></div></div>
-    <div id="cita-ficha" class="cita"></div>
-  </section>
+  <div id="cambios">
+    <p class="situacion"><span id="vigencia"></span> <span id="borrador" data-t="borrador">Ficha en borrador: todavía no fue revisada.</span> <span id="sin-revisar" hidden></span> <span id="sin-traducir" hidden></span></p>
+    <button id="abrir-cita" class="boton" type="button" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 7H4v6h6zM10 13c0 3-1.5 4.5-4 5M20 7h-6v6h6zM20 13c0 3-1.5 4.5-4 5"/></svg><span></span></button>
+    <a id="avisar" class="boton" target="_blank" rel="noopener" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4.5c5-3 8 3 14 0v9.5c-6 3-9-3-14 0"/></svg><span data-t="avisar">Avisar de un error</span></a>
+  </div>
 
-  <section id="glosario" class="cuerpo">
-    <details class="pliegue" open><summary><h2 data-t="porque">Por qué cambia un nombre</h2></summary>
-    <div class="terminos">
-      <div><svg viewBox="0 0 240 100" aria-hidden="true"><path pathLength="1" d="M8 50H90C130 50 130 20 170 20H232"/><path pathLength="1" d="M8 50H90C130 50 130 80 170 80H232"/></svg><h3>Split</h3><p data-t="dSplit">Una especie se separa en dos o más. Suele pasar cuando se descubre que poblaciones parecidas son linajes distintos.</p><p class="casos" data-tipo="split"></p></div>
-      <div><svg viewBox="0 0 240 100" aria-hidden="true"><path pathLength="1" d="M8 20H70C110 20 110 50 150 50H232"/><path pathLength="1" d="M8 80H70C110 80 110 50 150 50H232"/></svg><h3>Lump</h3><p data-t="dLump">Dos o más especies se unen en una. Queda el nombre publicado primero, salvo excepciones.</p><p class="casos" data-tipo="lump"></p></div>
-      <div><svg viewBox="0 0 240 100" aria-hidden="true"><path pathLength="1" d="M8 80H80C120 80 120 20 160 20H232"/></svg><h3 data-t="genero">Cambio de género</h3><p data-t="dGenero">La especie es la misma, pero se la agrupa con otros parientes. Cambia la primera palabra del nombre y a veces la terminación de la segunda.</p><p class="casos" data-tipo="genero"></p></div>
-    </div></details>
-    <div class="claves"><details class="pliegue" open><summary><h2 data-t="quienes">Quién decide</h2></summary>
-    <dl><div><dt>AviList</dt><dd data-t="avilist">La lista que toma este sitio como base. Reúne a los equipos de las principales listas mundiales de aves y se actualiza en octubre. Su primera versión es de 2025.</dd></div>
-    <div><dt>eBird/Clements</dt><dd data-t="ebird">La lista que usa eBird. Antes de 2025, este sitio la toma como guía para seguir los cambios de cada año.</dd></div>
-    <div><dt>SACC</dt><dd data-t="sacc">El comité que clasifica las aves de Sudamérica. Vota propuestas públicas y no siempre coincide con las listas mundiales.</dd></div>
-    <div><dt>NACC</dt><dd data-t="nacc">El comité equivalente para América del Norte y Central.</dd></div></dl>
-    </details><details class="pliegue" open><summary><h2 data-t="marcas">Cómo se marca cada cambio</h2></summary>
-    <dl><div><dt><span class="estado respaldo" data-t="evOriginal">Documento original consultado</span></dt><dd data-t="dEvOriginal">Se consultó el trabajo o la decisión que hizo el cambio, completo o al menos la parte donde aparece.</dd></div>
-    <div><dt><span class="estado respaldo posteriores" data-t="evPosteriores">Según fuentes posteriores</span></dt><dd data-t="dEvPosteriores">Hay obras posteriores que documentan el cambio, pero falta consultar la que lo hizo.</dd></div>
-    <div><dt><span class="estado sinref" data-t="sinref">Sin referencia</span></dt><dd data-t="dSinref">El cambio ocurrió, pero falta el documento que lo decidió.</dd></div>
-    <div><dt><span class="estado disputa" data-t="disputa">En disputa</span></dt><dd data-t="dDisputa">Las autoridades o las fuentes se contradicen. Se muestran las versiones.</dd></div>
-    <div><dt><span class="estado pendiente" data-t="pendiente">Pendiente</span></dt><dd data-t="dPendiente">Hay una propuesta, pero no un resultado confirmado.</dd></div></dl>
-    </details></div>
-  </section>
   <section id="citar" class="cuerpo">
     <details class="pliegue" open><summary><h2 data-t="citar">Cómo citar</h2></summary>
     <div class="citas">
-      <div><h3 data-t="citaSitio">El sitio completo</h3><div id="cita-sitio" class="cita"></div><h3 data-t="citaFicha">Una especie</h3><p data-t="dCitaFicha">Cada ficha aprobada tiene su propia cita al final de sus cambios. Es la que conviene usar si consultaste una sola especie.</p><h3 data-t="citaQue">Qué citar</h3><p data-t="dCitaQue">Para respaldar un cambio taxonómico, citá el documento original, que figura en cada cambio. Citá Sinonimia si usaste la recopilación o la síntesis.</p></div>
+      <div><h3 data-t="citaSitio">El sitio completo</h3><div id="cita-sitio" class="cita"></div><h3 data-t="citaFicha">Una especie</h3><p data-t="dCitaFicha">Cada ficha aprobada tiene su propia cita, en el botón "Citar esta ficha". Es la que conviene usar si consultaste una sola especie.</p><h3 data-t="citaQue">Qué citar</h3><p data-t="dCitaQue">Para respaldar un cambio taxonómico, citá el documento original, que figura en cada cambio. Citá Sinonimia si usaste la recopilación o la síntesis.</p></div>
       <div><h3 data-t="citaLicencia">Licencia</h3><p data-t="dCitaLicencia">Los textos y las líneas de tiempo de Sinonimia se pueden reutilizar con licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener">CC BY 4.0</a>, citando el sitio. La licencia no cubre las ilustraciones, los nombres comunes, los datos de AviList, que tienen su propia licencia, ni los documentos enlazados.</p><h3 data-t="citaHecho">Cómo se hizo</h3><p data-t="dCitaHecho">La investigación, las traducciones y parte de las ilustraciones se hicieron con asistencia de Claude, un modelo de inteligencia artificial. El autor revisa cada ficha antes de aprobarla; las demás se marcan como borrador. Las traducciones al inglés y al portugués todavía no fueron revisadas.</p></div>
     </div></details>
   </section>
@@ -119,7 +120,42 @@
     <div></div>
   </nav>
 </main>
+<dialog id="cita-ficha" aria-labelledby="titulo-cita">
+  <div class="guia-cabeza"><h2 id="titulo-cita"></h2><button id="cerrar-cita" class="cerrar" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg><span class="oculto" data-t="cerrar">Cerrar</span></button></div>
+  <div class="cuerpo-cita"></div>
+</dialog>
+<dialog id="glosario" aria-labelledby="titulo-guia">
+  <div class="guia-cabeza"><h2 id="titulo-guia" tabindex="-1" data-t="guia">Cómo leer una historia</h2><button id="cerrar-guia" class="cerrar" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg><span class="oculto" data-t="cerrar">Cerrar</span></button></div>
+  <div class="guia-cuerpo">
+  <div class="claves"><section><h3 data-t="gPuntos">Los puntos: cada uno es un cambio</h3>
+    <dl>
+    <div><dt><span class="estado aqui" data-t="gAqui">Dónde estás</span></dt><dd data-t="dAqui">El cambio que se está mostrando.</dd></div>
+    <div><dt><span class="estado respaldo" data-t="evOriginal">Documento original consultado</span></dt><dd data-t="dEvOriginal">Se consultó el trabajo o la decisión que hizo el cambio, completo o al menos la parte donde aparece.</dd></div>
+    <div><dt><span class="estado respaldo posteriores" data-t="evPosteriores">Según fuentes posteriores</span></dt><dd data-t="dEvPosteriores">Hay obras posteriores que documentan el cambio, pero falta consultar la que lo hizo.</dd></div>
+    <div><dt><span class="estado sinref" data-t="sinref">Sin referencia</span></dt><dd data-t="dSinref">El cambio ocurrió, pero falta el documento que lo decidió.</dd></div>
+    <div><dt><span class="estado disputa" data-t="disputa">En disputa</span></dt><dd data-t="dDisputa">Las autoridades o las fuentes se contradicen. Se muestran las versiones.</dd></div>
+    <div><dt><span class="estado pendiente" data-t="pendiente">Pendiente</span></dt><dd data-t="dPendiente">Hay una propuesta, pero no un resultado confirmado.</dd></div></dl></section>
+  <section><h3 data-t="gLineas">Las líneas: cada una es un nombre</h3>
+    <dl>
+    <div><dt><svg class="raya gruesa" viewBox="0 0 44 12" aria-hidden="true"><path d="M4 6h36"/></svg><span data-t="gGruesa">Gruesa</span></dt><dd data-t="dGruesa">La especie que estás viendo. Si la línea cambia de altura, cambió el nombre.</dd></div>
+    <div><dt><svg class="raya fina" viewBox="0 0 44 12" aria-hidden="true"><path d="M4 6h36"/></svg><span data-t="gFina">Fina</span></dt><dd data-t="dFina">Otra especie, que se separó de esta o se unió a ella. Tocala para seguirla.</dd></div>
+    <div><dt><svg class="raya punteada" viewBox="0 0 44 12" aria-hidden="true"><path d="M4 6h36"/></svg><span data-t="gPunteada">Punteada</span></dt><dd data-t="dPunteada">Un nombre que convivió con el principal.</dd></div>
+    <div><dt><svg class="raya tenue" viewBox="0 0 44 12" aria-hidden="true"><path d="M4 6h36"/></svg><span data-t="gTenue">Tenue</span></dt><dd data-t="dTenue">Lo que todavía no ocurrió en el momento que estás viendo.</dd></div>
+    </dl><p class="nota" data-t="escala">Las distancias entre años no están a escala.</p></section></div>
+  <section><h3 data-t="porque">Por qué cambia un nombre</h3>
+    <div class="terminos">
+      <div><svg viewBox="0 0 240 100" aria-hidden="true"><path pathLength="1" d="M8 50H90C130 50 130 20 170 20H232"/><path pathLength="1" d="M8 50H90C130 50 130 80 170 80H232"/></svg><h4>Split</h4><p data-t="dSplit">Una especie se separa en dos o más. Suele pasar cuando se descubre que poblaciones parecidas son linajes distintos.</p><p class="casos" data-tipo="split"></p></div>
+      <div><svg viewBox="0 0 240 100" aria-hidden="true"><path pathLength="1" d="M8 20H70C110 20 110 50 150 50H232"/><path pathLength="1" d="M8 80H70C110 80 110 50 150 50H232"/></svg><h4>Lump</h4><p data-t="dLump">Dos o más especies se unen en una. Queda el nombre publicado primero, salvo excepciones.</p><p class="casos" data-tipo="lump"></p></div>
+      <div><svg viewBox="0 0 240 100" aria-hidden="true"><path pathLength="1" d="M8 80H80C120 80 120 20 160 20H232"/></svg><h4 data-t="genero">Cambio de género</h4><p data-t="dGenero">La especie es la misma, pero se la agrupa con otros parientes. Cambia la primera palabra del nombre y a veces la terminación de la segunda.</p><p class="casos" data-tipo="genero"></p></div>
+    </div></section>
+  <section class="claves una"><h3 data-t="quienes">Quién decide</h3>
+    <dl><div><dt>AviList</dt><dd data-t="avilist">La lista que toma este sitio como base. Reúne a los equipos de las principales listas mundiales de aves y se actualiza en octubre. Su primera versión es de 2025.</dd></div>
+    <div><dt>eBird/Clements</dt><dd data-t="ebird">La lista que usa eBird. Antes de 2025, este sitio la toma como guía para seguir los cambios de cada año.</dd></div>
+    <div><dt>SACC</dt><dd data-t="sacc">El comité que clasifica las aves de Sudamérica. Vota propuestas públicas y no siempre coincide con las listas mundiales.</dd></div>
+    <div><dt>NACC</dt><dd data-t="nacc">El comité equivalente para América del Norte y Central.</dd></div></dl></section>
+  </div>
+</dialog>
 <footer><p data-t="credito">Los nombres vigentes siguen a AviList Core Team, 2026, <a href="https://doi.org/10.2173/avilist.v2026" target="_blank" rel="noopener">AviList: The Global Avian Checklist, v2026</a>, con licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener">CC BY 4.0</a>. De esa lista se toman datos de cada especie; los textos y las líneas de tiempo son de este sitio.</p><p data-t="creditoComunes">Los nombres comunes de Argentina los define Aves Argentinas. Los de otros países e idiomas, salvo los nombres en inglés de AviList, vienen de los conjuntos regionales de eBird. Todos se consultaron en el explorador de AviList.</p><p data-t="independiente">Proyecto personal e independiente. No es un producto de AviList, de eBird ni del Cornell Lab of Ornithology, ni cuenta con su respaldo.</p><p class="enlaces"><a href="#especies" data-t="todas">Todas las especies</a><a href="#citar" data-t="citar">Cómo citar</a></p><p data-t="prueba">Versión de prueba.</p></footer>
-<script src="textos.js?v=c8dcb8a5"></script>
-<script src="app.js?v=f7bc1c46"></script>
+<script src="textos.js?v=0aa9ddbc"></script>
+<script src="app.js?v=bf73ed88"></script>
 </body></html>

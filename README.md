@@ -66,7 +66,7 @@ La misma revisión corre en GitHub con cada push y cada pull request.
 
 ## Reportar un error
 
-- **Desde el sitio:** abrí la especie y tocá "Avisar de un error", debajo de sus cambios. Se arma un correo con la especie y el cambio que estás viendo.
+- **Desde el sitio:** abrí la especie y tocá "Avisar de un error", debajo de la línea de tiempo. Se abre un formulario.
 - **Desde GitHub:** abrí un [issue](https://github.com/jcrelling/sinonimia/issues).
 
 Contá qué especie es, qué cambio (el año alcanza), qué está mal y, si es un dato taxonómico, qué documento lo muestra. Sin un documento, el dato no se puede corregir, pero el aviso sirve igual para revisarlo.
