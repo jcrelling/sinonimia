@@ -1,0 +1,442 @@
+{
+ "slug": "conirostrum-binghami",
+ "nombre": "Conirostrum binghami",
+ "comunes": {
+  "en": "Giant Conebill",
+  "es": "Conirrostro gigante",
+  "es_AR": "Saí Grande",
+  "es_BO": "Pico de Cono Gigante",
+  "es_CL": "Comesebo gigante",
+  "es_EC": "Picocono Gigante",
+  "es_ES": "Conirrostro gigante",
+  "es_MX": "Conirrostro gigante",
+  "es_PE": "Pico-de-Cono Gigante",
+  "es_PY": "Conirrostro gigante",
+  "es_UY": "Saí Grande",
+  "fr": "Conirostre géant",
+  "de": "Riesenspitzschnabel"
+ },
+ "familia": "Thraupidae",
+ "imagen": "conirostrum-binghami.webp",
+ "aprobada": true,
+ "revisada": "2026-12-30",
+ "vigencia": "v2026",
+ "carriles": [
+  "Conirostrum",
+  "O. binghami",
+  "Oreomanes"
+ ],
+ "cambios": [
+  {
+   "anio": "1860",
+   "tipo": "original",
+   "nombre": "Oreomanes fraseri",
+   "carril": "Oreomanes",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Philip Lutley Sclater",
+   "decision": "1860",
+   "resumen": {
+    "es": "Sclater describe el ave con ejemplares del Chimborazo, en Ecuador, y crea para ella un género propio.",
+    "en": "Sclater describes the bird from specimens taken on Chimborazo, in Ecuador, and creates a genus of its own for it.",
+    "pt": "Sclater descreve a ave com exemplares do Chimborazo, no Equador, e cria para ela um gênero próprio."
+   },
+   "detalle": {
+    "es": "Louis Fraser había enviado una piel y un ejemplar en alcohol desde Panza, a unos 14.000 pies de altura (unos 4.300 m). El nombre de la especie coincide con su apellido. AviList registra como descripción original la del nombre vigente, publicada en 1919, pero la especie ya tenía este otro nombre desde 1860.",
+    "en": "Louis Fraser had sent one skin and one specimen in spirits from Panza, at about 14,000 feet (some 4,300 m). The species name matches his surname. AviList records as the original description that of the current name, published in 1919, but the species had already had this other name since 1860.",
+    "pt": "Louis Fraser havia enviado uma pele e um exemplar em álcool de Panza, a cerca de 14.000 pés de altitude (uns 4.300 m). O nome da espécie coincide com o seu sobrenome. O AviList registra como descrição original a do nome vigente, publicada em 1919, mas a espécie já tinha este outro nome desde 1860."
+   },
+   "motivo": {
+    "es": "Por su aspecto le recordaba a *Diglossa* y la ubicó cerca de ese género, pero tenía el pico distinto, recto y agudo, y las patas algo más cortas y fuertes.",
+    "en": "Its appearance reminded him of *Diglossa* and he placed it near that genus, but its bill was different, straight and sharp, and its legs somewhat shorter and stronger.",
+    "pt": "Pelo aspecto, lembrava-lhe *Diglossa* e ele a colocou perto desse gênero, mas tinha o bico diferente, reto e agudo, e as pernas um pouco mais curtas e fortes."
+   },
+   "docs": [
+    {
+     "t": "Sclater 1860, Proceedings of the Zoological Society of London 28, p. 73-76",
+     "u": "https://archive.org/details/lietuvostsrmoksl60liet",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr 1935, Catalogue of Birds of the Americas, parte VIII, p. 330",
+      "en": "Hellmayr 1935, Catalogue of Birds of the Americas, part VIII, p. 330",
+      "pt": "Hellmayr 1935, Catalogue of Birds of the Americas, parte VIII, p. 330"
+     },
+     "u": "https://archive.org/details/catalogueofbirds138hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: *Conirostrum binghami* y *Conirostrum cinereum fraseri*",
+      "en": "AviList v2026, explorer: *Conirostrum binghami* and *Conirostrum cinereum fraseri*",
+      "pt": "AviList v2026, explorador: *Conirostrum binghami* e *Conirostrum cinereum fraseri*"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1869",
+   "tipo": "genero",
+   "nombre": "Conirostrum fraseri",
+   "carril": "Conirostrum",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "George Robert Gray",
+   "decision": "1869",
+   "resumen": {
+    "es": "Gray la pone dentro de *Conirostrum*, el género al que volvería mucho después. No prosperó.",
+    "en": "Gray places it within *Conirostrum*, the genus it would return to much later. The change did not catch on.",
+    "pt": "Gray a coloca dentro de *Conirostrum*, o gênero ao qual voltaria muito depois. A mudança não prosperou."
+   },
+   "detalle": {
+    "es": "Gray conserva *Oreomanes* como una división de *Conirostrum*. En la misma lista figura otro *Conirostrum* con el nombre *fraseri*, que Sclater había descrito en 1859 y hoy es una subespecie de *Conirostrum cinereum*. Sclater citó esta ubicación en 1886, pero mantuvo *Oreomanes* como género aparte, aunque lo consideraba una forma exagerada de *Conirostrum*.",
+    "en": "Gray keeps *Oreomanes* as a division of *Conirostrum*. The same list includes another *Conirostrum* named *fraseri*, which Sclater had described in 1859 and is now a subspecies of *Conirostrum cinereum*. Sclater cited this placement in 1886 but kept *Oreomanes* as a separate genus, although he considered it an exaggerated form of *Conirostrum*.",
+    "pt": "Gray mantém *Oreomanes* como uma divisão de *Conirostrum*. Na mesma lista figura outro *Conirostrum* com o nome *fraseri*, que Sclater havia descrito em 1859 e hoje é uma subespécie de *Conirostrum cinereum*. Sclater citou essa posição em 1886, mas manteve *Oreomanes* como gênero à parte, embora o considerasse uma forma exagerada de *Conirostrum*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La obra de Gray es una lista y no explica el cambio.",
+    "en": "Gray's work is a list and does not explain the change.",
+    "pt": "A obra de Gray é uma lista e não explica a mudança."
+   },
+   "docs": [
+    {
+     "t": "Gray 1869, Hand-list of Genera and Species of Birds, vol. 1, p. 119-120",
+     "u": "https://archive.org/details/handlistofgenera00brit",
+     "v": true
+    },
+    {
+     "t": "Sclater 1886, Catalogue of the Birds in the British Museum, vol. 11, p. 12-13",
+     "u": "https://archive.org/details/catalogueofbirds11brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: *Conirostrum binghami* y *Conirostrum cinereum fraseri*",
+      "en": "AviList v2026, explorer: *Conirostrum binghami* and *Conirostrum cinereum fraseri*",
+      "pt": "AviList v2026, explorador: *Conirostrum binghami* e *Conirostrum cinereum fraseri*"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1919",
+   "tipo": "sinonimo",
+   "nombre": "Oreomanes binghami",
+   "carril": "O. binghami",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Frank M. Chapman",
+   "decision": {
+    "es": "1 de septiembre de 1919",
+    "en": "1 September 1919",
+    "pt": "1º de setembro de 1919"
+   },
+   "resumen": {
+    "es": "Chapman describe en Perú lo que cree que es una segunda especie. De ahí viene el nombre actual.",
+    "en": "Chapman describes in Peru what he believes is a second species. This is where the current name comes from.",
+    "pt": "Chapman descreve no Peru o que acredita ser uma segunda espécie. Daí vem o nome atual."
+   },
+   "detalle": {
+    "es": "Tenía un solo ejemplar, colectado en 1915 en las ruinas de Cedrobamba, cerca de Machu Picchu. Lo dedicó a Hiram Bingham, jefe de la expedición de la Universidad de Yale y la National Geographic Society.",
+    "en": "He had a single specimen, collected in 1915 at the Cedrobamba ruins, near Machu Picchu. He dedicated it to Hiram Bingham, leader of the Yale University and National Geographic Society expedition.",
+    "pt": "Ele tinha um único exemplar, coletado em 1915 nas ruínas de Cedrobamba, perto de Machu Picchu. Dedicou-o a Hiram Bingham, chefe da expedição da Universidade de Yale e da National Geographic Society."
+   },
+   "motivo": {
+    "es": "Lo comparó con un ejemplar de Ecuador. El de Perú tenía blancos la ceja, el mentón y la zona del bigote, que en el otro eran castaños; las alas y la cola más grises, y el pico más largo y robusto.",
+    "en": "He compared it with one specimen from Ecuador. The Peruvian one had a white eyebrow, chin and moustache area, which were chestnut in the other; greyer wings and tail, and a longer, stouter bill.",
+    "pt": "Comparou-o com um exemplar do Equador. O do Peru tinha brancos a sobrancelha, o queixo e a região do bigode, que no outro eram castanhos; as asas e a cauda mais cinzentas, e o bico mais longo e robusto."
+   },
+   "docs": [
+    {
+     "t": "Chapman 1919, Bulletin of the American Museum of Natural History 41, art. 5, p. 331-332",
+     "u": "https://core.ac.uk/download/18224205.pdf",
+     "v": true
+    },
+    {
+     "t": "Vuilleumier 1984, American Museum Novitates 2777, p. 6",
+     "u": "https://archive.org/details/patchydistribut2777vuil",
+     "v": true
+    },
+    {
+     "t": "Zimmer 1942, American Museum Novitates 1193, p. 15-16",
+     "u": "https://archive.org/details/studiesperuvianno11zimm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1920",
+   "tipo": "lump",
+   "nombre": "Oreomanes fraseri",
+   "carril": "Oreomanes",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Hellmayr",
+   "decision": "1920",
+   "hermanas": [
+    "Oreomanes binghami"
+   ],
+   "resumen": {
+    "es": "Hellmayr concluye que el ave de Perú era un ejemplar joven de la misma especie. El nombre *binghami* queda descartado.",
+    "en": "Hellmayr concludes that the bird from Peru was a young individual of the same species. The name *binghami* is set aside.",
+    "pt": "Hellmayr conclui que a ave do Peru era um exemplar jovem da mesma espécie. O nome *binghami* fica descartado."
+   },
+   "detalle": {
+    "es": "El tomo lleva fecha de 1919, pero se distribuyó a fines de 1920. Chapman aceptó la corrección en 1921 y contó que Hellmayr le había escrito sobre el tema. En 1935 Hellmayr mantuvo una sola especie, sin subespecies.",
+    "en": "The volume is dated 1919 but was issued in late 1920. Chapman accepted the correction in 1921 and said that Hellmayr had written to him about it. In 1935 Hellmayr kept a single species, without subspecies.",
+    "pt": "O volume traz a data de 1919, mas foi distribuído no fim de 1920. Chapman aceitou a correção em 1921 e contou que Hellmayr lhe havia escrito sobre o assunto. Em 1935 Hellmayr manteve uma única espécie, sem subespécies."
+   },
+   "motivo": {
+    "es": "Un macho joven de Ollachea, en Perú, que estaba cambiando las plumas, tenía el mentón y la zona del bigote blancos, como el de Chapman. Los adultos peruanos, en cambio, eran del mismo color que los de Ecuador. Hellmayr atribuyó esos rasgos a la edad y supuso que el ave de Chapman era todavía más joven, sin la ceja castaña desarrollada. Dejó en duda si el pico algo más largo era una diferencia real.",
+    "en": "A young male from Ollachea, in Peru, which was moulting, had a white chin and moustache area, like Chapman's bird. Peruvian adults, by contrast, were the same colour as those from Ecuador. Hellmayr attributed these features to age and supposed that Chapman's bird was younger still, with the chestnut eyebrow not yet developed. He left open whether the slightly longer bill was a real difference.",
+    "pt": "Um macho jovem de Ollachea, no Peru, que estava em muda, tinha brancos o queixo e a região do bigode, como o de Chapman. Já os adultos peruanos tinham a mesma cor dos do Equador. Hellmayr atribuiu esses traços à idade e supôs que a ave de Chapman era ainda mais jovem, sem a sobrancelha castanha desenvolvida. Deixou em dúvida se o bico um pouco mais longo era uma diferença real."
+   },
+   "docs": [
+    {
+     "t": "Hellmayr 1920, Archiv für Naturgeschichte 85 (1919), A, 10, p. 11-12",
+     "u": "https://archive.org/details/archivfurnaturge8591unse",
+     "v": true
+    },
+    {
+     "t": "Chapman 1921, Bulletin of the United States National Museum 117, p. 41, 115",
+     "u": "https://archive.org/details/distributionofbi00chap",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr 1935, Catalogue of Birds of the Americas, parte VIII, p. 330",
+      "en": "Hellmayr 1935, Catalogue of Birds of the Americas, part VIII, p. 330",
+      "pt": "Hellmayr 1935, Catalogue of Birds of the Americas, parte VIII, p. 330"
+     },
+     "u": "https://archive.org/details/catalogueofbirds138hell",
+     "v": true
+    },
+    {
+     "t": "Vuilleumier 1984, American Museum Novitates 2777, p. 6",
+     "u": "https://archive.org/details/patchydistribut2777vuil",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1942",
+   "tipo": "revision",
+   "nombre": "Oreomanes fraseri",
+   "carril": "Oreomanes",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "John T. Zimmer",
+   "decision": {
+    "es": "7 de octubre de 1942",
+    "en": "7 October 1942",
+    "pt": "7 de outubro de 1942"
+   },
+   "resumen": {
+    "es": "Zimmer recupera *binghami*, pero como subespecie de Perú. La especie se sigue llamando *Oreomanes fraseri*.",
+    "en": "Zimmer brings back *binghami*, but as a subspecies from Peru. The species is still called *Oreomanes fraseri*.",
+    "pt": "Zimmer recupera *binghami*, mas como subespécie do Peru. A espécie continua se chamando *Oreomanes fraseri*."
+   },
+   "detalle": {
+    "es": "Quedan tres subespecies: *fraseri* en Ecuador, *binghami* en Perú y *sturninus* en Bolivia, que Bond y Meyer de Schauensee habían descrito en 1939. La Check-list de 1970 todavía las reconocía.",
+    "en": "Three subspecies result: *fraseri* in Ecuador, *binghami* in Peru and *sturninus* in Bolivia, which Bond and Meyer de Schauensee had described in 1939. The 1970 Check-list still recognized them.",
+    "pt": "Ficam três subespécies: *fraseri* no Equador, *binghami* no Peru e *sturninus* na Bolívia, que Bond e Meyer de Schauensee haviam descrito em 1939. A Check-list de 1970 ainda as reconhecia."
+   },
+   "motivo": {
+    "es": "Las cuatro aves de Perú que examinó, todas de Yánac, eran intermedias entre las de Ecuador y las de Bolivia, y no podía asignarlas a ninguna de las dos. Aclaró que hacían falta más ejemplares para conocer la variación dentro de Perú.",
+    "en": "The four Peruvian birds he examined, all from Yánac, were intermediate between those of Ecuador and those of Bolivia, and he could not assign them to either. He noted that more specimens were needed to understand the variation within Peru.",
+    "pt": "As quatro aves do Peru que examinou, todas de Yánac, eram intermediárias entre as do Equador e as da Bolívia, e ele não podia atribuí-las a nenhuma das duas. Observou que eram necessários mais exemplares para conhecer a variação dentro do Peru."
+   },
+   "docs": [
+    {
+     "t": "Zimmer 1942, American Museum Novitates 1193, p. 15-16",
+     "u": "https://archive.org/details/studiesperuvianno11zimm",
+     "v": true
+    },
+    {
+     "t": "Check-list of Birds of the World, vol. 13, 1970, p. 398-399",
+     "u": "https://archive.org/details/checklistofbirds131970pete",
+     "v": true
+    },
+    {
+     "t": "Vuilleumier 1984, American Museum Novitates 2777, p. 6",
+     "u": "https://archive.org/details/patchydistribut2777vuil",
+     "v": true
+    },
+    {
+     "t": "Bond & Meyer de Schauensee 1939, Notulae Naturae 12, p. 1",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1984",
+   "tipo": "revision",
+   "nombre": "Oreomanes fraseri",
+   "carril": "Oreomanes",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "François Vuilleumier",
+   "decision": {
+    "es": "30 de enero de 1984",
+    "en": "30 January 1984",
+    "pt": "30 de janeiro de 1984"
+   },
+   "resumen": {
+    "es": "Vuilleumier propone no dividir la especie en subespecies. *Oreomanes fraseri* no cambia de nombre.",
+    "en": "Vuilleumier proposes not dividing the species into subspecies. *Oreomanes fraseri* keeps its name.",
+    "pt": "Vuilleumier propõe não dividir a espécie em subespécies. *Oreomanes fraseri* não muda de nome."
+   },
+   "detalle": {
+    "es": "Reunió datos de toda la distribución, desde el sur de Colombia hasta Bolivia. Dejó de reconocer *binghami* y *sturninus* como subespecies. AviList tampoco reconoce subespecies hoy.",
+    "en": "He gathered data from the whole range, from southern Colombia to Bolivia. He no longer recognized *binghami* and *sturninus* as subspecies. AviList does not recognize subspecies today either.",
+    "pt": "Reuniu dados de toda a distribuição, do sul da Colômbia à Bolívia. Deixou de reconhecer *binghami* e *sturninus* como subespécies. O AviList também não reconhece subespécies hoje."
+   },
+   "motivo": {
+    "es": "El pico y el color varían poco de un lugar a otro, y en parte de manera gradual. No encontró diferencias nítidas que justificaran las subespecies.",
+    "en": "Bill and colour vary little from place to place, and partly in a gradual way. He found no clear-cut differences that would justify the subspecies.",
+    "pt": "O bico e a cor variam pouco de um lugar para outro, e em parte de forma gradual. Ele não encontrou diferenças nítidas que justificassem as subespécies."
+   },
+   "docs": [
+    {
+     "t": "Vuilleumier 1984, American Museum Novitates 2777, p. 1-17",
+     "u": "https://archive.org/details/patchydistribut2777vuil",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "The Howard & Moore Complete Checklist of the Birds of the World, 4.ª ed., versión en línea: Thraupidae, notas 21, 31 y 32",
+      "en": "The Howard & Moore Complete Checklist of the Birds of the World, 4th ed., online version: Thraupidae, notes 21, 31 and 32",
+      "pt": "The Howard & Moore Complete Checklist of the Birds of the World, 4.ª ed., versão on-line: Thraupidae, notas 21, 31 e 32"
+     },
+     "u": "https://www.aviansystematics.org/checklist?viewfamilies=202",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: *Conirostrum binghami* y *Conirostrum cinereum fraseri*",
+      "en": "AviList v2026, explorer: *Conirostrum binghami* and *Conirostrum cinereum fraseri*",
+      "pt": "AviList v2026, explorador: *Conirostrum binghami* e *Conirostrum cinereum fraseri*"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2014",
+   "tipo": "genero",
+   "nombre": "Conirostrum binghami",
+   "carril": "Conirostrum",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Edward Dickinson & Les Christidis",
+   "decision": "2014",
+   "entrada": {
+    "es": "eBird/Clements v2017, agosto de 2017",
+    "en": "eBird/Clements v2017, August 2017",
+    "pt": "eBird/Clements v2017, agosto de 2017"
+   },
+   "resumen": {
+    "es": "Pasa a *Conirostrum*. Como ahí ya había otra ave llamada *fraseri*, se recupera *binghami*, el nombre que había dejado de designar una especie en 1920.",
+    "en": "It moves to *Conirostrum*. As there was already another bird called *fraseri* there, *binghami*, the name that had stopped designating a species in 1920, is brought back.",
+    "pt": "Passa para *Conirostrum*. Como ali já havia outra ave chamada *fraseri*, recupera-se *binghami*, o nome que havia deixado de designar uma espécie em 1920."
+   },
+   "detalle": {
+    "es": "La cuarta edición de Howard y Moore es la referencia más antigua que encontramos para este nombre; consultamos su versión en línea. Burns, Unitt y Mason hicieron el mismo cambio en 2016, a partir de un estudio genético de 2014. El SACC lo aprobó el 22 de abril de 2017 (propuesta 730.15): señaló que conservar *Oreomanes* obligaba a repartir *Conirostrum* en cuatro géneros más. Clements lo incorporó en agosto de 2017, de acuerdo con el SACC, y citó los trabajos de Burns de 2014 y 2016. BirdLife ya usaba el nombre en diciembre de 2016, según Avibase.",
+    "en": "The fourth edition of Howard and Moore is the oldest reference we have found for this name; we consulted its online version. Burns, Unitt and Mason made the same change in 2016, based on a 2014 genetic study. SACC approved it on 22 April 2017 (proposal 730.15), noting that keeping *Oreomanes* would require splitting off four more genera from *Conirostrum*. Clements adopted it in August 2017, in accord with SACC, citing Burns's 2014 and 2016 papers. BirdLife was already using the name in December 2016, according to Avibase.",
+    "pt": "A quarta edição de Howard e Moore é a referência mais antiga que encontramos para este nome; consultamos a sua versão on-line. Burns, Unitt e Mason fizeram a mesma mudança em 2016, a partir de um estudo genético de 2014. O SACC a aprovou em 22 de abril de 2017 (proposta 730.15): observou que manter *Oreomanes* obrigaria a repartir *Conirostrum* em mais quatro gêneros. O Clements a incorporou em agosto de 2017, de acordo com o SACC, e citou os trabalhos de Burns de 2014 e 2016. A BirdLife já usava o nome em dezembro de 2016, segundo o Avibase."
+   },
+   "motivo": {
+    "es": "Dickinson y Christidis citan estudios genéticos de 2003 y 2011 para incluir *Oreomanes* en *Conirostrum*. Dentro de ese género, el *fraseri* de 1860 chocaba con el que Sclater había dado a otra ave en 1859, que tiene prioridad. Burns y sus colegas explican que *binghami* es el nombre siguiente en antigüedad.",
+    "en": "Dickinson and Christidis cite genetic studies from 2003 and 2011 for including *Oreomanes* in *Conirostrum*. Within that genus, the 1860 *fraseri* clashed with the one Sclater had given to another bird in 1859, which has priority. Burns and colleagues explain that *binghami* is the next oldest name.",
+    "pt": "Dickinson e Christidis citam estudos genéticos de 2003 e 2011 para incluir *Oreomanes* em *Conirostrum*. Dentro desse gênero, o *fraseri* de 1860 colidia com o que Sclater havia dado a outra ave em 1859, que tem prioridade. Burns e colegas explicam que *binghami* é o nome seguinte em antiguidade."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "The Howard & Moore Complete Checklist of the Birds of the World, 4.ª ed., versión en línea: Thraupidae, notas 21, 31 y 32",
+      "en": "The Howard & Moore Complete Checklist of the Birds of the World, 4th ed., online version: Thraupidae, notes 21, 31 and 32",
+      "pt": "The Howard & Moore Complete Checklist of the Birds of the World, 4.ª ed., versão on-line: Thraupidae, notas 21, 31 e 32"
+     },
+     "u": "https://www.aviansystematics.org/checklist?viewfamilies=202",
+     "v": true
+    },
+    {
+     "t": "Burns, Unitt & Mason 2016, Zootaxa 4088 (3), p. 340",
+     "u": "https://zenodo.org/records/6090026",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 730.15",
+      "en": "SACC, proposal 730.15",
+      "pt": "SACC, proposta 730.15"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop730.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, cambios recientes: propuesta 730.15, 22 de abril de 2017",
+      "en": "SACC, recent changes: proposal 730.15, 22 April 2017",
+      "pt": "SACC, mudanças recentes: proposta 730.15, 22 de abril de 2017"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCRecentChanges.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, nota 50",
+      "en": "SACC, baseline list, note 50",
+      "pt": "SACC, lista base, nota 50"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline10.html",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de agosto de 2017",
+      "en": "Clements, updates and corrections, August 2017",
+      "pt": "Clements, correções de agosto de 2017"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/august-2017/updates-corrections-august-2017/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Avibase: nombre usado en cada lista",
+      "en": "Avibase: name used in each checklist",
+      "pt": "Avibase: nome usado em cada lista"
+     },
+     "u": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=9529362DEB72F0EC",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: *Conirostrum binghami* y *Conirostrum cinereum fraseri*",
+      "en": "AviList v2026, explorer: *Conirostrum binghami* and *Conirostrum cinereum fraseri*",
+      "pt": "AviList v2026, explorador: *Conirostrum binghami* e *Conirostrum cinereum fraseri*"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Burns et al. 2014, Molecular Phylogenetics and Evolution 75, p. 41-77",
+     "v": false
+    },
+    {
+     "t": "Schulenberg 1985, Ornithological Monographs 36",
+     "v": false
+    }
+   ]
+  }
+ ]
+}
