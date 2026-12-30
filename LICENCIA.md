@@ -6,7 +6,7 @@ Este repositorio reúne materiales con condiciones distintas.
 
 © 2026 J.C. Relling. Los textos y las líneas de tiempo de Sinonimia se pueden reutilizar con licencia [Creative Commons Atribución 4.0 Internacional](https://creativecommons.org/licenses/by/4.0/deed.es), citando el sitio. El texto legal completo, en inglés, está en [LICENSES/CC-BY-4.0.txt](LICENSES/CC-BY-4.0.txt).
 
-Cita sugerida: Relling, J.C. 2026. Sinonimia: historia de un nombre. https://jcrelling.github.io/sinonimia/
+Cita sugerida: Relling, J.C. 2026. Sinonimia: historia de un nombre. https://sinonimia.org/
 
 ## Ilustraciones: CC BY-NC 4.0
 

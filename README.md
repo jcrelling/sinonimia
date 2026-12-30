@@ -2,7 +2,7 @@
 
 **Historia de un nombre.** Un sitio que muestra, en una línea de tiempo, cómo llegó un ave a su nombre científico actual: la descripción original, los cambios de género, las especies que se separaron o se unieron, y los documentos que respaldan cada paso.
 
-Sitio: https://jcrelling.github.io/sinonimia/
+Sitio: https://sinonimia.org/
 
 - Cuenta la historia de la clasificación, no la filogenia.
 - El nombre vigente es el de [AviList](https://www.avilist.org/).
@@ -79,4 +79,4 @@ Contá qué especie es, qué cambio (el año alcanza), qué está mal y, si es u
 | Ilustraciones | [CC BY-NC 4.0](LICENSES/CC-BY-NC-4.0.txt) |
 | Código | [GPL 3.0](LICENSES/GPL-3.0-only.txt) |
 
-Los nombres comunes y los datos de AviList no son de este sitio y tienen sus propias condiciones. El detalle está en [LICENCIA.md](LICENCIA.md); cómo citar el sitio, en su sección ["Cómo citar"](https://jcrelling.github.io/sinonimia/#citar).
+Los nombres comunes y los datos de AviList no son de este sitio y tienen sus propias condiciones. El detalle está en [LICENCIA.md](LICENCIA.md); cómo citar el sitio, en su sección ["Cómo citar"](https://sinonimia.org/#citar).
