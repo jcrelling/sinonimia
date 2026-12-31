@@ -21,7 +21,7 @@
 <link rel="preload" href="fuentes/alegreya-500-italica-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fuentes/alegreya-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <!-- ?v= cambia con cada versión de estilo.css, textos.js y app.js: evita que el navegador mezcle archivos viejos y nuevos. Actualizarlo al modificar cualquiera de los tres. -->
-<link rel="stylesheet" href="estilo.css?v=467e4c13">
+<link rel="stylesheet" href="estilo.css?v=f7fea5e2">
 <!-- Sin JavaScript: se oculta lo que no funcionaría; quedan el aviso, "Cómo citar" y el pie -->
 <noscript><style>header>:not(.marca),#escena,#cambios,[data-t=citaSitio],#cita-sitio,footer [href="#especies"]{display:none}</style></noscript>
 </head><body>
@@ -58,6 +58,7 @@
       <p class="lema" data-t="lema">Historia de un nombre</p>
       <p id="presentacion" data-t="presentacion">Los nombres científicos cambian. Acá podés ver cómo y por qué cambió el de cada ave.</p>
       <div id="lugar-portada"></div>
+      <p id="total-portada" hidden></p>
       <p class="accesos"><a href="#azar" data-t="alAzar">Mostrame una al azar</a><a href="#especies" data-t="todas">Todas las especies</a></p>
     </div>
     <div id="demo" role="group" aria-labelledby="titulo-demo">
@@ -97,6 +98,7 @@
 
   <section id="vista-especies" class="cuerpo" aria-labelledby="titulo-especies">
     <h1 id="titulo-especies" tabindex="-1" data-t="todas">Todas las especies</h1>
+    <div id="estadistica" hidden><dl></dl><p data-t="queEsBorrador">Un borrador ya está investigado y cita sus documentos, pero todavía no pasó la revisión final.</p></div>
     <div class="filtros" role="group" aria-label="Filtrar especies">
       <label><span data-t="fFamilia">Familia</span><select id="filtro-familia"></select></label>
       <fieldset><legend data-t="fTipo">Tipo de cambio</legend>
@@ -105,13 +107,18 @@
         <label><input type="radio" name="tipo" value="lump"><span>Lump</span></label>
         <label><input type="radio" name="tipo" value="genero"><span data-t="genero">Cambio de género</span></label>
       </fieldset>
+      <fieldset><legend data-t="fEstado">Estado de la ficha</legend>
+        <label><input type="radio" name="estado" value="" checked><span data-t="fTodas">Todas</span></label>
+        <label><input type="radio" name="estado" value="aprobadas"><span data-t="fAprobadas">Aprobadas</span></label>
+        <label><input type="radio" name="estado" value="borradores"><span data-t="fBorradores">En borrador</span></label>
+      </fieldset>
     </div>
     <div class="resultado"><p id="cuantas" role="status"></p><button id="quitar" type="button" data-t="quitar" hidden>Quitar filtros</button></div>
     <div id="lista"></div>
   </section>
 
   <div id="cambios">
-    <p class="situacion"><span id="vigencia"></span> <span id="borrador" data-t="borrador">Ficha en borrador: todavía no fue revisada.</span> <span id="sin-revisar" hidden></span> <span id="sin-traducir" hidden></span></p>
+    <p class="situacion"><span id="vigencia"></span> <span id="borrador" data-t="borrador">Ficha en borrador: todavía no fue revisada.</span> <span id="falta" hidden></span> <span id="sin-revisar" hidden></span> <span id="sin-traducir" hidden></span></p>
     <button id="abrir-cita" class="boton" type="button" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 7H4v6h6zM10 13c0 3-1.5 4.5-4 5M20 7h-6v6h6zM20 13c0 3-1.5 4.5-4 5"/></svg><span></span></button>
     <a id="avisar" class="boton" target="_blank" rel="noopener" aria-describedby="avisar-nota" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4.5c5-3 8 3 14 0v9.5c-6 3-9-3-14 0"/></svg><span data-t="avisar">Avisar de un error</span></a>
     <p id="avisar-nota" data-t="avisarNota" hidden>“Avisar de un error” abre un formulario de Google en otra pestaña, con la especie, el cambio y el enlace ya completados.</p>
@@ -165,6 +172,6 @@
   </div>
 </dialog>
 <footer><p data-t="credito">Los nombres vigentes siguen a AviList Core Team, 2026, <a href="https://doi.org/10.2173/avilist.v2026" target="_blank" rel="noopener">AviList: The Global Avian Checklist, v2026</a>, con licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener">CC BY 4.0</a>. De esa lista se toman datos de cada especie; los textos y las líneas de tiempo son de este sitio.</p><p data-t="creditoComunes">Los nombres comunes de Argentina los define Aves Argentinas. Los de otros países e idiomas, salvo los nombres en inglés de AviList, vienen de los conjuntos regionales de eBird. Todos se consultaron en el explorador de AviList.</p><p data-t="independiente">Proyecto personal e independiente. No es un producto de AviList, de eBird ni del Cornell Lab of Ornithology, ni cuenta con su respaldo.</p><p class="enlaces"><a href="#especies" data-t="todas">Todas las especies</a><a href="#citar" data-t="citar">Cómo citar</a></p><p data-t="prueba">Versión de prueba.</p></footer>
-<script src="textos.js?v=3a20c80d"></script>
-<script src="app.js?v=9ca1b345"></script>
+<script src="textos.js?v=284f0c6f"></script>
+<script src="app.js?v=e2e742e3"></script>
 </body></html>

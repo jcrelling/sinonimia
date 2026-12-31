@@ -90,7 +90,7 @@
    "nombre": "Nothura maculosa",
    "carril": "Nothura",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "George Robert Gray",
    "decision": "1844",
    "resumen": {
@@ -105,9 +105,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos los trabajos de Gray.",
-    "en": "We have not opened Gray's works.",
-    "pt": "Não abrimos os trabalhos de Gray."
+    "es": "Gray la nombra así en una lista de ejemplares y no explica por qué.",
+    "en": "Gray names it this way in a list of specimens and does not explain why.",
+    "pt": "Gray a nomeia assim em uma lista de exemplares e não explica por quê."
    },
    "docs": [
     {
@@ -131,7 +131,8 @@
     },
     {
      "t": "G. R. Gray 1844, List of the specimens of birds in the collection of the British Museum, parte 3, p. 53",
-     "v": false
+     "u": "https://archive.org/details/listofspecimenso14britrich/page/n270/mode/1up",
+     "v": true
     },
     {
      "t": "Swainson 1837, On the natural history and classification of birds, vol. 2, p. 345",

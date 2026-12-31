@@ -70,7 +70,7 @@
    "nombre": "Leucochloris albicollis",
    "carril": "Leucochloris albicollis",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Ludwig Reichenbach",
    "decision": "1854",
    "resumen": {
@@ -85,11 +85,16 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "La obra de Reichenbach es una lista: pone el ave en ese género, pero no explica por qué.",
+    "en": "The work by Reichenbach is a list: it places the bird in that genus but does not explain why.",
+    "pt": "A obra de Reichenbach é uma lista: põe a ave nesse gênero, mas não explica por quê."
    },
    "docs": [
+    {
+     "t": "Reichenbach 1854, Aufzählung der Colibris, p. 10",
+     "u": "https://archive.org/details/biostor-127554/page/n9/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Leucochloris albicollis",

@@ -219,9 +219,9 @@
     "pt": "As pombas americanas saem de *Columba* e passam a *Patagioenas*. É o nome que tem hoje."
    },
    "detalle": {
-    "es": "El SACC lo aprobó por 9 a 0, con una propuesta de Richard Banks de julio de 2003. El comité de América del Norte había hecho el mismo cambio para las palomas de su región, que no incluye a esta.",
-    "en": "The SACC approved it 9 to 0, with a proposal by Richard Banks from July 2003. The North American committee had made the same change for the pigeons of its region, which does not include this one.",
-    "pt": "O SACC o aprovou por 9 a 0, com uma proposta de Richard Banks de julho de 2003. O comitê da América do Norte havia feito a mesma mudança para as pombas de sua região, que não inclui esta."
+    "es": "El SACC lo aprobó por 9 a 0, con una propuesta de Richard Banks de julio de 2003. El comité de América del Norte había hecho el mismo cambio para las palomas de su región, que no incluye a esta. Johnson y otros analizaron seis especies americanas; esta no estaba entre ellas.",
+    "en": "The SACC approved it 9 to 0, with a proposal by Richard Banks from July 2003. The North American committee had made the same change for the pigeons of its region, which does not include this one. Johnson et al. analysed six American species; this was not one of them.",
+    "pt": "O SACC o aprovou por 9 a 0, com uma proposta de Richard Banks de julho de 2003. O comitê da América do Norte havia feito a mesma mudança para as pombas de sua região, que não inclui esta. Johnson e outros analisaram seis espécies americanas; esta não estava entre elas."
    },
    "motivo": {
     "es": "Los estudios de ADN mostraron que las palomas americanas y las del Viejo Mundo no forman un grupo propio: las del Viejo Mundo están más cerca de las tórtolas *Streptopelia*. *Columba* quedó para ellas.",
@@ -270,8 +270,9 @@
      "v": false
     },
     {
-     "t": "Johnson et al. 2001, The Auk 118: 874-887",
-     "v": false
+     "t": "Johnson et al. 2001, The Auk 118: 874-887, p. 883-884",
+     "u": "https://digitalcommons.usf.edu/auk/vol118/iss4/6",
+     "v": true
     }
    ]
   }

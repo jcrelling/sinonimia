@@ -87,9 +87,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la obra de Ripley.",
-    "en": "We have not opened Ripley's work.",
-    "pt": "Não abrimos a obra de Ripley."
+    "es": "No abrimos la obra: tiene derechos y no encontramos una copia abierta.",
+    "en": "We have not opened the work: it is under copyright and we found no open copy.",
+    "pt": "Não abrimos a obra: tem direitos autorais e não encontramos uma cópia aberta."
    },
    "docs": [
     {

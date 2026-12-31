@@ -88,9 +88,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "No encontramos una copia en línea de la publicación original.",
+    "en": "We found no online copy of the original publication.",
+    "pt": "Não encontramos uma cópia on-line da publicação original."
    },
    "docs": [
     {

@@ -22,6 +22,7 @@
  "familia": "Anhimidae",
  "imagen": "chauna-torquata.webp",
  "aprobada": false,
+ "falta": "historia",
  "vigencia": "v2026",
  "carriles": [
   "Chauna",

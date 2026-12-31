@@ -76,7 +76,7 @@
    "nombre": "Aramides maculatus",
    "carril": "Pardirallus maculatus",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Gustav Hartlaub",
    "decision": "1847",
    "resumen": {
@@ -85,17 +85,22 @@
     "pt": "Hartlaub a coloca em *Aramides*."
    },
    "detalle": {
-    "es": "Hellmayr y Conover (1942) registran este uso. Puede haber usos anteriores que no revisamos.",
-    "en": "Hellmayr and Conover (1942) list this use. There may be earlier uses that we have not checked.",
-    "pt": "Hellmayr e Conover (1942) registram este uso. Pode haver usos anteriores que não verificamos."
+    "es": "Hellmayr y Conover (1942) registran este uso. Gray ya la había puesto en *Aramides* en 1846.",
+    "en": "Hellmayr and Conover (1942) list this use. Gray had already placed it in *Aramides* in 1846.",
+    "pt": "Hellmayr e Conover (1942) registram este uso. Gray já a havia colocado em *Aramides* em 1846."
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "La obra de Hartlaub es una lista: pone el ave en ese género, pero no explica por qué.",
+    "en": "The work by Hartlaub is a list: it places the bird in that genus but does not explain why.",
+    "pt": "A obra de Hartlaub é uma lista: põe a ave nesse gênero, mas não explica por quê."
    },
    "docs": [
+    {
+     "t": "Hartlaub 1847, Systematischer Index zu Don Félix de Azara’s Apuntamientos, p. 23",
+     "u": "https://archive.org/details/systematischerin00hart/page/n34/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Pardirallus maculatus maculatus",
@@ -150,7 +155,7 @@
    "nombre": "Pardirallus maculatus",
    "carril": "Pardirallus maculatus",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Charles Chubb",
    "decision": "1919",
    "resumen": {
@@ -165,11 +170,20 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "Chubb usa ese nombre, pero no explica el cambio.",
+    "en": "Chubb uses that name but does not explain the change.",
+    "pt": "Chubb usa esse nome, mas não explica a mudança."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Chubb 1919, The Ibis, 11.ª serie, tomo 1, p. 48",
+      "en": "Chubb 1919, The Ibis, 11.ª series, vol. 1, p. 48",
+      "pt": "Chubb 1919, The Ibis, 11.ª série, tomo 1, p. 48"
+     },
+     "u": "https://archive.org/details/ibis1111919brit/page/n97/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Pardirallus maculatus maculatus",

@@ -153,7 +153,7 @@
    "nombre": "Hemiprocne zonaris",
    "carril": "Streptoprocne zonaris",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Jean Louis Cabanis & Ferdinand Heine",
    "decision": "1860",
    "resumen": {
@@ -168,11 +168,20 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "Cabanis y Heine publicaron una lista: ponen el ave en ese género, pero no explican por qué.",
+    "en": "Cabanis & Heine published a list: they place the bird in that genus but do not explain why.",
+    "pt": "Cabanis e Heine publicaram uma lista: põem a ave nesse gênero, mas não explicam por quê."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Cabanis y Heine 1860, Museum Heineanum, parte 3, p. 83-84",
+      "en": "Cabanis & Heine 1860, Museum Heineanum, part 3, p. 83-84",
+      "pt": "Cabanis e Heine 1860, Museum Heineanum, parte 3, p. 83-84"
+     },
+     "u": "https://archive.org/details/museumheineanumv3186caba/page/n90/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Chaetura zonaris",
@@ -190,7 +199,7 @@
    "nombre": "Chaetura zonaris",
    "carril": "Streptoprocne zonaris",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Philip Lutley Sclater",
    "decision": "1862",
    "resumen": {
@@ -205,11 +214,16 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "La obra de Sclater es una lista: pone el ave en ese género, pero no explica por qué.",
+    "en": "The work by Sclater is a list: it places the bird in that genus but does not explain why.",
+    "pt": "A obra de Sclater é uma lista: põe a ave nesse gênero, mas não explica por quê."
    },
    "docs": [
+    {
+     "t": "Sclater 1862, Catalogue of a Collection of American Birds, p. 282",
+     "u": "https://archive.org/details/catalogueofcolle00scla/page/n589/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Chaetura zonaris",
@@ -227,7 +241,7 @@
    "nombre": "Streptoprocne zonaris",
    "carril": "Streptoprocne zonaris",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Robert Ridgway",
    "decision": "1911",
    "resumen": {
@@ -242,11 +256,20 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "Ridgway describe el género, pero no explica por qué pone ahí a esta especie.",
+    "en": "Ridgway describes the genus but does not explain why this species is placed there.",
+    "pt": "Ridgway descreve o gênero, mas não explica por que põe esta espécie ali."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Ridgway 1911, Birds of North and Middle America, parte 5, p. 696-697",
+      "en": "Ridgway 1911, Birds of North and Middle America, part 5, p. 696-697",
+      "pt": "Ridgway 1911, Birds of North and Middle America, parte 5, p. 696-697"
+     },
+     "u": "https://archive.org/details/bulletinunitedst5051911unit/page/n727/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Streptoprocne zonaris zonaris",

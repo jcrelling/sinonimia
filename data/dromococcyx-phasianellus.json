@@ -73,7 +73,7 @@
    "nombre": "Coccyzus phasianellus",
    "carril": "Dromococcyx phasianellus",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "James Francis Stephens",
    "decision": "1826",
    "resumen": {
@@ -88,11 +88,20 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "Stephens la pone en ese género con un signo de pregunta y no explica por qué.",
+    "en": "Stephens places it in that genus with a question mark and does not explain why.",
+    "pt": "Stephens a põe nesse gênero com um ponto de interrogação e não explica por quê."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Stephens 1826, en Shaw, General Zoology, tomo 14, parte 1, p. 206-207",
+      "en": "Stephens 1826, en Shaw, General Zoology, vol. 14, part 1, p. 206-207",
+      "pt": "Stephens 1826, en Shaw, General Zoology, tomo 14, parte 1, p. 206-207"
+     },
+     "u": "https://archive.org/details/generalzoolog14121826shaw/page/n263/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Shelley 1891, Catalogue of the Birds in the British Museum, vol. 19, entrada Dromococcyx phasianellus",
@@ -125,9 +134,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "No encontramos una copia en línea de la publicación original.",
+    "en": "We found no online copy of the original publication.",
+    "pt": "Não encontramos uma cópia on-line da publicação original."
    },
    "docs": [
     {

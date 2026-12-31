@@ -77,7 +77,7 @@
    "nombre": "Piaya cayana",
    "carril": "Piaya cayana",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "René Primevère Lesson",
    "decision": "1831",
    "resumen": {
@@ -90,13 +90,17 @@
     "en": "Shelley (1891) lists this use. There may be earlier uses that we have not checked. Lesson created *Piaya* in that work. Peters (1940) dates it to 1830.",
     "pt": "Shelley (1891) registra este uso. Pode haver usos anteriores que não verificamos. Lesson criou *Piaya* nessa obra. Peters (1940) a data de 1830."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+   "motivo": {
+    "es": "Lesson separó en *Piaya* a unos cucos americanos de formas gráciles y plumaje suave, sin la rigidez de otros grupos. Esta especie es el tipo.",
+    "en": "In *Piaya* Lesson separated some slender American cuckoos with soft plumage, without the stiffness of other groups. This species is the type.",
+    "pt": "Lesson separou em *Piaya* uns cucos americanos de formas graciosas e plumagem macia, sem a rigidez de outros grupos. Esta espécie é o tipo."
    },
    "docs": [
+    {
+     "t": "Lesson 1831, Traité d’ornithologie, p. 139-140",
+     "u": "https://archive.org/details/traitdornitholog01less/page/n177/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Shelley 1891, Catalogue of the Birds in the British Museum, vol. 19, entrada Piaya cayana",

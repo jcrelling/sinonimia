@@ -412,6 +412,7 @@ document.querySelectorAll('.terminos svg').forEach(s=>ojo.observe(s));
 
 /* ---------- Otras historias: primero las de la misma familia ---------- */
 function otras(){
+  if(enPortada)contar();
   $('#titulo-otras').textContent=enPortada?T.algunas:T.fijo?.otras??T.otras;
   const vistas=new Set();
   const l=enPortada?indice.filter(x=>x.dibujo&&x.slug!=='spinus-magellanicus'&&!vistas.has(x.familia)&&vistas.add(x.familia)).slice(0,6) // en la portada, una por familia
@@ -537,7 +538,8 @@ function irUso(uso){
   if(i>=0){parar();ir(i,false);return true}
   i=ramas.findIndex(r=>r.desde==null&&enRuta(r.nombre)===uso);if(i>=0){parar();irRama(i,false,false);return true} // especie que se unió en un lump
   return false}
-function textosFicha(){ // lo que depende de la ficha y del idioma del portal
+function textosFicha(){
+  ponerFalta(); // lo que depende de la ficha y del idioma del portal
   $('#vigencia').textContent=T.vigente(esp.vigencia);
   $('#sin-traducir').textContent=T.sinTraducir;$('#sin-traducir').hidden=idioma==='es'||esp.cambios.every(c=>c.resumen?.[idioma]);
   $('#sin-revisar').textContent=T.sinRevisar;$('#sin-revisar').hidden=idioma==='es'||!esp.cambios.some(c=>c.resumen?.[idioma]);
@@ -561,16 +563,32 @@ addEventListener('hashchange',()=>{
   if(!r||r!==esp?.slug)irRuta(true);else{pedido++;if(!u||!irUso(u)){parar();ir(vigente())}} // sigue en la misma: lo que estuviera en camino ya no va
   scrollTo({top:0,behavior:'instant'})});
 
+/* ---------- Qué falta revisar en un borrador ----------
+   El nivel es "falta" en la ficha; los documentos que faltan se cuentan de sus cambios. Las disputas y propuestas no cuentan: tienen su propio estado. */
+function ponerFalta(){
+  const s=$('#falta'),nivel=esp.aprobada!==true&&T.falta[esp.falta];s.hidden=!nivel;if(!nivel)return;
+  const n=esp.cambios.filter(c=>c.evidencia==='posteriores'||c.estado==='sinref').length;
+  s.replaceChildren(el('b','',T.queFalta),' ',nivel,' ',T.sinOriginal(n,esp.cambios.length))}
+
+/* ---------- Cuántas fichas hay ----------
+   Sale del índice; el total de AviList, de "avilist" en data/sitio.json, que se actualiza a mano con cada versión. */
+function contar(){
+  const n=indice.length,ok=indice.filter(x=>x.aprobada).length,num=k=>k.toLocaleString(LOCAL[idioma]),av=sitio?.avilist,p=$('#total-portada');
+  p.hidden=$('#estadistica').hidden=!n;if(!n)return;
+  const a=el('a','',T.totalPortada(num(n),num(ok)));a.href='#especies';p.replaceChildren(a);
+  $('#estadistica dl').replaceChildren(...[[n,T.conFicha],[ok,T.aprobadas],[n-ok,T.enBorrador],...av?.especies?[[av.especies,T.enAvilist(av.version)]]:[]].map(([k,q])=>el('div','',el('dt','',q),el('dd','',num(k)))))}
+
 /* ---------- Todas las especies ----------
-   #especies, #especies/Anatidae, #especies/split o #especies/Anatidae/split. Los renglones se arman una vez por idioma;
+   #especies, #especies/Anatidae, #especies/split, #especies/Anatidae/split o con el estado al final: #especies/aprobadas, #especies/borradores. Los renglones se arman una vez por idioma;
    filtrar solo los oculta, y estilo.css evita dibujar los grupos que no están en pantalla: así aguanta miles. */
-const TIPOS=['split','lump','genero'],lista=$('#lista'),selFamilia=$('#filtro-familia'),radios=[...document.querySelectorAll('[name=tipo]')];
+const TIPOS=['split','lump','genero'],lista=$('#lista'),selFamilia=$('#filtro-familia'),radios=[...document.querySelectorAll('[name=tipo]')],estados=[...document.querySelectorAll('[name=estado]')];
 let grupos=[],hecha=''; // hecha: con qué idiomas se armó
 const rutaDeLista=()=>location.hash.slice(1).split('/')[0]==='especies';
 const porNombre=(a,b)=>a<b?-1:a>b?1:0;
 // La descripción original es el punto de partida, no un cambio. Sin el dato en el índice, null
 const cuantos=x=>x.cambios?Object.entries(x.cambios).reduce((n,[t,k])=>t==='original'?n:n+k,0):null;
 function armarLista(){
+  contar();
   if(hecha===idioma+nombres)return;hecha=idioma+nombres;
   const por=new Map();for(const x of indice)por.set(x.familia,[...por.get(x.familia)??[],x]);
   grupos=[...por].sort(([a],[b])=>porNombre(a,b)).map(([familia,l],k)=>{
@@ -581,26 +599,26 @@ function armarLista(){
   lista.replaceChildren(...grupos.map(g=>g.e));
   llenar(selFamilia,[['',T.todasFamilias],...grupos.map(g=>[g.familia,`${g.familia} (${g.filas.length})`])],selFamilia.value)}
 function filtrar(){
-  const f=selFamilia.value,t=radios.find(r=>r.checked).value;let especies=0,familiasVistas=0;
+  const f=selFamilia.value,t=radios.find(r=>r.checked).value,e=estados.find(r=>r.checked).value;let especies=0,familiasVistas=0;
   for(const g of grupos){let n=0;
-    if(!f||g.familia===f)for(const {x,li} of g.filas){const si=!t||x.cambios?.[t]>0;li.hidden=!si;n+=si}
+    if(!f||g.familia===f)for(const {x,li} of g.filas){const si=(!t||x.cambios?.[t]>0)&&(!e||!!x.aprobada===(e==='aprobadas'));li.hidden=!si;n+=si}
     g.e.hidden=!n;g.e.style.setProperty('--n',n);g.total.textContent=T.especies(n);especies+=n;familiasVistas+=n>0}
-  $('#cuantas').textContent=especies?T.enFamilias(especies,familiasVistas):T.ninguna;$('#quitar').hidden=!f&&!t;
-  return['#especies',f,t].filter(Boolean).join('/')}
+  $('#cuantas').textContent=especies?T.enFamilias(especies,familiasVistas):T.ninguna;$('#quitar').hidden=!f&&!t&&!e;
+  return['#especies',f,t,e].filter(Boolean).join('/')}
 function abrirLista(mover){ // mover: se llegó desde otra parte del sitio, así que el foco va a la lista
   pedido++;parar();salirDePortada();esp=activa=falta=fallo=null;ramas=[];trazos=[];enLista=true;titular();$('main').classList.add('listado');listo();
   pintarFondo({color:'#f5cf24'});casos();armarLista();
   const partes=location.hash.split('/').slice(1).map(p=>{try{return decodeURIComponent(p)}catch{return p}});
   selFamilia.value=grupos.find(g=>partes.some(p=>p.toLowerCase()===g.familia.toLowerCase()))?.familia??'';
-  const t=TIPOS.find(t=>partes.includes(t))??'';radios.forEach(r=>r.checked=r.value===t);filtrar();
+  const t=TIPOS.find(t=>partes.includes(t))??'';radios.forEach(r=>r.checked=r.value===t);const e=estados.find(r=>r.value&&partes.includes(r.value))??estados[0];e.checked=true;filtrar();
   // al volver con el botón Atrás, se retoma en la especie que se había abierto
   const previo=history.state?.vista&&lista.querySelector(`[data-slug="${CSS.escape(history.state.vista)}"]`);
   if(previo&&mover){previo.scrollIntoView({block:'center',behavior:'instant'});previo.focus({preventScroll:true})}
   else if(mover){scrollTo({top:0,behavior:'instant'});$('#titulo-especies').focus({preventScroll:true})}}
 function salirDeLista(){enLista=false;$('main').classList.remove('listado')}
 const alFiltrar=()=>{const u=filtrar();try{history.replaceState(null,'',u)}catch{}};
-selFamilia.onchange=alFiltrar;radios.forEach(r=>r.onchange=alFiltrar);
-$('#quitar').onclick=()=>{selFamilia.value='';radios[0].checked=true;alFiltrar();selFamilia.focus()}; // el botón desaparece: el foco pasa al filtro
+selFamilia.onchange=alFiltrar;[...radios,...estados].forEach(r=>r.onchange=alFiltrar);
+$('#quitar').onclick=()=>{selFamilia.value='';radios[0].checked=estados[0].checked=true;alFiltrar();selFamilia.focus()}; // el botón desaparece: el foco pasa al filtro
 lista.addEventListener('click',e=>{const a=e.target.closest('a');if(a&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey)try{history.replaceState({vista:a.dataset.slug},'')}catch{}});
 // Con el teclado: Tab como en cualquier lista de enlaces y, además, flechas, Inicio y Fin
 lista.addEventListener('keydown',e=>{if(!['ArrowDown','ArrowUp','Home','End'].includes(e.key)||e.altKey||e.ctrlKey||e.metaKey)return;
@@ -729,7 +747,7 @@ if(rutaDeLista())$('main').classList.add('listado');else if(['','#inicio'].inclu
   // Los tres se piden a la vez y se aplican siempre en el mismo orden. Si uno falla, los otros siguen
   const [f,s,x]=await Promise.allSettled(['familias','sitio','indice'].map(async n=>(await traer(`data/${n}.json`)).json()));
   if(f.value)familias=f.value; // sin este archivo, los colores se calculan
-  try{if(!s.value)throw 0;sitio=s.value;citar();avisoDe()}catch{$('#cita-sitio').hidden=true} // sin este archivo no hay cita
+  try{if(!s.value)throw 0;sitio=s.value;contar();citar();avisoDe()}catch{$('#cita-sitio').hidden=true} // sin este archivo no hay cita
   if(x.value)indice=x.value;else{sinLista=true;if(!enPortada)SECCIONES.includes(location.hash.slice(1))?abrirPortada():fallar('errorLista');return}
   nombres=nombresIniciales();listarNombres();await irRuta();if(!ul.hidden)sugerir();
   if(location.hash==='#citar')$('#citar').scrollIntoView({behavior:'instant'});if(location.hash==='#glosario')abrirGuia()})(); // la escena recién ahora tiene su altura

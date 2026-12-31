@@ -68,7 +68,7 @@
    "nombre": "Agyrtria versicolor",
    "carril": "Chrysuronia versicolor",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Eugène Simon & Charles Hellmayr",
    "decision": "1908",
    "resumen": {
@@ -81,13 +81,21 @@
     "en": "Cory (1918) lists this use. There may be earlier uses that we have not checked. In the 19th century it was confused with *brevirostris*, now another species.",
     "pt": "Cory (1918) registra este uso. Pode haver usos anteriores que não verificamos. No século XIX era confundida com *brevirostris*, hoje outra espécie."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+   "motivo": {
+    "es": "Simon y Hellmayr revisaron en París el ejemplar original de Vieillot. Vieron que era el ave que Gould había llamado *affinis*, y *versicolor* es mucho más antiguo.",
+    "en": "In Paris, Simon & Hellmayr examined Vieillot's original specimen. They found it was the bird Gould had called *affinis*, and *versicolor* is much older.",
+    "pt": "Simon e Hellmayr examinaram em Paris o exemplar original de Vieillot. Viram que era a ave que Gould havia chamado de *affinis*, e *versicolor* é muito mais antigo."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Simon y Hellmayr 1908, Novitates Zoologicae 15, p. 1",
+      "en": "Simon & Hellmayr 1908, Novitates Zoologicae 15, p. 1",
+      "pt": "Simon e Hellmayr 1908, Novitates Zoologicae 15, p. 1"
+     },
+     "u": "https://archive.org/details/novitateszoologi15lond/page/n16/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Agyrtrina versicolor",

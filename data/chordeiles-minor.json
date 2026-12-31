@@ -153,7 +153,7 @@
    "nombre": "Chordeiles virginianus",
    "carril": "Chordeiles minor",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "William Swainson",
    "decision": "1831",
    "resumen": {
@@ -162,17 +162,26 @@
     "pt": "Swainson a coloca em *Chordeiles*."
    },
    "detalle": {
-    "es": "Hartert (1892) registra este uso. Puede haber usos anteriores que no revisamos. En esa obra Swainson creó *Chordeiles*, con esta especie como tipo. Peters la fecha en 1832.",
-    "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked. In that work Swainson created *Chordeiles*, with this species as type. Peters dates it to 1832.",
-    "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos. Nessa obra Swainson criou *Chordeiles*, com esta espécie como tipo. Peters a data de 1832."
+    "es": "Hartert (1892) registra este uso. Puede haber usos anteriores que no revisamos. En esa obra Swainson creó *Chordeiles*, con esta especie como tipo. Peters la fecha en 1832. Lo propuso como subgénero: escribió *Caprimulgus (Chordeiles) virginianus*.",
+    "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked. In that work Swainson created *Chordeiles*, with this species as type. Peters dates it to 1832. He proposed it as a subgenus: he wrote *Caprimulgus (Chordeiles) virginianus*.",
+    "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos. Nessa obra Swainson criou *Chordeiles*, com esta espécie como tipo. Peters a data de 1832. Propôs como subgênero: escreveu *Caprimulgus (Chordeiles) virginianus*."
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "Swainson explica el nombre *Chordeiles*, por el sonido que hace el ave al atardecer, pero en esa página no dice por qué la separa.",
+    "en": "Swainson explains the name *Chordeiles*, after the sound the bird makes at dusk, but does not say on that page why he sets it apart.",
+    "pt": "Swainson explica o nome *Chordeiles*, pelo som que a ave faz ao entardecer, mas nessa página não diz por que a separa."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Swainson 1831, en Richardson y Swainson, Fauna Boreali-Americana, parte 2, Birds",
+      "en": "Swainson 1831, en Richardson & Swainson, Fauna Boreali-Americana, part 2, Birds",
+      "pt": "Swainson 1831, en Richardson e Swainson, Fauna Boreali-Americana, parte 2, Birds"
+     },
+     "u": "https://archive.org/details/faunaborealiamer22rich/page/n480/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Chordeiles virginianus",

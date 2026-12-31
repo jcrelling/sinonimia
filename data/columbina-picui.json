@@ -1,283 +1,284 @@
 {
-  "slug": "columbina-picui",
-  "nombre": "Columbina picui",
-  "comunes": {
-    "en": "Picui Ground Dove",
-    "es": "Columbina picuí",
-    "es_AR": "Torcacita Picuí",
-    "es_BO": "Tortolita Picui",
-    "es_CL": "Tortolita cuyana",
-    "es_EC": "Tortolita Picui",
-    "es_ES": "Columbina picuí",
-    "es_MX": "Columbina picuí",
-    "es_PE": "Tortolita Picui",
-    "es_PY": "Tortolita picuí",
-    "es_UY": "Torcacita Común",
-    "pt_BR": "rolinha-picuí",
-    "pt_PT": "Rolinha-picuí",
-    "fr": "Colombe picui",
-    "de": "Picuitäubchen"
-  },
-  "familia": "Columbidae",
-  "imagen": "columbina-picui.webp",
-  "aprobada": false,
-  "vigencia": "v2026",
-  "carriles": [
-    "Columbina",
-    "C. strepitans",
-    "Columbula",
-    "Columba"
-  ],
-  "cambios": [
+ "slug": "columbina-picui",
+ "nombre": "Columbina picui",
+ "comunes": {
+  "en": "Picui Ground Dove",
+  "es": "Columbina picuí",
+  "es_AR": "Torcacita Picuí",
+  "es_BO": "Tortolita Picui",
+  "es_CL": "Tortolita cuyana",
+  "es_EC": "Tortolita Picui",
+  "es_ES": "Columbina picuí",
+  "es_MX": "Columbina picuí",
+  "es_PE": "Tortolita Picui",
+  "es_PY": "Tortolita picuí",
+  "es_UY": "Torcacita Común",
+  "pt_BR": "rolinha-picuí",
+  "pt_PT": "Rolinha-picuí",
+  "fr": "Colombe picui",
+  "de": "Picuitäubchen"
+ },
+ "familia": "Columbidae",
+ "imagen": "columbina-picui.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Columbina",
+  "C. strepitans",
+  "Columbula",
+  "Columba"
+ ],
+ "cambios": [
+  {
+   "anio": "1813",
+   "tipo": "original",
+   "nombre": "Columba picui",
+   "carril": "Columba",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Coenraad Jacob Temminck",
+   "decision": "1813",
+   "resumen": {
+    "es": "Temminck le pone nombre científico a la «picuí» que Azara había descrito en el Paraguay.",
+    "en": "Temminck gives a scientific name to the \"picuí\" Azara had described from Paraguay.",
+    "pt": "Temminck dá nome científico à «picuí» que Azara havia descrito no Paraguai."
+   },
+   "detalle": {
+    "es": "Es el n.º 324 de Azara, y el nombre es el que le daban los guaraníes. Temminck no había visto un ejemplar: solo tenía la descripción.",
+    "en": "It is Azara's no. 324, and the name is the one the Guaraní gave it. Temminck had not seen a specimen: he had only the description.",
+    "pt": "É o n.º 324 de Azara, e o nome é o que lhe davam os guaranis. Temminck não havia visto um exemplar: só tinha a descrição."
+   },
+   "motivo": {
+    "es": "Sonnini creía que era la misma que otra tortolita ya conocida. Temminck comparó la descripción de Azara con las especies que tenía, *talpacoti* y la pigmea, y encontró diferencias suficientes para darle un nombre.",
+    "en": "Sonnini thought it was the same as another ground dove already known. Temminck compared Azara's description with the species he had, *talpacoti* and the pygmy one, and found enough differences to give it a name.",
+    "pt": "Sonnini achava que era a mesma que outra rolinha já conhecida. Temminck comparou a descrição de Azara com as espécies que tinha, *talpacoti* e a pigmeia, e encontrou diferenças suficientes para lhe dar um nome."
+   },
+   "docs": [
     {
-      "anio": "1813",
-      "tipo": "original",
-      "nombre": "Columba picui",
-      "carril": "Columba",
-      "estado": "respaldo",
-      "evidencia": "original",
-      "autoridad": "Coenraad Jacob Temminck",
-      "decision": "1813",
-      "resumen": {
-        "es": "Temminck le pone nombre científico a la «picuí» que Azara había descrito en el Paraguay.",
-        "en": "Temminck gives a scientific name to the \"picuí\" Azara had described from Paraguay.",
-        "pt": "Temminck dá nome científico à «picuí» que Azara havia descrito no Paraguai."
-      },
-      "detalle": {
-        "es": "Es el n.º 324 de Azara, y el nombre es el que le daban los guaraníes. Temminck no había visto un ejemplar: solo tenía la descripción.",
-        "en": "It is Azara's no. 324, and the name is the one the Guaraní gave it. Temminck had not seen a specimen: he had only the description.",
-        "pt": "É o n.º 324 de Azara, e o nome é o que lhe davam os guaranis. Temminck não havia visto um exemplar: só tinha a descrição."
-      },
-      "motivo": {
-        "es": "Sonnini creía que era la misma que otra tortolita ya conocida. Temminck comparó la descripción de Azara con las especies que tenía, *talpacoti* y la pigmea, y encontró diferencias suficientes para darle un nombre.",
-        "en": "Sonnini thought it was the same as another ground dove already known. Temminck compared Azara's description with the species he had, *talpacoti* and the pygmy one, and found enough differences to give it a name.",
-        "pt": "Sonnini achava que era a mesma que outra rolinha já conhecida. Temminck comparou a descrição de Azara com as espécies que tinha, *talpacoti* e a pigmeia, e encontrou diferenças suficientes para lhe dar um nome."
-      },
-      "docs": [
-        {
-          "t": "Temminck 1813, Histoire naturelle générale des pigeons et des gallinacés, vol. 1, p. 435-437, 498",
-          "u": "https://archive.org/details/histoirenaturel08unkngoog",
-          "v": true
-        },
-        {
-          "t": {
-            "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 544",
-            "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 544",
-            "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 544"
-          },
-          "u": "https://archive.org/details/catalogueofbirds1311fiel",
-          "v": true
-        },
-        {
-          "t": {
-            "es": "AviList v2026, explorador: datos de la descripción original",
-            "en": "AviList v2026, explorer: original description data",
-            "pt": "AviList v2026, explorador: dados da descrição original"
-          },
-          "u": "https://explore.avilist.org/",
-          "v": true
-        }
-      ]
+     "t": "Temminck 1813, Histoire naturelle générale des pigeons et des gallinacés, vol. 1, p. 435-437, 498",
+     "u": "https://archive.org/details/histoirenaturel08unkngoog",
+     "v": true
     },
     {
-      "anio": "1825",
-      "tipo": "sinonimo",
-      "nombre": "Columbina strepitans",
-      "carril": "C. strepitans",
-      "paralelo": true,
-      "estado": "respaldo",
-      "evidencia": "original",
-      "autoridad": "Johann Baptist von Spix",
-      "decision": "1825",
-      "resumen": {
-        "es": "Spix nombra a las aves del noreste de Brasil y crea para ellas el género *Columbina*.",
-        "en": "Spix names the birds of northeastern Brazil and creates the genus *Columbina* for them.",
-        "pt": "Spix nomeia as aves do nordeste do Brasil e cria para elas o gênero *Columbina*."
-      },
-      "detalle": {
-        "es": "El propio Spix decía que era la «picuí» de Azara. John Gould y otros usaron *strepitans* para las aves de la Argentina, el Uruguay y Chile. Hoy es el nombre de la subespecie del noreste de Brasil.",
-        "en": "Spix himself said it was Azara's \"picuí\". John Gould and others used *strepitans* for the birds of Argentina, Uruguay and Chile. Today it is the name of the subspecies of northeastern Brazil.",
-        "pt": "O próprio Spix dizia que era a «picuí» de Azara. John Gould e outros usaram *strepitans* para as aves da Argentina, do Uruguai e do Chile. Hoje é o nome da subespécie do nordeste do Brasil."
-      },
-      "motivo": null,
-      "sinMotivo": {
-        "es": "Spix no menciona el nombre de Temminck.",
-        "en": "Spix does not mention Temminck's name.",
-        "pt": "Spix não menciona o nome de Temminck."
-      },
-      "docs": [
-        {
-          "t": "Spix 1825, Avium species novae, vol. 2, p. 57-58, lám. 75",
-          "u": "https://archive.org/details/AviumspeciesnovIISpix",
-          "v": true
-        },
-        {
-          "t": {
-            "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 544, 547",
-            "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 544, 547",
-            "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 544, 547"
-          },
-          "u": "https://archive.org/details/catalogueofbirds1311fiel",
-          "v": true
-        },
-        {
-          "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 104",
-          "u": "https://archive.org/details/checklistofbirds31937pete",
-          "v": true
-        }
-      ]
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 544",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 544",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 544"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
     },
     {
-      "anio": "1844",
-      "tipo": "genero",
-      "nombre": "Columbina picui",
-      "carril": "Columbina",
-      "estado": "respaldo",
-      "evidencia": "posteriores",
-      "autoridad": "George Robert Gray",
-      "decision": "1844",
-      "resumen": {
-        "es": "Gray junta el género de Spix con el nombre de Temminck. Es el mismo nombre que tiene hoy.",
-        "en": "Gray combines Spix's genus with Temminck's name. It is the same name as today.",
-        "pt": "Gray junta o gênero de Spix com o nome de Temminck. É o mesmo nome que tem hoje."
-      },
-      "detalle": {
-        "es": "Lo hizo en una lista del Museo Británico. En 1847, Gustav Hartlaub usó el mismo nombre en un índice de las aves de Azara, y Des Murs, para las de Chile.",
-        "en": "He did so in a list of the British Museum. In 1847 Gustav Hartlaub used the same name in an index to Azara's birds, and Des Murs for those of Chile.",
-        "pt": "Fez isso em uma lista do Museu Britânico. Em 1847, Gustav Hartlaub usou o mesmo nome em um índice das aves de Azara, e Des Murs, para as do Chile."
-      },
-      "motivo": null,
-      "sinMotivo": {
-        "es": "No abrimos la lista de Gray.",
-        "en": "We have not opened Gray's list.",
-        "pt": "Não abrimos a lista de Gray."
-      },
-      "docs": [
-        {
-          "t": {
-            "es": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 471",
-            "en": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 471",
-            "pt": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 471"
-          },
-          "u": "https://archive.org/details/catalogueofbirds21brit",
-          "v": true
-        },
-        {
-          "t": {
-            "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 545",
-            "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 545",
-            "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 545"
-          },
-          "u": "https://archive.org/details/catalogueofbirds1311fiel",
-          "v": true
-        },
-        {
-          "t": {
-            "es": "Gray 1844, List of the Specimens of Birds in the British Museum, parte 3, Gallinae, p. 13",
-            "en": "Gray 1844, List of the Specimens of Birds in the British Museum, parte 3, Gallinae, p. 13",
-            "pt": "Gray 1844, List of the Specimens of Birds in the British Museum, parte 3, Gallinae, p. 13"
-          },
-          "v": false
-        }
-      ]
-    },
-    {
-      "anio": "1855",
-      "tipo": "genero",
-      "nombre": "Columbula picui",
-      "carril": "Columbula",
-      "estado": "respaldo",
-      "evidencia": "original",
-      "autoridad": "Charles Lucien Bonaparte",
-      "decision": "1855",
-      "resumen": {
-        "es": "Bonaparte le cambia el nombre al género: *Columbina* pasa a ser *Columbula*.",
-        "en": "Bonaparte changes the name of the genus: *Columbina* becomes *Columbula*.",
-        "pt": "Bonaparte muda o nome do gênero: *Columbina* passa a ser *Columbula*."
-      },
-      "detalle": {
-        "es": "Se usó mucho en la Argentina durante el resto del siglo XIX: así la llaman Burmeister, Sclater y Hudson y Salvadori.",
-        "en": "It was widely used in Argentina for the rest of the 19th century: Burmeister, Sclater and Hudson, and Salvadori all call it so.",
-        "pt": "Foi muito usado na Argentina durante o resto do século XIX: assim a chamam Burmeister, Sclater e Hudson e Salvadori."
-      },
-      "motivo": {
-        "es": "*Columbina* se podía confundir con el nombre de una de sus subfamilias de palomas.",
-        "en": "*Columbina* could be confused with the name of one of his subfamilies of pigeons.",
-        "pt": "*Columbina* podia ser confundido com o nome de uma de suas subfamílias de pombas."
-      },
-      "docs": [
-        {
-          "t": "Bonaparte 1855, Comptes rendus de l'Académie des sciences 40, p. 22-23",
-          "u": "https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1855-01-03_40_1",
-          "v": true
-        },
-        {
-          "t": "Burmeister 1856, Systematische Uebersicht der Thiere Brasiliens, vol. 3, p. 300",
-          "u": "https://archive.org/details/systematischeueb03burm",
-          "v": true
-        },
-        {
-          "t": {
-            "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 544-545",
-            "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 544-545",
-            "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 544-545"
-          },
-          "u": "https://archive.org/details/catalogueofbirds1311fiel",
-          "v": true
-        },
-        {
-          "t": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 470",
-          "u": "https://archive.org/details/catalogueofbirds21brit",
-          "v": true
-        }
-      ]
-    },
-    {
-      "anio": "1937",
-      "tipo": "genero",
-      "nombre": "Columbina picui",
-      "carril": "Columbina",
-      "estado": "respaldo",
-      "evidencia": "original",
-      "autoridad": "James Lee Peters",
-      "decision": "1937",
-      "resumen": {
-        "es": "La lista mundial de Peters vuelve al nombre de Spix para el género. Es el que tiene hoy.",
-        "en": "Peters's world list returns to Spix's name for the genus. It is the one used today.",
-        "pt": "A lista mundial de Peters volta ao nome de Spix para o gênero. É o que tem hoje."
-      },
-      "detalle": {
-        "es": "Otros ya lo habían hecho, como Marelli en 1918 y Alexander Wetmore en 1926. En 1959, Goodwin puso en *Columbina* a casi todas las tortolitas americanas. En la lista de Peters, *picui* era la única especie del género.",
-        "en": "Others had already done so, such as Marelli in 1918 and Alexander Wetmore in 1926. In 1959 Goodwin placed almost all the American ground doves in *Columbina*. In Peters's list, *picui* was the only species in the genus.",
-        "pt": "Outros já o haviam feito, como Marelli em 1918 e Alexander Wetmore em 1926. Em 1959, Goodwin pôs em *Columbina* quase todas as rolinhas americanas. Na lista de Peters, *picui* era a única espécie do gênero."
-      },
-      "motivo": null,
-      "sinMotivo": {
-        "es": "Peters remite a la Opinión 31 de la Comisión Internacional de Nomenclatura Zoológica, que no abrimos.",
-        "en": "Peters refers to Opinion 31 of the International Commission on Zoological Nomenclature, which we have not opened.",
-        "pt": "Peters remete à Opinião 31 da Comissão Internacional de Nomenclatura Zoológica, que não abrimos."
-      },
-      "docs": [
-        {
-          "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 104",
-          "u": "https://archive.org/details/checklistofbirds31937pete",
-          "v": true
-        },
-        {
-          "t": {
-            "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 544-546",
-            "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 544-546",
-            "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 544-546"
-          },
-          "u": "https://archive.org/details/catalogueofbirds1311fiel",
-          "v": true
-        },
-        {
-          "t": "Goodwin 1959, The Auk 76, p. 510-516",
-          "u": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=17759&context=auk",
-          "v": true
-        }
-      ]
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
     }
-  ]
+   ]
+  },
+  {
+   "anio": "1825",
+   "tipo": "sinonimo",
+   "nombre": "Columbina strepitans",
+   "carril": "C. strepitans",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Johann Baptist von Spix",
+   "decision": "1825",
+   "resumen": {
+    "es": "Spix nombra a las aves del noreste de Brasil y crea para ellas el género *Columbina*.",
+    "en": "Spix names the birds of northeastern Brazil and creates the genus *Columbina* for them.",
+    "pt": "Spix nomeia as aves do nordeste do Brasil e cria para elas o gênero *Columbina*."
+   },
+   "detalle": {
+    "es": "El propio Spix decía que era la «picuí» de Azara. John Gould y otros usaron *strepitans* para las aves de la Argentina, el Uruguay y Chile. Hoy es el nombre de la subespecie del noreste de Brasil.",
+    "en": "Spix himself said it was Azara's \"picuí\". John Gould and others used *strepitans* for the birds of Argentina, Uruguay and Chile. Today it is the name of the subspecies of northeastern Brazil.",
+    "pt": "O próprio Spix dizia que era a «picuí» de Azara. John Gould e outros usaram *strepitans* para as aves da Argentina, do Uruguai e do Chile. Hoje é o nome da subespécie do nordeste do Brasil."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Spix no menciona el nombre de Temminck.",
+    "en": "Spix does not mention Temminck's name.",
+    "pt": "Spix não menciona o nome de Temminck."
+   },
+   "docs": [
+    {
+     "t": "Spix 1825, Avium species novae, vol. 2, p. 57-58, lám. 75",
+     "u": "https://archive.org/details/AviumspeciesnovIISpix",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 544, 547",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 544, 547",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 544, 547"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 104",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1844",
+   "tipo": "genero",
+   "nombre": "Columbina picui",
+   "carril": "Columbina",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "George Robert Gray",
+   "decision": "1844",
+   "resumen": {
+    "es": "Gray junta el género de Spix con el nombre de Temminck. Es el mismo nombre que tiene hoy.",
+    "en": "Gray combines Spix's genus with Temminck's name. It is the same name as today.",
+    "pt": "Gray junta o gênero de Spix com o nome de Temminck. É o mesmo nome que tem hoje."
+   },
+   "detalle": {
+    "es": "Lo hizo en una lista del Museo Británico. En 1847, Gustav Hartlaub usó el mismo nombre en un índice de las aves de Azara, y Des Murs, para las de Chile.",
+    "en": "He did so in a list of the British Museum. In 1847 Gustav Hartlaub used the same name in an index to Azara's birds, and Des Murs for those of Chile.",
+    "pt": "Fez isso em uma lista do Museu Britânico. Em 1847, Gustav Hartlaub usou o mesmo nome em um índice das aves de Azara, e Des Murs, para as do Chile."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La obra de Gray es una lista: pone el ave en ese género, pero no explica por qué.",
+    "en": "The work by Gray is a list: it places the bird in that genus but does not explain why.",
+    "pt": "A obra de Gray é uma lista: põe a ave nesse gênero, mas não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 471",
+      "en": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 471",
+      "pt": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 471"
+     },
+     "u": "https://archive.org/details/catalogueofbirds21brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 545",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 545",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 545"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Gray 1844, List of the Specimens of Birds in the British Museum, parte 3, Gallinae, p. 13",
+      "en": "Gray 1844, List of the Specimens of Birds in the British Museum, parte 3, Gallinae, p. 13",
+      "pt": "Gray 1844, List of the Specimens of Birds in the British Museum, parte 3, Gallinae, p. 13"
+     },
+     "u": "https://archive.org/details/listofspecimenso14britrich/page/n230/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1855",
+   "tipo": "genero",
+   "nombre": "Columbula picui",
+   "carril": "Columbula",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1855",
+   "resumen": {
+    "es": "Bonaparte le cambia el nombre al género: *Columbina* pasa a ser *Columbula*.",
+    "en": "Bonaparte changes the name of the genus: *Columbina* becomes *Columbula*.",
+    "pt": "Bonaparte muda o nome do gênero: *Columbina* passa a ser *Columbula*."
+   },
+   "detalle": {
+    "es": "Se usó mucho en la Argentina durante el resto del siglo XIX: así la llaman Burmeister, Sclater y Hudson y Salvadori.",
+    "en": "It was widely used in Argentina for the rest of the 19th century: Burmeister, Sclater and Hudson, and Salvadori all call it so.",
+    "pt": "Foi muito usado na Argentina durante o resto do século XIX: assim a chamam Burmeister, Sclater e Hudson e Salvadori."
+   },
+   "motivo": {
+    "es": "*Columbina* se podía confundir con el nombre de una de sus subfamilias de palomas.",
+    "en": "*Columbina* could be confused with the name of one of his subfamilies of pigeons.",
+    "pt": "*Columbina* podia ser confundido com o nome de uma de suas subfamílias de pombas."
+   },
+   "docs": [
+    {
+     "t": "Bonaparte 1855, Comptes rendus de l'Académie des sciences 40, p. 22-23",
+     "u": "https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1855-01-03_40_1",
+     "v": true
+    },
+    {
+     "t": "Burmeister 1856, Systematische Uebersicht der Thiere Brasiliens, vol. 3, p. 300",
+     "u": "https://archive.org/details/systematischeueb03burm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 544-545",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 544-545",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 544-545"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 470",
+     "u": "https://archive.org/details/catalogueofbirds21brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1937",
+   "tipo": "genero",
+   "nombre": "Columbina picui",
+   "carril": "Columbina",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1937",
+   "resumen": {
+    "es": "La lista mundial de Peters vuelve al nombre de Spix para el género. Es el que tiene hoy.",
+    "en": "Peters's world list returns to Spix's name for the genus. It is the one used today.",
+    "pt": "A lista mundial de Peters volta ao nome de Spix para o gênero. É o que tem hoje."
+   },
+   "detalle": {
+    "es": "Otros ya lo habían hecho, como Marelli en 1918 y Alexander Wetmore en 1926. En 1959, Goodwin puso en *Columbina* a casi todas las tortolitas americanas. En la lista de Peters, *picui* era la única especie del género.",
+    "en": "Others had already done so, such as Marelli in 1918 and Alexander Wetmore in 1926. In 1959 Goodwin placed almost all the American ground doves in *Columbina*. In Peters's list, *picui* was the only species in the genus.",
+    "pt": "Outros já o haviam feito, como Marelli em 1918 e Alexander Wetmore em 1926. Em 1959, Goodwin pôs em *Columbina* quase todas as rolinhas americanas. Na lista de Peters, *picui* era a única espécie do gênero."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Peters remite a la Opinión 31 de la Comisión Internacional de Nomenclatura Zoológica, que no abrimos.",
+    "en": "Peters refers to Opinion 31 of the International Commission on Zoological Nomenclature, which we have not opened.",
+    "pt": "Peters remete à Opinião 31 da Comissão Internacional de Nomenclatura Zoológica, que não abrimos."
+   },
+   "docs": [
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 104",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 544-546",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 544-546",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 544-546"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Goodwin 1959, The Auk 76, p. 510-516",
+     "u": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=17759&context=auk",
+     "v": true
+    }
+   ]
+  }
+ ]
 }

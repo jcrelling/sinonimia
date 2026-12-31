@@ -76,7 +76,7 @@
    "nombre": "Chrysolampis mosquitus",
    "carril": "Chrysolampis mosquitus",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Friedrich Boie",
    "decision": "1831",
    "resumen": {
@@ -91,11 +91,20 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "Boie la pone primera entre las especies del género y dice que las otras se le parecen mucho, sin más explicación.",
+    "en": "Boie lists it first among the species of the genus and says the others are very close to it, with no further explanation.",
+    "pt": "Boie a põe em primeiro lugar entre as espécies do gênero e diz que as outras são muito próximas dela, sem mais explicação."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Boie 1831, Isis von Oken, columna 546",
+      "en": "Boie 1831, Isis von Oken, column 546",
+      "pt": "Boie 1831, Isis von Oken, coluna 546"
+     },
+     "u": "https://archive.org/details/isisvonoken1831oken/page/n298/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Chrysolampis moschitus",

@@ -113,7 +113,7 @@
    "nombre": "Nyctibius griseus",
    "carril": "Nyctibius griseus",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Charles Hellmayr",
    "decision": "1906",
    "resumen": {
@@ -126,13 +126,17 @@
     "en": "Cory (1918) records this. He called it *Nyctibius griseus griseus*. There may be earlier uses that we have not checked.",
     "pt": "Cory (1918) registra isso. Ele a chamou de *Nyctibius griseus griseus*. Pode haver usos anteriores que não verificamos."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la obra.",
-    "en": "We have not opened the work.",
-    "pt": "Não abrimos a obra."
+   "motivo": {
+    "es": "Hellmayr observó que *griseus* está antes que *jamaicensis* en la obra de Gmelin y que por eso hay que usarlo.",
+    "en": "Hellmayr noted that *griseus* comes before *jamaicensis* in Gmelin's work and must therefore be used.",
+    "pt": "Hellmayr observou que *griseus* vem antes de *jamaicensis* na obra de Gmelin e que por isso deve ser usado."
    },
    "docs": [
+    {
+     "t": "Hellmayr 1906, Novitates Zoologicae 13, p. 37-38",
+     "u": "https://archive.org/details/novitateszoologi13lond/page/n50/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Nyctibius griseus griseus",

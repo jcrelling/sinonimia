@@ -257,7 +257,7 @@
    "carril": "Leptotila",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "American Ornithologists' Union",
    "decision": "1983",
    "entrada": {
@@ -341,7 +341,8 @@
     },
     {
      "t": "American Ornithologists' Union 1983, Check-list of North American Birds, 6.ª ed.",
-     "v": false
+     "u": "https://archive.org/details/checklistofnorth1983amer/page/n294/mode/1up",
+     "v": true
     }
    ]
   }

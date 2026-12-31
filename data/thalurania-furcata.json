@@ -70,7 +70,7 @@
    "nombre": "Thalurania furcata",
    "carril": "Thalurania furcata",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Charles Lucien Bonaparte",
    "decision": "1850",
    "resumen": {
@@ -85,11 +85,20 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "La obra de Bonaparte es una lista: pone el ave en ese género, pero no explica por qué.",
+    "en": "The work by Bonaparte is a list: it places the bird in that genus but does not explain why.",
+    "pt": "A obra de Bonaparte é uma lista: põe a ave nesse gênero, mas não explica por quê."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Bonaparte 1850, Conspectus generum avium, tomo 1, p. 76",
+      "en": "Bonapart 1850, Conspectus generum avium, vol. 1, p. 76",
+      "pt": "Bonaparte 1850, Conspectus generum avium, tomo 1, p. 76"
+     },
+     "u": "https://archive.org/details/conspectusgeneru11850bona/page/n135/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Thalurania furcata",
@@ -149,7 +158,7 @@
    "nombre": "Thalurania furcata",
    "carril": "Thalurania furcata",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "American Ornithologists' Union",
    "decision": "1983",
    "hermanas": [
@@ -170,11 +179,20 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la lista de 1983.",
-    "en": "We did not open the 1983 list.",
-    "pt": "Não abrimos a lista de 1983."
+    "es": "La lista las separa y dice que forman una superespecie. No explica por qué.",
+    "en": "The list separates them and says they form a superspecies. It does not explain why.",
+    "pt": "A lista as separa e diz que formam uma superespécie. Não explica por quê."
    },
    "docs": [
+    {
+     "t": {
+      "es": "American Ornithologists’ Union 1983, Check-list of North American Birds, 6.ª ed., p. 338",
+      "en": "American Ornithologists’ Union 1983, Check-list of North American Birds, 6.ª ed., p. 338",
+      "pt": "American Ornithologists’ Union 1983, Check-list of North American Birds, 6.ª ed., p. 338"
+     },
+     "u": "https://archive.org/details/checklistofnorth1983amer/page/n371/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "SACC, lista base, parte 3, notas sobre Trochilidae",

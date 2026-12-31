@@ -210,9 +210,9 @@
     "pt": "As pombas americanas saem de *Columba* e passam a *Patagioenas*. É o nome que tem hoje."
    },
    "detalle": {
-    "es": "El comité de América del Norte lo publicó el 7 de agosto de 2003. El SACC lo aprobó por 9 a 0, con una propuesta de julio. Son dos decisiones separadas. Las dos citaron también datos de anatomía, sangre y conducta.",
-    "en": "The North American committee published it on 7 August 2003. The SACC approved it 9 to 0, with a proposal from July. They are two separate decisions. Both also cited data on anatomy, blood and behavior.",
-    "pt": "O comitê da América do Norte o publicou em 7 de agosto de 2003. O SACC o aprovou por 9 a 0, com uma proposta de julho. São duas decisões separadas. As duas citaram também dados de anatomia, sangue e comportamento."
+    "es": "El comité de América del Norte lo publicó el 7 de agosto de 2003. El SACC lo aprobó por 9 a 0, con una propuesta de julio. Son dos decisiones separadas. Las dos citaron también datos de anatomía, sangre y conducta. Johnson y otros analizaron seis especies americanas, entre ellas esta.",
+    "en": "The North American committee published it on 7 August 2003. The SACC approved it 9 to 0, with a proposal from July. They are two separate decisions. Both also cited data on anatomy, blood and behavior. Johnson et al. analysed six American species, including this one.",
+    "pt": "O comitê da América do Norte o publicou em 7 de agosto de 2003. O SACC o aprovou por 9 a 0, com uma proposta de julho. São duas decisões separadas. As duas citaram também dados de anatomia, sangue e comportamento. Johnson e outros analisaram seis espécies americanas, entre elas esta."
    },
    "motivo": {
     "es": "Los estudios de ADN mostraron que las palomas americanas y las del Viejo Mundo no forman un grupo propio: las del Viejo Mundo están más cerca de las tórtolas *Streptopelia*. *Columba* quedó para ellas.",
@@ -266,8 +266,9 @@
      "v": false
     },
     {
-     "t": "Johnson et al. 2001, The Auk 118: 874-887",
-     "v": false
+     "t": "Johnson et al. 2001, The Auk 118: 874-887, p. 883-884",
+     "u": "https://digitalcommons.usf.edu/auk/vol118/iss4/6",
+     "v": true
     }
    ]
   }

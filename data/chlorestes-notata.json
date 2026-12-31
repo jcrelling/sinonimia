@@ -107,7 +107,7 @@
    "nombre": "Chlorestes caerulea",
    "carril": "Chlorestes notata",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Ludwig Reichenbach",
    "decision": "1854",
    "resumen": {
@@ -122,11 +122,16 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "La obra de Reichenbach es una lista: pone el ave en ese género, pero no explica por qué.",
+    "en": "The work by Reichenbach is a list: it places the bird in that genus but does not explain why.",
+    "pt": "A obra de Reichenbach é uma lista: põe a ave nesse gênero, mas não explica por quê."
    },
    "docs": [
+    {
+     "t": "Reichenbach 1854, Aufzählung der Colibris, p. 7",
+     "u": "https://archive.org/details/biostor-127554/page/n6/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Eucephala caerulea",
@@ -144,7 +149,7 @@
    "nombre": "Eucephala caerulea",
    "carril": "Chlorestes notata",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "John Gould",
    "decision": "1857",
    "resumen": {
@@ -159,11 +164,20 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "Gould explica por qué prefiere *caerulea* a *audeberti*: es el nombre más antiguo. Sobre el cambio de género no dice nada.",
+    "en": "Gould explains why he prefers *caerulea* to *audeberti*: it is the older name. He says nothing about the change of genus.",
+    "pt": "Gould explica por que prefere *caerulea* a *audeberti*: é o nome mais antigo. Sobre a mudança de gênero não diz nada."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Gould 1857, A Monograph of the Trochilidae, tomo 5, lámina de Eucephala caerulea",
+      "en": "Gould 1857, A Monograph of the Trochilidae, vol. 5, plate of Eucephala caerulea",
+      "pt": "Gould 1857, A Monograph of the Trochilidae, tomo 5, prancha de Eucephala caerulea"
+     },
+     "u": "https://archive.org/details/monographTrochi5Goul/page/n216/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Eucephala caerulea",
@@ -181,7 +195,7 @@
    "nombre": "Chlorestes notatus",
    "carril": "Chlorestes notata",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Hans von Berlepsch",
    "decision": "1908",
    "resumen": {
@@ -196,11 +210,16 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "Berlepsch pone primero el nombre de Reich, de 1795, y después los más nuevos, pero no comenta el cambio.",
+    "en": "Berlepsch puts Reich's name, from 1795, first and the later ones after it, but does not comment on the change.",
+    "pt": "Berlepsch põe primeiro o nome de Reich, de 1795, e depois os mais novos, mas não comenta a mudança."
    },
    "docs": [
+    {
+     "t": "Berlepsch 1908, Novitates Zoologicae 15, p. 266",
+     "u": "https://archive.org/details/novitateszoologi15lond/page/n285/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Chlorestes notatus",
@@ -233,9 +252,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la obra.",
-    "en": "We have not opened the work.",
-    "pt": "Não abrimos a obra."
+    "es": "No abrimos la obra: tiene derechos y no encontramos una copia abierta.",
+    "en": "We have not opened the work: it is under copyright and we found no open copy.",
+    "pt": "Não abrimos a obra: tem direitos autorais e não encontramos uma cópia aberta."
    },
    "docs": [
     {

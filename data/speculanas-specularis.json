@@ -259,9 +259,9 @@
     "pt": "A lista de Clements, a base do eBird, a passa de *Anas* para *Speculanas*."
    },
    "detalle": {
-    "es": "Clements dice que sigue al SACC. El comité cita estudios de Livezey, de 1991 y 1997, de Johnson y Sorenson, de 1999, y de Eo y otros, de 2009. AviList usa el mismo nombre.",
-    "en": "Clements says it follows SACC. The committee cites studies by Livezey, from 1991 and 1997, by Johnson and Sorenson, from 1999, and by Eo and others, from 2009. AviList uses the same name.",
-    "pt": "O Clements diz que segue o SACC. O comitê cita estudos de Livezey, de 1991 e 1997, de Johnson e Sorenson, de 1999, e de Eo e outros, de 2009. O AviList usa o mesmo nome."
+    "es": "Clements dice que sigue al SACC. El comité cita estudios de Livezey, de 1991 y 1997, de Johnson y Sorenson, de 1999, y de Eo y otros, de 2009. AviList usa el mismo nombre. Johnson y Sorenson hallaron, con ADN, que *Lophonetta*, *Speculanas*, *Amazonetta* y los quetros (*Tachyeres*) forman una de las cuatro ramas principales de los patos de superficie.",
+    "en": "Clements says it follows SACC. The committee cites studies by Livezey, from 1991 and 1997, by Johnson and Sorenson, from 1999, and by Eo and others, from 2009. AviList uses the same name. Using DNA, Johnson & Sorenson found that *Lophonetta*, *Speculanas*, *Amazonetta* and the steamer ducks (*Tachyeres*) form one of the four main branches of the dabbling ducks.",
+    "pt": "O Clements diz que segue o SACC. O comitê cita estudos de Livezey, de 1991 e 1997, de Johnson e Sorenson, de 1999, e de Eo e outros, de 2009. O AviList usa o mesmo nome. Johnson e Sorenson encontraram, com DNA, que *Lophonetta*, *Speculanas*, *Amazonetta* e os patos-vapor (*Tachyeres*) formam um dos quatro ramos principais dos patos de superfície."
    },
    "motivo": null,
    "sinMotivo": {
@@ -270,6 +270,15 @@
     "pt": "O Clements não dá outro motivo além da concordância com o SACC."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Johnson y Sorenson 1999, The Auk 116: 792-805, p. 801",
+      "en": "Johnson & Sorenson 1999, The Auk 116: 792-805, p. 801",
+      "pt": "Johnson e Sorenson 1999, The Auk 116: 792-805, p. 801"
+     },
+     "u": "https://digitalcommons.usf.edu/auk/vol116/iss3/20",
+     "v": true
+    },
     {
      "t": {
       "es": "Clements, correcciones de diciembre de 2009",

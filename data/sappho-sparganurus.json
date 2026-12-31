@@ -67,7 +67,7 @@
    "nombre": "Cometes sparganurus",
    "carril": "Sappho sparganurus",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Charles Lucien Bonaparte",
    "decision": "1850",
    "resumen": {
@@ -82,11 +82,20 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "La obra de Bonaparte es una lista: pone el ave en ese género, pero no explica por qué.",
+    "en": "The work by Bonaparte is a list: it places the bird in that genus but does not explain why.",
+    "pt": "A obra de Bonaparte é uma lista: põe a ave nesse gênero, mas não explica por quê."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Bonaparte 1850, Conspectus generum avium, tomo 1, p. 81",
+      "en": "Bonapart 1850, Conspectus generum avium, vol. 1, p. 81",
+      "pt": "Bonaparte 1850, Conspectus generum avium, tomo 1, p. 81"
+     },
+     "u": "https://archive.org/details/conspectusgeneru11850bona/page/n142/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Lesbia sparganura",
@@ -104,7 +113,7 @@
    "nombre": "Sappho sparganura",
    "carril": "Sappho sparganurus",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Ludwig Reichenbach",
    "decision": "1854",
    "resumen": {
@@ -117,13 +126,17 @@
     "en": "Cory (1918) lists this use. There may be earlier uses that we have not checked. Reichenbach had created *Sappho* in 1849.",
     "pt": "Cory (1918) registra este uso. Pode haver usos anteriores que não verificamos. Reichenbach havia criado *Sappho* em 1849."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+   "motivo": {
+    "es": "Reichenbach recuperó su nombre porque *Cometes*, el que Gould puso en su lugar, ya era el de un género de plantas de tiempos de Linneo.",
+    "en": "Reichenbach restored his name because *Cometes*, which Gould had put in its place, already belonged to a genus of plants from Linnaeus's time.",
+    "pt": "Reichenbach recuperou o seu nome porque *Cometes*, que Gould pôs em seu lugar, já era o de um gênero de plantas da época de Lineu."
    },
    "docs": [
+    {
+     "t": "Reichenbach 1854, Aufzählung der Colibris, p. 6, 9",
+     "u": "https://archive.org/details/biostor-127554/page/n5/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Lesbia sparganura",

@@ -82,7 +82,7 @@
    "nombre": "Porphyrio martinica",
    "carril": "Porphyrio martinica",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Alcide d'Orbigny",
    "decision": "1839",
    "resumen": {
@@ -91,17 +91,22 @@
     "pt": "D'Orbigny a coloca em *Porphyrio*."
    },
    "detalle": {
-    "es": "Sharpe (1894) registra este uso. Puede haber usos anteriores que no revisamos. D'Orbigny escribió *martinicus*.",
-    "en": "Sharpe (1894) lists this use. There may be earlier uses that we have not checked. D'Orbigny spelled it *martinicus*.",
-    "pt": "Sharpe (1894) registra este uso. Pode haver usos anteriores que não verificamos. D'Orbigny escreveu *martinicus*."
+    "es": "Sharpe (1894) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Sharpe (1894) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Sharpe (1894) registra este uso. Pode haver usos anteriores que não verificamos."
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "D’Orbigny usa ese nombre, pero no explica el cambio.",
+    "en": "D’Orbigny uses that name but does not explain the change.",
+    "pt": "D’Orbigny usa esse nome, mas não explica a mudança."
    },
    "docs": [
+    {
+     "t": "D’Orbigny 1839, en Ramón de la Sagra, Histoire de l’île de Cuba, Oiseaux, p. 265",
+     "u": "https://archive.org/details/histoirephysiqu321839sagr/page/n302/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entrada Porphyriola martinica",
@@ -157,7 +162,7 @@
    "carril": "Porphyrio martinica",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "American Ornithologists' Union",
    "decision": "1931",
    "resumen": {
@@ -172,11 +177,20 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la obra.",
-    "en": "We have not opened the work.",
-    "pt": "Não abrimos a obra."
+    "es": "AOU usa ese nombre, pero no explica el cambio.",
+    "en": "AOU uses that name but does not explain the change.",
+    "pt": "AOU usa esse nome, mas não explica a mudança."
    },
    "docs": [
+    {
+     "t": {
+      "es": "American Ornithologists’ Union 1931, Check-list of North American Birds, 4.ª ed., p. 99",
+      "en": "American Ornithologists’ Union 1931, Check-list of North American Birds, 4.ª ed., p. 99",
+      "pt": "American Ornithologists’ Union 1931, Check-list of North American Birds, 4.ª ed., p. 99"
+     },
+     "u": "https://archive.org/details/checklistofnorth1931amer/page/n122/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "SACC, lista base, parte 4, notas sobre Rallidae",

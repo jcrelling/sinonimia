@@ -123,7 +123,7 @@
    "nombre": "Chaetura pelasgia",
    "carril": "Chaetura pelagica",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "James Francis Stephens",
    "decision": "1826",
    "resumen": {
@@ -136,13 +136,21 @@
     "en": "Peters (1940) lists this use. There may be earlier uses that we have not checked. Stephens created *Chaetura* in that work.",
     "pt": "Peters (1940) registra este uso. Pode haver usos anteriores que não verificamos. Stephens criou *Chaetura* nessa obra."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+   "motivo": {
+    "es": "Stephens definió el género por las alas muy largas y la cola muy corta, con plumas de punta aguda.",
+    "en": "Stephens defined the genus by the very long wings and the very short tail, with sharp-pointed feathers.",
+    "pt": "Stephens definiu o gênero pelas asas muito longas e pela cauda muito curta, com penas de ponta aguda."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Stephens 1826, en Shaw, General Zoology, tomo 13, parte 2, p. 76",
+      "en": "Stephens 1826, en Shaw, General Zoology, vol. 13, part 2, p. 76",
+      "pt": "Stephens 1826, en Shaw, General Zoology, tomo 13, parte 2, p. 76"
+     },
+     "u": "https://archive.org/details/generalzoolog13121825shaw/page/n445/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Peters 1940, Check-list of Birds of the World, vol. 4, entrada Chaetura",

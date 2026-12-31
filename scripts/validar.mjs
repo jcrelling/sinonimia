@@ -12,6 +12,7 @@ import { RAIZ, armarEntrada, enTexto, leerFicha, leerIndice, tieneDibujo } from 
 const TIPOS = ['original', 'genero', 'split', 'lump', 'sinonimo', 'revision', 'propuesta'];
 const ESTADOS = ['respaldo', 'sinref', 'disputa', 'pendiente'];
 const EVIDENCIAS = ['original', 'posteriores'];
+const FALTA = ['ninguno', 'detalles', 'cambio', 'historia'];
 const IDIOMAS = ['es', 'en', 'pt'];
 const NO_SON_FICHAS = ['indice.json', 'familias.json', 'sitio.json'];
 
@@ -96,6 +97,8 @@ function revisarFicha(f, slug, archivo) {
   for (const campo of ['slug', 'nombre', 'familia', 'imagen', 'vigencia']) if (!esCadena(f[campo])) mal(`falta "${campo}"`);
   if (esCadena(f.slug) && f.slug !== slug) mal(`"slug" es "${f.slug}" y no coincide con el nombre del archivo`);
   if (typeof f.aprobada !== 'boolean') mal('falta "aprobada" (true o false)');
+  if (f.falta !== undefined && !FALTA.includes(f.falta)) mal(`"falta" no puede ser "${f.falta}": usar ${FALTA.join(', ')}`);
+  if (f.falta !== undefined && f.aprobada === true) aviso(archivo, 'está aprobada: sacar "falta", que es solo para borradores');
   if (!esObjeto(f.comunes)) mal('falta "comunes"');
   else if (!esCadena(f.comunes.en)) mal('falta "comunes.en"');
   if (!Array.isArray(f.carriles) || !f.carriles.length) mal('falta "carriles"');

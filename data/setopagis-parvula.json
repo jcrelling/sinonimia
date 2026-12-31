@@ -64,31 +64,81 @@
    ]
   },
   {
-   "anio": "1858",
+   "anio": "1850",
+   "tipo": "genero",
+   "nombre": "Antrostomus parvulus",
+   "carril": "Setopagis parvula",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1850",
+   "resumen": {
+    "es": "Bonaparte la pone en *Antrostomus*.",
+    "en": "Bonaparte places it in *Antrostomus*.",
+    "pt": "Bonaparte a coloca em *Antrostomus*."
+   },
+   "detalle": {
+    "es": "La incluye en el grupo de especies de América del Sur. Puede haber usos anteriores que no revisamos.",
+    "en": "He includes it in the group of South American species. There may be earlier uses that we have not checked.",
+    "pt": "Ele a inclui no grupo de espécies da América do Sul. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La obra de Bonaparte es una lista: pone el ave en ese género, pero no explica por qué.",
+    "en": "The work by Bonaparte is a list: it places the bird in that genus but does not explain why.",
+    "pt": "A obra de Bonaparte é uma lista: põe a ave nesse gênero, mas não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Bonaparte 1850, Conspectus generum avium, tomo 1, p. 61",
+      "en": "Bonaparte 1850, Conspectus generum avium, vol. 1, p. 61",
+      "pt": "Bonaparte 1850, Conspectus generum avium, tomo 1, p. 61"
+     },
+     "u": "https://archive.org/details/conspectusgeneru11850bona/page/n112/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1851",
    "tipo": "genero",
    "nombre": "Stenopsis parvulus",
    "carril": "Setopagis parvula",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "John Cassin",
-   "decision": "1858",
+   "decision": "1851",
    "resumen": {
     "es": "Cassin la pone en *Stenopsis*.",
     "en": "Cassin places it in *Stenopsis*.",
     "pt": "Cassin a coloca em *Stenopsis*."
    },
    "detalle": {
-    "es": "Hartert (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
-    "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked.",
-    "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+    "es": "Hartert (1892) registra el uso de 1858, pero Cassin ya la había puesto ahí en 1851.",
+    "en": "Hartert (1892) records the 1858 use, but Cassin had already placed it there in 1851.",
+    "pt": "Hartert (1892) registra o uso de 1858, mas Cassin já a havia colocado ali em 1851."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+   "motivo": {
+    "es": "Cassin creó *Stenopsis* para dormilones de pico más largo que el de *Caprimulgus*, con pocas cerdas y muy rígidas en la base, y la puso entre las especies que había visto.",
+    "en": "Cassin created *Stenopsis* for nightjars with a longer bill than *Caprimulgus*, with few bristles, very stiff at the base, and placed it among the species he had seen.",
+    "pt": "Cassin criou *Stenopsis* para bacuraus de bico mais longo que o de *Caprimulgus*, com poucas cerdas, muito rígidas na base, e colocou-a entre as espécies que tinha visto."
    },
    "docs": [
+    {
+     "t": "Cassin 1851, Proceedings of the Academy of Natural Sciences of Philadelphia 5, p. 179",
+     "u": "https://archive.org/details/proceedingsofaca05acad/page/n204/mode/1up",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Cassin 1858, United States Exploring Expedition, tomo 8, Mammalogy and Ornithology, p. 188-189",
+      "en": "Cassin 1858, United States Exploring Expedition, vol. 8, Mammalogy and Ornithology, p. 188-189",
+      "pt": "Cassin 1858, United States Exploring Expedition, tomo 8, Mammalogy and Ornithology, p. 188-189"
+     },
+     "u": "https://archive.org/details/unitedstatesexp811858unit/page/n201/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Caprimulgus parvulus",
@@ -101,31 +151,36 @@
    ]
   },
   {
-   "anio": "1861",
+   "anio": "1866",
    "tipo": "genero",
    "nombre": "Antrostomus parvulus",
    "carril": "Setopagis parvula",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Philip Lutley Sclater",
-   "decision": "1861",
+   "decision": "1866",
    "resumen": {
-    "es": "Sclater la pone en *Antrostomus*.",
-    "en": "Sclater places it in *Antrostomus*.",
-    "pt": "Sclater a coloca em *Antrostomus*."
+    "es": "Sclater la devuelve a *Antrostomus*.",
+    "en": "Sclater returns it to *Antrostomus*.",
+    "pt": "Sclater a devolve a *Antrostomus*."
    },
    "detalle": {
-    "es": "Cory (1918) registra este uso. Puede haber usos anteriores que no revisamos.",
-    "en": "Cory (1918) lists this use. There may be earlier uses that we have not checked.",
-    "pt": "Cory (1918) registra este uso. Pode haver usos anteriores que não verificamos."
+    "es": "Cory (1918) lo fecha en 1861, pero la página y la lámina que cita son del tomo de 1866.",
+    "en": "Cory (1918) dates it 1861, but the page and plate he cites are in the 1866 volume.",
+    "pt": "Cory (1918) o data de 1861, mas a página e a prancha que cita são do volume de 1866."
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "Sclater usa ese nombre, pero no explica el cambio.",
+    "en": "Sclater uses that name but does not explain the change.",
+    "pt": "Sclater usa esse nome, mas não explica a mudança."
    },
    "docs": [
+    {
+     "t": "Sclater 1866, Proceedings of the Zoological Society of London 1866, p. 138",
+     "u": "https://archive.org/details/per_proceedings-of-the-general-meetings-for-scient_1866_6/page/n180/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Setopagis parvulus",

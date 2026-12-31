@@ -68,7 +68,7 @@
    "nombre": "Corethrura leucopyrrha",
    "carril": "Rufirallus leucopyrrhus",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "George Robert Gray",
    "decision": "1846",
    "resumen": {
@@ -83,11 +83,20 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "La obra de Gray es una lista: pone el ave en ese género, pero no explica por qué.",
+    "en": "The work by Gray is a list: it places the bird in that genus but does not explain why.",
+    "pt": "A obra de Gray é uma lista: põe a ave nesse gênero, mas não explica por quê."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Gray 1846, The Genera of Birds, tomo 3, p. 595",
+      "en": "Gray 1846, The Genera of Birds, vol. 3, p. 595",
+      "pt": "Gray 1846, The Genera of Birds, tomo 3, p. 595"
+     },
+     "u": "https://archive.org/details/generaofbirdscom03gray/page/n273/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entrada Creciscus leucopyrrhus",
@@ -155,13 +164,17 @@
     "en": "In his catalogue it appears as *Laterallus leucopyrrhus*.",
     "pt": "Em seu catálogo figura como *Laterallus leucopyrrhus*."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "Peters remite a un artículo suyo de 1932, que no abrimos.",
-    "en": "Peters refers to a 1932 paper of his, which we have not opened.",
-    "pt": "Peters remete a um artigo seu de 1932, que não abrimos."
+   "motivo": {
+    "es": "Peters había mostrado en 1932 que *Laterallus*, de 1855, es anterior a *Creciscus*, el nombre que se usaba para el grupo.",
+    "en": "In 1932 Peters had shown that *Laterallus*, from 1855, is older than *Creciscus*, the name then in use for the group.",
+    "pt": "Peters havia mostrado em 1932 que *Laterallus*, de 1855, é anterior a *Creciscus*, o nome que se usava para o grupo."
    },
    "docs": [
+    {
+     "t": "Peters 1932, Proceedings of the Biological Society of Washington 45, p. 119-120",
+     "u": "https://archive.org/details/proceedingsofbi451932biol/page/n138/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Peters 1934, Check-list of Birds of the World, vol. 2, entrada Laterallus leucopyrrhus",

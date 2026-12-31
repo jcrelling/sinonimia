@@ -71,7 +71,7 @@
    "nombre": "Petasophora coruscans",
    "carril": "Colibri coruscans",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "John Gould",
    "decision": "1847",
    "resumen": {
@@ -84,13 +84,17 @@
     "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked.",
     "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+   "motivo": {
+    "es": "Gould lo consideraba uno de los grupos mejor definidos de los picaflores: tienen las plumas de los oídos muy desarrolladas y azules, y el macho y la hembra son de color parecido.",
+    "en": "Gould considered it one of the best-defined groups of hummingbirds: the feathers over the ears are very developed and blue, and male and female are similar in colour.",
+    "pt": "Gould o considerava um dos grupos mais bem definidos de beija-flores: as penas dos ouvidos são muito desenvolvidas e azuis, e o macho e a fêmea têm cor parecida."
    },
    "docs": [
+    {
+     "t": "Gould 1847, Proceedings of the Zoological Society of London 1847, p. 7-9",
+     "u": "https://archive.org/details/per_proceedings-of-the-zoological-society-of-londo_proceedings-of-the-zoological-society-o_1847/page/n14/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Petasophora coruscans",

@@ -106,7 +106,7 @@
    "nombre": "Aramides saracura",
    "carril": "Aramides saracura",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Philip Lutley Sclater & Osbert Salvin",
    "decision": "1868",
    "resumen": {
@@ -119,13 +119,21 @@
     "en": "Hellmayr and Conover (1942) list this use. There may be earlier uses that we have not checked.",
     "pt": "Hellmayr e Conover (1942) registram este uso. Pode haver usos anteriores que não verificamos."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+   "motivo": {
+    "es": "En su clave, Sclater y Salvin distinguen a *Aramides* de los otros rálidos con las narinas abiertas y anchas por el pico, más largo que la cabeza.",
+    "en": "In their key, Sclater & Salvin tell *Aramides* apart from the other rails with open, wide nostrils by the bill, longer than the head.",
+    "pt": "Na sua chave, Sclater e Salvin distinguem *Aramides* dos outros ralídeos de narinas abertas e largas pelo bico, mais longo que a cabeça."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Sclater y Salvin 1868, Proceedings of the Zoological Society of London 1868, p. 443, 449",
+      "en": "Sclater & Salvin 1868, Proceedings of the Zoological Society of London 1868, p. 443, 449",
+      "pt": "Sclater e Salvin 1868, Proceedings of the Zoological Society of London 1868, p. 443, 449"
+     },
+     "u": "https://archive.org/details/per_proceedings-of-the-scientific-meetings-of-the_1868_8/page/n540/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Aramides saracura",

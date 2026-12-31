@@ -19,7 +19,7 @@
  },
  "familia": "Tinamidae",
  "imagen": "rhynchotus-rufescens.webp",
- "aprobada": true,
+ "aprobada": false,
  "vigencia": "v2026",
  "carriles": [
   "Rhynchotus",
@@ -265,9 +265,9 @@
     "pt": "A forma dos Andes, *maculicollis*, volta a ser outra espécie, por causa do canto."
    },
    "detalle": {
-    "es": "Es la propuesta número 1 del SACC, escrita por Van Remsen. Se aprobó por 8 votos contra 1. El voto en contra fue de Nores, a quien las diferencias de canto le parecían pocas. La lista de propuestas la da por aprobada, sin fecha. Clements la incorporó en diciembre de 2008 y aclara que lo hizo de acuerdo con el SACC.",
-    "en": "It is SACC's proposal number 1, written by Van Remsen. It passed by 8 votes to 1. The vote against was from Nores, to whom the song differences seemed small. The proposal roster lists it as passed, without a date. Clements incorporated it in December 2008 and states that it did so in accord with SACC.",
-    "pt": "É a proposta número 1 do SACC, escrita por Van Remsen. Foi aprovada por 8 votos a 1. O voto contra foi de Nores, para quem as diferenças de canto pareciam poucas. A lista de propostas a dá como aprovada, sem data. Clements a incorporou em dezembro de 2008 e esclarece que o fez de acordo com o SACC."
+    "es": "Es la propuesta número 1 del SACC, escrita por Van Remsen. Se aprobó por 8 votos contra 1. El voto en contra fue de Nores, a quien las diferencias de canto le parecían pocas. La lista de propuestas la da por aprobada, sin fecha. Clements la incorporó en diciembre de 2008 y aclara que lo hizo de acuerdo con el SACC. Maijer agregaba que las dos viven en ambientes separados y que no conocía pruebas a favor de haberlas unido.",
+    "en": "It is SACC's proposal number 1, written by Van Remsen. It passed by 8 votes to 1. The vote against was from Nores, to whom the song differences seemed small. The proposal roster lists it as passed, without a date. Clements incorporated it in December 2008 and states that it did so in accord with SACC. Maijer added that the two live in separate environments and that he knew of no evidence in favour of having united them.",
+    "pt": "É a proposta número 1 do SACC, escrita por Van Remsen. Foi aprovada por 8 votos a 1. O voto contra foi de Nores, para quem as diferenças de canto pareciam poucas. A lista de propostas a dá como aprovada, sem data. Clements a incorporou em dezembro de 2008 e esclarece que o fez de acordo com o SACC. Maijer acrescentava que as duas vivem em ambientes separados e que não conhecia provas a favor de tê-las unido."
    },
    "motivo": {
     "es": "Maijer mostró en 1996 que el canto de las aves de los Andes de Bolivia es muy distinto del de las tierras bajas. En los tinamúes el canto varía poco dentro de una especie, así que la diferencia pesa.",
@@ -313,8 +313,8 @@
     },
     {
      "t": "Maijer 1996, The Auk 113: 695-697",
-     "u": "https://sora.unm.edu/node/25714",
-     "v": false
+     "u": "https://digitalcommons.usf.edu/auk/vol113/iss3/31",
+     "v": true
     }
    ]
   }

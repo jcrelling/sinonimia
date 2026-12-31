@@ -72,7 +72,7 @@
    "nombre": "Neocrex erythrops",
    "carril": "Mustelirallus erythrops",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Philip Lutley Sclater & Osbert Salvin",
    "decision": "1868",
    "resumen": {
@@ -81,17 +81,25 @@
     "pt": "Sclater e Salvin a colocam em *Neocrex*."
    },
    "detalle": {
-    "es": "Hellmayr y Conover (1942) registran este uso. Puede haber usos anteriores que no revisamos. Crearon *Neocrex* para esta especie.",
-    "en": "Hellmayr and Conover (1942) list this use. There may be earlier uses that we have not checked. They created *Neocrex* for this species.",
-    "pt": "Hellmayr e Conover (1942) registram este uso. Pode haver usos anteriores que não verificamos. Criaram *Neocrex* para esta espécie."
+    "es": "Hellmayr y Conover (1942) registran este uso. Puede haber usos anteriores que no revisamos. Crearon *Neocrex* para esta especie. Lo usaron como subgénero de *Porzana*: en esa página el ave todavía se llama *Porzana erythrops*.",
+    "en": "Hellmayr and Conover (1942) list this use. There may be earlier uses that we have not checked. They created *Neocrex* for this species. They used it as a subgenus of *Porzana*: on that page the bird is still called *Porzana erythrops*.",
+    "pt": "Hellmayr e Conover (1942) registram este uso. Pode haver usos anteriores que não verificamos. Criaram *Neocrex* para esta espécie. Usaram-no como subgênero de *Porzana*: nessa página a ave ainda se chama *Porzana erythrops*."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+   "motivo": {
+    "es": "En su clave, Sclater y Salvin la separan por ser más grande y tener los tarsos y los dedos cortos. Aclaran que es un arreglo provisorio.",
+    "en": "In their key, Sclater & Salvin separate it by its larger size and its short tarsi and toes. They state that the arrangement is provisional.",
+    "pt": "Na sua chave, Sclater e Salvin a separam por ser maior e ter os tarsos e os dedos curtos. Esclarecem que é um arranjo provisório."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Sclater y Salvin 1868, Proceedings of the Zoological Society of London 1868, p. 450, 457",
+      "en": "Sclater & Salvin 1868, Proceedings of the Zoological Society of London 1868, p. 450, 457",
+      "pt": "Sclater e Salvin 1868, Proceedings of the Zoological Society of London 1868, p. 450, 457"
+     },
+     "u": "https://archive.org/details/per_proceedings-of-the-scientific-meetings-of-the_1868_8/page/n548/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Neocrex erythrops erythrops",

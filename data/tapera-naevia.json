@@ -77,7 +77,7 @@
    "nombre": "Diplopterus naevius",
    "carril": "Tapera naevia",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Heinrich Boie",
    "decision": "1826",
    "resumen": {
@@ -92,11 +92,20 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "La obra de Boie es una lista: pone el ave en ese género, pero no explica por qué.",
+    "en": "The work by Boie is a list: it places the bird in that genus but does not explain why.",
+    "pt": "A obra de Boie é uma lista: põe a ave nesse gênero, mas não explica por quê."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Boie 1826, Isis von Oken, columna 977",
+      "en": "Boie 1826, Isis von Oken, column 977",
+      "pt": "Boie 1826, Isis von Oken, coluna 977"
+     },
+     "u": "https://archive.org/details/isisvonoken1826oken/page/n536/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Shelley 1891, Catalogue of the Birds in the British Museum, vol. 19, entrada Diplopterus naevius",
@@ -114,7 +123,7 @@
    "nombre": "Tapera naevia",
    "carril": "Tapera naevia",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Hans von Berlepsch",
    "decision": "1908",
    "resumen": {
@@ -129,11 +138,16 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "Berlepsch usa ese nombre, pero no explica el cambio.",
+    "en": "Berlepsch uses that name but does not explain the change.",
+    "pt": "Berlepsch usa esse nome, mas não explica a mudança."
    },
    "docs": [
+    {
+     "t": "Berlepsch 1908, Novitates Zoologicae 15, p. 283",
+     "u": "https://archive.org/details/novitateszoologi15lond/page/n302/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Cory 1919, Catalogue of Birds of the Americas, parte II, n.º 2, entrada Tapera naevia naevia",

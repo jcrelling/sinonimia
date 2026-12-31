@@ -71,7 +71,7 @@
    "nombre": "Micropygia schomburgkii",
    "carril": "Rufirallus schomburgkii",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Charles Lucien Bonaparte",
    "decision": "1856",
    "resumen": {
@@ -86,11 +86,20 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "La obra de Bonaparte es una lista: pone el ave en ese género, pero no explica por qué.",
+    "en": "The work by Bonaparte is a list: it places the bird in that genus but does not explain why.",
+    "pt": "A obra de Bonaparte é uma lista: põe a ave nesse gênero, mas não explica por quê."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Bonaparte 1856, Comptes rendus de l’Académie des Sciences 43, p. 599",
+      "en": "Bonapart 1856, Comptes rendus de l’Académie des Sciences 43, p. 599",
+      "pt": "Bonaparte 1856, Comptes rendus de l’Académie des Sciences 43, p. 599"
+     },
+     "u": "https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1856-09-22_43_12/page/n6/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entrada Thyrorhina schomburgki",
@@ -108,7 +117,7 @@
    "nombre": "Thyrorhina schomburgkii",
    "carril": "Rufirallus schomburgkii",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Philip Lutley Sclater & Osbert Salvin",
    "decision": "1868",
    "resumen": {
@@ -121,13 +130,21 @@
     "en": "Hellmayr and Conover (1942) list this use. There may be earlier uses that we have not checked. Sharpe followed them in 1894.",
     "pt": "Hellmayr e Conover (1942) registram este uso. Pode haver usos anteriores que não verificamos. Sharpe os seguiu em 1894."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+   "motivo": {
+    "es": "Sclater y Salvin le hicieron un género propio por sus narinas: una membrana las cubre en parte por delante y un tabique las separa del todo. No conocían otro rálido americano así.",
+    "en": "Sclater & Salvin gave it its own genus because of its nostrils: a membrane partly covers them in front and a septum separates them completely. They knew of no other American rail like it.",
+    "pt": "Sclater e Salvin criaram para ela um gênero próprio por causa das narinas: uma membrana as cobre em parte pela frente e um septo as separa por completo. Não conheciam outro ralídeo americano assim."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Sclater y Salvin 1868, Proceedings of the Zoological Society of London 1868, p. 458",
+      "en": "Sclater & Salvin 1868, Proceedings of the Zoological Society of London 1868, p. 458",
+      "pt": "Sclater e Salvin 1868, Proceedings of the Zoological Society of London 1868, p. 458"
+     },
+     "u": "https://archive.org/details/per_proceedings-of-the-scientific-meetings-of-the_1868_8/page/n549/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Micropygia schomburgkii schomburgkii",
@@ -207,9 +224,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la obra.",
-    "en": "We have not opened the work.",
-    "pt": "Não abrimos a obra."
+    "es": "No abrimos la obra: tiene derechos y no encontramos una copia abierta.",
+    "en": "We have not opened the work: it is under copyright and we found no open copy.",
+    "pt": "Não abrimos a obra: tem direitos autorais e não encontramos uma cópia aberta."
    },
    "docs": [
     {
@@ -229,7 +246,7 @@
    "nombre": "Rufirallus schomburgkii",
    "carril": "Rufirallus schomburgkii",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": {
     "es": "NACC, el comité de América del Norte y Central",
     "en": "NACC, the committee for North and Central America",
@@ -247,14 +264,14 @@
     "pt": "Passa de *Micropygia* a *Rufirallus*, o gênero que tem hoje."
    },
    "detalle": {
-    "es": "Clements cita al NACC (Chesser y otros, 2023). AviList lo trató en el caso 2025-1147.",
-    "en": "Clements cites NACC (Chesser and others, 2023). AviList dealt with it in case 2025-1147.",
-    "pt": "O Clements cita o NACC (Chesser e outros, 2023). A AviList o tratou no caso 2025-1147."
+    "es": "Clements cita al NACC (Chesser y otros, 2023). AviList lo trató en el caso 2025-1147. AviList también se basó en estudios de ADN.",
+    "en": "Clements cites NACC (Chesser and others, 2023). AviList dealt with it in case 2025-1147. AviList also relied on DNA studies.",
+    "pt": "O Clements cita o NACC (Chesser e outros, 2023). A AviList o tratou no caso 2025-1147. A AviList também se baseou em estudos de DNA."
    },
    "motivo": {
-    "es": "AviList se basó en estudios de ADN sobre el parentesco de estas gallinetas.",
-    "en": "AviList relied on DNA studies of the relationships among these crakes.",
-    "pt": "A AviList se baseou em estudos de DNA sobre o parentesco destas sanãs."
+    "es": "Los estudios genéticos citados por el NACC mostraron que su pariente más cercana es *Rufirallus viridis*. Las dos se parecen también en el plumaje, los colores de las partes sin plumas y la voz.",
+    "en": "The genetic studies cited by the NACC showed that its closest relative is *Rufirallus viridis*. The two are also alike in plumage, the colours of the bare parts and voice.",
+    "pt": "Os estudos genéticos citados pelo NACC mostraram que a sua parente mais próxima é *Rufirallus viridis*. As duas também se parecem na plumagem, nas cores das partes nuas e na voz."
    },
    "docs": [
     {
@@ -272,8 +289,9 @@
      "v": true
     },
     {
-     "t": "Chesser et al. 2023",
-     "v": false
+     "t": "Chesser et al. 2023, Ornithology 140: ukad023",
+     "u": "https://doi.org/10.1093/ornithology/ukad023",
+     "v": true
     }
    ]
   }

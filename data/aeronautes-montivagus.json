@@ -120,13 +120,17 @@
     "en": "In his catalogue it appears as *Aeronautes montivagus*.",
     "pt": "Em seu catálogo figura como *Aeronautes montivagus*."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "Peters parece remitir a un trabajo de Chapman (1931), que no abrimos.",
-    "en": "Peters seems to refer to a paper by Chapman (1931), which we have not opened.",
-    "pt": "Peters parece remeter a um trabalho de Chapman (1931), que não abrimos."
+   "motivo": {
+    "es": "Chapman había mostrado en 1931 que no se podía separar en género de *Aeronautes*, por las alas y la cola más cortas y las plumas de la cola más rígidas y puntiagudas que en los otros vencejos andinos.",
+    "en": "In 1931 Chapman had shown that it could not be separated generically from *Aeronautes*, given its shorter wings and tail and its stiffer, more pointed tail feathers than in the other Andean swifts.",
+    "pt": "Chapman havia mostrado em 1931 que ela não podia ser separada em gênero de *Aeronautes*, pelas asas e cauda mais curtas e pelas penas da cauda mais rígidas e pontudas que nos outros andorinhões andinos."
    },
    "docs": [
+    {
+     "t": "Chapman 1931, Bulletin of the American Museum of Natural History 63, p. 68-69",
+     "u": "https://archive.org/details/bulletin-american-museum-natural-history-63-001-135/page/n71/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Peters 1940, Check-list of Birds of the World, vol. 4, entrada Aeronautes montivagus montivagus",

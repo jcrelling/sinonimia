@@ -220,6 +220,12 @@ main:not(.listado) #vista-especies,.listado :is(#escena,#portada,#cambios,#otras
 .ir-lista{border:0;padding:0;background:none;color:inherit;font:500 18px/1.1 "Alegreya Sans","Sans de espera",sans-serif;cursor:pointer;flex:none;display:inline-flex;align-items:center;gap:9px;min-height:44px;text-decoration:none}.ir-lista:hover span{text-decoration:underline;text-underline-offset:.2em}
 #nombre,#titulo-especies{outline:0}
 #titulo-especies{font:700 clamp(38px,5vw,60px)/1 "Alegreya Sans","Sans de espera",sans-serif;text-wrap:balance}
+/* Cuántas fichas hay: el total de AviList va aparte, como contexto y no como meta */
+#total-portada{margin-top:8px;font-size:17px}#total-portada a{display:inline-flex;align-items:center;min-height:44px}
+#estadistica{margin-top:24px}#estadistica dl{display:flex;flex-wrap:wrap;gap:14px 44px}#estadistica dl div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
+#estadistica dt{font-size:17px;line-height:1.25}#estadistica dd{font-size:44px;font-weight:700;line-height:1;font-variant-numeric:lining-nums}
+#estadistica dl div:nth-child(4){padding-left:44px;border-left:1px solid var(--linea)}#estadistica dl div:nth-child(4) dd{font-weight:400}
+#estadistica p{margin-top:12px;font-size:17px;line-height:1.4;color:var(--suave);max-width:44em}
 .filtros{display:flex;flex-wrap:wrap;gap:20px 48px;margin-top:26px}
 .filtros>label{flex:0 1 300px}.filtros>label span,legend{display:block;font-weight:700;padding:0}
 fieldset{border:0;margin:0;padding:0}fieldset label{display:inline-flex;align-items:center;gap:8px;min-height:46px;margin-right:22px;cursor:pointer}
@@ -285,7 +291,7 @@ footer p:not(.enlaces) a{padding:14px 12px;margin-inline:-12px;outline-offset:-1
  .claves.una dl div{grid-template-columns:minmax(0,1fr)}
  #presentacion{font-size:19px;margin:14px 0 18px}#demo text{font-size:19px}#demo text.a{font-size:17px}.demo-texto{min-height:158px;padding-inline:16px}
  .grupo-familia{--alto:68px}#lista a{grid-template-columns:minmax(0,1fr) auto}#lista .nom{grid-column:1/-1}
- .filtros>label{flex-basis:100%}
+ .filtros>label{flex-basis:100%}#estadistica dl{display:grid;grid-template-columns:1fr 1fr;gap:16px 20px}#estadistica dd{font-size:36px}#estadistica dl div:nth-child(4){padding:0;border:0}
  #citar{padding-block:0 36px}
  .pliegue{border-top:1px solid var(--linea)}#citar .pliegue{border-bottom:1px solid var(--linea)}
  .pliegue summary{justify-content:space-between;width:auto;min-height:60px}.pliegue h2{font-size:24px}

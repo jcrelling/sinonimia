@@ -110,7 +110,7 @@
    "nombre": "Anthracothorax nigricollis",
    "carril": "Anthracothorax nigricollis",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Charles Hellmayr",
    "decision": "1908",
    "resumen": {
@@ -125,11 +125,16 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "Hellmayr usa ese nombre, pero no explica el cambio.",
+    "en": "Hellmayr uses that name but does not explain the change.",
+    "pt": "Hellmayr usa esse nome, mas não explica a mudança."
    },
    "docs": [
+    {
+     "t": "Hellmayr 1908, Novitates Zoologicae 15, p. 77",
+     "u": "https://archive.org/details/novitateszoologi15lond/page/n92/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Anthracothorax violicauda violicauda",

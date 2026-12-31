@@ -197,7 +197,7 @@
    "nombre": "Coccyzus euleri",
    "carril": "Coccyzus euleri",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": {
     "es": "Comisión Internacional de Nomenclatura Zoológica (ICZN)",
     "en": "International Commission on Zoological Nomenclature (ICZN)",
@@ -210,17 +210,34 @@
     "pt": "Havia um nome mais antigo, *Coccyzus julieni*. A comissão internacional o descarta e *euleri* fica a salvo."
    },
    "detalle": {
-    "es": "Lo cuenta el SACC en sus notas. Lawrence había publicado *julieni* en 1864, nueve años antes. El caso se discutió desde 1988.",
-    "en": "SACC reports this in its notes. Lawrence had published *julieni* in 1864, nine years earlier. The case was discussed from 1988.",
-    "pt": "O SACC conta isso em suas notas. Lawrence havia publicado *julieni* em 1864, nove anos antes. O caso foi discutido desde 1988."
+    "es": "Lo cuenta el SACC en sus notas. Lawrence había publicado *julieni* en 1864, nueve años antes. El caso se discutió desde 1988. La comisión lo aprobó por 23 votos contra 5.",
+    "en": "SACC reports this in its notes. Lawrence had published *julieni* in 1864, nine years earlier. The case was discussed from 1988. The commission approved it by 23 votes to 5.",
+    "pt": "O SACC conta isso em suas notas. Lawrence havia publicado *julieni* em 1864, nove anos antes. O caso foi discutido desde 1988. A comissão aprovou por 23 votos a 5."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la decisión de la comisión.",
-    "en": "We have not opened the commission's ruling.",
-    "pt": "Não abrimos a decisão da comissão."
+   "motivo": {
+    "es": "Willis y Oniki habían pedido conservar *euleri*: era el nombre de uso general para esta especie en Sudamérica, y recuperar *julieni* habría alterado una bibliografía muy extensa.",
+    "en": "Willis & Oniki had asked to conserve *euleri*: it was the name in general use for this species in South America, and reviving *julieni* would have upset an extensive literature.",
+    "pt": "Willis e Oniki haviam pedido para conservar *euleri*: era o nome de uso geral para esta espécie na América do Sul, e recuperar *julieni* teria alterado uma bibliografia muito extensa."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Comisión Internacional de Nomenclatura Zoológica 1992, Opinión 1688, Bulletin of Zoological Nomenclature 49, p. 178",
+      "en": "International Commission on Zoological Nomenclature 1992, Opinion 1688, Bulletin of Zoological Nomenclature 49, p. 178",
+      "pt": "Comissão Internacional de Nomenclatura Zoológica 1992, Opinião 1688, Bulletin of Zoological Nomenclature 49, p. 178"
+     },
+     "u": "https://archive.org/details/bulletinofzoolog49inte/page/n197/mode/1up",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Willis y Oniki 1990, Bulletin of Zoological Nomenclature 47, p. 195-197",
+      "en": "Willis & Oniki 1990, Bulletin of Zoological Nomenclature 47, p. 195-197",
+      "pt": "Willis e Oniki 1990, Bulletin of Zoological Nomenclature 47, p. 195-197"
+     },
+     "u": "https://archive.org/details/bulletinofzoolog47inte/page/n216/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "SACC, lista base, parte 2, notas sobre Cuculidae",

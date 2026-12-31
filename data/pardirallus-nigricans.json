@@ -70,7 +70,7 @@
    "nombre": "Aramides nigricans",
    "carril": "Pardirallus nigricans",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Gustav Hartlaub",
    "decision": "1847",
    "resumen": {
@@ -85,11 +85,16 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "La obra de Hartlaub es una lista: pone el ave en ese género, pero no explica por qué.",
+    "en": "The work by Hartlaub is a list: it places the bird in that genus but does not explain why.",
+    "pt": "A obra de Hartlaub é uma lista: põe a ave nesse gênero, mas não explica por quê."
    },
    "docs": [
+    {
+     "t": "Hartlaub 1847, Systematischer Index zu Don Félix de Azara’s Apuntamientos, p. 23",
+     "u": "https://archive.org/details/systematischerin00hart/page/n34/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entrada Limnopardalus nigricans",
@@ -107,7 +112,7 @@
    "nombre": "Limnopardalus nigricans",
    "carril": "Pardirallus nigricans",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Richard Bowdler Sharpe",
    "decision": "1893",
    "resumen": {
@@ -122,11 +127,16 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "Sharpe usa ese nombre, pero no explica el cambio.",
+    "en": "Sharpe uses that name but does not explain the change.",
+    "pt": "Sharpe usa esse nome, mas não explica a mudança."
    },
    "docs": [
+    {
+     "t": "Sharpe 1893, Notes from the Leyden Museum 15, p. 267",
+     "u": "https://archive.org/details/notesfromleydenm15rijk/page/n278/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Rallus nigricans nigricans",
@@ -144,7 +154,7 @@
    "nombre": "Pardirallus nigricans",
    "carril": "Pardirallus nigricans",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Frank Chapman",
    "decision": "1917",
    "resumen": {
@@ -159,11 +169,16 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "Chapman usa ese nombre, pero no explica el cambio.",
+    "en": "Chapman uses that name but does not explain the change.",
+    "pt": "Chapman usa esse nome, mas não explica a mudança."
    },
    "docs": [
+    {
+     "t": "Chapman 1917, Bulletin of the American Museum of Natural History 36, p. 216",
+     "u": "https://archive.org/details/bulletinamerica36amer/page/n305/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Rallus nigricans nigricans",
@@ -181,7 +196,7 @@
    "nombre": "Ortygonax nigricans",
    "carril": "Pardirallus nigricans",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Percy Lowe",
    "decision": "1925",
    "resumen": {
@@ -194,13 +209,17 @@
     "en": "Hellmayr and Conover (1942) list this use. There may be earlier uses that we have not checked. Peters followed him in 1934.",
     "pt": "Hellmayr e Conover (1942) registram este uso. Pode haver usos anteriores que não verificamos. Peters o seguiu em 1934."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+   "motivo": {
+    "es": "Lowe sostuvo que, si *maculatus* es el tipo de *Pardirallus*, esta especie no puede estar en el mismo género: el dibujo del plumaje es demasiado distinto. *Ortygonax* era el siguiente nombre disponible.",
+    "en": "Lowe argued that if *maculatus* is the type of *Pardirallus*, this species cannot be in the same genus: the plumage pattern is too different. *Ortygonax* was the next available name.",
+    "pt": "Lowe sustentou que, se *maculatus* é o tipo de *Pardirallus*, esta espécie não pode estar no mesmo gênero: o desenho da plumagem é diferente demais. *Ortygonax* era o nome seguinte disponível."
    },
    "docs": [
+    {
+     "t": "Lowe 1925, Bulletin of the British Ornithologists’ Club 46, p. 37",
+     "u": "https://archive.org/details/bulletinofbritis46tayl/page/n72/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Rallus nigricans nigricans",
@@ -227,7 +246,7 @@
    "nombre": "Rallus nigricans",
    "carril": "Pardirallus nigricans",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Olivério Pinto",
    "decision": "1936",
    "resumen": {
@@ -240,13 +259,17 @@
     "en": "Hellmayr and Conover (1942) list this use. There may be earlier uses that we have not checked.",
     "pt": "Hellmayr e Conover (1942) registram este uso. Pode haver usos anteriores que não verificamos."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+   "motivo": {
+    "es": "Pinto anota que en ese momento la tendencia era incluir *Pardirallus* y *Ortygonax* en *Rallus*.",
+    "en": "Pinto notes that the tendency at the time was to include *Pardirallus* and *Ortygonax* in *Rallus*.",
+    "pt": "Pinto anota que naquele momento a tendência era incluir *Pardirallus* e *Ortygonax* em *Rallus*."
    },
    "docs": [
+    {
+     "t": "Pinto 1936, Revista do Museu Paulista 20, p. 40",
+     "u": "https://archive.org/details/RevistadoMuseuP20Muse/page/n61/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Rallus nigricans nigricans",

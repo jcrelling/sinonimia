@@ -106,7 +106,7 @@
    "nombre": "Chrysuronia chrysura",
    "carril": "Hylocharis chrysura",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Charles Lucien Bonaparte",
    "decision": "1850",
    "resumen": {
@@ -121,11 +121,20 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "La obra de Bonaparte es una lista: pone el ave en ese género, pero no explica por qué.",
+    "en": "The work by Bonaparte is a list: it places the bird in that genus but does not explain why.",
+    "pt": "A obra de Bonaparte é uma lista: põe a ave nesse gênero, mas não explica por quê."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Bonaparte 1850, Conspectus generum avium, tomo 1, p. 75",
+      "en": "Bonapart 1850, Conspectus generum avium, vol. 1, p. 75",
+      "pt": "Bonaparte 1850, Conspectus generum avium, tomo 1, p. 75"
+     },
+     "u": "https://archive.org/details/conspectusgeneru11850bona/page/n134/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Chrysuronia ruficollis",
@@ -180,7 +189,7 @@
    "nombre": "Hylocharis ruficollis",
    "carril": "Hylocharis chrysura",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Ernst Hartert",
    "decision": "1898",
    "resumen": {
@@ -193,13 +202,17 @@
     "en": "Cory (1918) lists this use. There may be earlier uses that we have not checked.",
     "pt": "Cory (1918) registra este uso. Pode haver usos anteriores que não verificamos."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+   "motivo": {
+    "es": "Hartert no veía razón para separar *Chrysuronia* de *Hylocharis*, salvo en una sola especie, *oenone*, de pico más duro y cola de otra forma.",
+    "en": "Hartert saw no reason to separate *Chrysuronia* from *Hylocharis*, except for a single species, *oenone*, with a harder bill and a differently shaped tail.",
+    "pt": "Hartert não via razão para separar *Chrysuronia* de *Hylocharis*, salvo em uma única espécie, *oenone*, de bico mais duro e cauda de outra forma."
    },
    "docs": [
+    {
+     "t": "Hartert 1898, Novitates Zoologicae 5, p. 519",
+     "u": "https://archive.org/details/novitateszoologi05lond/page/n542/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Hylocharis ruficollis",

@@ -104,7 +104,7 @@
    "nombre": "Florisuga fusca",
    "carril": "Florisuga fusca",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Ludwig Reichenbach",
    "decision": "1854",
    "resumen": {
@@ -113,17 +113,22 @@
     "pt": "Reichenbach a coloca em *Florisuga*."
    },
    "detalle": {
-    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos. El año sale de otras citas de la misma obra.",
-    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked. The year comes from other citations of the same work.",
-    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos. O ano vem de outras citações da mesma obra."
+    "es": "Salvin (1892) registra este uso. El año sale de otras citas de la misma obra. Bonaparte ya la había incluido en *Florisuga* en 1850, con el nombre *ater*.",
+    "en": "Salvin (1892) lists this use. The year comes from other citations of the same work. Bonaparte had already included it in *Florisuga* in 1850, under the name *ater*.",
+    "pt": "Salvin (1892) registra este uso. O ano vem de outras citações da mesma obra. Bonaparte já a havia incluído em *Florisuga* em 1850, com o nome *ater*."
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "La obra de Reichenbach es una lista: pone el ave en ese género, pero no explica por qué.",
+    "en": "The work by Reichenbach is a list: it places the bird in that genus but does not explain why.",
+    "pt": "A obra de Reichenbach é uma lista: põe a ave nesse gênero, mas não explica por quê."
    },
    "docs": [
+    {
+     "t": "Reichenbach 1854, Aufzählung der Colibris, p. 14",
+     "u": "https://archive.org/details/biostor-127554/page/n13/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Florisuga fusca",
@@ -141,7 +146,7 @@
    "nombre": "Melanotrochilus fuscus",
    "carril": "Florisuga fusca",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Eugène Eudes-Deslongchamps",
    "decision": "1880",
    "resumen": {
@@ -150,17 +155,21 @@
     "pt": "Eudes-Deslongchamps a coloca em *Melanotrochilus*."
    },
    "detalle": {
-    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos. Creó *Melanotrochilus* solo para esta especie. Cory lo siguió en 1918 y Peters en 1945.",
-    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked. He created *Melanotrochilus* for this species alone. Cory followed him in 1918 and Peters in 1945.",
-    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos. Criou *Melanotrochilus* só para esta espécie. Cory o seguiu em 1918 e Peters em 1945."
+    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos. Creó *Melanotrochilus* como subgénero, solo para esta especie. Cory lo siguió en 1918 y Peters en 1945.",
+    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked. He created *Melanotrochilus* as a subgenus, for this species alone. Cory followed him in 1918 and Peters in 1945.",
+    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos. Criou *Melanotrochilus* como subgênero, só para esta espécie. Cory o seguiu em 1918 e Peters em 1945."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+   "motivo": {
+    "es": "Se basó en la cola: en esta especie las plumas oscuras del medio dividen el blanco, y en *Florisuga mellivora* lo hacen dos plumas que la cubren por encima. Además, el macho y la hembra se parecen mucho más, y el color general es negro.",
+    "en": "He relied on the tail: in this species the dark central feathers divide the white, whereas in *Florisuga mellivora* two feathers covering it from above do so. Male and female are also much more alike, and the overall colour is black.",
+    "pt": "Baseou-se na cauda: nesta espécie as penas escuras do meio dividem o branco, e em *Florisuga mellivora* são duas penas que a cobrem por cima. Além disso, o macho e a fêmea se parecem muito mais, e a cor geral é preta."
    },
    "docs": [
+    {
+     "t": "Eudes-Deslongchamps 1880, Catalogue descriptif des trochilidés, p. 161-168",
+     "u": "https://archive.org/details/cataloguedescrip00eude/page/n174/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Florisuga fusca",

@@ -73,7 +73,7 @@
    "nombre": "Chordeiles semitorquatus",
    "carril": "Lurocalis semitorquatus",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Johann Jakob von Tschudi",
    "decision": "1849",
    "resumen": {
@@ -82,17 +82,22 @@
     "pt": "Tschudi a coloca em *Chordeiles*."
    },
    "detalle": {
-    "es": "Hartert (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
-    "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked.",
-    "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+    "es": "Hartert (1892) registra este uso. Puede haber usos anteriores que no revisamos. Tschudi le atribuye el nombre a Cabanis.",
+    "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked. Tschudi credits the name to Cabanis.",
+    "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos. Tschudi atribui o nome a Cabanis."
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "Tschudi usa ese nombre, pero no explica el cambio.",
+    "en": "Tschudi uses that name but does not explain the change.",
+    "pt": "Tschudi usa esse nome, mas não explica a mudança."
    },
    "docs": [
+    {
+     "t": "Tschudi, Untersuchungen über die Fauna Peruana, Ornithologie, p. 130",
+     "u": "https://archive.org/details/Untersuchungenu00Tsch/page/n437/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Lurocalis semitorquatus",
@@ -110,7 +115,7 @@
    "nombre": "Lurocalis semitorquatus",
    "carril": "Lurocalis semitorquatus",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "John Cassin",
    "decision": "1851",
    "resumen": {
@@ -123,13 +128,17 @@
     "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked. Cassin created *Lurocalis* in that paper.",
     "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos. Cassin criou *Lurocalis* nesse trabalho."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+   "motivo": {
+    "es": "Cassin definió el género por el pico casi sin cerdas, la cola corta y recta, los tarsos emplumados por delante y la falta de blanco en las alas y la cola.",
+    "en": "Cassin defined the genus by a bill with almost no bristles, a short, square tail, tarsi feathered in front and the lack of white on the wings and tail.",
+    "pt": "Cassin definiu o gênero pelo bico quase sem cerdas, pela cauda curta e reta, pelos tarsos emplumados na frente e pela falta de branco nas asas e na cauda."
    },
    "docs": [
+    {
+     "t": "Cassin 1851, Proceedings of the Academy of Natural Sciences of Philadelphia 5, p. 189",
+     "u": "https://archive.org/details/proceedingsofaca05acad/page/n214/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Lurocalis semitorquatus",
@@ -212,9 +221,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos esas obras.",
-    "en": "We have not opened those works.",
-    "pt": "Não abrimos essas obras."
+    "es": "No abrimos esas obras: tienen derechos y no encontramos una copia abierta.",
+    "en": "We have not opened those works: they are under copyright and we found no open copy.",
+    "pt": "Não abrimos essas obras: têm direitos autorais e não encontramos uma cópia aberta."
    },
    "docs": [
     {

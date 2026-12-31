@@ -72,10 +72,10 @@
   {
    "anio": "1846",
    "tipo": "genero",
-   "nombre": "Ortygometra flaviventris",
+   "nombre": "Ortygometra flaviventer",
    "carril": "Laterallus flaviventer",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "George Robert Gray",
    "decision": "1846",
    "resumen": {
@@ -84,17 +84,26 @@
     "pt": "Gray a coloca em *Ortygometra*."
    },
    "detalle": {
-    "es": "Sharpe (1894) registra este uso. Puede haber usos anteriores que no revisamos.",
-    "en": "Sharpe (1894) lists this use. There may be earlier uses that we have not checked.",
-    "pt": "Sharpe (1894) registra este uso. Pode haver usos anteriores que não verificamos."
+    "es": "Sharpe (1894) registra este uso. Puede haber usos anteriores que no revisamos. Sharpe lo copia como *flaviventris*, pero Gray escribió *flaviventer*.",
+    "en": "Sharpe (1894) lists this use. There may be earlier uses that we have not checked. Sharpe copies it as *flaviventris*, but Gray wrote *flaviventer*.",
+    "pt": "Sharpe (1894) registra este uso. Pode haver usos anteriores que não verificamos. Sharpe o copia como *flaviventris*, mas Gray escreveu *flaviventer*."
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "La obra de Gray es una lista: pone el ave en ese género, pero no explica por qué.",
+    "en": "The work by Gray is a list: it places the bird in that genus but does not explain why.",
+    "pt": "A obra de Gray é uma lista: põe a ave nesse gênero, mas não explica por quê."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Gray 1846, The Genera of Birds, tomo 3, p. 593",
+      "en": "Gray 1846, The Genera of Birds, vol. 3, p. 593",
+      "pt": "Gray 1846, The Genera of Birds, tomo 3, p. 593"
+     },
+     "u": "https://archive.org/details/generaofbirdscom03gray/page/n271/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entrada Porzana flaviventris",
@@ -112,7 +121,7 @@
    "nombre": "Porzana flaviventer",
    "carril": "Laterallus flaviventer",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Hermann Schlegel",
    "decision": "1865",
    "resumen": {
@@ -125,13 +134,17 @@
     "en": "Hellmayr and Conover (1942) list this use. There may be earlier uses that we have not checked.",
     "pt": "Hellmayr e Conover (1942) registram este uso. Pode haver usos anteriores que não verificamos."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+   "motivo": {
+    "es": "Schlegel reunió en *Porzana* a los rálidos chicos sin placa en la frente.",
+    "en": "Schlegel brought together in *Porzana* the small rails without a shield on the forehead.",
+    "pt": "Schlegel reuniu em *Porzana* os ralídeos pequenos sem placa na fronte."
    },
    "docs": [
+    {
+     "t": "Schlegel 1865, Muséum d’Histoire naturelle des Pays-Bas, Ralli, p. 28, 31",
+     "u": "https://archive.org/details/revuemthodique05rijk/page/n152/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Porzana flaviventer flaviventer",
@@ -167,9 +180,9 @@
     "pt": "Passa a *Hapalocrex*, um gênero só para ela."
    },
    "detalle": {
-    "es": "Lo cuenta el SACC. Clements siguió al NACC. Ridgway había creado *Hapalocrex* en 1920.",
-    "en": "SACC reports this. Clements followed NACC. Ridgway had created *Hapalocrex* in 1920.",
-    "pt": "O SACC conta isso. O Clements seguiu o NACC. Ridgway havia criado *Hapalocrex* em 1920."
+    "es": "Lo cuenta el SACC. Clements siguió al NACC. Ridgway había creado *Hapalocrex* en 1920. El NACC adoptó el género en 2016 porque los datos genéticos mostraban que no es pariente cercana de las verdaderas *Porzana*.",
+    "en": "SACC reports this. Clements followed NACC. Ridgway had created *Hapalocrex* in 1920. The NACC adopted the genus in 2016 because genetic data showed it is not closely related to true *Porzana*.",
+    "pt": "O SACC conta isso. O Clements seguiu o NACC. Ridgway havia criado *Hapalocrex* em 1920. O NACC adotou o gênero em 2016 porque os dados genéticos mostravam que não é parente próxima das verdadeiras *Porzana*."
    },
    "motivo": {
     "es": "Según el SACC, un estudio de ADN mostró que no era pariente cercana de la especie de Asia con la que se la agrupaba.",
@@ -197,7 +210,8 @@
     },
     {
      "t": "Chesser et al. 2016, The Auk 133: 544-560",
-     "v": false
+     "u": "https://doi.org/10.1642/AUK-16-77.1",
+     "v": true
     }
    ]
   },

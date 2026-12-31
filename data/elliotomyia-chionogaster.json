@@ -116,26 +116,35 @@
    "nombre": "Leucippus chionogaster",
    "carril": "Elliotomyia chionogaster",
    "estado": "respaldo",
-   "evidencia": "posteriores",
-   "autoridad": "Ludwig Reichenbach",
+   "evidencia": "original",
+   "autoridad": "John Gould",
    "decision": "1855",
    "resumen": {
-    "es": "Reichenbach la pone en *Leucippus*.",
-    "en": "Reichenbach places it in *Leucippus*.",
-    "pt": "Reichenbach a coloca em *Leucippus*."
+    "es": "Gould la pone en *Leucippus*.",
+    "en": "Gould places it in *Leucippus*.",
+    "pt": "Gould a coloca em *Leucippus*."
    },
    "detalle": {
-    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
-    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked.",
-    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+    "es": "Salvin (1892) cita la lámina, de mayo de 1855. También le atribuye este nombre a Reichenbach, pero en la página que cita figura otra ave, *Leucippus chionurus*. Gould prefirió *chionogaster* porque *leucogaster*, el primer nombre de Tschudi, ya se había usado.",
+    "en": "Salvin (1892) cites the plate, from May 1855. He also credits this name to Reichenbach, but the page he cites lists another bird, *Leucippus chionurus*. Gould preferred *chionogaster* because *leucogaster*, Tschudi's first name for it, had already been used.",
+    "pt": "Salvin (1892) cita a prancha, de maio de 1855. Também atribui este nome a Reichenbach, mas na página que cita consta outra ave, *Leucippus chionurus*. Gould preferiu *chionogaster* porque *leucogaster*, o primeiro nome de Tschudi, já havia sido usado."
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "Gould explica el nombre de la especie, pero no por qué la pone en *Leucippus*.",
+    "en": "Gould explains the species name but not why he places it in *Leucippus*.",
+    "pt": "Gould explica o nome da espécie, mas não por que a põe em *Leucippus*."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Gould 1855, A Monograph of the Trochilidae, tomo 5, lámina de Leucippus chionogaster",
+      "en": "Gould 1855, A Monograph of the Trochilidae, vol. 5, plate of Leucippus chionogaster",
+      "pt": "Gould 1855, A Monograph of the Trochilidae, tomo 5, prancha de Leucippus chionogaster"
+     },
+     "u": "https://archive.org/details/monographTrochi5Goul/page/n36/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Leucippus chionogaster",
@@ -143,6 +152,11 @@
       "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Leucippus chionogaster"
      },
      "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    },
+    {
+     "t": "Reichenbach 1855, Trochilinarum enumeratio, p. 8",
+     "u": "https://archive.org/details/trochilinarumenu00reic/page/n11/mode/1up",
      "v": true
     }
    ]

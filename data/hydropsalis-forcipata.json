@@ -106,7 +106,7 @@
    "nombre": "Hydropsalis forcipatus",
    "carril": "Hydropsalis forcipata",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Hermann Burmeister",
    "decision": "1856",
    "resumen": {
@@ -121,11 +121,20 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "Burmeister describe el género, pero no explica por qué pone ahí a esta especie.",
+    "en": "Burmeister describes the genus but does not explain why this species is placed there.",
+    "pt": "Burmeister descreve o gênero, mas não explica por que põe esta espécie ali."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Burmeister 1856, Systematische Uebersicht der Thiere Brasiliens, tomo 2, p. 380",
+      "en": "Burmeister 1856, Systematische Uebersicht der Thiere Brasiliens, vol. 2, p. 380",
+      "pt": "Burmeister 1856, Systematische Uebersicht der Thiere Brasiliens, tomo 2, p. 380"
+     },
+     "u": "https://archive.org/details/systematischeueb02burm/page/n407/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Macropsalis forcipata",

@@ -69,7 +69,7 @@
    "nombre": "Porphyriops melanops",
    "carril": "Porphyriops melanops",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Philip Lutley Sclater & Osbert Salvin",
    "decision": "1868",
    "resumen": {
@@ -78,17 +78,25 @@
     "pt": "Sclater e Salvin a colocam em *Porphyriops*."
    },
    "detalle": {
-    "es": "Hellmayr y Conover (1942) registran este uso. Puede haber usos anteriores que no revisamos.",
-    "en": "Hellmayr and Conover (1942) list this use. There may be earlier uses that we have not checked.",
-    "pt": "Hellmayr e Conover (1942) registram este uso. Pode haver usos anteriores que não verificamos."
+    "es": "Hellmayr y Conover (1942) registran este uso. Puede haber usos anteriores que no revisamos. Trataban al ave de Chile como otra especie, *Porphyriops crassirostris*.",
+    "en": "Hellmayr and Conover (1942) list this use. There may be earlier uses that we have not checked. They treated the bird of Chile as another species, *Porphyriops crassirostris*.",
+    "pt": "Hellmayr e Conover (1942) registram este uso. Pode haver usos anteriores que não verificamos. Tratavam a ave do Chile como outra espécie, *Porphyriops crassirostris*."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+   "motivo": {
+    "es": "En su clave, Sclater y Salvin separan a *Porphyriops* por el escudo de la frente, chico, triangular y elevado.",
+    "en": "In their key, Sclater & Salvin separate *Porphyriops* by the forehead shield, which is small, triangular and raised.",
+    "pt": "Na sua chave, Sclater e Salvin separam *Porphyriops* pelo escudo da fronte, pequeno, triangular e elevado."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Sclater y Salvin 1868, Proceedings of the Zoological Society of London 1868, p. 459, 461",
+      "en": "Sclater & Salvin 1868, Proceedings of the Zoological Society of London 1868, p. 459, 461",
+      "pt": "Sclater e Salvin 1868, Proceedings of the Zoological Society of London 1868, p. 459, 461"
+     },
+     "u": "https://archive.org/details/per_proceedings-of-the-scientific-meetings-of-the_1868_8/page/n552/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Porphyriops melanops melanops",

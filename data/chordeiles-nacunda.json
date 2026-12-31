@@ -146,7 +146,7 @@
    "nombre": "Podager nacunda",
    "carril": "Chordeiles nacunda",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Jean Louis Cabanis",
    "decision": "1848",
    "resumen": {
@@ -155,17 +155,26 @@
     "pt": "Cabanis a coloca em *Podager*."
    },
    "detalle": {
-    "es": "Hartert (1892) registra este uso. Puede haber usos anteriores que no revisamos. Wagler había creado *Podager* en 1832 para esta ave.",
-    "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked. Wagler had created *Podager* in 1832 for this bird.",
-    "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos. Wagler havia criado *Podager* em 1832 para esta ave."
+    "es": "Hartert (1892) registra este uso. Puede haber usos anteriores que no revisamos. Wagler había creado *Podager* en 1832 para esta ave. Cabanis le atribuye el nombre a Gray.",
+    "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked. Wagler had created *Podager* in 1832 for this bird. Cabanis credits the name to Gray.",
+    "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos. Wagler havia criado *Podager* em 1832 para esta ave. Cabanis atribui o nome a Gray."
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "La obra de Cabanis es una lista: pone el ave en ese género, pero no explica por qué.",
+    "en": "The work by Cabanis is a list: it places the bird in that genus but does not explain why.",
+    "pt": "A obra de Cabanis é uma lista: põe a ave nesse gênero, mas não explica por quê."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Cabanis 1848, en Schomburgk, Reisen in Britisch-Guiana, tomo 3, p. 711",
+      "en": "Cabanis 1848, en Schomburgk, Reisen in Britisch-Guiana, vol. 3, p. 711",
+      "pt": "Cabanis 1848, en Schomburgk, Reisen in Britisch-Guiana, tomo 3, p. 711"
+     },
+     "u": "https://archive.org/details/reiseninbritisch03scho/page/n200/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Podager nacunda",

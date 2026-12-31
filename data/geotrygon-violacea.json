@@ -24,6 +24,7 @@
  "familia": "Columbidae",
  "imagen": "geotrygon-violacea.webp",
  "aprobada": false,
+ "falta": "cambio",
  "vigencia": "v2026",
  "carriles": [
   "Geotrygon",
@@ -327,7 +328,8 @@
       "en": "Chesser et al. 2014, The Auk 131: CSi-CSxv",
       "pt": "Chesser et al. 2014, The Auk 131: CSi-CSxv"
      },
-     "v": false
+     "u": "https://doi.org/10.1642/AUK-14-124.1",
+     "v": true
     }
    ]
   }

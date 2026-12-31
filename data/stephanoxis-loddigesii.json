@@ -67,7 +67,7 @@
    "nombre": "Cephalepis loddigesii",
    "carril": "Stephanoxis loddigesii",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Charles Lucien Bonaparte",
    "decision": "1850",
    "resumen": {
@@ -82,11 +82,20 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "La obra de Bonaparte es una lista: pone el ave en ese género, pero no explica por qué.",
+    "en": "The work by Bonaparte is a list: it places the bird in that genus but does not explain why.",
+    "pt": "A obra de Bonaparte é uma lista: põe a ave nesse gênero, mas não explica por quê."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Bonaparte 1850, Conspectus generum avium, tomo 1, p. 83",
+      "en": "Bonapart 1850, Conspectus generum avium, vol. 1, p. 83",
+      "pt": "Bonaparte 1850, Conspectus generum avium, tomo 1, p. 83"
+     },
+     "u": "https://archive.org/details/conspectusgeneru11850bona/page/n146/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Cephalolepis loddigesi",
@@ -104,7 +113,7 @@
    "nombre": "Cephalolepis loddigesii",
    "carril": "Stephanoxis loddigesii",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Jean Louis Cabanis & Ferdinand Heine",
    "decision": "1860",
    "resumen": {
@@ -119,11 +128,20 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "Cabanis y Heine publicaron una lista: ponen el ave en ese género, pero no explican por qué.",
+    "en": "Cabanis & Heine published a list: they place the bird in that genus but do not explain why.",
+    "pt": "Cabanis e Heine publicaram uma lista: põem a ave nesse gênero, mas não explicam por quê."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Cabanis y Heine 1860, Museum Heineanum, parte 3, p. 61",
+      "en": "Cabanis & Heine 1860, Museum Heineanum, part 3, p. 61",
+      "pt": "Cabanis e Heine 1860, Museum Heineanum, parte 3, p. 61"
+     },
+     "u": "https://archive.org/details/museumheineanumv3186caba/page/n68/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Cephalolepis loddigesi",

@@ -44,7 +44,7 @@ function periodo({ cambios }, nombre) {
 
 // La entrada que corresponde a una ficha. "actual" es la que ya está en el índice
 export function armarEntrada(actual, ficha) {
-  const { slug, nombre, familia, color, anteriores, cambios, dibujo, periodos, comunes, ...otros } = actual;
+  const { slug, nombre, familia, color, aprobada, anteriores, cambios, dibujo, periodos, comunes, ...otros } = actual;
   const nombres = nombresAnteriores(ficha);
   const tipos = {};
   for (const c of ficha.cambios) tipos[c.tipo] = (tipos[c.tipo] ?? 0) + 1;
@@ -53,6 +53,7 @@ export function armarEntrada(actual, ficha) {
     nombre: ficha.nombre,
     familia: ficha.familia,
     ...(ficha.color ? { color: ficha.color } : {}),
+    aprobada: ficha.aprobada === true,
     anteriores: nombres,
     ...otros,
     cambios: tipos,

@@ -82,7 +82,7 @@
    "nombre": "Coccyzus americanus",
    "carril": "Coccyzus americanus",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Charles Lucien Bonaparte",
    "decision": "1824",
    "resumen": {
@@ -95,13 +95,21 @@
     "en": "Shelley (1891) lists this use. There may be earlier uses that we have not checked. Vieillot had created *Coccyzus* in 1816.",
     "pt": "Shelley (1891) registra este uso. Pode haver usos anteriores que não verificamos. Vieillot havia criado *Coccyzus* em 1816."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+   "motivo": {
+    "es": "Decía que los rasgos físicos y sobre todo las costumbres, como la de hacer nido y criar, muestran un género muy natural.",
+    "en": "He said that its physical features and above all its habits, such as building a nest and raising its young, show a very natural genus.",
+    "pt": "Dizia que os traços físicos e sobretudo os costumes, como o de fazer ninho e criar, mostram um gênero muito natural."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Bonaparte 1824, Journal of the Academy of Natural Sciences of Philadelphia 3, p. 366-367",
+      "en": "Bonapart 1824, Journal of the Academy of Natural Sciences of Philadelphia 3, p. 366-367",
+      "pt": "Bonaparte 1824, Journal of the Academy of Natural Sciences of Philadelphia 3, p. 366-367"
+     },
+     "u": "https://archive.org/details/journalofacademy03acaduoft/page/n389/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Shelley 1891, Catalogue of the Birds in the British Museum, vol. 19, entrada Coccyzus americanus",
@@ -120,7 +128,7 @@
    "carril": "Coccyzus americanus",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "René Primevère Lesson",
    "decision": "1831",
    "resumen": {
@@ -133,13 +141,17 @@
     "en": "Shelley (1891) lists this use. There may be earlier uses that we have not checked.",
     "pt": "Shelley (1891) registra este uso. Pode haver usos anteriores que não verificamos."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+   "motivo": {
+    "es": "Lesson la veía muy parecida a la especie que pone antes en *Piaya*.",
+    "en": "Lesson saw it as very similar to the species he lists before it in *Piaya*.",
+    "pt": "Lesson a via muito parecida com a espécie que põe antes em *Piaya*."
    },
    "docs": [
+    {
+     "t": "Lesson 1831, Traité d’ornithologie, p. 142",
+     "u": "https://archive.org/details/traitdornitholog01less/page/n179/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Shelley 1891, Catalogue of the Birds in the British Museum, vol. 19, entrada Coccyzus americanus",
@@ -158,7 +170,7 @@
    "carril": "Coccyzus americanus",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Charles Lucien Bonaparte",
    "decision": "1838",
    "resumen": {
@@ -173,11 +185,20 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "La obra de Bonaparte es una lista: pone el ave en ese género, pero no explica por qué.",
+    "en": "The work by Bonaparte is a list: it places the bird in that genus but does not explain why.",
+    "pt": "A obra de Bonaparte é uma lista: põe a ave nesse gênero, mas não explica por quê."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Bonaparte 1838, A Geographical and Comparative List of the Birds of Europe and North America, p. 40",
+      "en": "Bonapart 1838, A Geographical and Comparative List of the Birds of Europe and North America, p. 40",
+      "pt": "Bonaparte 1838, A Geographical and Comparative List of the Birds of Europe and North America, p. 40"
+     },
+     "u": "https://archive.org/details/b22376501/page/n45/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Shelley 1891, Catalogue of the Birds in the British Museum, vol. 19, entrada Coccyzus americanus",

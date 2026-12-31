@@ -106,7 +106,7 @@
    "nombre": "Petasophora serrirostris",
    "carril": "Colibri serrirostris",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "John Gould",
    "decision": "1847",
    "resumen": {
@@ -115,17 +115,21 @@
     "pt": "Gould a coloca em *Petasophora*."
    },
    "detalle": {
-    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
-    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked.",
-    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+    "es": "Salvin (1892) registra este uso. Gould cita ese mismo nombre en la lista de géneros de Gray, que es anterior.",
+    "en": "Salvin (1892) lists this use. Gould cites the same name from Gray's earlier list of genera.",
+    "pt": "Salvin (1892) registra este uso. Gould cita esse mesmo nome na lista de gêneros de Gray, que é anterior."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+   "motivo": {
+    "es": "Gould lo consideraba uno de los grupos mejor definidos de los picaflores: tienen las plumas de los oídos muy desarrolladas y azules, y el macho y la hembra son de color parecido.",
+    "en": "Gould considered it one of the best-defined groups of hummingbirds: the feathers over the ears are very developed and blue, and male and female are similar in colour.",
+    "pt": "Gould o considerava um dos grupos mais bem definidos de beija-flores: as penas dos ouvidos são muito desenvolvidas e azuis, e o macho e a fêmea têm cor parecida."
    },
    "docs": [
+    {
+     "t": "Gould 1847, Proceedings of the Zoological Society of London 1847, p. 7-8",
+     "u": "https://archive.org/details/per_proceedings-of-the-zoological-society-of-londo_proceedings-of-the-zoological-society-o_1847/page/n13/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Petasophora serrirostris",
@@ -143,7 +147,7 @@
    "nombre": "Colibri serrirostris",
    "carril": "Colibri serrirostris",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Charles Hellmayr",
    "decision": "1908",
    "resumen": {
@@ -158,11 +162,16 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "Hellmayr usa ese nombre, pero no explica el cambio.",
+    "en": "Hellmayr uses that name but does not explain the change.",
+    "pt": "Hellmayr usa esse nome, mas não explica a mudança."
    },
    "docs": [
+    {
+     "t": "Hellmayr 1908, Novitates Zoologicae 15, p. 77",
+     "u": "https://archive.org/details/novitateszoologi15lond/page/n92/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Colibri serrirostris",

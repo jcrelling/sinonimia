@@ -105,7 +105,7 @@
    "nombre": "Acanthylis senex",
    "carril": "Cypseloides senex",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Charles Lucien Bonaparte",
    "decision": "1850",
    "resumen": {
@@ -114,17 +114,26 @@
     "pt": "Bonaparte a coloca em *Acanthylis*."
    },
    "detalle": {
-    "es": "Hartert (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
-    "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked.",
-    "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+    "es": "Hartert (1892) registra este uso. Puede haber usos anteriores que no revisamos. Anota que las plumas de la cola son rígidas, pero que no terminan en espina.",
+    "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked. He notes that the tail feathers are stiff but do not end in a spine.",
+    "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos. Observa que as penas da cauda são rígidas, mas não terminam em espinho."
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "La obra de Bonaparte es una lista: pone el ave en ese género, pero no explica por qué.",
+    "en": "The work by Bonaparte is a list: it places the bird in that genus but does not explain why.",
+    "pt": "A obra de Bonaparte é uma lista: põe a ave nesse gênero, mas não explica por quê."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Bonaparte 1850, Conspectus generum avium, tomo 1, p. 65",
+      "en": "Bonapart 1850, Conspectus generum avium, vol. 1, p. 65",
+      "pt": "Bonaparte 1850, Conspectus generum avium, tomo 1, p. 65"
+     },
+     "u": "https://archive.org/details/conspectusgeneru11850bona/page/n118/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Cypseloides senex",
@@ -142,7 +151,7 @@
    "nombre": "Cypseloides senex",
    "carril": "Cypseloides senex",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Philip Lutley Sclater",
    "decision": "1865",
    "resumen": {
@@ -155,13 +164,17 @@
     "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked.",
     "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+   "motivo": {
+    "es": "Sclater usó *Cypseloides* para vencejos de la forma de *Chaetura*, pero sin las espinas en la cola.",
+    "en": "Sclater used *Cypseloides* for swifts of the form of *Chaetura* but without the tail spines.",
+    "pt": "Sclater usou *Cypseloides* para andorinhões da forma de *Chaetura*, mas sem os espinhos na cauda."
    },
    "docs": [
+    {
+     "t": "Sclater 1865, Proceedings of the Zoological Society of London 1865, p. 614",
+     "u": "https://archive.org/details/per_proceedings-of-the-general-meetings-for-scient_1865_5/page/n695/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Cypseloides senex",
@@ -180,7 +193,7 @@
    "carril": "Cypseloides senex",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "August von Pelzeln",
    "decision": "1867",
    "resumen": {
@@ -195,11 +208,16 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "La obra de Pelzeln es una lista: pone el ave en ese género, pero no explica por qué.",
+    "en": "The work by Pelzeln is a list: it places the bird in that genus but does not explain why.",
+    "pt": "A obra de Pelzeln é uma lista: põe a ave nesse gênero, mas não explica por quê."
    },
    "docs": [
+    {
+     "t": "Pelzeln 1867, Zur Ornithologie Brasiliens, p. 16",
+     "u": "https://archive.org/details/zurornithologieb00pelz/page/n25/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Cypseloides senex",

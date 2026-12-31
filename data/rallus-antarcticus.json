@@ -67,7 +67,7 @@
    "nombre": "Rallus limicola",
    "carril": "Rallus antarcticus",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Charles Hellmayr",
    "decision": "1932",
    "hermanas": [
@@ -83,13 +83,17 @@
     "en": "It becomes a subspecies. Peters (1934) and Hellmayr and Conover (1942) did the same.",
     "pt": "Fica como subespécie. Peters (1934) e Hellmayr e Conover (1942) fizeram o mesmo."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la obra de Hellmayr de 1932.",
-    "en": "We have not opened Hellmayr's 1932 work.",
-    "pt": "Não abrimos a obra de Hellmayr de 1932."
+   "motivo": {
+    "es": "Hellmayr la consideraba muy cercana a *aequatorialis*, una forma de *Rallus limicola*. La distinguía por ser más chica y por los colores del dorso, el pecho y los flancos.",
+    "en": "Hellmayr considered it very close to *aequatorialis*, a form of *Rallus limicola*. He told it apart by its smaller size and by the colours of the back, breast and flanks.",
+    "pt": "Hellmayr a considerava muito próxima de *aequatorialis*, uma forma de *Rallus limicola*. Distinguia-a por ser menor e pelas cores do dorso, do peito e dos flancos."
    },
    "docs": [
+    {
+     "t": "Hellmayr 1932, The Birds of Chile, p. 351",
+     "u": "https://archive.org/details/birdsofchile191hell/page/n358/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Rallus limicola antarcticus",
@@ -137,9 +141,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos esas obras.",
-    "en": "We have not opened those works.",
-    "pt": "Não abrimos essas obras."
+    "es": "No abrimos esas obras: tienen derechos y no encontramos una copia abierta.",
+    "en": "We have not opened those works: they are under copyright and we found no open copy.",
+    "pt": "Não abrimos essas obras: têm direitos autorais e não encontramos uma cópia aberta."
    },
    "docs": [
     {

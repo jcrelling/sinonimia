@@ -22,6 +22,7 @@
  "familia": "Rheidae",
  "imagen": "rhea-americana.webp",
  "aprobada": false,
+ "falta": "cambio",
  "vigencia": "v2026",
  "carriles": [
   "Rhea",

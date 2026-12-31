@@ -70,7 +70,7 @@
    "nombre": "Ortygometra albicollis",
    "carril": "Mustelirallus albicollis",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "George Robert Gray",
    "decision": "1846",
    "resumen": {
@@ -85,11 +85,20 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "La obra de Gray es una lista: pone el ave en ese género, pero no explica por qué.",
+    "en": "The work by Gray is a list: it places the bird in that genus but does not explain why.",
+    "pt": "A obra de Gray é uma lista: põe a ave nesse gênero, mas não explica por quê."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Gray 1846, The Genera of Birds, tomo 3, p. 593",
+      "en": "Gray 1846, The Genera of Birds, vol. 3, p. 593",
+      "pt": "Gray 1846, The Genera of Birds, tomo 3, p. 593"
+     },
+     "u": "https://archive.org/details/generaofbirdscom03gray/page/n271/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entrada Porzana albicollis",
@@ -107,7 +116,7 @@
    "nombre": "Mustelirallus albicollis",
    "carril": "Mustelirallus albicollis",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Charles Lucien Bonaparte",
    "decision": "1856",
    "resumen": {
@@ -122,11 +131,20 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "La obra de Bonaparte es una lista: pone el ave en ese género, pero no explica por qué.",
+    "en": "The work by Bonaparte is a list: it places the bird in that genus but does not explain why.",
+    "pt": "A obra de Bonaparte é uma lista: põe a ave nesse gênero, mas não explica por quê."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Bonaparte 1856, Comptes rendus de l’Académie des Sciences 43, p. 599",
+      "en": "Bonapart 1856, Comptes rendus de l’Académie des Sciences 43, p. 599",
+      "pt": "Bonaparte 1856, Comptes rendus de l’Académie des Sciences 43, p. 599"
+     },
+     "u": "https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1856-09-22_43_12/page/n6/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entrada Porzana albicollis",
@@ -144,7 +162,7 @@
    "nombre": "Porzana albicollis",
    "carril": "Mustelirallus albicollis",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Hermann Schlegel",
    "decision": "1865",
    "resumen": {
@@ -157,13 +175,17 @@
     "en": "Sharpe (1894) lists this use. There may be earlier uses that we have not checked.",
     "pt": "Sharpe (1894) registra este uso. Pode haver usos anteriores que não verificamos."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+   "motivo": {
+    "es": "Schlegel reunió en *Porzana* a los rálidos chicos sin placa en la frente.",
+    "en": "Schlegel brought together in *Porzana* the small rails without a shield on the forehead.",
+    "pt": "Schlegel reuniu em *Porzana* os ralídeos pequenos sem placa na fronte."
    },
    "docs": [
+    {
+     "t": "Schlegel 1865, Muséum d’Histoire naturelle des Pays-Bas, Ralli, p. 28, 34",
+     "u": "https://archive.org/details/revuemthodique05rijk/page/n155/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entrada Porzana albicollis",

@@ -119,9 +119,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos esas obras.",
-    "en": "We have not opened those works.",
-    "pt": "Não abrimos essas obras."
+    "es": "No abrimos esas obras: tienen derechos y no encontramos una copia abierta.",
+    "en": "We have not opened those works: they are under copyright and we found no open copy.",
+    "pt": "Não abrimos essas obras: têm direitos autorais e não encontramos uma cópia aberta."
    },
    "docs": [
     {

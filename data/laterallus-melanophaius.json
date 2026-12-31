@@ -70,7 +70,7 @@
    "nombre": "Porzana melanophaia",
    "carril": "Laterallus melanophaius",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Hermann Schlegel",
    "decision": "1865",
    "resumen": {
@@ -83,13 +83,17 @@
     "en": "Hellmayr and Conover (1942) list this use. There may be earlier uses that we have not checked.",
     "pt": "Hellmayr e Conover (1942) registram este uso. Pode haver usos anteriores que não verificamos."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+   "motivo": {
+    "es": "Schlegel reunió en *Porzana* a los rálidos chicos sin placa en la frente.",
+    "en": "Schlegel brought together in *Porzana* the small rails without a shield on the forehead.",
+    "pt": "Schlegel reuniu em *Porzana* os ralídeos pequenos sem placa na fronte."
    },
    "docs": [
+    {
+     "t": "Schlegel 1865, Muséum d’Histoire naturelle des Pays-Bas, Ralli, p. 28, 35",
+     "u": "https://archive.org/details/revuemthodique05rijk/page/n156/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Laterallus melanophaius melanophaius",
@@ -157,13 +161,17 @@
     "en": "In his catalogue it appears as *Laterallus melanophaius*. Gray had created *Laterallus* in 1855, with this species as type.",
     "pt": "Em seu catálogo figura como *Laterallus melanophaius*. Gray havia criado *Laterallus* em 1855, com esta espécie como tipo."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "Peters remite a un artículo suyo de 1932, que no abrimos.",
-    "en": "Peters refers to a 1932 paper of his, which we have not opened.",
-    "pt": "Peters remete a um artigo seu de 1932, que não abrimos."
+   "motivo": {
+    "es": "Peters había mostrado en 1932 que *Laterallus*, de 1855, es anterior a *Creciscus*, el nombre que se usaba para el grupo.",
+    "en": "In 1932 Peters had shown that *Laterallus*, from 1855, is older than *Creciscus*, the name then in use for the group.",
+    "pt": "Peters havia mostrado em 1932 que *Laterallus*, de 1855, é anterior a *Creciscus*, o nome que se usava para o grupo."
    },
    "docs": [
+    {
+     "t": "Peters 1932, Proceedings of the Biological Society of Washington 45, p. 119-120",
+     "u": "https://archive.org/details/proceedingsofbi451932biol/page/n138/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Peters 1934, Check-list of Birds of the World, vol. 2, entrada Laterallus melanophaius melanophaius",

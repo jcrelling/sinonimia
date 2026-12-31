@@ -135,7 +135,7 @@
    "carril": "Anas",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "George Robert Gray",
    "decision": "1844",
    "resumen": {
@@ -150,11 +150,20 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la lista de Gray.",
-    "en": "We have not opened Gray's list.",
-    "pt": "Não abrimos a lista de Gray."
+    "es": "La obra de Gray es una lista: pone el ave en ese género, pero no explica por qué.",
+    "en": "The work by Gray is a list: it places the bird in that genus but does not explain why.",
+    "pt": "A obra de Gray é uma lista: põe a ave nesse gênero, mas não explica por quê."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Gray 1844, List of the Specimens of Birds in the Collection of the British Museum, parte 3, p. 136",
+      "en": "Gray 1844, List of the Specimens of Birds in the Collection of the British Museum, part 3, p. 136",
+      "pt": "Gray 1844, List of the Specimens of Birds in the Collection of the British Museum, parte 3, p. 136"
+     },
+     "u": "https://archive.org/details/listofspecimenso14britrich/page/n353/mode/1up",
+     "v": true
+    },
     {
      "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 216",
      "u": "https://archive.org/details/catalogueofbirds27brit",
@@ -405,9 +414,9 @@
     "pt": "A lista de Clements, a base do eBird, a passa outra vez de *Anas* para *Lophonetta*."
    },
    "detalle": {
-    "es": "Clements dice que sigue al SACC. El comité cita, a favor de *Lophonetta*, estudios de Johnson y Sorenson, de 1999, y de Eo y otros, de 2009. AviList usa el mismo nombre.",
-    "en": "Clements says it follows SACC. In favor of *Lophonetta*, the committee cites studies by Johnson and Sorenson, from 1999, and by Eo and others, from 2009. AviList uses the same name.",
-    "pt": "O Clements diz que segue o SACC. O comitê cita, a favor de *Lophonetta*, estudos de Johnson e Sorenson, de 1999, e de Eo e outros, de 2009. O AviList usa o mesmo nome."
+    "es": "Clements dice que sigue al SACC. El comité cita, a favor de *Lophonetta*, estudios de Johnson y Sorenson, de 1999, y de Eo y otros, de 2009. AviList usa el mismo nombre. Johnson y Sorenson hallaron, con ADN, que *Lophonetta*, *Speculanas*, *Amazonetta* y los quetros (*Tachyeres*) forman una de las cuatro ramas principales de los patos de superficie.",
+    "en": "Clements says it follows SACC. In favor of *Lophonetta*, the committee cites studies by Johnson and Sorenson, from 1999, and by Eo and others, from 2009. AviList uses the same name. Using DNA, Johnson & Sorenson found that *Lophonetta*, *Speculanas*, *Amazonetta* and the steamer ducks (*Tachyeres*) form one of the four main branches of the dabbling ducks.",
+    "pt": "O Clements diz que segue o SACC. O comitê cita, a favor de *Lophonetta*, estudos de Johnson e Sorenson, de 1999, e de Eo e outros, de 2009. O AviList usa o mesmo nome. Johnson e Sorenson encontraram, com DNA, que *Lophonetta*, *Speculanas*, *Amazonetta* e os patos-vapor (*Tachyeres*) formam um dos quatro ramos principais dos patos de superfície."
    },
    "motivo": null,
    "sinMotivo": {
@@ -416,6 +425,15 @@
     "pt": "O Clements não dá outro motivo além da concordância com o SACC."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Johnson y Sorenson 1999, The Auk 116: 792-805, p. 801",
+      "en": "Johnson & Sorenson 1999, The Auk 116: 792-805, p. 801",
+      "pt": "Johnson e Sorenson 1999, The Auk 116: 792-805, p. 801"
+     },
+     "u": "https://digitalcommons.usf.edu/auk/vol116/iss3/20",
+     "v": true
+    },
     {
      "t": {
       "es": "Clements, correcciones de diciembre de 2008",

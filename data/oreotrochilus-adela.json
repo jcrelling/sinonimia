@@ -66,7 +66,7 @@
    "nombre": "Oreotrochilus adela",
    "carril": "Oreotrochilus adela",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "John Gould",
    "decision": "1847",
    "resumen": {
@@ -79,13 +79,17 @@
     "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked. Gould created *Oreotrochilus* that same year.",
     "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos. Gould criou *Oreotrochilus* nesse mesmo ano."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+   "motivo": {
+    "es": "Gould propuso *Oreotrochilus* para un grupo de picaflores que hasta entonces solo se habían encontrado justo debajo de las nieves eternas, con patas fuertes, tarsos emplumados y una cola grande de plumas angostas y rígidas.",
+    "en": "Gould proposed *Oreotrochilus* for a group of hummingbirds so far found only just below the line of permanent snow, with strong feet, feathered tarsi and a large tail of narrow, stiff feathers.",
+    "pt": "Gould propôs *Oreotrochilus* para um grupo de beija-flores até então encontrados apenas logo abaixo das neves eternas, com pés fortes, tarsos emplumados e uma cauda grande de penas estreitas e rígidas."
    },
    "docs": [
+    {
+     "t": "Gould 1847, Proceedings of the Zoological Society of London 1847, p. 9-10",
+     "u": "https://archive.org/details/per_proceedings-of-the-zoological-society-of-londo_proceedings-of-the-zoological-society-o_1847/page/n15/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Oreotrochilus adelae",

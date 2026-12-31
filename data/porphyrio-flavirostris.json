@@ -70,7 +70,7 @@
    "nombre": "Porphyrio flavirostris",
    "carril": "Porphyrio flavirostris",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Louis Jean Pierre Vieillot",
    "decision": "1819",
    "resumen": {
@@ -85,11 +85,20 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "Vieillot usa ese nombre, pero no explica el cambio.",
+    "en": "Vieillot uses that name but does not explain the change.",
+    "pt": "Vieillot usa esse nome, mas não explica a mudança."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Vieillot 1819, Nouveau dictionnaire d’histoire naturelle, tomo 28, p. 29",
+      "en": "Vieillot 1819, Nouveau dictionnaire d’histoire naturelle, vol. 28, p. 29",
+      "pt": "Vieillot 1819, Nouveau dictionnaire d’histoire naturelle, tomo 28, p. 29"
+     },
+     "u": "https://archive.org/details/b33488022_0028/page/n38/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entrada Porphyriola parva",

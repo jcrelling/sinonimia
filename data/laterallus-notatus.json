@@ -69,7 +69,7 @@
    "nombre": "Ortygometra notata",
    "carril": "Laterallus notatus",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "George Robert Gray",
    "decision": "1846",
    "resumen": {
@@ -84,11 +84,20 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "La obra de Gray es una lista: pone el ave en ese género, pero no explica por qué.",
+    "en": "The work by Gray is a list: it places the bird in that genus but does not explain why.",
+    "pt": "A obra de Gray é uma lista: põe a ave nesse gênero, mas não explica por quê."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Gray 1846, The Genera of Birds, tomo 3, p. 594",
+      "en": "Gray 1846, The Genera of Birds, vol. 3, p. 594",
+      "pt": "Gray 1846, The Genera of Birds, tomo 3, p. 594"
+     },
+     "u": "https://archive.org/details/generaofbirdscom03gray/page/n272/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entrada Ortygops notata",
@@ -106,7 +115,7 @@
    "nombre": "Porzana notata",
    "carril": "Laterallus notatus",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Philip Lutley Sclater & Osbert Salvin",
    "decision": "1868",
    "resumen": {
@@ -119,13 +128,21 @@
     "en": "Hellmayr and Conover (1942) list this use. There may be earlier uses that we have not checked.",
     "pt": "Hellmayr e Conover (1942) registram este uso. Pode haver usos anteriores que não verificamos."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+   "motivo": {
+    "es": "Sclater y Salvin las dejaron juntas en *Porzana* porque las especies americanas se diferencian muy poco en las patas, el pico y la cola, y con eso no veían posible armar géneros aceptables.",
+    "en": "Sclater & Salvin kept them together in *Porzana* because the American species differ very little in the legs, bill and tail, and they did not think satisfactory genera could be based on that.",
+    "pt": "Sclater e Salvin as deixaram juntas em *Porzana* porque as espécies americanas diferem muito pouco nas pernas, no bico e na cauda, e com isso não viam possível formar gêneros aceitáveis."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Sclater y Salvin 1868, Proceedings of the Zoological Society of London 1868, p. 450, 456",
+      "en": "Sclater & Salvin 1868, Proceedings of the Zoological Society of London 1868, p. 450, 456",
+      "pt": "Sclater e Salvin 1868, Proceedings of the Zoological Society of London 1868, p. 450, 456"
+     },
+     "u": "https://archive.org/details/per_proceedings-of-the-scientific-meetings-of-the_1868_8/page/n547/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Coturnicops notata notata",

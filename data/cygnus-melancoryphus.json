@@ -24,6 +24,7 @@
  "familia": "Anatidae",
  "imagen": "cygnus-melancoryphus.webp",
  "aprobada": false,
+ "falta": "ninguno",
  "vigencia": "v2026",
  "carriles": [
   "Cygnus",

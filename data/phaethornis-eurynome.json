@@ -67,7 +67,7 @@
    "nombre": "Phaethornis eurynome",
    "carril": "Phaethornis eurynome",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "John Gould",
    "decision": "1849",
    "resumen": {
@@ -82,11 +82,20 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "Gould usa ese nombre, pero no explica el cambio.",
+    "en": "Gould uses that name but does not explain the change.",
+    "pt": "Gould usa esse nome, mas não explica a mudança."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Gould 1849, A Monograph of the Trochilidae, tomo 1, lámina 16",
+      "en": "Gould 1849, A Monograph of the Trochilidae, vol. 1, plate 16",
+      "pt": "Gould 1849, A Monograph of the Trochilidae, tomo 1, prancha 16"
+     },
+     "u": "https://archive.org/details/monographTrochi1Goul/page/n204/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Phaethornis eurynome",

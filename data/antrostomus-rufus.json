@@ -72,7 +72,7 @@
    "nombre": "Antrostomus rufus",
    "carril": "Antrostomus rufus",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "John Cassin",
    "decision": "1851",
    "resumen": {
@@ -81,17 +81,22 @@
     "pt": "Cassin a coloca em *Antrostomus*."
    },
    "detalle": {
-    "es": "Hartert (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
-    "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked.",
-    "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+    "es": "Hartert (1892) registra este uso. Bonaparte ya la había puesto en *Antrostomus* en 1850.",
+    "en": "Hartert (1892) lists this use. Bonaparte had already placed it in *Antrostomus* in 1850.",
+    "pt": "Hartert (1892) registra este uso. Bonaparte já a havia colocado em *Antrostomus* em 1850."
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "La obra de Cassin es una lista: pone el ave en ese género, pero no explica por qué.",
+    "en": "The work by Cassin is a list: it places the bird in that genus but does not explain why.",
+    "pt": "A obra de Cassin é uma lista: põe a ave nesse gênero, mas não explica por quê."
    },
    "docs": [
+    {
+     "t": "Cassin 1851, Catalogue of the Caprimulgidae, en Proceedings of the Academy of Natural Sciences of Philadelphia 5",
+     "u": "https://archive.org/details/proceedingsofaca05acad/page/n348/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Caprimulgus rufus",
@@ -146,7 +151,7 @@
    "nombre": "Antrostomus rufus",
    "carril": "Antrostomus rufus",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Robert Ridgway",
    "decision": "1914",
    "resumen": {
@@ -159,13 +164,21 @@
     "en": "Cory (1918) lists this use. There may be earlier uses that we have not checked.",
     "pt": "Cory (1918) registra este uso. Pode haver usos anteriores que não verificamos."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+   "motivo": {
+    "es": "Ridgway separaba *Antrostomus* de *Caprimulgus* porque las especies de Europa en que se basa este último difieren en varios rasgos de estructura de todas las americanas.",
+    "en": "Ridgway kept *Antrostomus* apart from *Caprimulgus* because the European species on which the latter is based differ in several structural features from all the American ones.",
+    "pt": "Ridgway separava *Antrostomus* de *Caprimulgus* porque as espécies da Europa em que este último se baseia diferem em vários traços de estrutura de todas as americanas."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Ridgway 1914, Birds of North and Middle America, parte 6, p. 492, 510",
+      "en": "Ridgway 1914, Birds of North and Middle America, part 6, p. 492, 510",
+      "pt": "Ridgway 1914, Birds of North and Middle America, parte 6, p. 492, 510"
+     },
+     "u": "https://archive.org/details/bulletinunitedst5061914unit/page/n537/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Antrostomus rufus rufus",

@@ -68,7 +68,7 @@
    "carril": "Oreotrochilus leucopleurus",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "John Todd Zimmer",
    "decision": "1951",
    "hermanas": [
@@ -84,13 +84,17 @@
     "en": "SACC reports this. The committee's list and AviList have them as two species.",
     "pt": "O SACC conta isso. A lista do comitê e a AviList as têm como duas espécies."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos ese trabajo.",
-    "en": "We have not opened that work.",
-    "pt": "Não abrimos esse trabalho."
+   "motivo": {
+    "es": "Zimmer encontró en algunas aves de *estella* rasgos que se acercan a los de esta, como plumas azules en la franja del vientre. Reconocía una objeción: las dos figuran en Tucumán, aunque no en el mismo lugar.",
+    "en": "Zimmer found features in some *estella* birds that approach those of this one, such as blue feathers in the belly stripe. He acknowledged one objection: both are recorded from Tucumán, though not from the same place.",
+    "pt": "Zimmer encontrou em algumas aves de *estella* traços que se aproximam dos desta, como penas azuis na faixa do ventre. Reconhecia uma objeção: as duas constam em Tucumán, embora não no mesmo lugar."
    },
    "docs": [
+    {
+     "t": "Zimmer 1951, American Museum Novitates 1513, p. 38-39",
+     "u": "https://archive.org/details/studiesperuvian1513zimm/page/n37/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "SACC, lista base, parte 3, notas sobre Trochilidae",

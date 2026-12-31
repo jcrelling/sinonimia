@@ -69,7 +69,7 @@
    "nombre": "Nannochordeiles pusillus",
    "carril": "Chordeiles pusillus",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Ernst Hartert",
    "decision": "1896",
    "resumen": {
@@ -82,13 +82,21 @@
     "en": "Cory (1918) lists this use. There may be earlier uses that we have not checked.",
     "pt": "Cory (1918) registra este uso. Pode haver usos anteriores que não verificamos."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+   "motivo": {
+    "es": "Hartert la separó por el ala, más redonda y ancha: las tres primeras plumas miden casi lo mismo, y en *Chordeiles* la primera es la más larga.",
+    "en": "Hartert set it apart by its rounder, broader wing: the first three feathers are almost the same length, while in *Chordeiles* the first is the longest.",
+    "pt": "Hartert a separou pela asa, mais arredondada e larga: as três primeiras penas têm quase o mesmo comprimento, e em *Chordeiles* a primeira é a mais longa."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Hartert 1896, The Ibis, 7.ª serie, tomo 2, p. 374",
+      "en": "Hartert 1896, The Ibis, 7.ª series, vol. 2, p. 374",
+      "pt": "Hartert 1896, The Ibis, 7.ª série, tomo 2, p. 374"
+     },
+     "u": "https://archive.org/details/ibis721896brit/page/n419/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Nannochordeiles pusillus",

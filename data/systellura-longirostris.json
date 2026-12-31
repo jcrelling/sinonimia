@@ -109,7 +109,7 @@
    "carril": "Systellura longirostris",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Charles Lucien Bonaparte",
    "decision": "1850",
    "resumen": {
@@ -124,11 +124,20 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "La obra de Bonaparte es una lista: pone el ave en ese género, pero no explica por qué.",
+    "en": "The work by Bonaparte is a list: it places the bird in that genus but does not explain why.",
+    "pt": "A obra de Bonaparte é uma lista: põe a ave nesse gênero, mas não explica por quê."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Bonaparte 1850, Conspectus generum avium, tomo 1, p. 61",
+      "en": "Bonapart 1850, Conspectus generum avium, vol. 1, p. 61",
+      "pt": "Bonaparte 1850, Conspectus generum avium, tomo 1, p. 61"
+     },
+     "u": "https://archive.org/details/conspectusgeneru11850bona/page/n112/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Stenopsis longirostris",
@@ -146,7 +155,7 @@
    "nombre": "Stenopsis longirostris",
    "carril": "Systellura longirostris",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "John Cassin",
    "decision": "1851",
    "resumen": {
@@ -159,13 +168,17 @@
     "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked.",
     "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+   "motivo": {
+    "es": "Cassin creó *Stenopsis* para dormilones de pico más largo que el de *Caprimulgus*, con pocas cerdas y muy rígidas en la base, y la puso entre las especies que había visto.",
+    "en": "Cassin created *Stenopsis* for nightjars with a longer bill than *Caprimulgus*, with few bristles, very stiff at the base, and placed it among the species he had seen.",
+    "pt": "Cassin criou *Stenopsis* para bacuraus de bico mais longo que o de *Caprimulgus*, com poucas cerdas, muito rígidas na base, e colocou-a entre as espécies que tinha visto."
    },
    "docs": [
+    {
+     "t": "Cassin 1851, Proceedings of the Academy of Natural Sciences of Philadelphia 5, p. 179",
+     "u": "https://archive.org/details/proceedingsofaca05acad/page/n204/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Stenopsis longirostris",

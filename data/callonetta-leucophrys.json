@@ -146,7 +146,7 @@
    "carril": "Querquedula",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "George Robert Gray",
    "decision": "1844",
    "resumen": {
@@ -161,11 +161,20 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la lista de Gray.",
-    "en": "We have not opened Gray's list.",
-    "pt": "Não abrimos a lista de Gray."
+    "es": "La obra de Gray es una lista: pone el ave en ese género, pero no explica por qué.",
+    "en": "The work by Gray is a list: it places the bird in that genus but does not explain why.",
+    "pt": "A obra de Gray é uma lista: põe a ave nesse gênero, mas não explica por quê."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Gray 1844, List of the Specimens of Birds in the Collection of the British Museum, parte 3, p. 139",
+      "en": "Gray 1844, List of the Specimens of Birds in the Collection of the British Museum, part 3, p. 139",
+      "pt": "Gray 1844, List of the Specimens of Birds in the Collection of the British Museum, parte 3, p. 139"
+     },
+     "u": "https://archive.org/details/listofspecimenso14britrich/page/n356/mode/1up",
+     "v": true
+    },
     {
      "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 269",
      "u": "https://archive.org/details/catalogueofbirds27brit",

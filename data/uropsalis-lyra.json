@@ -105,7 +105,7 @@
    "nombre": "Uropsalis lyra",
    "carril": "Uropsalis lyra",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Waldron DeWitt Miller",
    "decision": "1915",
    "resumen": {
@@ -118,13 +118,17 @@
     "en": "Cory (1918) lists this use. There may be earlier uses that we have not checked. Miller created *Uropsalis* that year, with this species as type.",
     "pt": "Cory (1918) registra este uso. Pode haver usos anteriores que não verificamos. Miller criou *Uropsalis* nesse ano, com esta espécie como tipo."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+   "motivo": {
+    "es": "Miller la separó por la forma del ala y de la cola: las plumas centrales de la cola son más cortas que las siguientes, y el ala es mucho más chica que en *Macropsalis*.",
+    "en": "Miller set it apart by the shape of the wing and tail: the central tail feathers are shorter than the next ones, and the wing is much smaller than in *Macropsalis*.",
+    "pt": "Miller a separou pela forma da asa e da cauda: as penas centrais da cauda são mais curtas que as seguintes, e a asa é muito menor que em *Macropsalis*."
    },
    "docs": [
+    {
+     "t": "Miller 1915, Bulletin of the American Museum of Natural History 34, p. 516-517",
+     "u": "https://archive.org/details/bulletin-american-museum-natural-history-34-515-520/page/n1/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Uropsalis lyra lyra",

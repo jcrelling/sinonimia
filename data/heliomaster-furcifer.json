@@ -107,7 +107,7 @@
    "nombre": "Heliomaster angelae",
    "carril": "Heliomaster furcifer",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Charles Lucien Bonaparte",
    "decision": "1850",
    "resumen": {
@@ -116,17 +116,26 @@
     "pt": "Bonaparte a coloca em *Heliomaster*, o gênero que tem hoje."
    },
    "detalle": {
-    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos. Bonaparte creó *Heliomaster* en 1850 para esta ave.",
-    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked. Bonaparte created *Heliomaster* in 1850 for this bird.",
-    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos. Bonaparte criou *Heliomaster* em 1850 para esta ave."
+    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos. Bonaparte creó *Heliomaster* en esa obra, con cinco especies.",
+    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked. Bonaparte created *Heliomaster* in that work, with five species.",
+    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos. Bonaparte criou *Heliomaster* nessa obra, com cinco espécies."
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "La obra de Bonaparte es una lista: pone el ave en ese género, pero no explica por qué.",
+    "en": "The work by Bonaparte is a list: it places the bird in that genus but does not explain why.",
+    "pt": "A obra de Bonaparte é uma lista: põe a ave nesse gênero, mas não explica por quê."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Bonaparte 1850, Conspectus generum avium, tomo 1, p. 70",
+      "en": "Bonapart 1850, Conspectus generum avium, vol. 1, p. 70",
+      "pt": "Bonaparte 1850, Conspectus generum avium, tomo 1, p. 70"
+     },
+     "u": "https://archive.org/details/conspectusgeneru11850bona/page/n125/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Heliomaster furcifer",

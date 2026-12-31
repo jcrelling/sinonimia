@@ -146,7 +146,7 @@
    "nombre": "Chlorostilbon splendidus",
    "carril": "Chlorostilbon lucidus",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Daniel Giraud Elliot",
    "decision": "1875",
    "resumen": {
@@ -161,11 +161,20 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+    "es": "Elliot la da como el reemplazo, más al sur, de otra especie muy cercana, pero no explica el género.",
+    "en": "Elliot gives it as the more southern replacement of another very close species, but does not explain the genus.",
+    "pt": "Elliot a apresenta como a substituta, mais ao sul, de outra espécie muito próxima, mas não explica o gênero."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Elliot 1875, The Ibis, 3.ª serie, tomo 5, p. 151, 162",
+      "en": "Elliot 1875, The Ibis, 3.ª series, vol. 5, p. 151, 162",
+      "pt": "Elliot 1875, The Ibis, 3.ª série, tomo 5, p. 151, 162"
+     },
+     "u": "https://archive.org/details/ibis53brit/page/n178/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Chlorostilbon splendidus",

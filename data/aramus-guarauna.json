@@ -119,7 +119,7 @@
    "nombre": "Aramus scolopaceus",
    "carril": "Aramus guarauna",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Louis Jean Pierre Vieillot",
    "decision": "1817",
    "resumen": {
@@ -132,13 +132,21 @@
     "en": "Hellmayr and Conover (1942) list this use. There may be earlier uses that we have not checked. He used Gmelin's name. Peters still followed him in 1934.",
     "pt": "Hellmayr e Conover (1942) registram este uso. Pode haver usos anteriores que não verificamos. Usou o nome de Gmelin. Peters ainda o seguia em 1934."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+   "motivo": {
+    "es": "Los autores anteriores la ponían con las garzas. Como no tiene sus caracteres, Vieillot le hizo un género propio, con el pico más largo que la cabeza y algo surcado, y los dedos largos y del todo libres.",
+    "en": "Earlier authors placed it with the herons. As it lacks their features, Vieillot gave it its own genus, with the bill longer than the head and slightly grooved, and long, completely free toes.",
+    "pt": "Os autores anteriores a colocavam com as garças. Como não tem os seus caracteres, Vieillot criou para ela um gênero próprio, com o bico mais longo que a cabeça e um pouco sulcado, e os dedos longos e totalmente livres."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Vieillot 1817, Nouveau dictionnaire d’histoire naturelle, tomo 8, p. 300-301",
+      "en": "Vieillot 1817, Nouveau dictionnaire d’histoire naturelle, vol. 8, p. 300-301",
+      "pt": "Vieillot 1817, Nouveau dictionnaire d’histoire naturelle, tomo 8, p. 300-301"
+     },
+     "u": "https://archive.org/details/b33488022_0008/page/n323/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Aramus guarauna guarauna",
@@ -162,30 +170,38 @@
   {
    "anio": "1833",
    "tipo": "genero",
-   "nombre": "Numenius guarauna",
+   "nombre": "Notherodius guarauna",
    "carril": "Aramus guarauna",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Maximilian zu Wied-Neuwied",
    "decision": "1833",
    "resumen": {
-    "es": "Wied-Neuwied la pone en *Numenius*.",
-    "en": "Wied-Neuwied places it in *Numenius*.",
-    "pt": "Wied-Neuwied a coloca em *Numenius*."
+    "es": "Wied-Neuwied la pone en *Notherodius*.",
+    "en": "Wied-Neuwied places it in *Notherodius*.",
+    "pt": "Wied-Neuwied a coloca em *Notherodius*."
    },
    "detalle": {
-    "es": "Hellmayr y Conover (1942) registran este uso. Puede haber usos anteriores que no revisamos.",
-    "en": "Hellmayr and Conover (1942) list this use. There may be earlier uses that we have not checked.",
-    "pt": "Hellmayr e Conover (1942) registram este uso. Pode haver usos anteriores que não verificamos."
+    "es": "Hellmayr y Conover (1942) copian esta cita como *Numenius guarauna*, pero la página dice *Notherodius*. Wagler había creado ese género en 1827.",
+    "en": "Hellmayr and Conover (1942) copy this citation as *Numenius guarauna*, but the page says *Notherodius*. Wagler had created that genus in 1827.",
+    "pt": "Hellmayr e Conover (1942) copiam esta citação como *Numenius guarauna*, mas a página diz *Notherodius*. Wagler havia criado esse gênero em 1827."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la publicación original.",
-    "en": "We have not opened the original publication.",
-    "pt": "Não abrimos a publicação original."
+   "motivo": {
+    "es": "Otros naturalistas la habían puesto con los rascones. A Wied le pareció acertado separarla en un género propio, como había hecho Wagler.",
+    "en": "Other naturalists had placed it with the rails. Wied thought it right to separate it in its own genus, as Wagler had done.",
+    "pt": "Outros naturalistas a haviam colocado com as saracuras. A Wied pareceu acertado separá-la em um gênero próprio, como Wagler havia feito."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Wied-Neuwied 1833, Beiträge zur Naturgeschichte von Brasilien, tomo 4, p. 777-778",
+      "en": "Wied-Neuwied 1833, Beiträge zur Naturgeschichte von Brasilien, vol. 4, p. 777-778",
+      "pt": "Wied-Neuwied 1833, Beiträge zur Naturgeschichte von Brasilien, tomo 4, p. 777-778"
+     },
+     "u": "https://archive.org/details/10076188bsb/page/n341/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Aramus guarauna guarauna",
