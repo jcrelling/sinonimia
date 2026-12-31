@@ -21,7 +21,9 @@
 <link rel="preload" href="fuentes/alegreya-500-italica-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fuentes/alegreya-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <!-- ?v= cambia con cada versión de estilo.css, textos.js y app.js: evita que el navegador mezcle archivos viejos y nuevos. Actualizarlo al modificar cualquiera de los tres. -->
-<link rel="stylesheet" href="estilo.css?v=3ebca5b8">
+<link rel="stylesheet" href="estilo.css?v=467e4c13">
+<!-- Sin JavaScript: se oculta lo que no funcionaría; quedan el aviso, "Cómo citar" y el pie -->
+<noscript><style>header>:not(.marca),#escena,#cambios,[data-t=citaSitio],#cita-sitio,footer [href="#especies"]{display:none}</style></noscript>
 </head><body>
 <header>
   <a class="marca" href="#inicio">Sinonimia</a>
@@ -44,6 +46,11 @@
     </div>
   </details>
 </header>
+<noscript><div class="sin-js">
+  <p>Este sitio necesita JavaScript para mostrar la historia de cada nombre. Activalo en tu navegador y volvé a cargar la página.</p>
+  <p lang="en">This site needs JavaScript to show the history of each name. Turn it on in your browser and reload the page.</p>
+  <p lang="pt-BR">Este site precisa de JavaScript para mostrar a história de cada nome. Ative-o no navegador e recarregue a página.</p>
+</div></noscript>
 <main class="cargando">
   <section id="portada" aria-labelledby="titulo-portada">
     <div class="bienvenida">
@@ -68,6 +75,7 @@
     <h1 id="nombre" tabindex="-1"></h1>
     <p id="hoy"><a></a></p>
     <div id="mapa" role="group" aria-label="Línea de tiempo de los cambios"><svg aria-hidden="true"></svg><div id="nodos"></div></div>
+    <p id="escala" data-t="escala">Las distancias entre años no están a escala.</p>
     <div class="mandos">
       <button id="anterior" type="button" aria-label="Cambio anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
       <button id="play" class="play" type="button" aria-label="Reproducir"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M8 5.5v13l10.5-6.5z"/><path class="i-pausa" d="M8.5 6v12M15.5 6v12"/></svg></button>
@@ -105,7 +113,8 @@
   <div id="cambios">
     <p class="situacion"><span id="vigencia"></span> <span id="borrador" data-t="borrador">Ficha en borrador: todavía no fue revisada.</span> <span id="sin-revisar" hidden></span> <span id="sin-traducir" hidden></span></p>
     <button id="abrir-cita" class="boton" type="button" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 7H4v6h6zM10 13c0 3-1.5 4.5-4 5M20 7h-6v6h6zM20 13c0 3-1.5 4.5-4 5"/></svg><span></span></button>
-    <a id="avisar" class="boton" target="_blank" rel="noopener" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4.5c5-3 8 3 14 0v9.5c-6 3-9-3-14 0"/></svg><span data-t="avisar">Avisar de un error</span></a>
+    <a id="avisar" class="boton" target="_blank" rel="noopener" aria-describedby="avisar-nota" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4.5c5-3 8 3 14 0v9.5c-6 3-9-3-14 0"/></svg><span data-t="avisar">Avisar de un error</span></a>
+    <p id="avisar-nota" data-t="avisarNota" hidden>“Avisar de un error” abre un formulario de Google en otra pestaña, con la especie, el cambio y el enlace ya completados.</p>
   </div>
 
   <section id="citar" class="cuerpo">
@@ -156,6 +165,6 @@
   </div>
 </dialog>
 <footer><p data-t="credito">Los nombres vigentes siguen a AviList Core Team, 2026, <a href="https://doi.org/10.2173/avilist.v2026" target="_blank" rel="noopener">AviList: The Global Avian Checklist, v2026</a>, con licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener">CC BY 4.0</a>. De esa lista se toman datos de cada especie; los textos y las líneas de tiempo son de este sitio.</p><p data-t="creditoComunes">Los nombres comunes de Argentina los define Aves Argentinas. Los de otros países e idiomas, salvo los nombres en inglés de AviList, vienen de los conjuntos regionales de eBird. Todos se consultaron en el explorador de AviList.</p><p data-t="independiente">Proyecto personal e independiente. No es un producto de AviList, de eBird ni del Cornell Lab of Ornithology, ni cuenta con su respaldo.</p><p class="enlaces"><a href="#especies" data-t="todas">Todas las especies</a><a href="#citar" data-t="citar">Cómo citar</a></p><p data-t="prueba">Versión de prueba.</p></footer>
-<script src="textos.js?v=0aa9ddbc"></script>
-<script src="app.js?v=bf73ed88"></script>
+<script src="textos.js?v=3a20c80d"></script>
+<script src="app.js?v=9ca1b345"></script>
 </body></html>

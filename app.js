@@ -308,7 +308,7 @@ function reproducir(){
 $('#play').onclick=()=>reloj?parar():reproducir();
 $('#anterior').onclick=()=>mover(-1);
 $('#siguiente').onclick=()=>mover(1);
-$('#escena').addEventListener('keydown',e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(!d)return;e.preventDefault();mover(d);if(e.target.closest('#nodos')){$('#nodos [aria-current]')?.focus();centrar?.()}}); // el foco corta el desplazamiento del mapa: se retoma
+$('#escena').addEventListener('keydown',e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(!d||e.target.closest('#lectura'))return;e.preventDefault();mover(d);if(e.target.closest('#nodos')){$('#nodos [aria-current]')?.focus();centrar?.()}}); // el foco corta el desplazamiento del mapa: se retoma
 // Quien se pone a leer el panel detiene la reproducción, así no le cambia el texto
 const lectura=$('#lectura');for(const e of['focusin','pointerdown','wheel','touchstart'])lectura.addEventListener(e,()=>{if(reloj)parar()},{passive:true});
 const hayMas=()=>{const queda=lectura.scrollHeight-lectura.clientHeight;lectura.parentNode.classList.toggle('hay-mas',queda-lectura.scrollTop>6);
@@ -470,7 +470,7 @@ cita.addEventListener('click',e=>{if(e.target===cita)cita.close()}); // tocar af
    La dirección es "formulario" en data/sitio.json. Puede ser un enlace prellenado: ESPECIE, CAMBIO y ENLACE se reemplazan por lo que se está viendo.
    Sin formulario, abre un correo a "correo"; sin ninguno de los dos, el botón no aparece. */
 function avisoDe(){ // en cada paso
-  const b=$('#avisar'),form=sitio?.formulario?.trim(),correo=sitio?.correo?.trim();b.hidden=!(form||correo)||!esp;if(b.hidden)return;
+  const b=$('#avisar'),form=sitio?.formulario?.trim(),correo=sitio?.correo?.trim();b.hidden=!(form||correo)||!esp;$('#avisar-nota').hidden=b.hidden||!form;if(b.hidden)return; // la nota habla del formulario: con el correo no va
   const base=sitio.direccion||location.href.split('#')[0],pone={ESPECIE:esp.nombre,CAMBIO:`${fecha(esp.cambios[paso].anio)}, ${esp.cambios[paso].nombre}`,ENLACE:base+'#'+esp.slug};
   b.href=form?form.replace(/=(ESPECIE|CAMBIO|ENLACE)(?=&|$)/g,(_,k)=>'='+encodeURIComponent(pone[k])):`mailto:${encodeURIComponent(correo).replace('%40','@')}?subject=${encodeURIComponent(esp.nombre)}`}
 
@@ -499,14 +499,14 @@ async function abrir(slug,uso,sola){ // sola: con una al azar, la historia arran
   $('#nombre').replaceChildren();delete $('#nombre').dataset.n;mostrado='';
   // el nombre más largo de toda la historia fija el tamaño del nombre, para que no salte de un paso a otro
   $('#nombre').style.setProperty('--largo',Math.max(...esp.cambios.flatMap(c=>[c.nombre,...c.hermanas??[],...Object.values(c.hermanasHoy??{})]).map(n=>n.length)));
-  paso=0;activa=null;$('#play').disabled=esp.cambios.length<2;textosFicha();dibujarMapa();
+  paso=0;activa=null;$('#play').disabled=$('#escala').hidden=esp.cambios.length<2;textosFicha();dibujarMapa();
   if(deLista)$('#nombre').focus({preventScroll:true}); // el enlace que tenía el foco ya no se ve
   if(uso&&irUso(uso))return;
   if(sola&&!quieto.matches&&esp.cambios.length>1){ir(0,false);reproducir()}else ir(vigente(),false)}
 function listo(){$('main').classList.remove('cargando')} // hasta acá, estilo.css reserva el espacio de la escena
 // Dirección sin ficha: la escena queda con el aviso y la búsqueda, sin línea de tiempo ni detalle
 let falta=null; // el nombre pedido, mientras se muestra el aviso
-function vaciar(si){for(const s of['#anio','#estado','#hoy','.mandos','#mapa','#leyenda','#detalle','#abrir-panel','#cambios'])$(s).hidden=si;$('#a-buscar').hidden=!si||!!fallo;$('#reintentar').hidden=!fallo}
+function vaciar(si){for(const s of['#anio','#estado','#hoy','.mandos','#mapa','#escala','#leyenda','#detalle','#abrir-panel','#cambios'])$(s).hidden=si;$('#a-buscar').hidden=!si||!!fallo;$('#reintentar').hidden=!fallo}
 function faltar(h){
   fallo=null;
   try{h=decodeURIComponent(h)}catch{}
@@ -716,12 +716,10 @@ document.addEventListener('pointerdown',e=>{if(!menu.contains(e.target))menu.ope
 menu.addEventListener('keydown',e=>{if(e.key==='Escape'){menu.open=false;menu.firstElementChild.focus()}});
 ponerIdioma(idiomaInicial());
 
-/* ---------- Secciones que se pliegan en el celular; en pantallas grandes están siempre abiertas ---------- */
-const celular=matchMedia('(max-width:700px)'),pliegues=[...document.querySelectorAll('.pliegue')];
-function plegar(){pliegues.forEach(d=>{d.open=!celular.matches;d.firstElementChild.tabIndex=celular.matches?0:-1})}
-pliegues.forEach(d=>d.firstElementChild.addEventListener('click',e=>{if(!celular.matches)e.preventDefault()}));
+/* ---------- Secciones que se pliegan: arrancan abiertas en pantallas grandes y cerradas en el celular. Después queda como la deje quien lee ---------- */
+function plegar(){const celular=matchMedia('(max-width:700px)').matches;document.querySelectorAll('.pliegue').forEach(d=>d.open=!celular)}
 const desplegar=h=>{const d=h==='#citar'&&$(h+' .pliegue');if(d)d.open=true}; // un enlace a la sección la abre
-plegar();desplegar(location.hash);celular.addEventListener('change',()=>{plegar();desplegar(location.hash)});
+plegar();desplegar(location.hash);
 document.addEventListener('click',e=>{const a=e.target.closest?.('a[href^="#"]');if(a)desplegar(a.getAttribute('href'))}); // también si la dirección ya era esa
 addEventListener('hashchange',()=>desplegar(location.hash));
 
