@@ -185,7 +185,9 @@ main:not(.portada) #portada,.portada :is(#escena,#vista-especies,#cambios){displ
 #demo-nombre{font:italic 500 min(46px,10.2cqw)/1.2 Alegreya,"Cursiva de espera",Georgia,serif;min-height:1.2em;margin-top:6px;white-space:nowrap}
 #demo>svg{display:block;width:100%;overflow:visible}#demo path{fill:none;stroke:currentColor;stroke-width:4;stroke-linecap:round}#demo .fondo{opacity:.25}#demo .avance{transition:stroke-dashoffset .9s cubic-bezier(.6,0,.2,1)}
 #demo circle{fill:var(--campo);stroke:currentColor;stroke-width:3.5;transition:r .35s,fill .35s}#demo .pasado{fill:currentColor}#demo .aqui{fill:var(--punto)}
-#demo text{fill:currentColor;font:italic 500 17px Alegreya,"Cursiva de espera",Georgia,serif;opacity:.55;transition:opacity .4s}#demo text.on{opacity:1}#demo text.a{font:500 15px "Alegreya Sans","Sans de espera",sans-serif}
+#demo text{fill:currentColor;font:italic 500 17px Alegreya,"Cursiva de espera",Georgia,serif;opacity:.7;transition:opacity .4s}#demo text.on{opacity:1}#demo text.a{font:500 15px "Alegreya Sans","Sans de espera",sans-serif}
+/* El paso activo se distingue por el peso: con menos opacidad, los demás no llegan a 4,5:1 sobre --campo */
+#demo .aqui+text,#demo .aqui+text+text{font-weight:700}
 .demo-texto{margin-top:12px;min-height:132px;padding:14px 20px 16px;border-radius:12px;background:var(--bg);color:var(--ink)}.demo-texto h3{font-size:19px;line-height:1.3}.demo-texto p{line-height:1.4}
 .demo-mandos{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;margin-top:10px}.demo-mandos>a{margin-left:auto}
 /* Reproducir y pausar: triángulo o dos barras, según la clase "sonando" */
