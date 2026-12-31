@@ -29,6 +29,7 @@
  "familia": "Anatidae",
  "imagen": "dendrocygna-bicolor.webp",
  "aprobada": false,
+ "falta": "detalles",
  "vigencia": "v2026",
  "carriles": [
   "Dendrocygna",

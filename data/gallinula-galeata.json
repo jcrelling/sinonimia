@@ -28,6 +28,7 @@
   "familia": "Rallidae",
   "imagen": "gallinula-galeata.webp",
   "aprobada": false,
+  "falta": "cambio",
   "vigencia": "v2026",
   "carriles": [
     "Gallinula galeata"

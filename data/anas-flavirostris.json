@@ -31,6 +31,7 @@
  "familia": "Anatidae",
  "imagen": "anas-flavirostris.webp",
  "aprobada": false,
+ "falta": "detalles",
  "vigencia": "v2026",
  "carriles": [
   "Anas",

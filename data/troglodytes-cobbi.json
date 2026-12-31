@@ -17,6 +17,7 @@
  "familia": "Troglodytidae",
  "imagen": "troglodytes-cobbi.webp",
  "aprobada": false,
+ "falta": "detalles",
  "vigencia": "v2026",
  "carriles": [
   "T. cobbi",

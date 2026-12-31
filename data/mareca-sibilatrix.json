@@ -27,6 +27,7 @@
  "familia": "Anatidae",
  "imagen": "mareca-sibilatrix.webp",
  "aprobada": false,
+ "falta": "detalles",
  "vigencia": "v2026",
  "carriles": [
   "Mareca",

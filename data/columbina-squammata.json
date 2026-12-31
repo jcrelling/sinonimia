@@ -24,6 +24,7 @@
  "familia": "Columbidae",
  "imagen": "columbina-squammata.webp",
  "aprobada": false,
+ "falta": "detalles",
  "vigencia": "v2026",
  "carriles": [
   "Columbina",

@@ -22,6 +22,7 @@
  "familia": "Caprimulgidae",
  "imagen": "chordeiles-nacunda.webp",
  "aprobada": false,
+ "falta": "detalles",
  "vigencia": "v2026",
  "carriles": [
   "Chordeiles nacunda"

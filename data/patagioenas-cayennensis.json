@@ -27,6 +27,7 @@
  "familia": "Columbidae",
  "imagen": "patagioenas-cayennensis.webp",
  "aprobada": false,
+ "falta": "detalles",
  "vigencia": "v2026",
  "carriles": [
   "Patagioenas",

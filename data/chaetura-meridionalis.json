@@ -22,6 +22,7 @@
  "familia": "Apodidae",
  "imagen": "chaetura-meridionalis.webp",
  "aprobada": false,
+ "falta": "cambio",
  "vigencia": "v2026",
  "carriles": [
   "Chaetura meridionalis"

@@ -18,6 +18,7 @@
  "familia": "Anatidae",
  "imagen": "tachyeres-patachonicus.webp",
  "aprobada": false,
+ "falta": "ninguno",
  "vigencia": "v2026",
  "carriles": [
   "Tachyeres",

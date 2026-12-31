@@ -19,6 +19,7 @@
  "familia": "Rallidae",
  "imagen": "aramides-saracura.webp",
  "aprobada": false,
+ "falta": "detalles",
  "vigencia": "v2026",
  "carriles": [
   "Aramides saracura"

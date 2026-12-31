@@ -23,6 +23,7 @@
  "familia": "Cuculidae",
  "imagen": "crotophaga-major.webp",
  "aprobada": false,
+ "falta": "ninguno",
  "vigencia": "v2026",
  "carriles": [
   "C. major",

@@ -24,6 +24,7 @@
  "familia": "Rallidae",
  "imagen": "laterallus-exilis.webp",
  "aprobada": false,
+ "falta": "detalles",
  "vigencia": "v2026",
  "carriles": [
   "Laterallus exilis"

@@ -27,6 +27,7 @@
  "familia": "Rallidae",
  "imagen": "pardirallus-maculatus.webp",
  "aprobada": false,
+ "falta": "detalles",
  "vigencia": "v2026",
  "carriles": [
   "Pardirallus maculatus"

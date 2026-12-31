@@ -27,6 +27,7 @@
  "familia": "Anatidae",
  "imagen": "merganetta-armata.webp",
  "aprobada": false,
+ "falta": "detalles",
  "vigencia": "v2026",
  "carriles": [
   "Merganetta",

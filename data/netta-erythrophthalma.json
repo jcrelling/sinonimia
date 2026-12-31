@@ -28,6 +28,7 @@
  "familia": "Anatidae",
  "imagen": "netta-erythrophthalma.webp",
  "aprobada": false,
+ "falta": "detalles",
  "vigencia": "v2026",
  "carriles": [
   "Netta",

@@ -22,6 +22,7 @@
  "familia": "Trochilidae",
  "imagen": "colibri-coruscans.webp",
  "aprobada": false,
+ "falta": "detalles",
  "vigencia": "v2026",
  "carriles": [
   "Colibri coruscans"

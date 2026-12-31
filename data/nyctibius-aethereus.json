@@ -21,6 +21,7 @@
  "familia": "Nyctibiidae",
  "imagen": "nyctibius-aethereus.webp",
  "aprobada": false,
+ "falta": "detalles",
  "vigencia": "v2026",
  "carriles": [
   "Nyctibius aethereus"

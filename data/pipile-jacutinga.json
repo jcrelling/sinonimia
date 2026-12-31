@@ -25,6 +25,7 @@
  "familia": "Cracidae",
  "imagen": "pipile-jacutinga.webp",
  "aprobada": false,
+ "falta": "detalles",
  "vigencia": "v2026",
  "carriles": [
   "Pipile",

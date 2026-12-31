@@ -33,6 +33,7 @@
  "familia": "Anatidae",
  "imagen": "spatula-cyanoptera.webp",
  "aprobada": false,
+ "falta": "detalles",
  "vigencia": "v2026",
  "carriles": [
   "Spatula",

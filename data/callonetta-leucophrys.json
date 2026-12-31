@@ -22,6 +22,7 @@
  "familia": "Anatidae",
  "imagen": "callonetta-leucophrys.webp",
  "aprobada": false,
+ "falta": "detalles",
  "vigencia": "v2026",
  "carriles": [
   "Callonetta",

@@ -26,6 +26,7 @@
  "familia": "Rallidae",
  "imagen": "laterallus-flaviventer.webp",
  "aprobada": false,
+ "falta": "detalles",
  "vigencia": "v2026",
  "carriles": [
   "Laterallus flaviventer"

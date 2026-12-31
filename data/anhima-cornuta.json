@@ -22,6 +22,7 @@
  "familia": "Anhimidae",
  "imagen": "anhima-cornuta.webp",
  "aprobada": false,
+ "falta": "ninguno",
  "vigencia": "v2026",
  "carriles": [
   "Anhima",

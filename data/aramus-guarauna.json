@@ -28,6 +28,7 @@
  "familia": "Aramidae",
  "imagen": "aramus-guarauna.webp",
  "aprobada": false,
+ "falta": "detalles",
  "vigencia": "v2026",
  "carriles": [
   "Aramus guarauna"

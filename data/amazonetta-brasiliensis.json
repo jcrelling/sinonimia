@@ -22,6 +22,7 @@
  "familia": "Anatidae",
  "imagen": "amazonetta-brasiliensis.webp",
  "aprobada": false,
+ "falta": "detalles",
  "vigencia": "v2026",
  "carriles": [
   "Amazonetta",

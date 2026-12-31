@@ -19,6 +19,7 @@
  "familia": "Anatidae",
  "imagen": "lophonetta-specularioides.webp",
  "aprobada": false,
+ "falta": "detalles",
  "vigencia": "v2026",
  "carriles": [
   "Lophonetta",

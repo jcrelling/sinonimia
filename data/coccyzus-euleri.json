@@ -22,6 +22,7 @@
  "familia": "Cuculidae",
  "imagen": "coccyzus-euleri.webp",
  "aprobada": false,
+ "falta": "detalles",
  "vigencia": "v2026",
  "carriles": [
   "Coccyzus euleri"

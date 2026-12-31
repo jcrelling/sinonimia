@@ -32,6 +32,7 @@
  "familia": "Anatidae",
  "imagen": "spatula-clypeata.webp",
  "aprobada": false,
+ "falta": "detalles",
  "vigencia": "v2026",
  "carriles": [
   "Spatula",

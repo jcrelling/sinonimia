@@ -29,6 +29,7 @@
  "familia": "Anatidae",
  "imagen": "netta-peposaca.webp",
  "aprobada": false,
+ "falta": "detalles",
  "vigencia": "v2026",
  "carriles": [
   "Netta",

@@ -20,6 +20,7 @@
  "familia": "Anatidae",
  "imagen": "coscoroba-coscoroba.webp",
  "aprobada": false,
+ "falta": "detalles",
  "vigencia": "v2026",
  "carriles": [
   "Coscoroba",

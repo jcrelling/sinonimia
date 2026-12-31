@@ -24,6 +24,7 @@
  "familia": "Cuculidae",
  "imagen": "piaya-cayana.webp",
  "aprobada": false,
+ "falta": "detalles",
  "vigencia": "v2026",
  "carriles": [
   "Piaya cayana"

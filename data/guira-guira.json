@@ -26,6 +26,7 @@
  "familia": "Cuculidae",
  "imagen": "guira-guira.webp",
  "aprobada": false,
+ "falta": "detalles",
  "vigencia": "v2026",
  "carriles": [
   "G. guira",

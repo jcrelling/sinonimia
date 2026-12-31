@@ -20,6 +20,7 @@
  "familia": "Rallidae",
  "imagen": "fulica-armillata.webp",
  "aprobada": false,
+ "falta": "ninguno",
  "vigencia": "v2026",
  "carriles": [
   "Fulica armillata"

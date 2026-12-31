@@ -23,6 +23,7 @@
  "familia": "Caprimulgidae",
  "imagen": "antrostomus-rufus.webp",
  "aprobada": false,
+ "falta": "detalles",
  "vigencia": "v2026",
  "carriles": [
   "Antrostomus rufus"

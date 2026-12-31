@@ -23,6 +23,7 @@
  "familia": "Anatidae",
  "imagen": "neochen-jubata.webp",
  "aprobada": false,
+ "falta": "ninguno",
  "vigencia": "v2026",
  "carriles": [
   "Neochen",

@@ -25,6 +25,7 @@
  "familia": "Anatidae",
  "imagen": "spatula-platalea.webp",
  "aprobada": false,
+ "falta": "detalles",
  "vigencia": "v2026",
  "carriles": [
   "Spatula",

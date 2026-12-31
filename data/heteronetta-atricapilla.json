@@ -25,6 +25,7 @@
  "familia": "Anatidae",
  "imagen": "heteronetta-atricapilla.webp",
  "aprobada": false,
+ "falta": "detalles",
  "vigencia": "v2026",
  "carriles": [
   "Heteronetta",

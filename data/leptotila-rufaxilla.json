@@ -25,6 +25,7 @@
  "familia": "Columbidae",
  "imagen": "leptotila-rufaxilla.webp",
  "aprobada": false,
+ "falta": "detalles",
  "vigencia": "v2026",
  "carriles": [
   "Leptotila",

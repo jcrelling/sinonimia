@@ -19,6 +19,7 @@
  "familia": "Tinamidae",
  "imagen": "tinamus-solitarius.webp",
  "aprobada": false,
+ "falta": "detalles",
  "vigencia": "v2026",
  "carriles": [
   "Tinamus",

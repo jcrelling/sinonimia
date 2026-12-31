@@ -27,6 +27,7 @@
  "familia": "Columbidae",
  "imagen": "claravis-pretiosa.webp",
  "aprobada": false,
+ "falta": "detalles",
  "vigencia": "v2026",
  "carriles": [
   "Claravis",

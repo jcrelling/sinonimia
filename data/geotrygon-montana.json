@@ -30,6 +30,7 @@
  "familia": "Columbidae",
  "imagen": "geotrygon-montana.webp",
  "aprobada": false,
+ "falta": "detalles",
  "vigencia": "v2026",
  "carriles": [
   "Geotrygon",
