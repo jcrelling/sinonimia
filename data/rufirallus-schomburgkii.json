@@ -1,0 +1,281 @@
+{
+ "slug": "rufirallus-schomburgkii",
+ "nombre": "Rufirallus schomburgkii",
+ "comunes": {
+  "en": "Ocellated Crake",
+  "es": "Polluela ocelada",
+  "es_AR": "Burrito Ocelado",
+  "es_BO": "Gallineta Ocelada",
+  "es_CR": "Polluela Ocelada",
+  "es_EC": "Polluela Ocelada",
+  "es_ES": "Polluela ocelada",
+  "es_MX": "Polluela ocelada",
+  "es_PE": "Gallineta de Ocelos",
+  "es_PY": "Burrito ocelado",
+  "es_UY": "Burrito Ocelado",
+  "es_VE": "Cotarita de Ocelos",
+  "pt_BR": "maxalalagá",
+  "pt_PT": "Maxalalagá",
+  "fr": "Râle ocellé",
+  "de": "Augenfleckenralle"
+ },
+ "familia": "Rallidae",
+ "imagen": "rufirallus-schomburgkii.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Rufirallus schomburgkii"
+ ],
+ "cambios": [
+  {
+   "anio": "1848",
+   "tipo": "original",
+   "nombre": "Crex schomburgkii",
+   "carril": "Rufirallus schomburgkii",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Richard Schomburgk",
+   "decision": "1848",
+   "resumen": {
+    "es": "Schomburgk le pone nombre científico. El ave venía de la Guayana Británica.",
+    "en": "Schomburgk gives it its scientific name. The bird came from British Guiana.",
+    "pt": "Schomburgk lhe dá nome científico. A ave vinha da Guiana Britânica."
+   },
+   "detalle": {
+    "es": "Se publicó como *Crex schomburgkii*. El lugar de origen es el que da AviList. Schomburgk la encontró siempre de a pares, y la compara con un gorrión por el tamaño. Le atribuye el nombre a Cabanis.",
+    "en": "It was published as *Crex schomburgkii*. The place of origin is the one given by AviList. Schomburgk always found it in pairs, and compares it with a sparrow in size. He credits the name to Cabanis.",
+    "pt": "Foi publicado como *Crex schomburgkii*. O lugar de origem é o dado pela AviList. Schomburgk a encontrou sempre em pares, e a compara com um pardal pelo tamanho. Atribui o nome a Cabanis."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Schomburgk 1848, Reisen in Britisch-Guiana 2: 245",
+     "u": "https://archive.org/details/reiseninbritisch02scho/page/n276/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1856",
+   "tipo": "genero",
+   "nombre": "Micropygia schomburgkii",
+   "carril": "Rufirallus schomburgkii",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1856",
+   "resumen": {
+    "es": "Bonaparte la pone en *Micropygia*.",
+    "en": "Bonaparte places it in *Micropygia*.",
+    "pt": "Bonaparte a coloca em *Micropygia*."
+   },
+   "detalle": {
+    "es": "Sharpe (1894) registra este uso. Puede haber usos anteriores que no revisamos. Bonaparte creó *Micropygia* ese año.",
+    "en": "Sharpe (1894) lists this use. There may be earlier uses that we have not checked. Bonaparte created *Micropygia* that year.",
+    "pt": "Sharpe (1894) registra este uso. Pode haver usos anteriores que não verificamos. Bonaparte criou *Micropygia* nesse ano."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entrada Thyrorhina schomburgki",
+      "en": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entry Thyrorhina schomburgki",
+      "pt": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, verbete Thyrorhina schomburgki"
+     },
+     "u": "https://archive.org/details/catalogueofbirds23brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1868",
+   "tipo": "genero",
+   "nombre": "Thyrorhina schomburgkii",
+   "carril": "Rufirallus schomburgkii",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Philip Lutley Sclater & Osbert Salvin",
+   "decision": "1868",
+   "resumen": {
+    "es": "Sclater y Salvin la ponen en *Thyrorhina*.",
+    "en": "Sclater and Salvin place it in *Thyrorhina*.",
+    "pt": "Sclater e Salvin a colocam em *Thyrorhina*."
+   },
+   "detalle": {
+    "es": "Hellmayr y Conover (1942) registran este uso. Puede haber usos anteriores que no revisamos. Sharpe los siguió en 1894.",
+    "en": "Hellmayr and Conover (1942) list this use. There may be earlier uses that we have not checked. Sharpe followed them in 1894.",
+    "pt": "Hellmayr e Conover (1942) registram este uso. Pode haver usos anteriores que não verificamos. Sharpe os seguiu em 1894."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Micropygia schomburgkii schomburgkii",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, entry Micropygia schomburgkii schomburgkii",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, verbete Micropygia schomburgkii schomburgkii"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entrada Thyrorhina schomburgki",
+      "en": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entry Thyrorhina schomburgki",
+      "pt": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, verbete Thyrorhina schomburgki"
+     },
+     "u": "https://archive.org/details/catalogueofbirds23brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1934",
+   "tipo": "genero",
+   "nombre": "Micropygia schomburgkii",
+   "carril": "Rufirallus schomburgkii",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1934",
+   "resumen": {
+    "es": "Peters la devuelve a *Micropygia*.",
+    "en": "Peters returns it to *Micropygia*.",
+    "pt": "Peters a devolve a *Micropygia*."
+   },
+   "detalle": {
+    "es": "En su catálogo figura como *Micropygia schomburgkii*. Puede haber usos anteriores que no revisamos.",
+    "en": "In his catalogue it appears as *Micropygia schomburgkii*. There may be earlier uses that we have not checked.",
+    "pt": "Em seu catálogo figura como *Micropygia schomburgkii*. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica el cambio.",
+    "en": "The catalogue does not explain the change.",
+    "pt": "O catálogo não explica a mudança."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1934, Check-list of Birds of the World, vol. 2, entrada Micropygia schomburgkii",
+      "en": "Peters 1934, Check-list of Birds of the World, vol. 2, entry Micropygia schomburgkii",
+      "pt": "Peters 1934, Check-list of Birds of the World, vol. 2, verbete Micropygia schomburgkii"
+     },
+     "u": "https://archive.org/details/checklistofbirds21934pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1977",
+   "tipo": "genero",
+   "nombre": "Coturnicops schomburgkii",
+   "carril": "Rufirallus schomburgkii",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "S. Dillon Ripley",
+   "decision": "1977",
+   "resumen": {
+    "es": "Ripley la pone en *Coturnicops*.",
+    "en": "Ripley places it in *Coturnicops*.",
+    "pt": "Ripley a coloca em *Coturnicops*."
+   },
+   "detalle": {
+    "es": "Lo cuenta el SACC, que la mantuvo en *Micropygia*.",
+    "en": "SACC reports this; the committee kept it in *Micropygia*.",
+    "pt": "O SACC conta isso; o comitê a manteve em *Micropygia*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la obra.",
+    "en": "We have not opened the work.",
+    "pt": "Não abrimos a obra."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, lista base, parte 4, notas sobre Rallidae",
+      "en": "SACC, baseline list, part 4, notes on Rallidae",
+      "pt": "SACC, lista base, parte 4, notas sobre Rallidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2023",
+   "tipo": "genero",
+   "nombre": "Rufirallus schomburgkii",
+   "carril": "Rufirallus schomburgkii",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": {
+    "es": "NACC, el comité de América del Norte y Central",
+    "en": "NACC, the committee for North and Central America",
+    "pt": "NACC, o comitê da América do Norte e Central"
+   },
+   "decision": "2023",
+   "entrada": {
+    "es": "eBird/Clements v2023, octubre de 2023. AviList v2025, junio de 2025",
+    "en": "eBird/Clements v2023, October 2023. AviList v2025, June 2025",
+    "pt": "eBird/Clements v2023, outubro de 2023. AviList v2025, junho de 2025"
+   },
+   "resumen": {
+    "es": "Pasa de *Micropygia* a *Rufirallus*, el género que tiene hoy.",
+    "en": "It moves from *Micropygia* to *Rufirallus*, its genus today.",
+    "pt": "Passa de *Micropygia* a *Rufirallus*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Clements cita al NACC (Chesser y otros, 2023). AviList lo trató en el caso 2025-1147.",
+    "en": "Clements cites NACC (Chesser and others, 2023). AviList dealt with it in case 2025-1147.",
+    "pt": "O Clements cita o NACC (Chesser e outros, 2023). A AviList o tratou no caso 2025-1147."
+   },
+   "motivo": {
+    "es": "AviList se basó en estudios de ADN sobre el parentesco de estas gallinetas.",
+    "en": "AviList relied on DNA studies of the relationships among these crakes.",
+    "pt": "A AviList se baseou em estudos de DNA sobre o parentesco destas sanãs."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Clements, correcciones de octubre de 2023",
+      "en": "Clements, corrections of October 2023",
+      "pt": "Clements, correções de outubro de 2023"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/october-2023/updates-and-corrections/",
+     "v": true
+    },
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Chesser et al. 2023",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

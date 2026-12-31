@@ -1,0 +1,181 @@
+{
+ "slug": "nyctiphrynus-ocellatus",
+ "nombre": "Nyctiphrynus ocellatus",
+ "comunes": {
+  "en": "Ocellated Poorwill",
+  "es": "Chotacabras ocelado",
+  "es_AR": "Atajacaminos Ocelado",
+  "es_BO": "Atajacaminos Ocelado",
+  "es_CR": "Chotacabras Ocelado",
+  "es_EC": "Chotacabras Ocelado",
+  "es_ES": "Chotacabras ocelado",
+  "es_HN": "Chotacabras Pintado",
+  "es_MX": "Chotacabras ocelado",
+  "es_PA": "Tapacamino Ocelado",
+  "es_PE": "Chotacabras Ocelado",
+  "es_PY": "Atajacaminos ocelado",
+  "es_UY": "Atajacaminos Ocelado",
+  "pt_BR": "bacurau-ocelado",
+  "pt_PT": "Bacurau-ocelado",
+  "fr": "Engoulevent ocellé",
+  "de": "Augennachtschwalbe"
+ },
+ "familia": "Caprimulgidae",
+ "imagen": "nyctiphrynus-ocellatus.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Nyctiphrynus ocellatus"
+ ],
+ "cambios": [
+  {
+   "anio": "1844",
+   "tipo": "original",
+   "nombre": "Caprimulgus ocellatus",
+   "carril": "Nyctiphrynus ocellatus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Johann Jakob von Tschudi",
+   "decision": "1844",
+   "resumen": {
+    "es": "Tschudi le pone nombre científico. El ave venía de Perú.",
+    "en": "Tschudi gives it its scientific name. The bird came from Peru.",
+    "pt": "Tschudi lhe dá nome científico. A ave vinha do Peru."
+   },
+   "detalle": {
+    "es": "Se publicó como *Caprimulgus ocellatus*. El lugar de origen es el que da AviList. La descripción está en latín.",
+    "en": "It was published as *Caprimulgus ocellatus*. The place of origin is the one given by AviList. The description is in Latin.",
+    "pt": "Foi publicado como *Caprimulgus ocellatus*. O lugar de origem é o dado pela AviList. A descrição está em latim."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Tschudi 1844, Archiv für Naturgeschichte 10: 268",
+     "u": "https://archive.org/details/archivfrnaturg1001berl/page/n275/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1869",
+   "tipo": "genero",
+   "nombre": "Nyctiphrynus ocellatus",
+   "carril": "Nyctiphrynus ocellatus",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "George Robert Gray",
+   "decision": "1869",
+   "resumen": {
+    "es": "Gray la pone en *Nyctiphrynus*.",
+    "en": "Gray places it in *Nyctiphrynus*.",
+    "pt": "Gray a coloca em *Nyctiphrynus*."
+   },
+   "detalle": {
+    "es": "Hartert (1892) registra este uso. Puede haber usos anteriores que no revisamos. Bonaparte había creado *Nyctiphrynus* en 1857.",
+    "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked. Bonaparte had created *Nyctiphrynus* in 1857.",
+    "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos. Bonaparte havia criado *Nyctiphrynus* em 1857."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Caprimulgus ocellatus",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Caprimulgus ocellatus",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Caprimulgus ocellatus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1892",
+   "tipo": "genero",
+   "nombre": "Caprimulgus ocellatus",
+   "carril": "Nyctiphrynus ocellatus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Ernst Hartert",
+   "decision": "1892",
+   "resumen": {
+    "es": "Hartert la devuelve a *Caprimulgus*.",
+    "en": "Hartert returns it to *Caprimulgus*.",
+    "pt": "Hartert a devolve a *Caprimulgus*."
+   },
+   "detalle": {
+    "es": "En su catálogo figura como *Caprimulgus ocellatus*. Puede haber usos anteriores que no revisamos.",
+    "en": "In his catalogue it appears as *Caprimulgus ocellatus*. There may be earlier uses that we have not checked.",
+    "pt": "Em seu catálogo figura como *Caprimulgus ocellatus*. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica el cambio.",
+    "en": "The catalogue does not explain the change.",
+    "pt": "O catálogo não explica a mudança."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Caprimulgus ocellatus",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Caprimulgus ocellatus",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Caprimulgus ocellatus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1918",
+   "tipo": "genero",
+   "nombre": "Nyctiphrynus ocellatus",
+   "carril": "Nyctiphrynus ocellatus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Barney Cory",
+   "decision": "1918",
+   "resumen": {
+    "es": "Cory la devuelve a *Nyctiphrynus*, el género que tiene hoy.",
+    "en": "Cory returns it to *Nyctiphrynus*, the genus it has today.",
+    "pt": "Cory a devolve a *Nyctiphrynus*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "En su catálogo figura como *Nyctiphrynus ocellatus*. Puede haber usos anteriores que no revisamos.",
+    "en": "In his catalogue it appears as *Nyctiphrynus ocellatus*. There may be earlier uses that we have not checked.",
+    "pt": "Em seu catálogo figura como *Nyctiphrynus ocellatus*. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica el cambio.",
+    "en": "The catalogue does not explain the change.",
+    "pt": "O catálogo não explica a mudança."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Nyctiphrynus ocellatus",
+      "en": "Cory 1918, Catalogue of Birds of the Americas, part II, no. 1, entry Nyctiphrynus ocellatus",
+      "pt": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, verbete Nyctiphrynus ocellatus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1321hell",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

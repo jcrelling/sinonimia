@@ -1,0 +1,219 @@
+{
+ "slug": "laterallus-exilis",
+ "nombre": "Laterallus exilis",
+ "comunes": {
+  "en": "Grey-breasted Crake",
+  "es": "Polluela pechigrís",
+  "es_AR": "Burrito Pecho Gris",
+  "es_BO": "Gallineta Pecho Gris",
+  "es_CR": "Polluela Pechigrís",
+  "es_EC": "Polluela Pechigrís",
+  "es_ES": "Polluela pechigrís",
+  "es_HN": "Rascón Pecho Gris",
+  "es_MX": "Polluela Pecho Gris",
+  "es_PA": "Polluela Pechigrís",
+  "es_PE": "Gallineta de Pecho Gris",
+  "es_PY": "Burrito pecho gris",
+  "es_UY": "Burrito Pecho Gris",
+  "es_VE": "Cotarita Cuellirrufa",
+  "pt_BR": "sanã-do-capim",
+  "pt_PT": "Sanã-do-capim",
+  "fr": "Râle grêle",
+  "de": "Amazonasralle"
+ },
+ "familia": "Rallidae",
+ "imagen": "laterallus-exilis.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Laterallus exilis"
+ ],
+ "cambios": [
+  {
+   "anio": "1831",
+   "tipo": "original",
+   "nombre": "Rallus exilis",
+   "carril": "Laterallus exilis",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Coenraad Jacob Temminck",
+   "decision": "1831",
+   "resumen": {
+    "es": "Temminck le pone nombre científico. El ave venía de Cayena.",
+    "en": "Temminck gives it its scientific name. The bird came from Cayenne.",
+    "pt": "Temminck lhe dá nome científico. A ave vinha de Caiena."
+   },
+   "detalle": {
+    "es": "Se publicó como *Rallus exilis*. El lugar de origen es el que da AviList. Temminck no indicó un lugar; Cayena se fijó después. Temminck la llama en francés «rascón delgado».",
+    "en": "It was published as *Rallus exilis*. The place of origin is the one given by AviList. Temminck gave no locality; Cayenne was fixed later. Temminck calls it in French “slender rail”.",
+    "pt": "Foi publicado como *Rallus exilis*. O lugar de origem é o dado pela AviList. Temminck não indicou um lugar; Caiena foi fixada depois. Temminck a chama em francês de “saracura delgada”."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Temminck 1831, Nouveau recueil de planches coloriées d'oiseaux, lám. 523",
+     "u": "https://archive.org/details/Nouveaurecueild5Temm/page/n512/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1856",
+   "tipo": "genero",
+   "nombre": "Laterirallus exilis",
+   "carril": "Laterallus exilis",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1856",
+   "resumen": {
+    "es": "Bonaparte la pone en *Laterirallus*.",
+    "en": "Bonaparte places it in *Laterirallus*.",
+    "pt": "Bonaparte a coloca em *Laterirallus*."
+   },
+   "detalle": {
+    "es": "Sharpe (1894) registra este uso. Puede haber usos anteriores que no revisamos. Es otra grafía del género *Laterallus*.",
+    "en": "Sharpe (1894) lists this use. There may be earlier uses that we have not checked. It is another spelling of the genus *Laterallus*.",
+    "pt": "Sharpe (1894) registra este uso. Pode haver usos anteriores que não verificamos. É outra grafia do gênero *Laterallus*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entrada Creciscus exilis",
+      "en": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entry Creciscus exilis",
+      "pt": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, verbete Creciscus exilis"
+     },
+     "u": "https://archive.org/details/catalogueofbirds23brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1865",
+   "tipo": "genero",
+   "nombre": "Porzana exilis",
+   "carril": "Laterallus exilis",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Hermann Schlegel",
+   "decision": "1865",
+   "resumen": {
+    "es": "Schlegel la pone en *Porzana*.",
+    "en": "Schlegel places it in *Porzana*.",
+    "pt": "Schlegel a coloca em *Porzana*."
+   },
+   "detalle": {
+    "es": "Hellmayr y Conover (1942) registran este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Hellmayr and Conover (1942) list this use. There may be earlier uses that we have not checked.",
+    "pt": "Hellmayr e Conover (1942) registram este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Laterallus exilis",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, entry Laterallus exilis",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, verbete Laterallus exilis"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1894",
+   "tipo": "genero",
+   "nombre": "Creciscus exilis",
+   "carril": "Laterallus exilis",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Richard Bowdler Sharpe",
+   "decision": "1894",
+   "resumen": {
+    "es": "Sharpe la pone en *Creciscus*.",
+    "en": "Sharpe places it in *Creciscus*.",
+    "pt": "Sharpe a coloca em *Creciscus*."
+   },
+   "detalle": {
+    "es": "En su catálogo figura como *Creciscus exilis*. Puede haber usos anteriores que no revisamos.",
+    "en": "In his catalogue it appears as *Creciscus exilis*. There may be earlier uses that we have not checked.",
+    "pt": "Em seu catálogo figura como *Creciscus exilis*. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica el cambio.",
+    "en": "The catalogue does not explain the change.",
+    "pt": "O catálogo não explica a mudança."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entrada Creciscus exilis",
+      "en": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entry Creciscus exilis",
+      "pt": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, verbete Creciscus exilis"
+     },
+     "u": "https://archive.org/details/catalogueofbirds23brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1934",
+   "tipo": "genero",
+   "nombre": "Laterallus exilis",
+   "carril": "Laterallus exilis",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1934",
+   "resumen": {
+    "es": "Peters la devuelve a *Laterallus*, el género que tiene hoy.",
+    "en": "Peters returns it to *Laterallus*, the genus it has today.",
+    "pt": "Peters a devolve a *Laterallus*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "En su catálogo figura como *Laterallus exilis*.",
+    "en": "In his catalogue it appears as *Laterallus exilis*.",
+    "pt": "Em seu catálogo figura como *Laterallus exilis*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Peters remite a un artículo suyo de 1932, que no abrimos.",
+    "en": "Peters refers to a 1932 paper of his, which we have not opened.",
+    "pt": "Peters remete a um artigo seu de 1932, que não abrimos."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1934, Check-list of Birds of the World, vol. 2, entrada Laterallus exilis",
+      "en": "Peters 1934, Check-list of Birds of the World, vol. 2, entry Laterallus exilis",
+      "pt": "Peters 1934, Check-list of Birds of the World, vol. 2, verbete Laterallus exilis"
+     },
+     "u": "https://archive.org/details/checklistofbirds21934pete",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

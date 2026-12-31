@@ -1,0 +1,277 @@
+{
+ "slug": "guira-guira",
+ "nombre": "Guira guira",
+ "otrosNombres": [
+  "Octopteryx guira",
+  "Guira cristata",
+  "Ptiloleptis guira"
+ ],
+ "comunes": {
+  "en": "Guira Cuckoo",
+  "es": "Pirincho",
+  "es_AR": "Pirincho",
+  "es_BO": "Serere",
+  "es_CL": "Pirincho",
+  "es_EC": "Cuclillo Guira",
+  "es_ES": "Pirincho",
+  "es_MX": "Pirincho",
+  "es_PE": "Cuclillo Guira",
+  "es_PY": "Piririta",
+  "es_UY": "Pirincho",
+  "pt_BR": "anu-branco",
+  "pt_PT": "Anu-branco",
+  "fr": "Guira cantara",
+  "de": "Guirakuckuck"
+ },
+ "familia": "Cuculidae",
+ "imagen": "guira-guira.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "G. guira",
+  "G. piririgua",
+  "Ptiloleptus",
+  "Crotophaga",
+  "Cuculus"
+ ],
+ "cambios": [
+  {
+   "anio": "1788",
+   "tipo": "original",
+   "nombre": "Cuculus guira",
+   "carril": "Cuculus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Johann Friedrich Gmelin",
+   "decision": "1788",
+   "resumen": {
+    "es": "Gmelin le pone nombre científico al cuclillo copetudo de Brasil que ya había descrito Brisson.",
+    "en": "Gmelin gives a scientific name to the crested cuckoo of Brazil that Brisson had already described.",
+    "pt": "Gmelin dá nome científico ao cuco topetudo do Brasil que Brisson já havia descrito."
+   },
+   "detalle": {
+    "es": "Azara lo describió en el Paraguay como «piririguá», el nombre que después usaron varios autores. Gmelin cita los nombres brasileños «Guira cantara» y «Guira acangatara» que daban autores anteriores.",
+    "en": "Azara described it from Paraguay as \"piririguá\", the name several authors later used. Gmelin cites the Brazilian names “Guira cantara” and “Guira acangatara” given by earlier authors.",
+    "pt": "Azara o descreveu no Paraguai como «piririguá», o nome que depois usaram vários autores. Gmelin cita os nomes brasileiros “Guira cantara” e “Guira acangatara” dados por autores anteriores."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "Shelley 1891, Catalogue of the Birds in the British Museum, vol. 19, p. 433-434",
+     "u": "https://archive.org/details/catalogueofbirds19brit",
+     "v": true
+    },
+    {
+     "t": "Peters 1940, Check-list of Birds of the World, vol. 4, p. 58",
+     "u": "https://archive.org/details/checklistofbirds41940pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Gmelin 1788, Systema Naturae, 13.ª ed., vol. 1, parte 1, p. 414",
+     "v": true,
+     "u": "https://archive.org/details/carolilinnesyst1linn/page/n429/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "1823",
+   "tipo": "genero",
+   "nombre": "Crotophaga piririgua",
+   "carril": "Crotophaga",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Louis Jean Pierre Vieillot",
+   "decision": "1823",
+   "resumen": {
+    "es": "Vieillot lo pone con los anós, en *Crotophaga*, y usa el nombre que había recogido Azara. No prosperó, pero son sus parientes más cercanos.",
+    "en": "Vieillot places it with the anis, in *Crotophaga*, and uses the name Azara had recorded. It did not catch on, but they are its closest relatives.",
+    "pt": "Vieillot o põe com os anus, em *Crotophaga*, e usa o nome que Azara havia registrado. Não prosperou, mas são seus parentes mais próximos."
+   },
+   "detalle": {
+    "es": "Shelley da ese nombre también en una obra de Vieillot de 1825. Los estudios de ADN de 2005 que cita el SACC confirmaron que *Guira* y *Crotophaga* son géneros hermanos.",
+    "en": "Shelley also gives that name in a work by Vieillot from 1825. The 2005 DNA studies cited by the SACC confirmed that *Guira* and *Crotophaga* are sister genera.",
+    "pt": "Shelley dá esse nome também em uma obra de Vieillot de 1825. Os estudos de DNA de 2005 citados pelo SACC confirmaram que *Guira* e *Crotophaga* são gêneros irmãos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la obra de Vieillot.",
+    "en": "We have not opened Vieillot's work.",
+    "pt": "Não abrimos a obra de Vieillot."
+   },
+   "docs": [
+    {
+     "t": "Shelley 1891, Catalogue of the Birds in the British Museum, vol. 19, p. 434",
+     "u": "https://archive.org/details/catalogueofbirds19brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre los cuclillos",
+      "en": "SACC, baseline list, part 2, notes on the cuckoos",
+      "pt": "SACC, lista base, parte 2, notas sobre os cucos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    },
+    {
+     "t": "Vieillot 1823, Tableau encyclopédique et méthodique, Ornithologie, p. 1356",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1837",
+   "tipo": "genero",
+   "nombre": "Ptiloleptus cristatus",
+   "carril": "Ptiloleptus",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "William Swainson",
+   "decision": "1837",
+   "resumen": {
+    "es": "Swainson le crea otro género y le cambia el nombre. Tampoco prosperó.",
+    "en": "Swainson creates another genus for it and changes its name. This did not catch on either.",
+    "pt": "Swainson lhe cria outro gênero e muda seu nome. Também não prosperou."
+   },
+   "detalle": {
+    "es": "Kaup también le había creado un género un año antes, *Octopteryx*. Ninguno de los dos hacía falta: Lesson ya había creado *Guira* en 1830. Burmeister usó *Ptiloleptis guira* en 1855.",
+    "en": "Kaup had also created a genus for it a year earlier, *Octopteryx*. Neither was needed: Lesson had already created *Guira* in 1830. Burmeister used *Ptiloleptis guira* in 1855.",
+    "pt": "Kaup também lhe havia criado um gênero um ano antes, *Octopteryx*. Nenhum dos dois era necessário: Lesson já havia criado *Guira* em 1830. Burmeister usou *Ptiloleptis guira* em 1855."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Swainson 1837 define el género por las alas muy largas y las plumas rígidas de cabeza y cuello, pero no explica por qué lo separa.",
+    "en": "Swainson 1837 defines the genus by its very long wings and the stiff feathers of the head and neck, but does not explain why it is separated.",
+    "pt": "Swainson 1837 define o gênero pelas asas muito longas e pelas penas rígidas da cabeça e do pescoço, mas não explica por que o separa."
+   },
+   "docs": [
+    {
+     "t": "Shelley 1891, Catalogue of the Birds in the British Museum, vol. 19, p. 433-434",
+     "u": "https://archive.org/details/catalogueofbirds19brit",
+     "v": true
+    },
+    {
+     "t": "Peters 1940, Check-list of Birds of the World, vol. 4, p. 58",
+     "u": "https://archive.org/details/checklistofbirds41940pete",
+     "v": true
+    },
+    {
+     "t": "Swainson 1837, On the Natural History and Classification of Birds, vol. 2, p. 323",
+     "v": true,
+     "u": "https://archive.org/details/onnaturalhistor2swai/page/n336/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "1841",
+   "tipo": "genero",
+   "nombre": "Guira piririgua",
+   "carril": "G. piririgua",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Hugh Edwin Strickland",
+   "decision": "1841",
+   "resumen": {
+    "es": "Strickland usa el género que Lesson había creado para esta ave, *Guira*, con el nombre que había recogido Azara.",
+    "en": "Strickland uses the genus Lesson had created for this bird, *Guira*, with the name Azara had recorded.",
+    "pt": "Strickland usa o gênero que Lesson havia criado para esta ave, *Guira*, com o nome que Azara havia registrado."
+   },
+   "detalle": {
+    "es": "Lo usaron, entre otros, Sclater y Salvin en 1873 y Sclater y Hudson en 1889, en su obra sobre la Argentina. A comienzos del siglo XX todavía aparecía en algunos trabajos.",
+    "en": "It was used by, among others, Sclater and Salvin in 1873 and Sclater and Hudson in 1889, in their work on Argentina. In the early 20th century it still appeared in some papers.",
+    "pt": "Foi usado, entre outros, por Sclater e Salvin em 1873 e Sclater e Hudson em 1889, em sua obra sobre a Argentina. No começo do século XX ainda aparecia em alguns trabalhos."
+   },
+   "motivo": {
+    "es": "Strickland pidió separarlo de los demás cucos porque tiene solo ocho plumas en la cola. Usó *Guira*, de Lesson, por ser anterior a *Octopteryx* y *Ptiloleptus*.",
+    "en": "Strickland asked for it to be separated from the other cuckoos because it has only eight tail feathers. He used Lesson's *Guira* because it was older than *Octopteryx* and *Ptiloleptus*.",
+    "pt": "Strickland pediu que fosse separado dos outros cucos porque tem apenas oito penas na cauda. Usou *Guira*, de Lesson, por ser anterior a *Octopteryx* e *Ptiloleptus*."
+   },
+   "docs": [
+    {
+     "t": "Shelley 1891, Catalogue of the Birds in the British Museum, vol. 19, p. 434",
+     "u": "https://archive.org/details/catalogueofbirds19brit",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1873, Nomenclator avium neotropicalium, p. 107",
+     "u": "https://archive.org/details/Nomenclatoraviu00n",
+     "v": true
+    },
+    {
+     "t": "Cory 1919, Catalogue of Birds of the Americas, parte 2, n.º 2",
+     "u": "https://archive.org/details/catalogueofbirds1322cory",
+     "v": true
+    },
+    {
+     "t": "Peters 1940, Check-list of Birds of the World, vol. 4, p. 58",
+     "u": "https://archive.org/details/checklistofbirds41940pete",
+     "v": true
+    },
+    {
+     "t": "Strickland 1841, Annals and Magazine of Natural History, p. 36",
+     "v": true,
+     "u": "https://archive.org/details/in.ernet.dli.2015.68535/page/n288/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "1891",
+   "tipo": "sinonimo",
+   "nombre": "Guira guira",
+   "carril": "G. guira",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "George Ernest Shelley",
+   "decision": "1891",
+   "resumen": {
+    "es": "El catálogo del Museo Británico vuelve al nombre de Gmelin y repite la palabra. Es el nombre que tiene hoy.",
+    "en": "The British Museum catalogue returns to Gmelin's name and repeats the word. It is the name used today.",
+    "pt": "O catálogo do Museu Britânico volta ao nome de Gmelin e repete a palavra. É o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "Es el uso más antiguo que registra Charles Cory en 1919. Peters lo mantuvo en 1940.",
+    "en": "It is the earliest use recorded by Charles Cory in 1919. Peters kept it in 1940.",
+    "pt": "É o uso mais antigo registrado por Charles Cory em 1919. Peters o manteve em 1940."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Shelley no explica el cambio.",
+    "en": "Shelley does not explain the change.",
+    "pt": "Shelley não explica a mudança."
+   },
+   "docs": [
+    {
+     "t": "Shelley 1891, Catalogue of the Birds in the British Museum, vol. 19, p. 433-434",
+     "u": "https://archive.org/details/catalogueofbirds19brit",
+     "v": true
+    },
+    {
+     "t": "Cory 1919, Catalogue of Birds of the Americas, parte 2, n.º 2",
+     "u": "https://archive.org/details/catalogueofbirds1322cory",
+     "v": true
+    },
+    {
+     "t": "Peters 1940, Check-list of Birds of the World, vol. 4, p. 58",
+     "u": "https://archive.org/details/checklistofbirds41940pete",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

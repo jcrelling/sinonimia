@@ -1,0 +1,418 @@
+{
+ "slug": "porphyrio-martinica",
+ "nombre": "Porphyrio martinica",
+ "comunes": {
+  "en": "Purple Gallinule",
+  "es": "Calamoncillo americano",
+  "es_AR": "Pollona Azul",
+  "es_BO": "Polla de Agua Azul",
+  "es_CL": "Tagüita purpúrea",
+  "es_CR": "Gallareta Morada",
+  "es_CU": "Gallareta Azul",
+  "es_DO": "Gallareta Azul",
+  "es_EC": "Gallareta Púrpura",
+  "es_ES": "Calamoncillo americano",
+  "es_HN": "Gallineta Púrpura",
+  "es_MX": "Gallineta Morada",
+  "es_PA": "Gallareta Morada",
+  "es_PE": "Polla de Agua Morada",
+  "es_PR": "Gallareta Azul",
+  "es_PY": "Polla azul",
+  "es_UY": "Polla Azul",
+  "es_VE": "Gallito Azul",
+  "pt_BR": "frango-d'água-azul",
+  "pt_PT": "Camão-americano",
+  "fr": "Talève violacée",
+  "de": "Zwergsultanshuhn",
+  "it": "Pollo sultano della Martinica"
+ },
+ "familia": "Rallidae",
+ "imagen": "porphyrio-martinica.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Porphyrio martinica"
+ ],
+ "cambios": [
+  {
+   "anio": "1766",
+   "tipo": "original",
+   "nombre": "Fulica martinica",
+   "carril": "Porphyrio martinica",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "Carl von Linné (Linneo)",
+    "en": "Carl Linnaeus",
+    "pt": "Carl von Linné (Lineu)"
+   },
+   "decision": "1766",
+   "resumen": {
+    "es": "Linneo le pone nombre científico. El ave venía de Martinica.",
+    "en": "Linnaeus gives it its scientific name. The bird came from Martinique.",
+    "pt": "Lineu lhe dá nome científico. A ave vinha da Martinica."
+   },
+   "detalle": {
+    "es": "Se publicó como *Fulica martinica*. El lugar de origen es el que da AviList. Linneo la conoció por Jacquin, que la había visto en los pantanos de Martinica.",
+    "en": "It was published as *Fulica martinica*. The place of origin is the one given by AviList. Linnaeus knew it through Jacquin, who had seen it in the marshes of Martinique.",
+    "pt": "Foi publicado como *Fulica martinica*. O lugar de origem é o dado pela AviList. Lineu a conheceu por Jacquin, que a havia visto nos pântanos da Martinica."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Linnaeus 1766, Systema Naturae, 12.ª ed., p. 259",
+     "u": "https://archive.org/details/systemanaturaepe01linn/page/n262/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1839",
+   "tipo": "genero",
+   "nombre": "Porphyrio martinica",
+   "carril": "Porphyrio martinica",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Alcide d'Orbigny",
+   "decision": "1839",
+   "resumen": {
+    "es": "D'Orbigny la pone en *Porphyrio*.",
+    "en": "D'Orbigny places it in *Porphyrio*.",
+    "pt": "D'Orbigny a coloca em *Porphyrio*."
+   },
+   "detalle": {
+    "es": "Sharpe (1894) registra este uso. Puede haber usos anteriores que no revisamos. D'Orbigny escribió *martinicus*.",
+    "en": "Sharpe (1894) lists this use. There may be earlier uses that we have not checked. D'Orbigny spelled it *martinicus*.",
+    "pt": "Sharpe (1894) registra este uso. Pode haver usos anteriores que não verificamos. D'Orbigny escreveu *martinicus*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entrada Porphyriola martinica",
+      "en": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entry Porphyriola martinica",
+      "pt": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, verbete Porphyriola martinica"
+     },
+     "u": "https://archive.org/details/catalogueofbirds23brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1894",
+   "tipo": "genero",
+   "nombre": "Porphyriola martinica",
+   "carril": "Porphyrio martinica",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Richard Bowdler Sharpe",
+   "decision": "1894",
+   "resumen": {
+    "es": "Sharpe la pone en *Porphyriola*.",
+    "en": "Sharpe places it in *Porphyriola*.",
+    "pt": "Sharpe a coloca em *Porphyriola*."
+   },
+   "detalle": {
+    "es": "En su catálogo figura como *Porphyriola martinica*. Puede haber usos anteriores que no revisamos.",
+    "en": "In his catalogue it appears as *Porphyriola martinica*. There may be earlier uses that we have not checked.",
+    "pt": "Em seu catálogo figura como *Porphyriola martinica*. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica el cambio.",
+    "en": "The catalogue does not explain the change.",
+    "pt": "O catálogo não explica a mudança."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entrada Porphyriola martinica",
+      "en": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entry Porphyriola martinica",
+      "pt": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, verbete Porphyriola martinica"
+     },
+     "u": "https://archive.org/details/catalogueofbirds23brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1931",
+   "tipo": "genero",
+   "nombre": "Ionornis martinica",
+   "carril": "Porphyrio martinica",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "American Ornithologists' Union",
+   "decision": "1931",
+   "resumen": {
+    "es": "La lista de América del Norte la tiene en *Ionornis*.",
+    "en": "The North American list has it in *Ionornis*.",
+    "pt": "A lista da América do Norte a tem em *Ionornis*."
+   },
+   "detalle": {
+    "es": "Lo cuenta el SACC. Otros autores ya usaban *Ionornis* en el siglo XIX.",
+    "en": "SACC reports this. Other authors already used *Ionornis* in the 19th century.",
+    "pt": "O SACC conta isso. Outros autores já usavam *Ionornis* no século XIX."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la obra.",
+    "en": "We have not opened the work.",
+    "pt": "Não abrimos a obra."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, lista base, parte 4, notas sobre Rallidae",
+      "en": "SACC, baseline list, part 4, notes on Rallidae",
+      "pt": "SACC, lista base, parte 4, notas sobre Rallidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Porphyrula martinica",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, entry Porphyrula martinica",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, verbete Porphyrula martinica"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1934",
+   "tipo": "genero",
+   "nombre": "Porphyrula martinica",
+   "carril": "Porphyrio martinica",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1934",
+   "resumen": {
+    "es": "Peters la pone en *Porphyrula*.",
+    "en": "Peters places it in *Porphyrula*.",
+    "pt": "Peters a coloca em *Porphyrula*."
+   },
+   "detalle": {
+    "es": "En su catálogo figura como *Porphyrula martinica*.",
+    "en": "In his catalogue it appears as *Porphyrula martinica*.",
+    "pt": "Em seu catálogo figura como *Porphyrula martinica*."
+   },
+   "motivo": {
+    "es": "Peters reúne en *Porphyrula* a esta especie y a otras dos parecidas, como había hecho Sharpe.",
+    "en": "Peters gathers this species and two similar ones in *Porphyrula*, as Sharpe had done.",
+    "pt": "Peters reúne em *Porphyrula* esta espécie e outras duas parecidas, como Sharpe havia feito."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1934, Check-list of Birds of the World, vol. 2, entrada Porphyrula martinica",
+      "en": "Peters 1934, Check-list of Birds of the World, vol. 2, entry Porphyrula martinica",
+      "pt": "Peters 1934, Check-list of Birds of the World, vol. 2, verbete Porphyrula martinica"
+     },
+     "u": "https://archive.org/details/checklistofbirds21934pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1973",
+   "tipo": "genero",
+   "nombre": "Porphyrio martinica",
+   "carril": "Porphyrio martinica",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Storrs Olson",
+   "decision": "1973",
+   "entrada": {
+    "es": "No encontramos la fecha en Clements",
+    "en": "We did not find the date in Clements",
+    "pt": "Não encontramos a data no Clements"
+   },
+   "resumen": {
+    "es": "Olson la devuelve a *Porphyrio*, el género que tiene hoy.",
+    "en": "Olson returns it to *Porphyrio*, its genus today.",
+    "pt": "Olson a devolve a *Porphyrio*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Lo cuenta el SACC en sus notas. El NACC lo adoptó en 2002, según el mismo comité.",
+    "en": "SACC reports this in its notes. NACC adopted it in 2002, according to the same committee.",
+    "pt": "O SACC conta isso em suas notas. O NACC o adotou em 2002, segundo o mesmo comitê."
+   },
+   "motivo": {
+    "es": "Olson vio que *Porphyrula* se distingue de *Porphyrio* solo por el tamaño menor, el pico menos macizo y la narina más ovalada, y que comparten rasgos especiales, sobre todo en las patas.",
+    "en": "Olson saw that *Porphyrula* differs from *Porphyrio* only in its smaller size, less massive bill and more oval nostril, and that the two share special traits, above all in the legs.",
+    "pt": "Olson viu que *Porphyrula* se distingue de *Porphyrio* apenas pelo tamanho menor, pelo bico menos maciço e pela narina mais oval, e que compartilham traços especiais, sobretudo nas pernas."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, lista base, parte 4, notas sobre Rallidae",
+      "en": "SACC, baseline list, part 4, notes on Rallidae",
+      "pt": "SACC, lista base, parte 4, notas sobre Rallidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+     "v": true
+    },
+    {
+     "t": "Olson 1973, The Wilson Bulletin 85: 381-416",
+     "v": true,
+     "u": "https://archive.org/details/wilsonbulletin8519wils/page/n438/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "2011",
+   "tipo": "sinonimo",
+   "nombre": "Porphyrio martinicus",
+   "carril": "Porphyrio martinica",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Normand David & Michel Gosselin",
+   "decision": {
+    "es": "2011",
+    "en": "2011",
+    "pt": "2011"
+   },
+   "entrada": {
+    "es": "Clements, septiembre de 2012",
+    "en": "Clements, September 2012",
+    "pt": "Clements, setembro de 2012"
+   },
+   "resumen": {
+    "es": "El nombre se escribe *martinicus*, para que concuerde con el género.",
+    "en": "The name is spelled *martinicus*, to agree with the genus.",
+    "pt": "O nome passa a ser escrito *martinicus*, para concordar com o gênero."
+   },
+   "detalle": {
+    "es": "Clements lo adoptó y los cita. El SACC también aceptó esa grafía por un tiempo.",
+    "en": "Clements adopted it and cites them. SACC also accepted that spelling for a time.",
+    "pt": "O Clements o adotou e os cita. O SACC também aceitou essa grafia por um tempo."
+   },
+   "motivo": {
+    "es": "Lo tomaron como un adjetivo, y *Porphyrio* es masculino.",
+    "en": "They took it as an adjective, and *Porphyrio* is masculine.",
+    "pt": "Tomaram-no como um adjetivo, e *Porphyrio* é masculino."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Clements, correcciones de septiembre de 2012",
+      "en": "Clements, corrections of September 2012",
+      "pt": "Clements, correções de setembro de 2012"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/sep12overview/sept12/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 4, notas sobre Rallidae",
+      "en": "SACC, baseline list, part 4, notes on Rallidae",
+      "pt": "SACC, lista base, parte 4, notas sobre Rallidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 725",
+      "en": "SACC, proposal 725",
+      "pt": "SACC, proposta 725"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop725.htm",
+     "v": true
+    },
+    {
+     "t": "David & Gosselin 2011, Bulletin of the British Ornithologists' Club 131: 103-115",
+     "v": true,
+     "u": "https://archive.org/details/biostor-246876/page/n8/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "2016",
+   "tipo": "sinonimo",
+   "nombre": "Porphyrio martinica",
+   "carril": "Porphyrio martinica",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "SACC",
+   "decision": {
+    "es": "2 de noviembre de 2016",
+    "en": "2 November 2016",
+    "pt": "2 de novembro de 2016"
+   },
+   "entrada": {
+    "es": "eBird/Clements v2017, agosto de 2017",
+    "en": "eBird/Clements v2017, August 2017",
+    "pt": "eBird/Clements v2017, agosto de 2017"
+   },
+   "resumen": {
+    "es": "Vuelve a escribirse *martinica*, como lo hizo Linneo.",
+    "en": "It is again spelled *martinica*, as Linnaeus did.",
+    "pt": "Volta a ser escrito *martinica*, como fez Lineu."
+   },
+   "detalle": {
+    "es": "Es la propuesta 725 del SACC. Clements cita también a Schodde y Bock (2016).",
+    "en": "This is SACC proposal 725. Clements also cites Schodde and Bock (2016).",
+    "pt": "É a proposta 725 do SACC. O Clements cita também Schodde e Bock (2016)."
+   },
+   "motivo": {
+    "es": "Schodde y Bock sostienen que *martinica* no es un adjetivo y por eso no cambia con el género.",
+    "en": "Schodde and Bock argue that *martinica* is not an adjective, so it does not change with the genus.",
+    "pt": "Schodde e Bock sustentam que *martinica* não é um adjetivo e por isso não muda com o gênero."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 725",
+      "en": "SACC, proposal 725",
+      "pt": "SACC, proposta 725"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop725.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista de propuestas con su resultado",
+      "en": "SACC, list of proposals with their outcome",
+      "pt": "SACC, lista de propostas com seu resultado"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de agosto de 2017",
+      "en": "Clements, corrections of August 2017",
+      "pt": "Clements, correções de agosto de 2017"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/august-2017/updates-corrections-august-2017/",
+     "v": true
+    },
+    {
+     "t": "Schodde & Bock 2016",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

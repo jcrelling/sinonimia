@@ -1,0 +1,428 @@
+{
+ "slug": "systellura-longirostris",
+ "nombre": "Systellura longirostris",
+ "comunes": {
+  "en": "Band-winged Nightjar",
+  "es": "Chotacabras ñañarca grande",
+  "es_AR": "Atajacaminos Ñañarca",
+  "es_BO": "Atajacaminos Ala Bandeada",
+  "es_CL": "Gallina ciega común",
+  "es_EC": "Chotacabras Alifajeado",
+  "es_ES": "Chotacabras ñañarca grande",
+  "es_MX": "Chotacabras ñañarca grande",
+  "es_PE": "Chotacabras de Ala Bandeada",
+  "es_PY": "Atajacaminos ñañarca",
+  "es_UY": "Dormilón Patagónico",
+  "es_VE": "Aguaitacamino Serrano",
+  "pt_BR": "bacurau-da-telha/de-roraima",
+  "pt_PT": "Bacurau-do-telhado",
+  "fr": "Engoulevent à miroir",
+  "de": "Breitspiegel-Nachtschwalbe"
+ },
+ "familia": "Caprimulgidae",
+ "imagen": "systellura-longirostris.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Systellura longirostris"
+ ],
+ "cambios": [
+  {
+   "anio": "1825",
+   "tipo": "original",
+   "nombre": "Caprimulgus longirostris",
+   "carril": "Systellura longirostris",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1825",
+   "resumen": {
+    "es": "Bonaparte le pone nombre científico. El ave venía de América del Sur.",
+    "en": "Bonaparte gives it its scientific name. The bird came from South America.",
+    "pt": "Bonaparte lhe dá nome científico. A ave vinha da América do Sul."
+   },
+   "detalle": {
+    "es": "Se publicó como *Caprimulgus longirostris*. El lugar de origen es el que da AviList. Bonaparte la propuso con dudas: la comparó con *Caprimulgus semitorquatus*, de Gmelin, y le pareció imposible que fueran la misma especie.",
+    "en": "It was published as *Caprimulgus longirostris*. The place of origin is the one given by AviList. Bonaparte proposed it with some doubt: he compared it with Gmelin's *Caprimulgus semitorquatus* and thought they could not be the same species.",
+    "pt": "Foi publicado como *Caprimulgus longirostris*. O lugar de origem é o dado pela AviList. Bonaparte a propôs com dúvidas: comparou-a com *Caprimulgus semitorquatus*, de Gmelin, e lhe pareceu impossível que fossem a mesma espécie."
+   },
+   "motivo": {
+    "es": "Bonaparte eligió el nombre por el largo del pico.",
+    "en": "Bonaparte chose the name because of the length of the bill.",
+    "pt": "Bonaparte escolheu o nome pelo comprimento do bico."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Bonaparte 1825, Journal of the Academy of Natural Sciences of Philadelphia 4: 384",
+     "u": "https://archive.org/details/journalofacademy04acaduoft/page/n397/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1837",
+   "tipo": "sinonimo",
+   "nombre": "Caprimulgus bifasciatus",
+   "carril": "Systellura longirostris",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "John Gould",
+   "decision": "1837",
+   "resumen": {
+    "es": "Gould usa otro nombre para esta ave: *Caprimulgus bifasciatus*.",
+    "en": "Gould uses another name for this bird: *Caprimulgus bifasciatus*.",
+    "pt": "Gould usa outro nome para esta ave: *Caprimulgus bifasciatus*."
+   },
+   "detalle": {
+    "es": "Hartert (1892) lo pone entre los nombres de esta especie.",
+    "en": "Hartert (1892) places it among the names of this species.",
+    "pt": "Hartert (1892) o põe entre os nomes desta espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Stenopsis longirostris",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Stenopsis longirostris",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Stenopsis longirostris"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1850",
+   "tipo": "genero",
+   "nombre": "Antrostomus longirostris",
+   "carril": "Systellura longirostris",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1850",
+   "resumen": {
+    "es": "Bonaparte la pone en *Antrostomus*.",
+    "en": "Bonaparte places it in *Antrostomus*.",
+    "pt": "Bonaparte a coloca em *Antrostomus*."
+   },
+   "detalle": {
+    "es": "Hartert (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Stenopsis longirostris",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Stenopsis longirostris",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Stenopsis longirostris"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1851",
+   "tipo": "genero",
+   "nombre": "Stenopsis longirostris",
+   "carril": "Systellura longirostris",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "John Cassin",
+   "decision": "1851",
+   "resumen": {
+    "es": "Cassin la pone en *Stenopsis*.",
+    "en": "Cassin places it in *Stenopsis*.",
+    "pt": "Cassin a coloca em *Stenopsis*."
+   },
+   "detalle": {
+    "es": "Hartert (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Stenopsis longirostris",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Stenopsis longirostris",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Stenopsis longirostris"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1918",
+   "tipo": "genero",
+   "nombre": "Thermochalcis longirostris",
+   "carril": "Systellura longirostris",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Barney Cory",
+   "decision": "1918",
+   "resumen": {
+    "es": "Cory la pone en *Thermochalcis*.",
+    "en": "Cory places it in *Thermochalcis*.",
+    "pt": "Cory a coloca em *Thermochalcis*."
+   },
+   "detalle": {
+    "es": "En su catálogo figura como *Thermochalcis longirostris*. Puede haber usos anteriores que no revisamos.",
+    "en": "In his catalogue it appears as *Thermochalcis longirostris*. There may be earlier uses that we have not checked.",
+    "pt": "Em seu catálogo figura como *Thermochalcis longirostris*. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica el cambio.",
+    "en": "The catalogue does not explain the change.",
+    "pt": "O catálogo não explica a mudança."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Thermochalcis longirostris longirostris",
+      "en": "Cory 1918, Catalogue of Birds of the Americas, part II, no. 1, entry Thermochalcis longirostris longirostris",
+      "pt": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, verbete Thermochalcis longirostris longirostris"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1321hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1940",
+   "tipo": "genero",
+   "nombre": "Caprimulgus longirostris",
+   "carril": "Systellura longirostris",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1940",
+   "resumen": {
+    "es": "Peters la devuelve a *Caprimulgus*.",
+    "en": "Peters returns it to *Caprimulgus*.",
+    "pt": "Peters a devolve a *Caprimulgus*."
+   },
+   "detalle": {
+    "es": "En su catálogo figura como *Caprimulgus longirostris*. Puede haber usos anteriores que no revisamos.",
+    "en": "In his catalogue it appears as *Caprimulgus longirostris*. There may be earlier uses that we have not checked.",
+    "pt": "Em seu catálogo figura como *Caprimulgus longirostris*. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica el cambio.",
+    "en": "The catalogue does not explain the change.",
+    "pt": "O catálogo não explica a mudança."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1940, Check-list of Birds of the World, vol. 4, entrada Caprimulgus longirostris longirostris",
+      "en": "Peters 1940, Check-list of Birds of the World, vol. 4, entry Caprimulgus longirostris longirostris",
+      "pt": "Peters 1940, Check-list of Birds of the World, vol. 4, verbete Caprimulgus longirostris longirostris"
+     },
+     "u": "https://archive.org/details/checklistofbirds41940pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1940",
+   "tipo": "lump",
+   "nombre": "Caprimulgus longirostris",
+   "carril": "Systellura longirostris",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1940",
+   "hermanas": [
+    "Thermochalcis decussata",
+    "Systellura ruficervix"
+   ],
+   "resumen": {
+    "es": "Peters le une dos formas que Cory contaba como especies: *decussatus* y *ruficervix*.",
+    "en": "Peters merges into it two forms that Cory counted as species: *decussatus* and *ruficervix*.",
+    "pt": "Peters une a ela duas formas que Cory contava como espécies: *decussatus* e *ruficervix*."
+   },
+   "detalle": {
+    "es": "Quedan como subespecies.",
+    "en": "They become subspecies.",
+    "pt": "Ficam como subespécies."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica la unión.",
+    "en": "The catalogue does not explain the merger.",
+    "pt": "O catálogo não explica a união."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1940, Check-list of Birds of the World, vol. 4, entrada Caprimulgus longirostris",
+      "en": "Peters 1940, Check-list of Birds of the World, vol. 4, entry Caprimulgus longirostris",
+      "pt": "Peters 1940, Check-list of Birds of the World, vol. 4, verbete Caprimulgus longirostris"
+     },
+     "u": "https://archive.org/details/checklistofbirds41940pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2012",
+   "tipo": "genero",
+   "nombre": "Systellura longirostris",
+   "carril": "Systellura longirostris",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "SACC",
+   "decision": {
+    "es": "7 de diciembre de 2012",
+    "en": "7 December 2012",
+    "pt": "7 de dezembro de 2012"
+   },
+   "entrada": {
+    "es": "eBird/Clements, agosto de 2013",
+    "en": "eBird/Clements, August 2013",
+    "pt": "eBird/Clements, agosto de 2013"
+   },
+   "resumen": {
+    "es": "El gran género *Caprimulgus* se divide y esta especie pasa a *Systellura*, el que tiene hoy.",
+    "en": "The large genus *Caprimulgus* is divided and this species moves to *Systellura*, its genus today.",
+    "pt": "O grande gênero *Caprimulgus* é dividido e esta espécie passa a *Systellura*, o que tem hoje."
+   },
+   "detalle": {
+    "es": "Es la propuesta 522 del SACC. Clements la incorporó en agosto de 2013. Ridgway había creado *Systellura* en 1912.",
+    "en": "This is SACC proposal 522. Clements adopted it in August 2013. Ridgway had created *Systellura* in 1912.",
+    "pt": "É a proposta 522 do SACC. O Clements a incorporou em agosto de 2013. Ridgway havia criado *Systellura* em 1912."
+   },
+   "motivo": {
+    "es": "El ADN mostró que las especies reunidas en *Caprimulgus* no formaban un solo grupo.",
+    "en": "DNA showed that the species gathered in *Caprimulgus* did not form a single group.",
+    "pt": "O DNA mostrou que as espécies reunidas em *Caprimulgus* não formavam um único grupo."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 522",
+      "en": "SACC, proposal 522",
+      "pt": "SACC, proposta 522"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop522.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista de propuestas con su resultado",
+      "en": "SACC, list of proposals with their outcome",
+      "pt": "SACC, lista de propostas com seu resultado"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de agosto de 2013",
+      "en": "Clements, corrections of August 2013",
+      "pt": "Clements, correções de agosto de 2013"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/overview-august-2013/updates-and-corrections-august-2013/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2016",
+   "tipo": "split",
+   "nombre": "Systellura longirostris",
+   "carril": "Systellura longirostris",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "SACC",
+   "decision": {
+    "es": "15 de julio de 2016",
+    "en": "15 July 2016",
+    "pt": "15 de julho de 2016"
+   },
+   "entrada": {
+    "es": "eBird/Clements v2016, agosto de 2016",
+    "en": "eBird/Clements v2016, August 2016",
+    "pt": "eBird/Clements v2016, agosto de 2016"
+   },
+   "hermanas": [
+    "Systellura decussata"
+   ],
+   "hermanasHoy": [
+    "Quechuavis decussata"
+   ],
+   "resumen": {
+    "es": "El ave de la costa de Perú y Chile vuelve a ser otra especie, *Systellura decussata*.",
+    "en": "The bird of the coast of Peru and Chile is again another species, *Systellura decussata*.",
+    "pt": "A ave da costa do Peru e do Chile volta a ser outra espécie, *Systellura decussata*."
+   },
+   "detalle": {
+    "es": "Es la parte A de la propuesta 677. La parte B, que pedía separar también a *ruficervix* y *roraimae*, no fue aprobada.",
+    "en": "This is part A of proposal 677. Part B, which asked to separate *ruficervix* and *roraimae* as well, did not pass.",
+    "pt": "É a parte A da proposta 677. A parte B, que pedia separar também *ruficervix* e *roraimae*, não foi aprovada."
+   },
+   "motivo": {
+    "es": "Su voz es distinta y, según el ADN, no son parientes cercanas.",
+    "en": "Their voices are different and, according to DNA, they are not close relatives.",
+    "pt": "Suas vozes são diferentes e, segundo o DNA, não são parentes próximas."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 677",
+      "en": "SACC, proposal 677",
+      "pt": "SACC, proposta 677"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop677.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista de propuestas con su resultado",
+      "en": "SACC, list of proposals with their outcome",
+      "pt": "SACC, lista de propostas com seu resultado"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de agosto de 2016",
+      "en": "Clements, corrections of August 2016",
+      "pt": "Clements, correções de agosto de 2016"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/overview-august-2016/updates-corrections-august-2016/",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

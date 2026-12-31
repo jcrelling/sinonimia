@@ -1,0 +1,320 @@
+{
+ "slug": "claravis-pretiosa",
+ "nombre": "Claravis pretiosa",
+ "otrosNombres": [
+  "Peristera ustulata"
+ ],
+ "comunes": {
+  "en": "Blue Ground Dove",
+  "es": "Tortolita azulada",
+  "es_AR": "Palomita Azulada",
+  "es_BO": "Tortolita Azul",
+  "es_CR": "Tortolita Azulada",
+  "es_EC": "Tortolita Azul",
+  "es_ES": "Tortolita azulada",
+  "es_HN": "Turquita Azul",
+  "es_MX": "Tórtola Azul",
+  "es_PA": "Tortolita Azul",
+  "es_PE": "Tortolita Azul",
+  "es_PY": "Palomita azulada",
+  "es_UY": "Palomita Azulada",
+  "es_VE": "Palomita Azul",
+  "pt_BR": "pararu-azul",
+  "pt_PT": "Pararu-azul",
+  "fr": "Colombe bleutée",
+  "de": "Schmucktäubchen"
+ },
+ "familia": "Columbidae",
+ "imagen": "claravis-pretiosa.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Claravis",
+  "P. pretiosa",
+  "P. cinerea",
+  "Columba"
+ ],
+ "cambios": [
+  {
+   "anio": "1811",
+   "tipo": "original",
+   "nombre": "Columba cinerea",
+   "carril": "Columba",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Coenraad Jacob Temminck",
+   "decision": "1811",
+   "resumen": {
+    "es": "Temminck la describe con un macho de Brasil. El nombre quiere decir de color ceniza.",
+    "en": "Temminck describes it from a male from Brazil. The name means ash-colored.",
+    "pt": "Temminck a descreve com um macho do Brasil. O nome quer dizer cor de cinza."
+   },
+   "detalle": {
+    "es": "El nombre ya estaba ocupado: Scopoli se lo había dado a otra paloma en 1786. Lichtenstein creyó que la hembra, que es parda, era otra especie, y la llamó *ustulata*.",
+    "en": "The name was already taken: Scopoli had given it to another pigeon in 1786. Lichtenstein thought the female, which is brown, was another species, and called it *ustulata*.",
+    "pt": "O nome já estava ocupado: Scopoli o havia dado a outra pomba em 1786. Lichtenstein achou que a fêmea, que é parda, era outra espécie, e a chamou de *ustulata*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 554",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 554",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 554"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Bonaparte 1855, Comptes rendus de l'Académie des sciences 40, p. 99",
+     "u": "https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1855-01-15_40_3",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Temminck & Knip, Les Pigeons, vol. 1, p. 126, lám. 58",
+     "v": true,
+     "u": "https://archive.org/details/pigeonsparmadam1knip/page/n205/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "1827",
+   "tipo": "genero",
+   "nombre": "Peristera cinerea",
+   "carril": "P. cinerea",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "William Swainson",
+   "decision": "1827",
+   "resumen": {
+    "es": "Swainson crea para ella el género *Peristera*, que quiere decir paloma en griego.",
+    "en": "Swainson creates for it the genus *Peristera*, which means dove in Greek.",
+    "pt": "Swainson cria para ela o gênero *Peristera*, que quer dizer pomba em grego."
+   },
+   "detalle": {
+    "es": "Se usó durante el resto del siglo XIX, por ejemplo en Bonaparte, Sclater y Salvin y Salvadori. Bonaparte dejó en él solo a esta y a *geoffroyi*, otra especie de Brasil.",
+    "en": "It was used for the rest of the 19th century, for instance by Bonaparte, Sclater and Salvin, and Salvadori. Bonaparte left in it only this one and *geoffroyi*, another species of Brazil.",
+    "pt": "Foi usado durante o resto do século XIX, por exemplo em Bonaparte, Sclater e Salvin e Salvadori. Bonaparte deixou nele só esta e *geoffroyi*, outra espécie do Brasil."
+   },
+   "motivo": {
+    "es": "Swainson creó *Peristera* con esta especie como modelo y la definió por el pico fino, la primera pluma del ala corta y afinada de golpe y las patas fuertes y sin plumas.",
+    "en": "Swainson created *Peristera* with this species as its model and defined it by the slender bill, the short and abruptly narrowed first wing feather, and the strong, unfeathered legs.",
+    "pt": "Swainson criou *Peristera* com esta espécie como modelo e a definiu pelo bico fino, pela primeira pena da asa curta e afinada de repente e pelas pernas fortes e sem penas."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 553-554",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 553-554",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 553-554"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Bonaparte 1855, Comptes rendus de l'Académie des sciences 40, p. 98-99",
+     "u": "https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1855-01-15_40_3",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1873, Nomenclator avium neotropicalium, p. 133",
+     "u": "https://archive.org/details/Nomenclatoraviu00n",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 491-492",
+     "u": "https://archive.org/details/catalogueofbirds21brit",
+     "v": true
+    },
+    {
+     "t": "Swainson 1827, Zoological Journal 3, p. 360",
+     "v": true,
+     "u": "https://archive.org/details/zoologicaljourna03lond/page/n407/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "1886",
+   "tipo": "sinonimo",
+   "nombre": "Peristera pretiosa",
+   "carril": "P. pretiosa",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Fernando Ferrari-Pérez",
+   "decision": "1886",
+   "resumen": {
+    "es": "Ferrari-Pérez le pone un nombre nuevo a la especie, *pretiosa*. Es el que quedó.",
+    "en": "Ferrari-Pérez gives the species a new name, *pretiosa*. It is the one that remained.",
+    "pt": "Ferrari-Pérez dá um nome novo à espécie, *pretiosa*. É o que ficou."
+   },
+   "detalle": {
+    "es": "Lo publicó con un ejemplar de Jalapa, en Veracruz. *Pretiosa* quiere decir preciosa.",
+    "en": "He published it from a specimen from Jalapa, in Veracruz. *Pretiosa* means precious.",
+    "pt": "Publicou-o com um exemplar de Jalapa, em Veracruz. *Pretiosa* quer dizer preciosa."
+   },
+   "motivo": {
+    "es": "El nombre de Temminck estaba ocupado desde 1786 por una paloma que había descrito Scopoli.",
+    "en": "Temminck's name had been taken since 1786 by a pigeon described by Scopoli.",
+    "pt": "O nome de Temminck estava ocupado desde 1786 por uma pomba descrita por Scopoli."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 554",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 554",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 554"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 492",
+     "u": "https://archive.org/details/catalogueofbirds21brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Ferrari-Pérez 1886, Proceedings of the United States National Museum 9, p. 175",
+     "v": true,
+     "u": "https://archive.org/details/proceedingsofuni91886unit/page/n188/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "1899",
+   "tipo": "genero",
+   "nombre": "Claravis pretiosa",
+   "carril": "Claravis",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Harry Church Oberholser",
+   "decision": "1899",
+   "resumen": {
+    "es": "También hay que cambiarle el nombre al género: *Peristera* pasa a ser *Claravis*. Es el que tiene hoy.",
+    "en": "The genus also has to be renamed: *Peristera* becomes *Claravis*. It is the name used today.",
+    "pt": "Também é preciso mudar o nome do gênero: *Peristera* passa a ser *Claravis*. É o que tem hoje."
+   },
+   "detalle": {
+    "es": "Goodwin revisó el género en 1959 y lo mantuvo, aunque con dudas: le parecía que el tamaño y la diferencia entre macho y hembra apenas alcanzaban para separarlo.",
+    "en": "Goodwin reviewed the genus in 1959 and kept it, though with doubts: he thought its size and the difference between male and female were barely enough to separate it.",
+    "pt": "Goodwin revisou o gênero em 1959 e o manteve, embora com dúvidas: achava que o tamanho e a diferença entre macho e fêmea mal bastavam para separá-lo."
+   },
+   "motivo": {
+    "es": "El nombre *Peristera* estaba ocupado: Rafinesque lo había usado en 1815, antes que Swainson.",
+    "en": "The name *Peristera* was taken: Rafinesque had used it in 1815, before Swainson.",
+    "pt": "O nome *Peristera* estava ocupado: Rafinesque o havia usado em 1815, antes de Swainson."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 553-554",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 553-554",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 553-554"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 109-110",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": "Goodwin 1959, The Auk 76, p. 510-516",
+     "u": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=17759&context=auk",
+     "v": true
+    },
+    {
+     "t": "Oberholser 1899, Proceedings of the Academy of Natural Sciences of Philadelphia 51, p. 203",
+     "v": true,
+     "u": "https://archive.org/details/proceedingsofaca51acad/page/n212/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "2018",
+   "tipo": "revision",
+   "nombre": "Claravis pretiosa",
+   "carril": "Claravis",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": {
+    "es": "George Sangster, Andrew Sweet y Kevin Johnson",
+    "en": "George Sangster, Andrew Sweet and Kevin Johnson",
+    "pt": "George Sangster, Andrew Sweet e Kevin Johnson"
+   },
+   "decision": "2018",
+   "entrada": {
+    "es": "eBird/Clements v2019, agosto de 2019",
+    "en": "eBird/Clements v2019, August 2019",
+    "pt": "eBird/Clements v2019, agosto de 2019"
+   },
+   "resumen": {
+    "es": "Las otras dos especies de *Claravis* pasan a un género nuevo, *Paraclaravis*. Esta queda sola y su nombre no cambia.",
+    "en": "The other two species of *Claravis* move to a new genus, *Paraclaravis*. This one is left alone and its name does not change.",
+    "pt": "As outras duas espécies de *Claravis* passam a um gênero novo, *Paraclaravis*. Esta fica sozinha e seu nome não muda."
+   },
+   "detalle": {
+    "es": "Las que se fueron son *mondetoura* y *geoffroyi*. Los comités de América del Norte y de Sudamérica aprobaron el género nuevo.",
+    "en": "The ones that left are *mondetoura* and *geoffroyi*. The North American and South American committees approved the new genus.",
+    "pt": "As que saíram são *mondetoura* e *geoffroyi*. Os comitês da América do Norte e da América do Sul aprovaram o gênero novo."
+   },
+   "motivo": {
+    "es": "Los estudios de ADN mostraron que las tres no formaban un grupo propio: *pretiosa* no era pariente cercana de las otras dos.",
+    "en": "DNA studies showed that the three did not form a group of their own: *pretiosa* was not a close relative of the other two.",
+    "pt": "Os estudos de DNA mostraram que as três não formavam um grupo próprio: *pretiosa* não era parente próxima das outras duas."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Clements, correcciones de agosto de 2019",
+      "en": "Clements, corrections of August 2019",
+      "pt": "Clements, correções de agosto de 2019"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/overview-august-2019/updates-corrections-august-2019/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre las palomas",
+      "en": "SACC, baseline list, part 2, notes on the pigeons and doves",
+      "pt": "SACC, lista base, parte 2, notas sobre as pombas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    },
+    {
+     "t": "Sangster et al. 2018, Zootaxa 4461: 134-140",
+     "u": "https://doi.org/10.11646/zootaxa.4461.1.10",
+     "v": false
+    },
+    {
+     "t": "Sweet et al. 2017, Journal of Avian Biology 48: 459-464",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

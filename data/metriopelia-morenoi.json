@@ -1,0 +1,138 @@
+{
+  "slug": "metriopelia-morenoi",
+  "nombre": "Metriopelia morenoi",
+  "comunes": {
+    "en": "Moreno's Ground Dove",
+    "es": "Palomita de Moreno",
+    "es_AR": "Palomita Ojo Desnudo",
+    "es_BO": "Palomita Ojo Desnudo",
+    "es_EC": "Palomita Ojo Desnudo",
+    "es_ES": "Palomita de Moreno",
+    "es_MX": "Palomita de Moreno",
+    "es_PY": "Palomita de Moreno",
+    "es_UY": "Palomita Ojo Desnudo",
+    "fr": "Colombe de Moreno",
+    "de": "Morenotäubchen"
+  },
+  "familia": "Columbidae",
+  "imagen": "metriopelia-morenoi.webp",
+  "aprobada": false,
+  "vigencia": "v2026",
+  "carriles": [
+    "Metriopelia",
+    "Gymnopelia"
+  ],
+  "cambios": [
+    {
+      "anio": "1902",
+      "tipo": "original",
+      "nombre": "Gymnopelia morenoi",
+      "carril": "Gymnopelia",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Richard Bowdler Sharpe",
+      "decision": "1902",
+      "resumen": {
+        "es": "Sharpe la describe con un ave de Incahuasi, en Salta.",
+        "en": "Sharpe describes it from a bird from Incahuasi, in Salta, Argentina.",
+        "pt": "Sharpe a descreve com uma ave de Incahuasi, em Salta, na Argentina."
+      },
+      "detalle": {
+        "es": "Vive solo en el noroeste de la Argentina. Se la confundió con su pariente *ceciliae*, antes y después de la descripción: Koslowsky la citó como *Gymnopelia erythrothorax* en La Rioja en 1895, y Lillo hizo lo mismo en Tucumán en 1902. En Jujuy todavía pasaba en 1931.",
+        "en": "It lives only in northwestern Argentina. It was confused with its relative *ceciliae*, both before and after the description: Koslowsky cited it as *Gymnopelia erythrothorax* from La Rioja in 1895, and Lillo did the same from Tucumán in 1902. In Jujuy it still happened in 1931.",
+        "pt": "Vive só no noroeste da Argentina. Foi confundida com sua parente *ceciliae*, antes e depois da descrição: Koslowsky a citou como *Gymnopelia erythrothorax* em La Rioja em 1895, e Lillo fez o mesmo em Tucumán em 1902. Em Jujuy ainda acontecia em 1931."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la descripción de Sharpe. Hellmayr y Conover dicen que se distingue bien de *ceciliae*: el dorso es parejo, sin marcas claras, y el pecho, grisáceo.",
+        "en": "We have not opened Sharpe's description. Hellmayr and Conover say it is clearly distinct from *ceciliae*: the back is uniform, without pale marks, and the breast grayish.",
+        "pt": "Não abrimos a descrição de Sharpe. Hellmayr e Conover dizem que se distingue bem de *ceciliae*: o dorso é uniforme, sem marcas claras, e o peito, acinzentado."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 513",
+            "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 513",
+            "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 513"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1311fiel",
+          "v": true
+        },
+        {
+          "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 102",
+          "u": "https://archive.org/details/checklistofbirds31937pete",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "AviList v2026, explorador: datos de la descripción original",
+            "en": "AviList v2026, explorer: original description data",
+            "pt": "AviList v2026, explorador: dados da descrição original"
+          },
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Sharpe 1902, Bulletin of the British Ornithologists' Club 12, p. 54",
+          "v": false
+        }
+      ]
+    },
+    {
+      "anio": "1937",
+      "tipo": "genero",
+      "nombre": "Metriopelia morenoi",
+      "carril": "Metriopelia",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "James Lee Peters",
+      "decision": "1937",
+      "resumen": {
+        "es": "Peters la pone en *Metriopelia*, con otras palomitas de los Andes. Es el nombre que tiene hoy.",
+        "en": "Peters places it in *Metriopelia*, with other small doves of the Andes. It is the name used today.",
+        "pt": "Peters a põe em *Metriopelia*, com outras rolinhas dos Andes. É o nome que tem hoje."
+      },
+      "detalle": {
+        "es": "Hellmayr y Conover no lo siguieron en 1942 y mantuvieron *Gymnopelia*. En 1959, Goodwin le dio la razón a Peters: para él, todas estas palomitas vienen de las tortolitas *Columbina* y se adaptaron a la altura.",
+        "en": "Hellmayr and Conover did not follow him in 1942 and kept *Gymnopelia*. In 1959 Goodwin agreed with Peters: for him, all these small doves derive from the *Columbina* ground doves and adapted to high altitude.",
+        "pt": "Hellmayr e Conover não o seguiram em 1942 e mantiveram *Gymnopelia*. Em 1959, Goodwin deu razão a Peters: para ele, todas essas rolinhas vêm das *Columbina* e se adaptaram à altitude."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La lista de Peters no lo explica.",
+        "en": "Peters's list does not explain it.",
+        "pt": "A lista de Peters não o explica."
+      },
+      "docs": [
+        {
+          "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 102",
+          "u": "https://archive.org/details/checklistofbirds31937pete",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 513",
+            "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 513",
+            "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 513"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1311fiel",
+          "v": true
+        },
+        {
+          "t": "Goodwin 1959, The Auk 76, p. 510-516",
+          "u": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=17759&context=auk",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 2, notas sobre las palomas",
+            "en": "SACC, baseline list, part 2, notes on the pigeons and doves",
+            "pt": "SACC, lista base, parte 2, notas sobre as pombas"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

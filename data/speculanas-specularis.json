@@ -17,7 +17,7 @@
  },
  "familia": "Anatidae",
  "imagen": "speculanas-specularis.webp",
- "aprobada": true,
+ "aprobada": false,
  "vigencia": "v2026",
  "carriles": [
   "Speculanas",
@@ -87,7 +87,7 @@
    "carril": "Anas",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Heinrich von Kittlitz",
    "decision": "1835",
    "resumen": {
@@ -102,9 +102,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos el trabajo de Kittlitz.",
-    "en": "We have not opened Kittlitz's paper.",
-    "pt": "Não abrimos o trabalho de Kittlitz."
+    "es": "Kittlitz 1835 describe el ave con ese nombre y no explica por qué lo eligió.",
+    "en": "Kittlitz 1835 describes the bird under that name and does not explain why it was chosen.",
+    "pt": "Kittlitz 1835 descreve a ave com esse nome e não explica por que o escolheu."
    },
    "docs": [
     {
@@ -133,7 +133,8 @@
     },
     {
      "t": "Kittlitz 1835, Mémoires présentés à l'Académie Impériale des Sciences de St. Pétersbourg 2, p. 471",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/mmoiresprsentsla02impe/page/n544/mode/1up"
     }
    ]
   },

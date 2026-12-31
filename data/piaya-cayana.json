@@ -1,0 +1,217 @@
+{
+ "slug": "piaya-cayana",
+ "nombre": "Piaya cayana",
+ "comunes": {
+  "en": "Common Squirrel Cuckoo",
+  "es": "Cuco ardilla común",
+  "es_AR": "Tingazú",
+  "es_BO": "Cuco Ardilla Común",
+  "es_CR": "Cuco Ardilla Común",
+  "es_EC": "Cuco Ardilla",
+  "es_ES": "Cuco ardilla común",
+  "es_HN": "Pájaro León",
+  "es_MX": "Cuclillo Canelo",
+  "es_PA": "Cuco Ardilla Común",
+  "es_PE": "Cuco Ardilla",
+  "es_PY": "Tingazú",
+  "es_UY": "Pirincho de Monte",
+  "es_VE": "Piscua",
+  "pt_BR": "alma-de-gato",
+  "pt_PT": "Alma-de-gato",
+  "fr": "Piaye écureuil",
+  "de": "Eichhornkuckuck"
+ },
+ "familia": "Cuculidae",
+ "imagen": "piaya-cayana.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Piaya cayana"
+ ],
+ "cambios": [
+  {
+   "anio": "1766",
+   "tipo": "original",
+   "nombre": "Cuculus cayanus",
+   "carril": "Piaya cayana",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "Carl von Linné (Linneo)",
+    "en": "Carl Linnaeus",
+    "pt": "Carl von Linné (Lineu)"
+   },
+   "decision": "1766",
+   "resumen": {
+    "es": "Linneo le pone nombre científico. El ave venía de Cayena.",
+    "en": "Linnaeus gives it its scientific name. The bird came from Cayenne.",
+    "pt": "Lineu lhe dá nome científico. A ave vinha de Caiena."
+   },
+   "detalle": {
+    "es": "Se publicó como *Cuculus cayanus*. El lugar de origen es el que da AviList. Linneo se basó en Brisson, que ya la llamaba *Cuculus cayanensis*, y dio Cayena como lugar de origen.",
+    "en": "It was published as *Cuculus cayanus*. The place of origin is the one given by AviList. Linnaeus based it on Brisson, who already called it *Cuculus cayanensis*, and gave Cayenne as its place of origin.",
+    "pt": "Foi publicado como *Cuculus cayanus*. O lugar de origem é o dado pela AviList. Lineu se baseou em Brisson, que já a chamava de *Cuculus cayanensis*, e deu Caiena como lugar de origem."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Linnaeus 1766, Systema Naturae, 12.ª ed., p. 170",
+     "u": "https://archive.org/details/mobot31753000809027/page/n170/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1831",
+   "tipo": "genero",
+   "nombre": "Piaya cayana",
+   "carril": "Piaya cayana",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "René Primevère Lesson",
+   "decision": "1831",
+   "resumen": {
+    "es": "Lesson la pone en *Piaya*, el género que tiene hoy.",
+    "en": "Lesson places it in *Piaya*, the genus it has today.",
+    "pt": "Lesson a coloca em *Piaya*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Shelley (1891) registra este uso. Puede haber usos anteriores que no revisamos. Lesson creó *Piaya* en esa obra. Peters (1940) la fecha en 1830.",
+    "en": "Shelley (1891) lists this use. There may be earlier uses that we have not checked. Lesson created *Piaya* in that work. Peters (1940) dates it to 1830.",
+    "pt": "Shelley (1891) registra este uso. Pode haver usos anteriores que não verificamos. Lesson criou *Piaya* nessa obra. Peters (1940) a data de 1830."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Shelley 1891, Catalogue of the Birds in the British Museum, vol. 19, entrada Piaya cayana",
+      "en": "Shelley 1891, Catalogue of the Birds in the British Museum, vol. 19, entry Piaya cayana",
+      "pt": "Shelley 1891, Catalogue of the Birds in the British Museum, vol. 19, verbete Piaya cayana"
+     },
+     "u": "https://archive.org/details/catalogueofbirds19brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1940",
+   "tipo": "lump",
+   "nombre": "Piaya cayana",
+   "carril": "Piaya cayana",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1940",
+   "hermanas": [
+    "Piaya mexicana"
+   ],
+   "resumen": {
+    "es": "Peters le une el cuclillo canelo del oeste de México, *mexicana*, como subespecie.",
+    "en": "Peters merges the squirrel cuckoo of western Mexico, *mexicana*, into it as a subspecies.",
+    "pt": "Peters une a ela o alma-de-gato do oeste do México, *mexicana*, como subespécie."
+   },
+   "detalle": {
+    "es": "Según el SACC, Ridgway (1916) y Cory (1919) la contaban como otra especie.",
+    "en": "According to SACC, Ridgway (1916) and Cory (1919) counted it as another species.",
+    "pt": "Segundo o SACC, Ridgway (1916) e Cory (1919) a contavam como outra espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica la unión.",
+    "en": "The catalogue does not explain the merger.",
+    "pt": "O catálogo não explica a união."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1940, Check-list of Birds of the World, vol. 4, entrada Piaya cayana mexicana",
+      "en": "Peters 1940, Check-list of Birds of the World, vol. 4, entry Piaya cayana mexicana",
+      "pt": "Peters 1940, Check-list of Birds of the World, vol. 4, verbete Piaya cayana mexicana"
+     },
+     "u": "https://archive.org/details/checklistofbirds41940pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2025",
+   "tipo": "split",
+   "nombre": "Piaya cayana",
+   "carril": "Piaya cayana",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "AviList",
+   "decision": {
+    "es": "Publicada en junio de 2025",
+    "en": "Published in June 2025",
+    "pt": "Publicada em junho de 2025"
+   },
+   "entrada": {
+    "es": "AviList v2025, junio de 2025. eBird/Clements v2025, octubre de 2025",
+    "en": "AviList v2025, June 2025. eBird/Clements v2025, October 2025",
+    "pt": "AviList v2025, junho de 2025. eBird/Clements v2025, outubro de 2025"
+   },
+   "hermanas": [
+    "Piaya mexicana"
+   ],
+   "hermanasHoy": [
+    "Piaya mexicana"
+   ],
+   "resumen": {
+    "es": "El cuclillo canelo del oeste de México vuelve a ser otra especie, *Piaya mexicana*. Esta conserva el nombre.",
+    "en": "The squirrel cuckoo of western Mexico is again another species, *Piaya mexicana*. This one keeps its name.",
+    "pt": "O alma-de-gato do oeste do México volta a ser outra espécie, *Piaya mexicana*. Esta conserva o nome."
+   },
+   "detalle": {
+    "es": "Es el caso 2025-1033 de AviList. El SACC había votado antes la propuesta 984, que no fue aprobada.",
+    "en": "This is AviList case 2025-1033. SACC had earlier voted on proposal 984, which did not pass.",
+    "pt": "É o caso 2025-1033 da AviList. O SACC havia votado antes a proposta 984, que não foi aprovada."
+   },
+   "motivo": {
+    "es": "AviList señala diferencias en el plumaje, el largo de la cola, el ADN mitocondrial y la voz.",
+    "en": "AviList points to differences in plumage, tail length, mitochondrial DNA and voice.",
+    "pt": "A AviList aponta diferenças na plumagem, no comprimento da cauda, no DNA mitocondrial e na voz."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de octubre de 2025",
+      "en": "Clements, corrections of October 2025",
+      "pt": "Clements, correções de outubro de 2025"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/updates-and-corrections-october-2025/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista de propuestas con su resultado",
+      "en": "SACC, list of proposals with their outcome",
+      "pt": "SACC, lista de propostas com seu resultado"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

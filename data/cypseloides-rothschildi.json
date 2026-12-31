@@ -1,0 +1,206 @@
+{
+ "slug": "cypseloides-rothschildi",
+ "nombre": "Cypseloides rothschildi",
+ "comunes": {
+  "en": "Rothschild's Swift",
+  "es": "Vencejo parduzco",
+  "es_AR": "Vencejo Pardo",
+  "es_BO": "Vencejo de Rothschild",
+  "es_EC": "Vencejo Pardo",
+  "es_ES": "Vencejo parduzco",
+  "es_MX": "Vencejo parduzco",
+  "es_PY": "Vencejo parduzco",
+  "es_UY": "Vencejo Pardo",
+  "fr": "Martinet de Rothschild",
+  "de": "Rothschildsegler"
+ },
+ "familia": "Apodidae",
+ "imagen": "cypseloides-rothschildi.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Cypseloides rothschildi"
+ ],
+ "cambios": [
+  {
+   "anio": "1931",
+   "tipo": "original",
+   "nombre": "Cypseloides fumigatus major",
+   "carril": "Cypseloides rothschildi",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Walter Rothschild",
+   "decision": "1931",
+   "resumen": {
+    "es": "Rothschild la describe como una subespecie del vencejo negruzco, *Cypseloides fumigatus*. El ave venía de Tucumán, Argentina.",
+    "en": "Rothschild describes it as a subspecies of the Sooty Swift, *Cypseloides fumigatus*. The bird came from Tucumán, Argentina.",
+    "pt": "Rothschild a descreve como uma subespécie do taperuçu-preto, *Cypseloides fumigatus*. A ave vinha de Tucumán, Argentina."
+   },
+   "detalle": {
+    "es": "Se publicó como *Cypseloides fumigatus major*. AviList parte del nombre que la reemplazó, de 1945. El ejemplar venía de Tucumán, Argentina.",
+    "en": "It was published as *Cypseloides fumigatus major*. AviList starts from the name that replaced it, from 1945. The specimen came from Tucumán, Argentina.",
+    "pt": "Foi publicada como *Cypseloides fumigatus major*. A AviList parte do nome que a substituiu, de 1945. O exemplar vinha de Tucumán, Argentina."
+   },
+   "motivo": {
+    "es": "Según Rothschild, se distingue de *Cypseloides fumigatus* por ser más grande y más clara, y por el aspecto escamado de toda la coronilla.",
+    "en": "According to Rothschild, it differs from *Cypseloides fumigatus* in being larger and paler, and in the scaly look of the whole crown.",
+    "pt": "Segundo Rothschild, distingue-se de *Cypseloides fumigatus* por ser maior e mais clara, e pelo aspecto escamado de toda a coroa."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1940, Check-list of Birds of the World, vol. 4, entrada Cypseloides major",
+      "en": "Peters 1940, Check-list of Birds of the World, vol. 4, entry Cypseloides major",
+      "pt": "Peters 1940, Check-list of Birds of the World, vol. 4, verbete Cypseloides major"
+     },
+     "u": "https://archive.org/details/checklistofbirds41940pete",
+     "v": true
+    },
+    {
+     "t": "Rothschild 1931, Bulletin of the British Ornithologists' Club 52: 36",
+     "u": "https://archive.org/details/bulletinofbritis52tayl/page/n69/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1940",
+   "tipo": "split",
+   "nombre": "Cypseloides major",
+   "carril": "Cypseloides rothschildi",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1940",
+   "hermanas": [
+    "Cypseloides fumigatus"
+   ],
+   "resumen": {
+    "es": "Peters la cuenta como una especie propia, *Cypseloides major*.",
+    "en": "Peters counts it as a species of its own, *Cypseloides major*.",
+    "pt": "Peters a conta como uma espécie própria, *Cypseloides major*."
+   },
+   "detalle": {
+    "es": "El SACC señala que Rogers ya la había defendido como especie en 1939.",
+    "en": "SACC notes that Rogers had already argued for species status in 1939.",
+    "pt": "O SACC assinala que Rogers já a havia defendido como espécie em 1939."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La lista no lo explica.",
+    "en": "The list does not explain it.",
+    "pt": "A lista não o explica."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1940, Check-list of Birds of the World, vol. 4, entrada Cypseloides major",
+      "en": "Peters 1940, Check-list of Birds of the World, vol. 4, entry Cypseloides major",
+      "pt": "Peters 1940, Check-list of Birds of the World, vol. 4, verbete Cypseloides major"
+     },
+     "u": "https://archive.org/details/checklistofbirds41940pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 3, notas sobre Apodidae",
+      "en": "SACC, baseline list, part 3, notes on Apodidae",
+      "pt": "SACC, lista base, parte 3, notas sobre Apodidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline03.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1945",
+   "tipo": "lump",
+   "nombre": "Cypseloides fumigatus rothschildi",
+   "carril": "Cypseloides rothschildi",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "John Todd Zimmer",
+   "decision": "1945",
+   "hermanas": [
+    "Cypseloides fumigatus"
+   ],
+   "resumen": {
+    "es": "Zimmer la vuelve a unir con el vencejo negruzco y le da un nombre nuevo, *rothschildi*.",
+    "en": "Zimmer merges it with the Sooty Swift again and gives it a new name, *rothschildi*.",
+    "pt": "Zimmer volta a uni-la ao taperuçu-preto e lhe dá um nome novo, *rothschildi*."
+   },
+   "detalle": {
+    "es": "La trata como una subespecie, *Cypseloides fumigatus rothschildi*. Meyer de Schauensee lo siguió en 1970, según el SACC.",
+    "en": "He treats it as a subspecies, *Cypseloides fumigatus rothschildi*. Meyer de Schauensee followed him in 1970, according to SACC.",
+    "pt": "Ele a trata como uma subespécie, *Cypseloides fumigatus rothschildi*. Meyer de Schauensee o seguiu em 1970, segundo o SACC."
+   },
+   "motivo": {
+    "es": "El nombre *major* ya estaba ocupado: Bertoni lo había usado para el vencejo de cascada (*Cypseloides senex*).",
+    "en": "The name *major* was already taken: Bertoni had used it for the Great Dusky Swift (*Cypseloides senex*).",
+    "pt": "O nome *major* já estava ocupado: Bertoni o havia usado para o taperuçu-velho (*Cypseloides senex*)."
+   },
+   "docs": [
+    {
+     "t": "Zimmer 1945, The Auk 62: 586-592",
+     "u": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=15833&context=auk",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 3, notas sobre Apodidae",
+      "en": "SACC, baseline list, part 3, notes on Apodidae",
+      "pt": "SACC, lista base, parte 3, notas sobre Apodidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline03.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1975",
+   "tipo": "split",
+   "nombre": "Cypseloides rothschildi",
+   "carril": "Cypseloides rothschildi",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Lester Short",
+   "decision": "1975",
+   "hermanas": [
+    "Cypseloides fumigatus"
+   ],
+   "hermanasHoy": [
+    "Cypseloides fumigatus"
+   ],
+   "resumen": {
+    "es": "Vuelve a tratarse como una especie propia, ahora con el nombre *rothschildi*.",
+    "en": "It is again treated as a species of its own, now with the name *rothschildi*.",
+    "pt": "Volta a ser tratada como uma espécie própria, agora com o nome *rothschildi*."
+   },
+   "detalle": {
+    "es": "El SACC cita a Short (1975) como apoyo. No revisamos cuándo entró en Clements. Short cita para esta separación a Meyer de Schauensee, de 1966.",
+    "en": "SACC cites Short (1975) in support. We have not checked when it entered Clements. For this split, Short cites Meyer de Schauensee, from 1966.",
+    "pt": "O SACC cita Short (1975) como apoio. Não verificamos quando entrou no Clements. Para essa separação, Short cita Meyer de Schauensee, de 1966."
+   },
+   "motivo": {
+    "es": "Short la vio distinta de *fumigatus* por el color, mucho más pálido, la falta de blanco en la cara, el tamaño mayor y la cola más blanda.",
+    "en": "Short found it distinct from *fumigatus* because of its much paler colour, the lack of white on the face, its larger size and its softer tail.",
+    "pt": "Short a considerou distinta de *fumigatus* pela cor, muito mais pálida, pela falta de branco na face, pelo tamanho maior e pela cauda mais macia."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, lista base, parte 3, notas sobre Apodidae",
+      "en": "SACC, baseline list, part 3, notes on Apodidae",
+      "pt": "SACC, lista base, parte 3, notas sobre Apodidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline03.htm",
+     "v": true
+    },
+    {
+     "t": "Short 1975, Bulletin of the American Museum of Natural History 154",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

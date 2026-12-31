@@ -1,0 +1,152 @@
+{
+ "slug": "crotophaga-major",
+ "nombre": "Crotophaga major",
+ "comunes": {
+  "en": "Greater Ani",
+  "es": "Garrapatero mayor",
+  "es_AR": "Anó Grande",
+  "es_BO": "Mauri Grande",
+  "es_CR": "Garrapatero Mayor",
+  "es_EC": "Garrapatero Mayor",
+  "es_ES": "Garrapatero mayor",
+  "es_MX": "Garrapatero Mayor",
+  "es_PA": "Garrapatero Mayor",
+  "es_PE": "Garrapatero Grande",
+  "es_PY": "Anó grande",
+  "es_UY": "Pirincho Negro Grande",
+  "es_VE": "Garrapatero Hervidor",
+  "pt_BR": "anu-coroca",
+  "pt_PT": "Anu-coroca",
+  "fr": "Ani des palétuviers",
+  "de": "Riesenani"
+ },
+ "familia": "Cuculidae",
+ "imagen": "crotophaga-major.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "C. major",
+  "C. americanus"
+ ],
+ "cambios": [
+  {
+   "anio": "1788",
+   "tipo": "original",
+   "nombre": "Crotophaga major",
+   "carril": "C. major",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Johann Friedrich Gmelin",
+   "decision": "1788",
+   "resumen": {
+    "es": "Gmelin lo nombra con un ave de Cayena. Es el mismo nombre que tiene hoy: en más de dos siglos no cambió.",
+    "en": "Gmelin names it from a bird from Cayenne. It is the same name as today: in more than two centuries it has not changed.",
+    "pt": "Gmelin o nomeia com uma ave de Caiena. É o mesmo nome que tem hoje: em mais de dois séculos não mudou."
+   },
+   "detalle": {
+    "es": "Se basó en el «grand bout-de-petun» de Brisson y en una lámina de Daubenton. *Major* quiere decir mayor: es el más grande de los anós. Los estudios de ADN que cita el SACC lo muestran como hermano de las otras dos especies sudamericanas del género. Entre las obras que cita está la de Brisson, que ya la llamaba *Crotophagus major*.",
+    "en": "He relied on Brisson's \"grand bout-de-petun\" and on a plate by Daubenton. *Major* means greater: it is the largest of the anis. The DNA studies cited by the SACC show it as sister to the other two South American species of the genus. Among the works cited is that of Brisson, who already called it *Crotophagus major*.",
+    "pt": "Baseou-se no «grand bout-de-petun» de Brisson e em uma prancha de Daubenton. *Major* quer dizer maior: é o maior dos anus. Os estudos de DNA citados pelo SACC o mostram como irmão das outras duas espécies sul-americanas do gênero. Entre as obras citadas está a de Brisson, que já a chamava *Crotophagus major*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "Ridgway 1916, The Birds of North and Middle America, vol. 7, p. 91-94",
+     "u": "https://archive.org/details/bulletinunitedst5071916unit",
+     "v": true
+    },
+    {
+     "t": "Shelley 1891, Catalogue of the Birds in the British Museum, vol. 19, p. 428-429",
+     "u": "https://archive.org/details/catalogueofbirds19brit",
+     "v": true
+    },
+    {
+     "t": "Peters 1940, Check-list of Birds of the World, vol. 4, p. 57",
+     "u": "https://archive.org/details/checklistofbirds41940pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre los cuclillos",
+      "en": "SACC, baseline list, part 2, notes on the cuckoos",
+      "pt": "SACC, lista base, parte 2, notas sobre os cucos"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Gmelin 1788, Systema Naturae, 13.ª ed., vol. 1, parte 1, p. 363",
+     "v": true,
+     "u": "https://archive.org/details/carolilinnesyst1linn/page/n378/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "1812",
+   "tipo": "sinonimo",
+   "nombre": "Crotophaga americanus",
+   "carril": "C. americanus",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "George Shaw",
+   "decision": "1812",
+   "resumen": {
+    "es": "Shaw le pone otro nombre en su zoología general. No prosperó.",
+    "en": "Shaw gives it another name in his general zoology. It did not catch on.",
+    "pt": "Shaw lhe dá outro nome em sua zoologia geral. Não prosperou."
+   },
+   "detalle": {
+    "es": "Shelley lo da como sinónimo en 1891. En 1926, Jan Sztolcman describió las aves de Paraná, en Brasil, como una subespecie, *ivahensis*; Peters no la separó, aunque dijo que quizá fuera válida; AviList no la lista.",
+    "en": "Shelley gives it as a synonym in 1891. In 1926 Jan Sztolcman described the birds of Paraná, in Brazil, as a subspecies, *ivahensis*; Peters did not separate it, although he said it might be valid; AviList does not list it.",
+    "pt": "Shelley o dá como sinônimo em 1891. Em 1926, Jan Sztolcman descreveu as aves do Paraná, no Brasil, como uma subespécie, *ivahensis*; Peters não a separou, embora tenha dito que talvez fosse válida; a AviList não a lista."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Shaw 1812 usa ese nombre sin explicar el cambio.",
+    "en": "Shaw 1812 uses that name without explaining the change.",
+    "pt": "Shaw 1812 usa esse nome sem explicar a mudança."
+   },
+   "docs": [
+    {
+     "t": "Shelley 1891, Catalogue of the Birds in the British Museum, vol. 19, p. 428-429",
+     "u": "https://archive.org/details/catalogueofbirds19brit",
+     "v": true
+    },
+    {
+     "t": "Peters 1940, Check-list of Birds of the World, vol. 4, p. 57",
+     "u": "https://archive.org/details/checklistofbirds41940pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Shaw 1812, General Zoology, vol. 8, p. 380",
+     "v": true,
+     "u": "https://archive.org/details/b33088329_0016/page/n47/mode/1up"
+    }
+   ]
+  }
+ ]
+}

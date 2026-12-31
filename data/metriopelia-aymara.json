@@ -1,0 +1,285 @@
+{
+ "slug": "metriopelia-aymara",
+ "nombre": "Metriopelia aymara",
+ "comunes": {
+  "en": "Golden-spotted Ground Dove",
+  "es": "Palomita aimará",
+  "es_AR": "Palomita Dorada",
+  "es_BO": "Tortolita Ala Negra",
+  "es_CL": "Tortolita de la puna",
+  "es_EC": "Tortolita de Puntos Dorados",
+  "es_ES": "Palomita aimará",
+  "es_MX": "Palomita aimará",
+  "es_PE": "Tortolita de Puntos Dorados",
+  "es_PY": "Palomita aimará",
+  "es_UY": "Palomita Dorada",
+  "fr": "Colombe aymara",
+  "de": "Aymaratäubchen"
+ },
+ "familia": "Columbidae",
+ "imagen": "metriopelia-aymara.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Metriopelia",
+  "Leptophaps",
+  "Columba",
+  "C. aurisquamata"
+ ],
+ "cambios": [
+  {
+   "anio": "1840",
+   "tipo": "original",
+   "nombre": "Columba aymara",
+   "carril": "Columba",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Florent Prévost",
+   "decision": "1840",
+   "resumen": {
+    "es": "Prévost la publica en el segundo tomo de las láminas de Pauline Knip, con el nombre que le había puesto d'Orbigny.",
+    "en": "Prévost publishes it in the second volume of Pauline Knip's plates, under the name d'Orbigny had given it.",
+    "pt": "Prévost a publica no segundo tomo das pranchas de Pauline Knip, com o nome que d'Orbigny lhe havia dado."
+   },
+   "detalle": {
+    "es": "No está claro de dónde venía el ave: el libro dice «Tacora»; AviList lo ubica en Chile, y Hellmayr y Conover creían probable que fuera Totora, en Bolivia.",
+    "en": "It is not clear where the bird came from: the book says \"Tacora\"; AviList places it in Chile, and Hellmayr and Conover thought it was probably Totora, in Bolivia.",
+    "pt": "Não está claro de onde vinha a ave: o livro diz «Tacora»; a AviList o situa no Chile, e Hellmayr e Conover achavam provável que fosse Totora, na Bolívia."
+   },
+   "motivo": {
+    "es": "La obra dice que Aymara es el nombre que le daban los habitantes de la zona donde vive.",
+    "en": "The work says that Aymara is the name given to it by the people of the area where it lives.",
+    "pt": "A obra diz que Aymara é o nome que lhe davam os habitantes da região onde vive."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 550",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 550",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 550"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 103",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Knip & Prévost, Les Pigeons, 2.ª ed., vol. 2, p. 62, lám. 32",
+     "v": true,
+     "u": "https://archive.org/details/pigeonsparmadam2knip/page/n73/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "1855",
+   "tipo": "genero",
+   "nombre": "Metriopelia aymara",
+   "carril": "Metriopelia",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1855",
+   "resumen": {
+    "es": "Bonaparte la pone en *Metriopelia*, el mismo género que tiene hoy.",
+    "en": "Bonaparte places it in *Metriopelia*, the same genus as today.",
+    "pt": "Bonaparte a põe em *Metriopelia*, o mesmo gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Destacó las manchas doradas y brillantes del ala, que las otras no tienen. Salvadori lo mantuvo en 1893, y también se usó en la Argentina, por ejemplo en Sclater y Hudson.",
+    "en": "He noted the shiny golden spots on the wing, which the others lack. Salvadori kept it in 1893, and it was also used in Argentina, for instance by Sclater and Hudson.",
+    "pt": "Destacou as manchas douradas e brilhantes da asa, que as outras não têm. Salvadori o manteve em 1893, e também foi usado na Argentina, por exemplo em Sclater e Hudson."
+   },
+   "motivo": {
+    "es": "El género reunía palomitas de plumaje pardo o gris, con el pico fino, las alas largas y la cola corta.",
+    "en": "The genus grouped small doves with brown or gray plumage, a thin bill, long wings and a short tail.",
+    "pt": "O gênero reunia rolinhas de plumagem parda ou cinza, com o bico fino, as asas longas e a cauda curta."
+   },
+   "docs": [
+    {
+     "t": "Bonaparte 1855, Comptes rendus de l'Académie des sciences 40, p. 23",
+     "u": "https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1855-01-03_40_1",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 499",
+     "u": "https://archive.org/details/catalogueofbirds21brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 550",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 550",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 550"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1873",
+   "tipo": "sinonimo",
+   "nombre": "Columbina aurisquamata",
+   "carril": "C. aurisquamata",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Friedrich Leybold",
+   "decision": "1873",
+   "resumen": {
+    "es": "Leybold la nombra de nuevo con aves de la cordillera de Mendoza.",
+    "en": "Leybold names it again from birds from the mountains of Mendoza, Argentina.",
+    "pt": "Leybold a nomeia de novo com aves da cordilheira de Mendoza, na Argentina."
+   },
+   "detalle": {
+    "es": "El nombre alude a las escamas doradas del ala. En 1919, Chubb lo usó para una subespecie de la Argentina, que AviList no reconoce.",
+    "en": "The name refers to the golden scales on the wing. In 1919 Chubb used it for a subspecies from Argentina, which AviList does not recognize.",
+    "pt": "O nome alude às escamas douradas da asa. Em 1919, Chubb o usou para uma subespécie da Argentina, que a AviList não reconhece."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Leybold 1873 describe el ave con ese nombre y no explica por qué lo eligió.",
+    "en": "Leybold 1873 describes the bird under that name and does not explain why it was chosen.",
+    "pt": "Leybold 1873 descreve a ave com esse nome e não explica por que o escolheu."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 550",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 550",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 550"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: nombre vigente",
+      "en": "AviList v2026, explorer: current name",
+      "pt": "AviList v2026, explorador: nome vigente"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Leybold 1873, Leopoldina 8 (7), p. 53",
+      "en": "Leybold 1873, Leopoldina 8 (7), p. 53",
+      "pt": "Leybold 1873, Leopoldina 8 (7), p. 53"
+     },
+     "v": true,
+     "u": "https://archive.org/details/leopoldina08kais/page/n60/mode/1up"
+    },
+    {
+     "t": "Leybold 1873, Escursión a las pampas argentinas, p. 38",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1913",
+   "tipo": "genero",
+   "nombre": "Leptophaps aymara",
+   "carril": "Leptophaps",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Anton Reichenow",
+   "decision": "1913",
+   "resumen": {
+    "es": "Reichenow la separa en un género propio, *Leptophaps*.",
+    "en": "Reichenow separates it in a genus of its own, *Leptophaps*.",
+    "pt": "Reichenow a separa em um gênero próprio, *Leptophaps*."
+   },
+   "detalle": {
+    "es": "Lo siguieron Chubb en 1919, Hellmayr en 1932 y Hellmayr y Conover en 1942. Según ellos, se distingue de *Metriopelia* por la cola más corta y por las manchas metálicas del ala.",
+    "en": "It was followed by Chubb in 1919, by Hellmayr in 1932, and by Hellmayr and Conover in 1942. According to them, it differs from *Metriopelia* in its shorter tail and the metallic spots on the wing.",
+    "pt": "Foi seguido por Chubb em 1919, por Hellmayr em 1932 e por Hellmayr e Conover em 1942. Segundo eles, distingue-se de *Metriopelia* pela cauda mais curta e pelas manchas metálicas da asa."
+   },
+   "motivo": {
+    "es": "Reichenow vio diferencias importantes entre las dos especies que se reunían en *Metriopelia*: a *melanoptera* la quería pasar a *Zenaida*, y para *aymara* creó otro género.",
+    "en": "Reichenow saw important differences between the two species placed together in *Metriopelia*: he wanted to move *melanoptera* to *Zenaida*, and for *aymara* he created another genus.",
+    "pt": "Reichenow viu diferenças importantes entre as duas espécies reunidas em *Metriopelia*: queria passar *melanoptera* para *Zenaida*, e para *aymara* criou outro gênero."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 549-550",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 549-550",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 549-550"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 102",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": "Reichenow 1913, Journal für Ornithologie 61, p. 401",
+     "v": true,
+     "u": "https://archive.org/details/journalfrornit61deut/page/n418/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "1937",
+   "tipo": "genero",
+   "nombre": "Metriopelia aymara",
+   "carril": "Metriopelia",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1937",
+   "resumen": {
+    "es": "La lista mundial de Peters la devuelve a *Metriopelia*. Es el nombre que tiene hoy.",
+    "en": "Peters's world list returns it to *Metriopelia*. It is the name used today.",
+    "pt": "A lista mundial de Peters a devolve a *Metriopelia*. É o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "En 1959, Goodwin le dio la razón. Para él, *aymara* es justamente la que une a las palomitas de los Andes con las tortolitas *Columbina*: por el tamaño y las manchas del ala se parece a estas.",
+    "en": "In 1959 Goodwin agreed. For him, *aymara* is precisely the one that links the small Andean doves with the *Columbina* ground doves: in size and wing spots it resembles the latter.",
+    "pt": "Em 1959, Goodwin lhe deu razão. Para ele, *aymara* é justamente a que une as rolinhas dos Andes às *Columbina*: pelo tamanho e pelas manchas da asa se parece com estas."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La lista de Peters no lo explica.",
+    "en": "Peters's list does not explain it.",
+    "pt": "A lista de Peters não o explica."
+   },
+   "docs": [
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 102-103",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": "Goodwin 1959, The Auk 76, p. 510-516",
+     "u": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=17759&context=auk",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre las palomas",
+      "en": "SACC, baseline list, part 2, notes on the pigeons and doves",
+      "pt": "SACC, lista base, parte 2, notas sobre as pombas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

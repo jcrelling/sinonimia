@@ -1,0 +1,231 @@
+{
+ "slug": "rufirallus-leucopyrrhus",
+ "nombre": "Rufirallus leucopyrrhus",
+ "comunes": {
+  "en": "Red-and-white Crake",
+  "es": "Polluela rojiblanca",
+  "es_AR": "Burrito Colorado",
+  "es_BO": "Burrito Colorado",
+  "es_EC": "Burrito Colorado",
+  "es_ES": "Polluela rojiblanca",
+  "es_MX": "Polluela rojiblanca",
+  "es_PY": "Burrito colorado",
+  "es_UY": "Burrito Patas Rojas",
+  "pt_BR": "sanã-vermelha",
+  "pt_PT": "Sanã-vermelha",
+  "fr": "Râle blanc et roux",
+  "de": "Weißbrustralle"
+ },
+ "familia": "Rallidae",
+ "imagen": "rufirallus-leucopyrrhus.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Rufirallus leucopyrrhus"
+ ],
+ "cambios": [
+  {
+   "anio": "1819",
+   "tipo": "original",
+   "nombre": "Rallus leucopyrrhus",
+   "carril": "Rufirallus leucopyrrhus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Louis Jean Pierre Vieillot",
+   "decision": "1819",
+   "resumen": {
+    "es": "Vieillot le pone nombre científico. El ave venía de Paraguay.",
+    "en": "Vieillot gives it its scientific name. The bird came from Paraguay.",
+    "pt": "Vieillot lhe dá nome científico. A ave vinha do Paraguai."
+   },
+   "detalle": {
+    "es": "Se publicó como *Rallus leucopyrrhus*. El lugar de origen es el que da AviList. Vieillot la tomó de Azara, que la había descrito en Paraguay.",
+    "en": "It was published as *Rallus leucopyrrhus*. The place of origin is the one given by AviList. Vieillot took it from Azara, who had described it from Paraguay.",
+    "pt": "Foi publicado como *Rallus leucopyrrhus*. O lugar de origem é o dado pela AviList. Vieillot a tomou de Azara, que a havia descrito no Paraguai."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Vieillot 1819, Nouveau dictionnaire d'histoire naturelle, t. 28, p. 550",
+     "u": "https://archive.org/details/b33488022_0028/page/n581/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1846",
+   "tipo": "genero",
+   "nombre": "Corethrura leucopyrrha",
+   "carril": "Rufirallus leucopyrrhus",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "George Robert Gray",
+   "decision": "1846",
+   "resumen": {
+    "es": "Gray la pone en *Corethrura*.",
+    "en": "Gray places it in *Corethrura*.",
+    "pt": "Gray a coloca em *Corethrura*."
+   },
+   "detalle": {
+    "es": "Sharpe (1894) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Sharpe (1894) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Sharpe (1894) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entrada Creciscus leucopyrrhus",
+      "en": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entry Creciscus leucopyrrhus",
+      "pt": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, verbete Creciscus leucopyrrhus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds23brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1894",
+   "tipo": "genero",
+   "nombre": "Creciscus leucopyrrhus",
+   "carril": "Rufirallus leucopyrrhus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Richard Bowdler Sharpe",
+   "decision": "1894",
+   "resumen": {
+    "es": "Sharpe la pone en *Creciscus*.",
+    "en": "Sharpe places it in *Creciscus*.",
+    "pt": "Sharpe a coloca em *Creciscus*."
+   },
+   "detalle": {
+    "es": "En su catálogo figura como *Creciscus leucopyrrhus*. Puede haber usos anteriores que no revisamos.",
+    "en": "In his catalogue it appears as *Creciscus leucopyrrhus*. There may be earlier uses that we have not checked.",
+    "pt": "Em seu catálogo figura como *Creciscus leucopyrrhus*. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica el cambio.",
+    "en": "The catalogue does not explain the change.",
+    "pt": "O catálogo não explica a mudança."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entrada Creciscus leucopyrrhus",
+      "en": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entry Creciscus leucopyrrhus",
+      "pt": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, verbete Creciscus leucopyrrhus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds23brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1934",
+   "tipo": "genero",
+   "nombre": "Laterallus leucopyrrhus",
+   "carril": "Rufirallus leucopyrrhus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1934",
+   "resumen": {
+    "es": "Peters la pone en *Laterallus*.",
+    "en": "Peters places it in *Laterallus*.",
+    "pt": "Peters a coloca em *Laterallus*."
+   },
+   "detalle": {
+    "es": "En su catálogo figura como *Laterallus leucopyrrhus*.",
+    "en": "In his catalogue it appears as *Laterallus leucopyrrhus*.",
+    "pt": "Em seu catálogo figura como *Laterallus leucopyrrhus*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Peters remite a un artículo suyo de 1932, que no abrimos.",
+    "en": "Peters refers to a 1932 paper of his, which we have not opened.",
+    "pt": "Peters remete a um artigo seu de 1932, que não abrimos."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1934, Check-list of Birds of the World, vol. 2, entrada Laterallus leucopyrrhus",
+      "en": "Peters 1934, Check-list of Birds of the World, vol. 2, entry Laterallus leucopyrrhus",
+      "pt": "Peters 1934, Check-list of Birds of the World, vol. 2, verbete Laterallus leucopyrrhus"
+     },
+     "u": "https://archive.org/details/checklistofbirds21934pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2024",
+   "tipo": "genero",
+   "nombre": "Rufirallus leucopyrrhus",
+   "carril": "Rufirallus leucopyrrhus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "eBird/Clements y AviList",
+    "en": "eBird/Clements and AviList",
+    "pt": "eBird/Clements e AviList"
+   },
+   "decision": {
+    "es": "Octubre de 2024",
+    "en": "October 2024",
+    "pt": "Outubro de 2024"
+   },
+   "entrada": {
+    "es": "eBird/Clements v2024, octubre de 2024. AviList v2025, junio de 2025",
+    "en": "eBird/Clements v2024, October 2024. AviList v2025, June 2025",
+    "pt": "eBird/Clements v2024, outubro de 2024. AviList v2025, junho de 2025"
+   },
+   "resumen": {
+    "es": "Pasa de *Laterallus* a *Rufirallus*, el género que tiene hoy.",
+    "en": "It moves from *Laterallus* to *Rufirallus*, its genus today.",
+    "pt": "Passa de *Laterallus* a *Rufirallus*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "AviList lo explica en el caso 2025-1159. Clements lo adoptó antes, con las decisiones ya tomadas para AviList.",
+    "en": "AviList explains it in case 2025-1159. Clements adopted it earlier, with the decisions already made for AviList.",
+    "pt": "A AviList o explica no caso 2025-1159. O Clements o adotou antes, com as decisões já tomadas para a AviList."
+   },
+   "motivo": {
+    "es": "El ADN mostró que los géneros anteriores no reflejaban el parentesco entre estas gallinetas.",
+    "en": "DNA showed that the earlier genera did not reflect the relationships among these crakes.",
+    "pt": "O DNA mostrou que os gêneros anteriores não refletiam o parentesco entre estas sanãs."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Clements, correcciones de octubre de 2024",
+      "en": "Clements, corrections of October 2024",
+      "pt": "Clements, correções de outubro de 2024"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/updates-and-corrections-october-2024/",
+     "v": true
+    },
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

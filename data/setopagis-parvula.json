@@ -1,0 +1,397 @@
+{
+ "slug": "setopagis-parvula",
+ "nombre": "Setopagis parvula",
+ "comunes": {
+  "en": "Little Nightjar",
+  "es": "Chotacabras chico",
+  "es_AR": "Atajacaminos Chico",
+  "es_BO": "Atajacaminos Chico",
+  "es_EC": "Chotacabras Chico",
+  "es_ES": "Chotacabras chico",
+  "es_MX": "Chotacabras chico",
+  "es_PE": "Chotacabras Chico",
+  "es_PY": "Atajacaminos chico",
+  "es_UY": "Dormilón Chico",
+  "pt_BR": "bacurau-chintã",
+  "pt_PT": "Bacurau-chintã",
+  "fr": "Engoulevent des bois",
+  "de": "Zwergnachtschwalbe"
+ },
+ "familia": "Caprimulgidae",
+ "imagen": "setopagis-parvula.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Setopagis parvula"
+ ],
+ "cambios": [
+  {
+   "anio": "1837",
+   "tipo": "original",
+   "nombre": "Caprimulgus parvulus",
+   "carril": "Setopagis parvula",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "John Gould",
+   "decision": "1837",
+   "resumen": {
+    "es": "Gould le pone nombre científico. El ave venía de cerca de Santa Fe, Argentina.",
+    "en": "Gould gives it its scientific name. The bird came from near Santa Fe, Argentina.",
+    "pt": "Gould lhe dá nome científico. A ave vinha de perto de Santa Fé, Argentina."
+   },
+   "detalle": {
+    "es": "Se publicó como *Caprimulgus parvulus*. El lugar de origen es el que da AviList. Gould no indicó el lugar; se conoce por el ejemplar tipo. La descripción original es breve, en latín, y da las medidas.",
+    "en": "It was published as *Caprimulgus parvulus*. The place of origin is the one given by AviList. Gould did not give the locality; it is known from the type specimen. The original description is short, in Latin, and gives measurements.",
+    "pt": "Foi publicado como *Caprimulgus parvulus*. O lugar de origem é o dado pela AviList. Gould não indicou o lugar; ele é conhecido pelo exemplar-tipo. A descrição original é breve, em latim, e dá as medidas."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Gould 1837, Proceedings of the Zoological Society of London 5: 22",
+     "u": "https://archive.org/details/per_proceedings-of-the-zoological-society-of-londo_proceedings-of-the-zoological-society-o_1837/page/n29/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1858",
+   "tipo": "genero",
+   "nombre": "Stenopsis parvulus",
+   "carril": "Setopagis parvula",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "John Cassin",
+   "decision": "1858",
+   "resumen": {
+    "es": "Cassin la pone en *Stenopsis*.",
+    "en": "Cassin places it in *Stenopsis*.",
+    "pt": "Cassin a coloca em *Stenopsis*."
+   },
+   "detalle": {
+    "es": "Hartert (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Caprimulgus parvulus",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Caprimulgus parvulus",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Caprimulgus parvulus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1861",
+   "tipo": "genero",
+   "nombre": "Antrostomus parvulus",
+   "carril": "Setopagis parvula",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Philip Lutley Sclater",
+   "decision": "1861",
+   "resumen": {
+    "es": "Sclater la pone en *Antrostomus*.",
+    "en": "Sclater places it in *Antrostomus*.",
+    "pt": "Sclater a coloca em *Antrostomus*."
+   },
+   "detalle": {
+    "es": "Cory (1918) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Cory (1918) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Cory (1918) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Setopagis parvulus",
+      "en": "Cory 1918, Catalogue of Birds of the Americas, part II, no. 1, entry Setopagis parvulus",
+      "pt": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, verbete Setopagis parvulus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1321hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1918",
+   "tipo": "genero",
+   "nombre": "Setopagis parvula",
+   "carril": "Setopagis parvula",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Barney Cory",
+   "decision": "1918",
+   "resumen": {
+    "es": "Cory la pone en *Setopagis*.",
+    "en": "Cory places it in *Setopagis*.",
+    "pt": "Cory a coloca em *Setopagis*."
+   },
+   "detalle": {
+    "es": "En su catálogo figura como *Setopagis parvulus*. Puede haber usos anteriores que no revisamos. Ridgway había creado *Setopagis* en 1912, con esta especie como tipo.",
+    "en": "In his catalogue it appears as *Setopagis parvulus*. There may be earlier uses that we have not checked. Ridgway had created *Setopagis* in 1912, with this species as type.",
+    "pt": "Em seu catálogo figura como *Setopagis parvulus*. Pode haver usos anteriores que não verificamos. Ridgway havia criado *Setopagis* em 1912, com esta espécie como tipo."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica el cambio.",
+    "en": "The catalogue does not explain the change.",
+    "pt": "O catálogo não explica a mudança."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Setopagis parvulus",
+      "en": "Cory 1918, Catalogue of Birds of the Americas, part II, no. 1, entry Setopagis parvulus",
+      "pt": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, verbete Setopagis parvulus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1321hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1940",
+   "tipo": "genero",
+   "nombre": "Caprimulgus parvulus",
+   "carril": "Setopagis parvula",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1940",
+   "resumen": {
+    "es": "Peters la devuelve a *Caprimulgus*.",
+    "en": "Peters returns it to *Caprimulgus*.",
+    "pt": "Peters a devolve a *Caprimulgus*."
+   },
+   "detalle": {
+    "es": "En su catálogo figura como *Caprimulgus parvulus*. Puede haber usos anteriores que no revisamos.",
+    "en": "In his catalogue it appears as *Caprimulgus parvulus*. There may be earlier uses that we have not checked.",
+    "pt": "Em seu catálogo figura como *Caprimulgus parvulus*. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica el cambio.",
+    "en": "The catalogue does not explain the change.",
+    "pt": "O catálogo não explica a mudança."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1940, Check-list of Birds of the World, vol. 4, entrada Caprimulgus parvulus parvulus",
+      "en": "Peters 1940, Check-list of Birds of the World, vol. 4, entry Caprimulgus parvulus parvulus",
+      "pt": "Peters 1940, Check-list of Birds of the World, vol. 4, verbete Caprimulgus parvulus parvulus"
+     },
+     "u": "https://archive.org/details/checklistofbirds41940pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1940",
+   "tipo": "lump",
+   "nombre": "Caprimulgus parvulus",
+   "carril": "Setopagis parvula",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1940",
+   "hermanas": [
+    "Caprimulgus heterurus",
+    "Caprimulgus anthonyi"
+   ],
+   "resumen": {
+    "es": "Peters le une dos formas del norte, *heterurus* y *anthonyi*, como subespecies.",
+    "en": "Peters merges two northern forms, *heterurus* and *anthonyi*, into it as subspecies.",
+    "pt": "Peters une a ela duas formas do norte, *heterurus* e *anthonyi*, como subespécies."
+   },
+   "detalle": {
+    "es": "Hoy las dos son especies aparte: *Setopagis heterura* y *Nyctidromus anthonyi*.",
+    "en": "Today both are separate species: *Setopagis heterura* and *Nyctidromus anthonyi*.",
+    "pt": "Hoje as duas são espécies à parte: *Setopagis heterura* e *Nyctidromus anthonyi*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica la unión.",
+    "en": "The catalogue does not explain the merger.",
+    "pt": "O catálogo não explica a união."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1940, Check-list of Birds of the World, vol. 4, entrada Caprimulgus parvulus",
+      "en": "Peters 1940, Check-list of Birds of the World, vol. 4, entry Caprimulgus parvulus",
+      "pt": "Peters 1940, Check-list of Birds of the World, vol. 4, verbete Caprimulgus parvulus"
+     },
+     "u": "https://archive.org/details/checklistofbirds41940pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2006",
+   "tipo": "split",
+   "nombre": "Caprimulgus parvulus",
+   "carril": "Setopagis parvula",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "SACC",
+   "decision": {
+    "es": "11 de octubre de 2006",
+    "en": "11 October 2006",
+    "pt": "11 de outubro de 2006"
+   },
+   "entrada": {
+    "es": "Clements, diciembre de 2008",
+    "en": "Clements, December 2008",
+    "pt": "Clements, dezembro de 2008"
+   },
+   "hermanas": [
+    "Caprimulgus heterurus"
+   ],
+   "hermanasHoy": [
+    "Setopagis heterura"
+   ],
+   "resumen": {
+    "es": "El comité sudamericano separa a la forma del norte, *Caprimulgus heterurus*.",
+    "en": "The South American committee separates the northern form, *Caprimulgus heterurus*.",
+    "pt": "O comitê sul-americano separa a forma do norte, *Caprimulgus heterurus*."
+   },
+   "detalle": {
+    "es": "Es la propuesta 169. La otra forma, *anthonyi*, ya se había separado antes, según el SACC.",
+    "en": "This is proposal 169. The other form, *anthonyi*, had already been separated earlier, according to SACC.",
+    "pt": "É a proposta 169. A outra forma, *anthonyi*, já havia sido separada antes, segundo o SACC."
+   },
+   "motivo": {
+    "es": "La propuesta sostiene que los cantos de *parvulus* y *heterurus* son muy distintos, y que en estas aves nocturnas la voz es lo que más las separa. Suma que viven muy lejos una de otra.",
+    "en": "The proposal argues that the songs of *parvulus* and *heterurus* are very different, and that voice is what mainly keeps these nocturnal birds apart. It adds that they live very far from each other.",
+    "pt": "A proposta sustenta que os cantos de *parvulus* e *heterurus* são muito diferentes, e que nessas aves noturnas a voz é o que mais as separa. Acrescenta que vivem muito longe uma da outra."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, lista de propuestas con su resultado",
+      "en": "SACC, list of proposals with their outcome",
+      "pt": "SACC, lista de propostas com seu resultado"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre Caprimulgidae",
+      "en": "SACC, baseline list, part 2, notes on Caprimulgidae",
+      "pt": "SACC, lista base, parte 2, notas sobre Caprimulgidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 169",
+      "en": "SACC, proposal 169",
+      "pt": "SACC, proposta 169"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop169.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de diciembre de 2008",
+      "en": "Clements, corrections of December 2008",
+      "pt": "Clements, correções de dezembro de 2008"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/dec08overview/dec08/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2012",
+   "tipo": "genero",
+   "nombre": "Setopagis parvula",
+   "carril": "Setopagis parvula",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "SACC",
+   "decision": {
+    "es": "7 de diciembre de 2012",
+    "en": "7 December 2012",
+    "pt": "7 de dezembro de 2012"
+   },
+   "entrada": {
+    "es": "eBird/Clements, agosto de 2013",
+    "en": "eBird/Clements, August 2013",
+    "pt": "eBird/Clements, agosto de 2013"
+   },
+   "resumen": {
+    "es": "El gran género *Caprimulgus* se divide y esta especie vuelve a *Setopagis*, el que tiene hoy.",
+    "en": "The large genus *Caprimulgus* is divided and this species returns to *Setopagis*, its genus today.",
+    "pt": "O grande gênero *Caprimulgus* é dividido e esta espécie volta a *Setopagis*, o que tem hoje."
+   },
+   "detalle": {
+    "es": "Es la propuesta 522 del SACC. Clements la cita, pero escribió *parvulus* hasta agosto de 2014.",
+    "en": "This is SACC proposal 522. Clements cites it, but spelled the name *parvulus* until August 2014.",
+    "pt": "É a proposta 522 do SACC. O Clements a cita, mas escreveu *parvulus* até agosto de 2014."
+   },
+   "motivo": {
+    "es": "El ADN mostró que las especies reunidas en *Caprimulgus* no formaban un solo grupo.",
+    "en": "DNA showed that the species gathered in *Caprimulgus* did not form a single group.",
+    "pt": "O DNA mostrou que as espécies reunidas em *Caprimulgus* não formavam um único grupo."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 522",
+      "en": "SACC, proposal 522",
+      "pt": "SACC, proposta 522"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop522.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista de propuestas con su resultado",
+      "en": "SACC, list of proposals with their outcome",
+      "pt": "SACC, lista de propostas com seu resultado"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de agosto de 2013",
+      "en": "Clements, corrections of August 2013",
+      "pt": "Clements, correções de agosto de 2013"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/overview-august-2013/updates-and-corrections-august-2013/",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

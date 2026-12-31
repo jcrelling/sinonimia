@@ -110,7 +110,7 @@
    "carril": "Anas",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Johann Friedrich Gmelin",
    "decision": "1789",
    "resumen": {
@@ -125,9 +125,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "El texto de Gmelin que consultamos no se lee bien en esa página.",
-    "en": "The copy of Gmelin's text we consulted is not legible on that page.",
-    "pt": "O texto de Gmelin que consultamos não é legível nessa página."
+    "es": "Gmelin 1789 no lo explica. Cita la «cerceta de cola espinosa» de Buffon y de Latham, y describe las plumas de la cola terminadas en punta.",
+    "en": "Gmelin 1789 does not explain it. He cites the “spiny-tailed teal” of Buffon and Latham, and describes the tail feathers as ending in points.",
+    "pt": "Gmelin 1789 não explica. Cita a “marreca de cauda espinhosa” de Buffon e de Latham, e descreve as penas da cauda terminadas em ponta."
    },
    "docs": [
     {
@@ -151,8 +151,8 @@
     },
     {
      "t": "Gmelin 1789, Systema naturae, 13.ª ed., tomo 1, parte 2, p. 522",
-     "u": "https://archive.org/details/mobot31753002832563",
-     "v": false
+     "u": "https://archive.org/details/carolilinnesyst2linn/page/n27/mode/1up",
+     "v": true
     }
    ]
   },
@@ -205,7 +205,7 @@
    "nombre": "Nomonyx dominicus",
    "carril": "Nomonyx",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Robert Ridgway",
    "decision": "1880",
    "resumen": {
@@ -218,11 +218,10 @@
     "en": "The ending changes to *dominicus* because *Nomonyx* is masculine. It was followed by Salvadori in 1895, Phillips in 1926, Peters in 1931 and Hellmayr and Conover in 1948.",
     "pt": "A terminação muda para *dominicus* porque *Nomonyx* é masculino. Seguiram-no Salvadori em 1895, Phillips em 1926, Peters em 1931 e Hellmayr e Conover em 1948."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos el trabajo de Ridgway.",
-    "en": "We have not opened Ridgway's paper.",
-    "pt": "Não abrimos o trabalho de Ridgway."
+   "motivo": {
+    "es": "Ridgway la separó de *Erismatura* porque la uña del pico tiene otra forma, y consideraba esa uña el rasgo más importante del género.",
+    "en": "Ridgway separated it from *Erismatura* because the nail of the bill has a different shape, and he considered that nail the most important trait of the genus.",
+    "pt": "Ridgway a separou de *Erismatura* porque a unha do bico tem outra forma, e considerava essa unha o traço mais importante do gênero."
    },
    "docs": [
     {
@@ -251,8 +250,8 @@
     },
     {
      "t": "Ridgway 1880, Proceedings of the United States National Museum 3, p. 15",
-     "u": "https://www.biodiversitylibrary.org/item/51639#page/27/mode/1up",
-     "v": false
+     "u": "https://archive.org/details/proceedingsofuni31880unit/page/n26/mode/1up",
+     "v": true
     }
    ]
   },

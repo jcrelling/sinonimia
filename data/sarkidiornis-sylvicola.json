@@ -23,7 +23,7 @@
  },
  "familia": "Anatidae",
  "imagen": "sarkidiornis-sylvicola.webp",
- "aprobada": true,
+ "aprobada": false,
  "vigencia": "v2026",
  "carriles": [
   "Sarkidiornis",
@@ -145,7 +145,7 @@
    "nombre": "Sarcidiornis carunculata",
    "carril": "Sarkidiornis",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Philip Lutley Sclater & Osbert Salvin",
    "decision": "1876",
    "resumen": {
@@ -160,9 +160,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos el trabajo de 1876.",
-    "en": "We have not opened the 1876 paper.",
-    "pt": "Não abrimos o trabalho de 1876."
+    "es": "Sclater y Salvin 1876 usa el nombre sin explicar el cambio. Dice que no tenía ejemplares sudamericanos seguros para comparar.",
+    "en": "Sclater & Salvin 1876 uses the name without explaining the change. It says that no reliable South American specimens were available for comparison.",
+    "pt": "Sclater & Salvin 1876 usa o nome sem explicar a mudança. Diz que não havia exemplares sul-americanos seguros para comparar."
    },
    "docs": [
     {
@@ -187,7 +187,8 @@
     },
     {
      "t": "Sclater & Salvin 1876, Proceedings of the Zoological Society of London, p. 377",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/proceedingsofzoo1876zool/page/n466/mode/1up"
     }
    ]
   },

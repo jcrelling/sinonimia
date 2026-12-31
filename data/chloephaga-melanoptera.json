@@ -18,7 +18,7 @@
  },
  "familia": "Anatidae",
  "imagen": "chloephaga-melanoptera.webp",
- "aprobada": true,
+ "aprobada": false,
  "vigencia": "v2026",
  "carriles": [
   "Chloephaga",
@@ -84,7 +84,7 @@
    "carril": "Anser",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Johann Jakob von Tschudi",
    "decision": "1843",
    "resumen": {
@@ -99,9 +99,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos el trabajo de Tschudi.",
-    "en": "We have not opened Tschudi's paper.",
-    "pt": "Não abrimos o trabalho de Tschudi."
+    "es": "Tschudi 1843 describe el ave con ese nombre y no explica por qué lo eligió.",
+    "en": "Tschudi 1843 describes the bird under that name and does not explain why it was chosen.",
+    "pt": "Tschudi 1843 descreve a ave com esse nome e não explica por que o escolheu."
    },
    "docs": [
     {
@@ -120,35 +120,36 @@
     },
     {
      "t": "Tschudi 1843, Archiv für Naturgeschichte 9 (1), p. 390",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/archivfrnaturg43berl/page/n399/mode/1up"
     }
    ]
   },
   {
-   "anio": "1848",
+   "anio": "1847",
    "tipo": "genero",
    "nombre": "Bernicla melanoptera",
    "carril": "Bernicla",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Marc Athanase Parfait Œillet des Murs",
-   "decision": "1848",
+   "decision": "1847",
    "resumen": {
     "es": "Des Murs la pasa a *Bernicla* en su trabajo sobre las aves de Chile. El nombre se usó durante décadas, pero no quedó.",
     "en": "Des Murs moves it to *Bernicla* in his work on the birds of Chile. The name was used for decades but did not last.",
     "pt": "Des Murs a passa para *Bernicla* em seu trabalho sobre as aves do Chile. O nome foi usado durante décadas, mas não permaneceu."
    },
    "detalle": {
-    "es": "Es el uso más antiguo que registra Hellmayr. También la llamaron así Sclater y Salvin en 1873 y Sclater y Hudson en 1889, por aves de San Juan, en la Argentina. Hellmayr y Conover lo registran hasta 1929.",
-    "en": "It is the oldest use recorded by Hellmayr. Sclater and Salvin also called it that in 1873, and Sclater and Hudson in 1889, from birds from San Juan, in Argentina. Hellmayr and Conover record it until 1929.",
-    "pt": "É o uso mais antigo registrado por Hellmayr. Também a chamaram assim Sclater e Salvin em 1873 e Sclater e Hudson em 1889, por aves de San Juan, na Argentina. Hellmayr e Conover o registram até 1929."
+    "es": "Es el uso más antiguo que registra Hellmayr. También la llamaron así Sclater y Salvin en 1873 y Sclater y Hudson en 1889, por aves de San Juan, en la Argentina. Hellmayr y Conover lo registran hasta 1929. La portada del tomo dice 1847; otras listas dan 1848.",
+    "en": "It is the oldest use recorded by Hellmayr. Sclater and Salvin also called it that in 1873, and Sclater and Hudson in 1889, from birds from San Juan, in Argentina. Hellmayr and Conover record it until 1929. The title page of the volume says 1847; other lists give 1848.",
+    "pt": "É o uso mais antigo registrado por Hellmayr. Também a chamaram assim Sclater e Salvin em 1873 e Sclater e Hudson em 1889, por aves de San Juan, na Argentina. Hellmayr e Conover o registram até 1929. A folha de rosto do tomo diz 1847; outras listas dão 1848."
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la obra de Des Murs.",
-    "en": "We have not opened Des Murs's work.",
-    "pt": "Não abrimos a obra de Des Murs."
+    "es": "Des Murs 1847 atribuye el nombre a G. R. Gray y no explica el cambio.",
+    "en": "Des Murs 1847 attributes the name to G. R. Gray and does not explain the change.",
+    "pt": "Des Murs 1847 atribui o nome a G. R. Gray e não explica a mudança."
    },
    "docs": [
     {
@@ -176,8 +177,9 @@
      "v": true
     },
     {
-     "t": "Des Murs 1848, en Gay, Historia física y política de Chile, Zoología, tomo 1, p. 443",
-     "v": false
+     "t": "Des Murs 1847, en Gay, Historia física y política de Chile, Zoología, tomo 1, p. 443",
+     "v": true,
+     "u": "https://archive.org/details/gri_33125013852781/page/n448/mode/1up"
     }
    ]
   },
@@ -187,7 +189,7 @@
    "nombre": "Chloephaga melanoptera",
    "carril": "Chloephaga",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Martin Lichtenstein",
    "decision": "1854",
    "resumen": {
@@ -202,9 +204,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la lista de Lichtenstein.",
-    "en": "We have not opened Lichtenstein's list.",
-    "pt": "Não abrimos a lista de Lichtenstein."
+    "es": "Lichtenstein 1854 usa ese nombre sin explicar el cambio.",
+    "en": "Lichtenstein 1854 uses that name without explaining the change.",
+    "pt": "Lichtenstein 1854 usa esse nome sem explicar a mudança."
    },
    "docs": [
     {
@@ -233,7 +235,8 @@
     },
     {
      "t": "Lichtenstein 1854, Nomenclator avium musei zoologici berolinensis, p. 100",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/nomenclatoravium00lich/page/n117/mode/1up"
     }
    ]
   },
@@ -385,7 +388,7 @@
     {
      "t": "Bulgarella et al. 2014, Bird Conservation International 24: 59-71",
      "u": "https://www.cambridge.org/core/product/000D3885CC8CE57B8CCB485603E4B814",
-     "v": false
+     "v": true
     }
    ]
   },

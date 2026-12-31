@@ -1,0 +1,141 @@
+{
+ "slug": "streptoprocne-biscutata",
+ "nombre": "Streptoprocne biscutata",
+ "comunes": {
+  "en": "Biscutate Swift",
+  "es": "Vencejo nuquiblanco brasileño",
+  "es_AR": "Vencejo Nuca Blanca",
+  "es_BO": "Vencejo Nuca Blanca",
+  "es_EC": "Vencejo Nuca Blanca",
+  "es_ES": "Vencejo nuquiblanco brasileño",
+  "es_MX": "Vencejo nuquiblanco brasileño",
+  "es_PY": "Vencejo nuca blanca",
+  "es_UY": "Vencejo Nuca Blanca",
+  "pt_BR": "taperuçu-de-coleira-falha",
+  "pt_PT": "Taperuçu-de-coleira-interrompida",
+  "fr": "Martinet à collier interrompu",
+  "de": "Schildsegler"
+ },
+ "familia": "Apodidae",
+ "imagen": "streptoprocne-biscutata.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Streptoprocne biscutata"
+ ],
+ "cambios": [
+  {
+   "anio": "1866",
+   "tipo": "original",
+   "nombre": "Chaetura biscutata",
+   "carril": "Streptoprocne biscutata",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Philip Lutley Sclater",
+   "decision": "1866",
+   "resumen": {
+    "es": "Sclater le pone nombre científico. El ave venía de Río de Janeiro e Ipanema, São Paulo.",
+    "en": "Sclater gives it its scientific name. The bird came from Rio de Janeiro and Ipanema, São Paulo.",
+    "pt": "Sclater lhe dá nome científico. A ave vinha do Rio de Janeiro e Ipanema, São Paulo."
+   },
+   "detalle": {
+    "es": "Se publicó como *Chaetura biscutata*. El lugar de origen es el que da AviList. Sclater dudó si era una variedad de *zonaris*, pero siguió a Natterer, que la había separado en un manuscrito.",
+    "en": "It was published as *Chaetura biscutata*. The place of origin is the one given by AviList. Sclater wondered whether it was a variety of *zonaris*, but followed Natterer, who had separated it in a manuscript.",
+    "pt": "Foi publicado como *Chaetura biscutata*. O lugar de origem é o dado pela AviList. Sclater teve dúvidas se era uma variedade de *zonaris*, mas seguiu Natterer, que a havia separado em um manuscrito."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Sclater 1866, Proceedings of the Zoological Society of London 1865: 609",
+     "u": "https://archive.org/details/per_proceedings-of-the-general-meetings-for-scient_1865_5/page/n690/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1873",
+   "tipo": "genero",
+   "nombre": "Hemiprocne biscutata",
+   "carril": "Streptoprocne biscutata",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Philip Lutley Sclater & Osbert Salvin",
+   "decision": "1873",
+   "resumen": {
+    "es": "Sclater y Salvin la ponen en *Hemiprocne*.",
+    "en": "Sclater and Salvin place it in *Hemiprocne*.",
+    "pt": "Sclater e Salvin a colocam em *Hemiprocne*."
+   },
+   "detalle": {
+    "es": "Hartert (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Chaetura biscutata",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Chaetura biscutata",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Chaetura biscutata"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1911",
+   "tipo": "genero",
+   "nombre": "Streptoprocne biscutata",
+   "carril": "Streptoprocne biscutata",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Robert Ridgway",
+   "decision": "1911",
+   "resumen": {
+    "es": "Ridgway la pone en *Streptoprocne*, el género que tiene hoy.",
+    "en": "Ridgway places it in *Streptoprocne*, the genus it has today.",
+    "pt": "Ridgway a coloca em *Streptoprocne*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Cory (1918) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Cory (1918) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Cory (1918) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Streptoprocne biscutata",
+      "en": "Cory 1918, Catalogue of Birds of the Americas, part II, no. 1, entry Streptoprocne biscutata",
+      "pt": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, verbete Streptoprocne biscutata"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1321hell",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

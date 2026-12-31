@@ -23,7 +23,7 @@
  },
  "familia": "Anatidae",
  "imagen": "cygnus-melancoryphus.webp",
- "aprobada": true,
+ "aprobada": false,
  "vigencia": "v2026",
  "carriles": [
   "Cygnus",
@@ -93,7 +93,7 @@
    "carril": "Anas",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Johann Friedrich Gmelin",
    "decision": "1789",
    "resumen": {
@@ -108,9 +108,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No leímos la página de Gmelin, así que no sabemos si explica el nombre.",
-    "en": "We have not read Gmelin's page, so we do not know whether he explains the name.",
-    "pt": "Não lemos a página de Gmelin, por isso não sabemos se explica o nome."
+    "es": "Gmelin 1789 no lo explica: la describe con el cuello negro y cita relatos de viaje. En la misma página pone como otra especie la de Molina, a la que llama *melanocephala*.",
+    "en": "Gmelin 1789 does not explain it: he describes the bird with a black neck and cites travel accounts. On the same page he lists Molina's as another species, which he calls *melanocephala*.",
+    "pt": "Gmelin 1789 não explica: descreve a ave com o pescoço preto e cita relatos de viagem. Na mesma página coloca como outra espécie a de Molina, que chama *melanocephala*."
    },
    "docs": [
     {
@@ -144,7 +144,8 @@
     },
     {
      "t": "Gmelin 1789, Systema naturae, 13.ª ed., tomo 1, parte 2, p. 502",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/carolilinnesyst2linn/page/n7/mode/1up"
     }
    ]
   },
@@ -155,7 +156,7 @@
    "carril": "Sthenelus",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Leonhard Stejneger",
    "decision": "1882",
    "resumen": {
@@ -168,11 +169,10 @@
     "en": "Three years later he changed the name to *Sthenelides*. Salvadori kept it in *Cygnus* in 1895 and Peters did the same in 1931. Wolters used *Sthenelides* again in 1982.",
     "pt": "Três anos depois mudou o nome para *Sthenelides*. Salvadori o deixou em *Cygnus* em 1895 e Peters fez o mesmo em 1931. Wolters voltou a usar *Sthenelides* em 1982."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos los trabajos de Stejneger.",
-    "en": "We have not opened Stejneger's papers.",
-    "pt": "Não abrimos os trabalhos de Stejneger."
+   "motivo": {
+    "es": "Stejneger sostuvo que, si se dividían los cisnes en géneros, este tenía que separarse del cisne de tubérculo euroasiático para que los grupos fueran equivalentes.",
+    "en": "Stejneger argued that, if the swans were divided into genera, this one had to be separated from the Eurasian knob-billed swan so that the groups would be equivalent.",
+    "pt": "Stejneger sustentou que, se os cisnes fossem divididos em gêneros, este precisava ser separado do cisne eurasiático de tubérculo para que os grupos fossem equivalentes."
    },
    "docs": [
     {
@@ -200,12 +200,14 @@
      "v": true
     },
     {
-     "t": "Stejneger 1882, Proceedings of the United States National Museum 5, p. 185",
-     "v": false
+     "t": "Stejneger 1882, Proceedings of the United States National Museum 5, p. 182-185",
+     "v": true,
+     "u": "https://archive.org/details/proceedingsofuni51882unit/page/n211/mode/1up"
     },
     {
      "t": "Stejneger 1885, The Standard Natural History, vol. 4, p. 143",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/b28059268_0004/page/n170/mode/1up"
     }
    ]
   },

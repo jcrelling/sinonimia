@@ -1,0 +1,141 @@
+{
+ "slug": "aramides-saracura",
+ "nombre": "Aramides saracura",
+ "comunes": {
+  "en": "Slaty-breasted Wood Rail",
+  "es": "Cotara saracura",
+  "es_AR": "Saracura",
+  "es_BO": "Saracura",
+  "es_EC": "Saracura",
+  "es_ES": "Cotara saracura",
+  "es_MX": "Cotara saracura",
+  "es_PY": "Saracura",
+  "es_UY": "Saracura",
+  "pt_BR": "saracura-do-mato",
+  "pt_PT": "Saracura-do-mato",
+  "fr": "Râle saracura",
+  "de": "Schieferbrustralle"
+ },
+ "familia": "Rallidae",
+ "imagen": "aramides-saracura.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Aramides saracura"
+ ],
+ "cambios": [
+  {
+   "anio": "1825",
+   "tipo": "original",
+   "nombre": "Gallinula saracura",
+   "carril": "Aramides saracura",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Johann Baptist von Spix",
+   "decision": "1825",
+   "resumen": {
+    "es": "Spix le pone nombre científico.",
+    "en": "Spix gives it its scientific name.",
+    "pt": "Spix lhe dá nome científico."
+   },
+   "detalle": {
+    "es": "Se publicó como *Gallinula saracura*. AviList no da un lugar de origen seguro. Spix la describe en latín.",
+    "en": "It was published as *Gallinula saracura*. AviList gives no certain place of origin. Spix describes it in Latin.",
+    "pt": "Foi publicado como *Gallinula saracura*. A AviList não dá um lugar de origem seguro. Spix a descreve em latim."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Spix 1825, Avium species novae, vol. 2, p. 75, lám. 98",
+     "u": "https://archive.org/details/AviumspeciesnovIISpix/page/n88/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1846",
+   "tipo": "sinonimo",
+   "nombre": "Aramides plumbeus",
+   "carril": "Aramides saracura",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "George Robert Gray",
+   "decision": "1846",
+   "resumen": {
+    "es": "Gray usa otro nombre para esta ave: *Aramides plumbeus*.",
+    "en": "Gray uses another name for this bird: *Aramides plumbeus*.",
+    "pt": "Gray usa outro nome para esta ave: *Aramides plumbeus*."
+   },
+   "detalle": {
+    "es": "Sharpe (1894) lo pone entre los nombres de esta especie. Pucheran había creado *Aramides* en 1845.",
+    "en": "Sharpe (1894) places it among the names of this species. Pucheran had created *Aramides* in 1845.",
+    "pt": "Sharpe (1894) o põe entre os nomes desta espécie. Pucheran havia criado *Aramides* em 1845."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entrada Aramides saracura",
+      "en": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entry Aramides saracura",
+      "pt": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, verbete Aramides saracura"
+     },
+     "u": "https://archive.org/details/catalogueofbirds23brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1868",
+   "tipo": "genero",
+   "nombre": "Aramides saracura",
+   "carril": "Aramides saracura",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Philip Lutley Sclater & Osbert Salvin",
+   "decision": "1868",
+   "resumen": {
+    "es": "Sclater y Salvin la ponen en *Aramides*, el género que tiene hoy.",
+    "en": "Sclater and Salvin place it in *Aramides*, the genus it has today.",
+    "pt": "Sclater e Salvin a colocam em *Aramides*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Hellmayr y Conover (1942) registran este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Hellmayr and Conover (1942) list this use. There may be earlier uses that we have not checked.",
+    "pt": "Hellmayr e Conover (1942) registram este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Aramides saracura",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, entry Aramides saracura",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, verbete Aramides saracura"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

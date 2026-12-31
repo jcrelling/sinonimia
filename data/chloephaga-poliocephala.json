@@ -18,7 +18,7 @@
  },
  "familia": "Anatidae",
  "imagen": "chloephaga-poliocephala.webp",
- "aprobada": true,
+ "aprobada": false,
  "vigencia": "v2026",
  "carriles": [
   "Chloephaga",
@@ -88,7 +88,7 @@
    "carril": "Bernicla",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Philip Lutley Sclater",
    "decision": "1859",
    "resumen": {
@@ -103,9 +103,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos el trabajo de 1859.",
-    "en": "We have not opened the 1859 paper.",
-    "pt": "Não abrimos o trabalho de 1859."
+    "es": "Sclater 1859 usa ese nombre al corregir la identificación de una lámina de Gray y Mitchell; no explica el cambio.",
+    "en": "Sclater 1859 uses that name when correcting the identification of a plate by Gray & Mitchell; it does not explain the change.",
+    "pt": "Sclater 1859 usa esse nome ao corrigir a identificação de uma prancha de Gray & Mitchell; não explica a mudança."
    },
    "docs": [
     {
@@ -148,7 +148,8 @@
     },
     {
      "t": "Sclater 1859, Ibis, p. 328",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/ibis11brit/page/n365/mode/1up"
     }
    ]
   },
@@ -159,7 +160,7 @@
    "carril": "Bernicla",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Rudolph Philippi & Ludwig Landbeck",
    "decision": "1862",
    "resumen": {
@@ -174,9 +175,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos el trabajo de Philippi y Landbeck.",
-    "en": "We have not opened Philippi and Landbeck's paper.",
-    "pt": "Não abrimos o trabalho de Philippi e Landbeck."
+    "es": "Philippi y Landbeck 1862 describe el ave con ese nombre y no explica por qué lo eligió.",
+    "en": "Philippi & Landbeck 1862 describes the bird under that name and does not explain why it was chosen.",
+    "pt": "Philippi & Landbeck 1862 descreve a ave com esse nome e não explica por que o escolheu."
    },
    "docs": [
     {
@@ -190,7 +191,8 @@
     },
     {
      "t": "Philippi & Landbeck 1862, Anales de la Universidad de Chile 21, p. 434",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/analesdelauniver2118univ/page/n445/mode/1up"
     }
    ]
   },

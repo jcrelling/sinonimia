@@ -1,0 +1,112 @@
+{
+ "slug": "florisuga-mellivora",
+ "nombre": "Florisuga mellivora",
+ "comunes": {
+  "en": "White-necked Jacobin",
+  "es": "Colibrí nuquiblanco",
+  "es_AR": "Picaflor Nuca Blanca",
+  "es_BO": "Colibrí Nuca Blanca",
+  "es_CR": "Jacobino Nuquiblanco",
+  "es_EC": "Jacobino Nuquiblanco",
+  "es_ES": "Colibrí nuquiblanco",
+  "es_HN": "Colibrí Cuello Blanco",
+  "es_MX": "Colibrí Capucha Azul",
+  "es_PA": "Jacobino Nuquiblanco",
+  "es_PE": "Colibrí de Nuca Blanca",
+  "es_PY": "Colibrí nuquiblanco",
+  "es_UY": "Picaflor Nuca Blanca",
+  "es_VE": "Colibrí Nuca Blanca",
+  "pt_BR": "beija-flor-azul-de-rabo-branco",
+  "pt_PT": "Beija-flor-azul-de-rabo-branco",
+  "fr": "Colibri jacobin",
+  "de": "Weißnackenkolibri"
+ },
+ "familia": "Trochilidae",
+ "imagen": "florisuga-mellivora.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Florisuga mellivora"
+ ],
+ "cambios": [
+  {
+   "anio": "1758",
+   "tipo": "original",
+   "nombre": "Trochilus mellivorus",
+   "carril": "Florisuga mellivora",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "Carl von Linné (Linneo)",
+    "en": "Carl Linnaeus",
+    "pt": "Carl von Linné (Lineu)"
+   },
+   "decision": "1758",
+   "resumen": {
+    "es": "Linneo le pone nombre científico. El ave venía de Surinam.",
+    "en": "Linnaeus gives it its scientific name. The bird came from Suriname.",
+    "pt": "Lineu lhe dá nome científico. A ave vinha do Suriname."
+   },
+   "detalle": {
+    "es": "Se publicó como *Trochilus mellivorus*. El lugar de origen es el que da AviList. Linneo escribió «India», por error. Se basó en una lámina de George Edwards.",
+    "en": "It was published as *Trochilus mellivorus*. The place of origin is the one given by AviList. Linnaeus wrote \"India\", by mistake. He based it on a plate by George Edwards.",
+    "pt": "Foi publicado como *Trochilus mellivorus*. O lugar de origem é o dado pela AviList. Lineu escreveu «Índia», por erro. Baseou-se em uma prancha de George Edwards."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Linnaeus 1758, Systema Naturae, 10.ª ed., p. 121",
+     "u": "https://archive.org/details/bub_gb_E20ZAAAAYAAJ/page/n132/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1850",
+   "tipo": "genero",
+   "nombre": "Florisuga mellivora",
+   "carril": "Florisuga mellivora",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1850",
+   "resumen": {
+    "es": "Bonaparte la pone en *Florisuga*, el género que tiene hoy.",
+    "en": "Bonaparte places it in *Florisuga*, the genus it has today.",
+    "pt": "Bonaparte a coloca em *Florisuga*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos. Bonaparte creó *Florisuga* ese año.",
+    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked. Bonaparte created *Florisuga* that year.",
+    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos. Bonaparte criou *Florisuga* nesse ano."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Florisuga mellivora",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Florisuga mellivora",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Florisuga mellivora"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

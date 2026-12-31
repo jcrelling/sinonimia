@@ -112,7 +112,7 @@
    "carril": "Anas",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Alexander Wilson",
    "decision": "1814",
    "resumen": {
@@ -125,11 +125,10 @@
     "en": "Bonaparte created *Oxyura* in 1828 for this bird. Ten years later he was calling it *Erismatura rubida*, the name also used by Eyton in 1838 and Sclater and Salvin in 1873. Some lists kept *rubida* as the North American subspecies.",
     "pt": "Bonaparte criou *Oxyura* em 1828 para esta ave. Dez anos depois a chamava de *Erismatura rubida*, o nome que também usaram Eyton em 1838 e Sclater e Salvin em 1873. Algumas listas mantiveram *rubida* como subespécie da América do Norte."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos el libro de Wilson.",
-    "en": "We have not opened Wilson's book.",
-    "pt": "Não abrimos o livro de Wilson."
+   "motivo": {
+    "es": "Wilson la comparó con el pato de Jamaica que había descripto Latham y concluyó que no era la misma, por el color y otros rasgos.",
+    "en": "Wilson compared it with the Jamaican duck described by Latham and concluded that it was not the same, because of its colour and other traits.",
+    "pt": "Wilson a comparou com o pato da Jamaica descrito por Latham e concluiu que não era a mesma, pela cor e por outros traços."
    },
    "docs": [
     {
@@ -158,7 +157,8 @@
     },
     {
      "t": "Wilson 1814, American Ornithology, vol. 8, p. 128-130",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/Americanornitho8Wils/page/n149/mode/1up"
     }
    ]
   },
@@ -211,7 +211,7 @@
    "nombre": "Oxyura jamaicensis",
    "carril": "Oxyura",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": {
     "es": "Lord Brabourne y Charles Chubb",
     "en": "Lord Brabourne and Charles Chubb",
@@ -230,9 +230,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos el libro de Brabourne y Chubb.",
-    "en": "We have not opened Brabourne and Chubb's book.",
-    "pt": "Não abrimos o livro de Brabourne e Chubb."
+    "es": "Brabourne y Chubb 1912 usa ese nombre sin explicar el cambio.",
+    "en": "Brabourne & Chubb 1912 uses that name without explaining the change.",
+    "pt": "Brabourne & Chubb 1912 usa esse nome sem explicar a mudança."
    },
    "docs": [
     {
@@ -256,7 +256,8 @@
     },
     {
      "t": "Brabourne & Chubb 1912, The Birds of South America, vol. 1, p. 58",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/birdsofsouthamer01brab/page/n89/mode/1up"
     }
    ]
   },

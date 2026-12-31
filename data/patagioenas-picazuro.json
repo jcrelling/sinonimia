@@ -23,8 +23,7 @@
  },
  "familia": "Columbidae",
  "imagen": "patagioenas-picazuro.webp",
- "aprobada": true,
- "revisada": "2026-12-30",
+ "aprobada": false,
  "vigencia": "v2026",
  "carriles": [
   "Patagioenas",
@@ -91,7 +90,7 @@
    "carril": "C. loricata",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Martin Lichtenstein",
    "decision": "1823",
    "resumen": {
@@ -106,9 +105,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos el catálogo de Lichtenstein.",
-    "en": "We have not opened Lichtenstein's catalogue.",
-    "pt": "Não abrimos o catálogo de Lichtenstein."
+    "es": "Lichtenstein 1823 la nombra y remite al «Picazuró» de Azara y a *Columba picazuro* de Temminck, sin explicar por qué le da otro nombre.",
+    "en": "Lichtenstein 1823 names it and refers to Azara's “Picazuró” and to Temminck's *Columba picazuro*, without explaining why it is given another name.",
+    "pt": "Lichtenstein 1823 a nomeia e remete ao “Picazuró” de Azara e à *Columba picazuro* de Temminck, sem explicar por que lhe dá outro nome."
    },
    "docs": [
     {
@@ -137,7 +136,8 @@
     },
     {
      "t": "Lichtenstein 1823, Verzeichniss der Doubletten, p. 67",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/verzeichnissderd00lich/page/n86/mode/1up"
     }
    ]
   },
@@ -148,7 +148,7 @@
    "carril": "Picazurus",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "George Robert Gray",
    "decision": "1870",
    "resumen": {
@@ -163,9 +163,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la lista de Gray.",
-    "en": "We have not opened Gray's list.",
-    "pt": "Não abrimos a lista de Gray."
+    "es": "Gray 1870 pone a *Picazuros* como una división dentro de *Columba* y no la explica. Dabbene 1917 usa *Picazurus* sin dar razones.",
+    "en": "Gray 1870 gives *Picazuros* as a division within *Columba* and does not explain it. Dabbene 1917 uses *Picazurus* without giving reasons.",
+    "pt": "Gray 1870 coloca *Picazuros* como uma divisão dentro de *Columba* e não a explica. Dabbene 1917 usa *Picazurus* sem dar razões."
    },
    "docs": [
     {
@@ -189,11 +189,13 @@
     },
     {
      "t": "Gray 1870, Hand-list of Birds, parte 2, p. 235",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/cu31924000138945/page/n255/mode/1up"
     },
     {
      "t": "Dabbene 1917, El Hornero 1, p. 30",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/elhornero1191719asoc/page/n57/mode/1up"
     }
    ]
   },

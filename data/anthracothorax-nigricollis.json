@@ -1,0 +1,218 @@
+{
+ "slug": "anthracothorax-nigricollis",
+ "nombre": "Anthracothorax nigricollis",
+ "comunes": {
+  "en": "Black-throated Mango",
+  "es": "Mango gorjinegro",
+  "es_AR": "Picaflor Vientre Negro",
+  "es_BO": "Mango Garganta Negra",
+  "es_CR": "Mango Gorguinegro",
+  "es_EC": "Mango Gorginegro",
+  "es_ES": "Mango gorjinegro",
+  "es_MX": "Mango gorjinegro",
+  "es_PA": "Mango Gorguinegro",
+  "es_PE": "Mango de Garganta Negra",
+  "es_PY": "Picaflor vientre negro",
+  "es_UY": "Picaflor Vientre Negro",
+  "es_VE": "Mango Pechinegro",
+  "pt_BR": "beija-flor-de-veste-preta",
+  "pt_PT": "Beija-flor-de-garganta-preta",
+  "fr": "Mango à cravate noire",
+  "de": "Schwarzbrust-Mangokolibri"
+ },
+ "familia": "Trochilidae",
+ "imagen": "anthracothorax-nigricollis.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Anthracothorax nigricollis"
+ ],
+ "cambios": [
+  {
+   "anio": "1817",
+   "tipo": "original",
+   "nombre": "Trochilus nigricollis",
+   "carril": "Anthracothorax nigricollis",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Louis Jean Pierre Vieillot",
+   "decision": "1817",
+   "resumen": {
+    "es": "Vieillot le pone nombre científico. El ave venía de Brasil.",
+    "en": "Vieillot gives it its scientific name. The bird came from Brazil.",
+    "pt": "Vieillot lhe dá nome científico. A ave vinha do Brasil."
+   },
+   "detalle": {
+    "es": "Se publicó como *Trochilus nigricollis*. El lugar de origen es el que da AviList. Vieillot la llama en francés «colibrí de corbata negra» y advierte que se la puede confundir con otra especie, el de pecho negro.",
+    "en": "It was published as *Trochilus nigricollis*. The place of origin is the one given by AviList. Vieillot calls it in French “black-cravatted hummingbird” and warns that it can be confused with another species, the black-breasted one.",
+    "pt": "Foi publicado como *Trochilus nigricollis*. O lugar de origem é o dado pela AviList. Vieillot a chama em francês de “beija-flor de gravata preta” e adverte que pode ser confundida com outra espécie, a de peito preto."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Vieillot 1817, Nouveau dictionnaire d'histoire naturelle, t. 7, p. 349",
+     "u": "https://archive.org/details/bub_gb_kFSA2MfMLIcC/page/n367/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1892",
+   "tipo": "sinonimo",
+   "nombre": "Lampornis violicauda",
+   "carril": "Anthracothorax nigricollis",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Osbert Salvin",
+   "decision": "1892",
+   "resumen": {
+    "es": "Salvin usa otro nombre para esta ave: *Lampornis violicauda*.",
+    "en": "Salvin uses another name for this bird: *Lampornis violicauda*.",
+    "pt": "Salvin usa outro nome para esta ave: *Lampornis violicauda*."
+   },
+   "detalle": {
+    "es": "Es el nombre que da en su catálogo. El nombre *violicauda* es de Boddaert (1783).",
+    "en": "It is the name given in his catalogue. The name *violicauda* is from Boddaert (1783).",
+    "pt": "É o nome que dá em seu catálogo. O nome *violicauda* é de Boddaert (1783)."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Lampornis violicauda",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Lampornis violicauda",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Lampornis violicauda"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1908",
+   "tipo": "genero",
+   "nombre": "Anthracothorax nigricollis",
+   "carril": "Anthracothorax nigricollis",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Charles Hellmayr",
+   "decision": "1908",
+   "resumen": {
+    "es": "Hellmayr la pone en *Anthracothorax*, el género que tiene hoy.",
+    "en": "Hellmayr places it in *Anthracothorax*, the genus it has today.",
+    "pt": "Hellmayr a coloca em *Anthracothorax*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Cory (1918) registra este uso. Puede haber usos anteriores que no revisamos. La llamó *Anthracothorax nigricollis nigricollis*.",
+    "en": "Cory (1918) lists this use. There may be earlier uses that we have not checked. He called it *Anthracothorax nigricollis nigricollis*.",
+    "pt": "Cory (1918) registra este uso. Pode haver usos anteriores que não verificamos. Ele a chamou de *Anthracothorax nigricollis nigricollis*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Anthracothorax violicauda violicauda",
+      "en": "Cory 1918, Catalogue of Birds of the Americas, part II, no. 1, entry Anthracothorax violicauda violicauda",
+      "pt": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, verbete Anthracothorax violicauda violicauda"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1321hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1918",
+   "tipo": "sinonimo",
+   "nombre": "Anthracothorax violicauda",
+   "carril": "Anthracothorax nigricollis",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Barney Cory",
+   "decision": "1918",
+   "resumen": {
+    "es": "Cory usa otro nombre para esta ave: *Anthracothorax violicauda*.",
+    "en": "Cory uses another name for this bird: *Anthracothorax violicauda*.",
+    "pt": "Cory usa outro nome para esta ave: *Anthracothorax violicauda*."
+   },
+   "detalle": {
+    "es": "Es el nombre que da en su catálogo.",
+    "en": "It is the name given in his catalogue.",
+    "pt": "É o nome que dá em seu catálogo."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Anthracothorax violicauda violicauda",
+      "en": "Cory 1918, Catalogue of Birds of the Americas, part II, no. 1, entry Anthracothorax violicauda violicauda",
+      "pt": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, verbete Anthracothorax violicauda violicauda"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1321hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1945",
+   "tipo": "sinonimo",
+   "nombre": "Anthracothorax nigricollis",
+   "carril": "Anthracothorax nigricollis",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1945",
+   "resumen": {
+    "es": "Peters vuelve a *Anthracothorax nigricollis*, el nombre que tiene hoy.",
+    "en": "Peters returns to *Anthracothorax nigricollis*, the name it has today.",
+    "pt": "Peters volta a *Anthracothorax nigricollis*, o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "Figura como *Anthracothorax nigricollis* en su lista.",
+    "en": "It appears as *Anthracothorax nigricollis* in his list.",
+    "pt": "Figura como *Anthracothorax nigricollis* em sua lista."
+   },
+   "motivo": {
+    "es": "Según Peters, el *violicauda* de Boddaert corresponde a otra especie.",
+    "en": "According to Peters, Boddaert's *violicauda* belongs to another species.",
+    "pt": "Segundo Peters, o *violicauda* de Boddaert corresponde a outra espécie."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1945, Check-list of Birds of the World, vol. 5, entrada Anthracothorax nigricollis",
+      "en": "Peters 1945, Check-list of Birds of the World, vol. 5, entry Anthracothorax nigricollis",
+      "pt": "Peters 1945, Check-list of Birds of the World, vol. 5, verbete Anthracothorax nigricollis"
+     },
+     "u": "https://archive.org/details/checklistofbirds51945pete",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

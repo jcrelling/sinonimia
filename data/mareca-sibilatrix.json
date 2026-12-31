@@ -182,7 +182,7 @@
    "nombre": "Mareca sibilatrix",
    "carril": "Mareca",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": {
     "es": "Philip Lutley Sclater y Osbert Salvin",
     "en": "Philip Lutley Sclater and Osbert Salvin",
@@ -201,9 +201,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos el trabajo de Sclater y Salvin.",
-    "en": "We have not opened Sclater and Salvin's paper.",
-    "pt": "Não abrimos o trabalho de Sclater e Salvin."
+    "es": "Sclater y Salvin 1876 no lo explica. Su lista de nombres pone primero el de Poeppig, de 1829, y después el de King, de 1830-1831.",
+    "en": "Sclater & Salvin 1876 does not explain it. Its list of names puts Poeppig's, from 1829, first, followed by King's, from 1830–1831.",
+    "pt": "Sclater & Salvin 1876 não explica. Sua lista de nomes traz primeiro o de Poeppig, de 1829, e depois o de King, de 1830-1831."
    },
    "docs": [
     {
@@ -237,7 +237,8 @@
     },
     {
      "t": "Sclater & Salvin 1876, Proceedings of the Zoological Society of London, p. 395",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/proceedingsofzoo1876zool/page/n484/mode/1up"
     }
    ]
   },
@@ -359,9 +360,9 @@
     "pt": "O DNA leva a dividir *Anas*, o grande gênero dos patos. Os piadeiros voltam a *Mareca*, o nome que esta espécie tem hoje."
    },
    "detalle": {
-    "es": "Es la cuarta edición de Howard y Moore; consultamos su versión en línea. El comité de Norteamérica (NACC) dividió *Anas* en 2017, y Clements lo hizo en agosto de ese año, de acuerdo con el NACC. El SACC aprobó el cambio el 21 de junio de 2018 (propuesta 787). AviList usa el mismo nombre. Es un regreso: ya había llevado ese nombre desde 1876 hasta mediados del siglo XX.",
-    "en": "This is the fourth edition of Howard and Moore; we consulted its online version. The North American committee (NACC) divided *Anas* in 2017, and Clements did so in August of that year, in accord with NACC. SACC approved the change on June 21, 2018 (proposal 787). AviList uses the same name. It is a return: it had already borne that name from 1876 until the mid-20th century.",
-    "pt": "É a quarta edição de Howard e Moore; consultamos sua versão on-line. O comitê da América do Norte (NACC) dividiu *Anas* em 2017, e o Clements o fez em agosto desse ano, de acordo com o NACC. O SACC aprovou a mudança em 21 de junho de 2018 (proposta 787). O AviList usa o mesmo nome. É um retorno: já havia levado esse nome desde 1876 até meados do século XX."
+    "es": "Es la cuarta edición de Howard y Moore; consultamos su versión en línea. El comité de Norteamérica (NACC) dividió *Anas* en 2017, y Clements lo hizo en agosto de ese año, de acuerdo con el NACC. El SACC aprobó el cambio el 21 de junio de 2018 (propuesta 787). AviList usa el mismo nombre. Es un regreso: ya había llevado ese nombre desde 1876 hasta mediados del siglo XX. El NACC se basó en el mismo estudio de 2009: mostraba que *Anas*, como se la definía entonces, no formaba un grupo natural.",
+    "en": "This is the fourth edition of Howard and Moore; we consulted its online version. The North American committee (NACC) divided *Anas* in 2017, and Clements did so in August of that year, in accord with NACC. SACC approved the change on June 21, 2018 (proposal 787). AviList uses the same name. It is a return: it had already borne that name from 1876 until the mid-20th century. The NACC relied on the same 2009 study: it showed that *Anas*, as then defined, did not form a natural group.",
+    "pt": "É a quarta edição de Howard e Moore; consultamos sua versão on-line. O comitê da América do Norte (NACC) dividiu *Anas* em 2017, e o Clements o fez em agosto desse ano, de acordo com o NACC. O SACC aprovou a mudança em 21 de junho de 2018 (proposta 787). O AviList usa o mesmo nome. É um retorno: já havia levado esse nome desde 1876 até meados do século XX. O NACC se baseou no mesmo estudo de 2009: mostrava que *Anas*, como era definido então, não formava um grupo natural."
    },
    "motivo": {
     "es": "Howard y Moore remite a las distancias genéticas de un estudio de Gonzalez y otros, de 2009. La propuesta del SACC aclara que separar *Mareca* no era obligatorio para ordenar *Anas*: lo recomienda porque sus especies se distinguen por la forma y porque así los géneros quedan con una antigüedad parecida.",
@@ -417,7 +418,7 @@
     {
      "t": "Chesser et al. 2017, The Auk 134: 751-773",
      "u": "https://doi.org/10.1642/AUK-17-72.1",
-     "v": false
+     "v": true
     },
     {
      "t": "Gonzalez, Düttmann & Wink 2009, Journal of Zoology 279: 310-318",

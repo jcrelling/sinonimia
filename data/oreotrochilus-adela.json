@@ -1,0 +1,101 @@
+{
+ "slug": "oreotrochilus-adela",
+ "nombre": "Oreotrochilus adela",
+ "comunes": {
+  "en": "Wedge-tailed Hillstar",
+  "es": "Colibrí de Cochabamba",
+  "es_AR": "Picaflor Colorado",
+  "es_BO": "Estrella Colorada",
+  "es_EC": "Picaflor Colorado",
+  "es_ES": "Colibrí de Cochabamba",
+  "es_MX": "Colibrí de Cochabamba",
+  "es_PY": "Colibrí de Cochabamba",
+  "es_UY": "Picaflor Colorado",
+  "fr": "Colibri adèle",
+  "de": "Rotflankenkolibri"
+ },
+ "familia": "Trochilidae",
+ "imagen": "oreotrochilus-adela.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Oreotrochilus adela"
+ ],
+ "cambios": [
+  {
+   "anio": "1839",
+   "tipo": "original",
+   "nombre": "Trochilus adela",
+   "carril": "Oreotrochilus adela",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Alcide d'Orbigny",
+   "decision": "1839",
+   "resumen": {
+    "es": "D'Orbigny le pone nombre científico. El ave venía de Chuquisaca, Bolivia.",
+    "en": "D'Orbigny gives it its scientific name. The bird came from Chuquisaca, Bolivia.",
+    "pt": "D'Orbigny lhe dá nome científico. A ave vinha de Chuquisaca, Bolívia."
+   },
+   "detalle": {
+    "es": "Se publicó como *Trochilus adela*. El lugar de origen es el que da AviList. El autor la describe como muy parecida a *estella* y dice en qué difiere: el pico, un poco más largo y fuerte, y los colores.",
+    "en": "It was published as *Trochilus adela*. The place of origin is the one given by AviList. The author describes it as very similar to *estella* and says how it differs: the bill, slightly longer and stronger, and the colors.",
+    "pt": "Foi publicado como *Trochilus adela*. O lugar de origem é o dado pela AviList. O autor a descreve como muito parecida com *estella* e diz em que difere: o bico, um pouco mais longo e forte, e as cores."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "d'Orbigny 1839, Magasin de Zoologie 8, cl. 2: 33",
+     "u": "https://archive.org/details/magasindezoologi08pari/page/n206/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1847",
+   "tipo": "genero",
+   "nombre": "Oreotrochilus adela",
+   "carril": "Oreotrochilus adela",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "John Gould",
+   "decision": "1847",
+   "resumen": {
+    "es": "Gould la pone en *Oreotrochilus*, el género que tiene hoy.",
+    "en": "Gould places it in *Oreotrochilus*, the genus it has today.",
+    "pt": "Gould a coloca em *Oreotrochilus*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos. Gould creó *Oreotrochilus* ese mismo año.",
+    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked. Gould created *Oreotrochilus* that same year.",
+    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos. Gould criou *Oreotrochilus* nesse mesmo ano."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Oreotrochilus adelae",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Oreotrochilus adelae",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Oreotrochilus adelae"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

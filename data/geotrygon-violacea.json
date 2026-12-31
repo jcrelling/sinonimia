@@ -1,0 +1,335 @@
+{
+ "slug": "geotrygon-violacea",
+ "nombre": "Geotrygon violacea",
+ "comunes": {
+  "en": "Violaceous Quail-Dove",
+  "es": "Paloma perdiz violácea",
+  "es_AR": "Paloma Montera Violácea",
+  "es_BO": "Paloma-PerdizViolácea",
+  "es_CR": "Paloma-Perdiz Violácea",
+  "es_EC": "Paloma-Perdiz Violácea",
+  "es_ES": "Paloma perdiz violácea",
+  "es_HN": "Paloma Violácea",
+  "es_MX": "Paloma perdiz violácea",
+  "es_PA": "Paloma-Perdiz Violácea",
+  "es_PE": "Paloma-Perdiz Violácea",
+  "es_PY": "Paloma montera violácea",
+  "es_UY": "Paloma Montera Violácea",
+  "es_VE": "Paloma Perdiz Violácea",
+  "pt_BR": "juriti-vermelha",
+  "pt_PT": "Juriti-vermelha",
+  "fr": "Colombe à nuque violette",
+  "de": "Bischofstaube"
+ },
+ "familia": "Columbidae",
+ "imagen": "geotrygon-violacea.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Geotrygon",
+  "Oreopeleia",
+  "Columba"
+ ],
+ "cambios": [
+  {
+   "anio": "1809",
+   "tipo": "original",
+   "nombre": "Columba violacea",
+   "carril": "Columba",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Coenraad Jacob Temminck",
+   "decision": "1809",
+   "resumen": {
+    "es": "Temminck la describe con el único ejemplar que conocía, en el museo de París.",
+    "en": "Temminck describes it from the only specimen he knew, in the Paris museum.",
+    "pt": "Temminck a descreve com o único exemplar que conhecia, no museu de Paris."
+   },
+   "detalle": {
+    "es": "En francés la llamó paloma de nuca violeta. No sabía de dónde venía: solo decía «el Nuevo Mundo». Hellmayr y Conover propusieron Río de Janeiro como lugar de origen. AviList fecha el nombre en 1809; ellos, en 1810. Temminck la compara con *montana* para mostrar que son especies distintas.",
+    "en": "In French he called it the violet-naped dove. He did not know where it came from: he only said \"the New World\". Hellmayr and Conover proposed Rio de Janeiro as its place of origin. AviList dates the name to 1809; they, to 1810. Temminck compares it with *montana* to show that they are different species.",
+    "pt": "Em francês a chamou de pomba de nuca violeta. Não sabia de onde vinha: só dizia «o Novo Mundo». Hellmayr e Conover propuseram o Rio de Janeiro como lugar de origem. A AviList data o nome de 1809; eles, de 1810. Temminck a compara com *montana* para mostrar que são espécies diferentes."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 606",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 606",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 606"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Temminck 1813, Histoire naturelle générale des pigeons et des gallinacés, vol. 1, p. 260-262",
+      "en": "Temminck 1813, Histoire naturelle générale des pigeons et des gallinacés, vol. 1, p. 260-262",
+      "pt": "Temminck 1813, Histoire naturelle générale des pigeons et des gallinacés, vol. 1, p. 260-262"
+     },
+     "u": "https://archive.org/details/histoirenaturel08unkngoog",
+     "v": true
+    },
+    {
+     "t": "Temminck & Knip, Les Pigeons, vol. 1, p. 67, lám. 29",
+     "v": true,
+     "u": "https://archive.org/details/pigeonsparmadam1knip/page/n146/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "1855",
+   "tipo": "genero",
+   "nombre": "Geotrygon violacea",
+   "carril": "Geotrygon",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1855",
+   "resumen": {
+    "es": "Bonaparte la pone en *Geotrygon*, el mismo género que tiene hoy.",
+    "en": "Bonaparte places it in *Geotrygon*, the same genus as today.",
+    "pt": "Bonaparte a põe em *Geotrygon*, o mesmo gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "La nombró al pasar: se preguntaba si no sería la misma que otra paloma, la de Cayena que había descrito Brisson. Salvadori mantuvo *Geotrygon* en 1893, y Bertoni lo usó en el Paraguay.",
+    "en": "He mentioned it in passing: he wondered whether it was the same as another dove, the one from Cayenne described by Brisson. Salvadori kept *Geotrygon* in 1893, and Bertoni used it in Paraguay.",
+    "pt": "Mencionou-a de passagem: perguntava-se se não seria a mesma que outra pomba, a de Caiena descrita por Brisson. Salvadori manteve *Geotrygon* em 1893, e Bertoni o usou no Paraguai."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Bonaparte no explica por qué la pone en ese género.",
+    "en": "Bonaparte does not explain why he places it in that genus.",
+    "pt": "Bonaparte não explica por que a põe nesse gênero."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Bonaparte 1855, Comptes rendus de l'Académie des sciences 40, p. 100",
+      "en": "Bonaparte 1855, Comptes rendus de l'Académie des sciences 40, p. 100",
+      "pt": "Bonaparte 1855, Comptes rendus de l'Académie des sciences 40, p. 100"
+     },
+     "u": "https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1855-01-15_40_3",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 606-607",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 606-607",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 606-607"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 565",
+     "u": "https://archive.org/details/catalogueofbirds21brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1916",
+   "tipo": "genero",
+   "nombre": "Oreopeleia violacea",
+   "carril": "Oreopeleia",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Robert Ridgway",
+   "decision": "1916",
+   "resumen": {
+    "es": "Ridgway la pasa a *Oreopeleia*, con casi todas las palomas de este grupo.",
+    "en": "Ridgway moves it to *Oreopeleia*, with almost all the doves of this group.",
+    "pt": "Ridgway a passa a *Oreopeleia*, com quase todas as pombas deste grupo."
+   },
+   "detalle": {
+    "es": "Reichenbach ya había usado ese nombre en 1862, y Pelzeln, en 1870. Roberto Dabbene la citó así para Misiones en 1919. Peters, en 1937, y Hellmayr y Conover, en 1942, también usaron *Oreopeleia*.",
+    "en": "Reichenbach had already used that name in 1862, and Pelzeln in 1870. Roberto Dabbene cited it that way from Misiones, Argentina, in 1919. Peters, in 1937, and Hellmayr and Conover, in 1942, also used *Oreopeleia*.",
+    "pt": "Reichenbach já havia usado esse nome em 1862, e Pelzeln, em 1870. Roberto Dabbene a citou assim para Misiones, na Argentina, em 1919. Peters, em 1937, e Hellmayr e Conover, em 1942, também usaram *Oreopeleia*."
+   },
+   "motivo": {
+    "es": "Según Ridgway, estas palomas se parecen a la *Geotrygon* de Jamaica, pero tienen el pico más chico y débil, la cola redondeada y las plumas de la nuca sin alargar.",
+    "en": "According to Ridgway, these doves resemble the *Geotrygon* of Jamaica, but have a smaller, weaker bill, a rounded tail, and nape feathers that are not elongated.",
+    "pt": "Segundo Ridgway, estas pombas se parecem com a *Geotrygon* da Jamaica, mas têm o bico menor e mais fraco, a cauda arredondada e as penas da nuca sem alongar."
+   },
+   "docs": [
+    {
+     "t": "Ridgway 1916, The Birds of North and Middle America, vol. 7, p. 467-469, 484",
+     "u": "https://archive.org/details/bulletinunitedst5071916unit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 606-607",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 606-607",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 606-607"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 128-130",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 566",
+      "en": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 566",
+      "pt": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 566"
+     },
+     "u": "https://archive.org/details/catalogueofbirds21brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "antes de 1958",
+   "tipo": "genero",
+   "nombre": "Geotrygon violacea",
+   "carril": "Geotrygon",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": {
+    "es": "Sin identificar",
+    "en": "Not identified",
+    "pt": "Não identificada"
+   },
+   "decision": {
+    "es": "Antes de 1958",
+    "en": "Before 1958",
+    "pt": "Antes de 1958"
+   },
+   "resumen": {
+    "es": "Vuelve a *Geotrygon*. Es el nombre que tiene hoy.",
+    "en": "It returns to *Geotrygon*. It is the name used today.",
+    "pt": "Volta a *Geotrygon*. É o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "En 1958, Goodwin ya usa *Geotrygon* para todo el grupo, aunque no nombra a esta especie: la fecha es aproximada. El SACC dice que casi todas las sudamericanas habían estado en *Oreopeleia*.",
+    "en": "In 1958 Goodwin already uses *Geotrygon* for the whole group, although he does not name this species: the date is approximate. The SACC says that almost all the South American ones had been in *Oreopeleia*.",
+    "pt": "Em 1958, Goodwin já usa *Geotrygon* para todo o grupo, embora não nomeie esta espécie: a data é aproximada. O SACC diz que quase todas as sul-americanas haviam estado em *Oreopeleia*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No encontramos quién reunió los dos géneros ni por qué.",
+    "en": "We did not find who joined the two genera or why.",
+    "pt": "Não encontramos quem reuniu os dois gêneros nem por quê."
+   },
+   "docs": [
+    {
+     "t": "Goodwin 1958, The Auk 75, p. 330-334",
+     "u": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=17574&context=auk",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre las palomas",
+      "en": "SACC, baseline list, part 2, notes on the pigeons and doves",
+      "pt": "SACC, lista base, parte 2, notas sobre as pombas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2014",
+   "tipo": "revision",
+   "nombre": "Geotrygon violacea",
+   "carril": "Geotrygon",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "NACC y SACC, cada uno con su decisión",
+    "en": "NACC and SACC, each with its own decision",
+    "pt": "NACC e SACC, cada um com sua decisão"
+   },
+   "decision": "2014",
+   "entrada": {
+    "es": "eBird/Clements v2014, agosto de 2014",
+    "en": "eBird/Clements v2014, August 2014",
+    "pt": "eBird/Clements v2014, agosto de 2014"
+   },
+   "resumen": {
+    "es": "*Geotrygon* se achica: varias especies pasan a otros géneros. Esta se queda y su nombre no cambia.",
+    "en": "*Geotrygon* shrinks: several species move to other genera. This one stays and its name does not change.",
+    "pt": "*Geotrygon* encolhe: várias espécies passam a outros gêneros. Esta fica e seu nome não muda."
+   },
+   "detalle": {
+    "es": "Los géneros nuevos son *Zentrygon* y *Leptotrygon*, publicados en 2013. El comité de América del Norte lo aprobó primero, y el SACC después, por 9 a 0, con una propuesta de Richard Banks de agosto de 2014.",
+    "en": "The new genera are *Zentrygon* and *Leptotrygon*, published in 2013. The North American committee approved it first, and the SACC afterwards, 9 to 0, with a proposal by Richard Banks from August 2014.",
+    "pt": "Os gêneros novos são *Zentrygon* e *Leptotrygon*, publicados em 2013. O comitê da América do Norte o aprovou primeiro, e o SACC depois, por 9 a 0, com uma proposta de Richard Banks de agosto de 2014."
+   },
+   "motivo": {
+    "es": "El ADN mostró que las especies de *Geotrygon* no formaban un grupo propio: seis estaban más cerca de *Zenaida*, y una, de *Leptotila*.",
+    "en": "DNA showed that the species of *Geotrygon* did not form a group of their own: six were closer to *Zenaida*, and one to *Leptotila*.",
+    "pt": "O DNA mostrou que as espécies de *Geotrygon* não formavam um grupo próprio: seis estavam mais próximas de *Zenaida*, e uma, de *Leptotila*."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 640",
+      "en": "SACC, proposal 640",
+      "pt": "SACC, proposta 640"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop640.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, tabla de votos 631-696",
+      "en": "SACC, vote chart 631-696",
+      "pt": "SACC, tabela de votos 631-696"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccpropchart631-696.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de agosto de 2014",
+      "en": "Clements, corrections of August 2014",
+      "pt": "Clements, correções de agosto de 2014"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/2014-overview/updates-corrections-august-2014/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre las palomas",
+      "en": "SACC, baseline list, part 2, notes on the pigeons and doves",
+      "pt": "SACC, lista base, parte 2, notas sobre as pombas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    },
+    {
+     "t": "Banks et al. 2013, Zootaxa 3669: 184-188",
+     "v": false
+    },
+    {
+     "t": {
+      "es": "Chesser et al. 2014, The Auk 131: CSi-CSxv",
+      "en": "Chesser et al. 2014, The Auk 131: CSi-CSxv",
+      "pt": "Chesser et al. 2014, The Auk 131: CSi-CSxv"
+     },
+     "v": false
+    }
+   ]
+  }
+ ]
+}

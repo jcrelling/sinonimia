@@ -1,0 +1,269 @@
+{
+ "slug": "laterallus-notatus",
+ "nombre": "Laterallus notatus",
+ "comunes": {
+  "en": "Speckled Rail",
+  "es": "Polluela de Darwin",
+  "es_AR": "Burrito Enano",
+  "es_BO": "Gallineta Moteada",
+  "es_EC": "Burrito Enano",
+  "es_ES": "Polluela de Darwin",
+  "es_MX": "Polluela de Darwin",
+  "es_PY": "Burrito enano",
+  "es_UY": "Burrito Enano",
+  "es_VE": "Cotarita Moteada",
+  "pt_BR": "pinto-d'água-carijó",
+  "pt_PT": "Pinto-d'água-carijó",
+  "fr": "Râle étoilé",
+  "de": "Darwinralle"
+ },
+ "familia": "Rallidae",
+ "imagen": "laterallus-notatus.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Laterallus notatus"
+ ],
+ "cambios": [
+  {
+   "anio": "1841",
+   "tipo": "original",
+   "nombre": "Zapornia notata",
+   "carril": "Laterallus notatus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "John Gould",
+   "decision": "1841",
+   "resumen": {
+    "es": "Gould le pone nombre científico. El ave venía del Río de la Plata.",
+    "en": "Gould gives it its scientific name. The bird came from the Río de la Plata.",
+    "pt": "Gould lhe dá nome científico. A ave vinha do Rio da Prata."
+   },
+   "detalle": {
+    "es": "Se publicó como *Zapornia notata*. El lugar de origen es el que da AviList. El ejemplar se cazó a bordo del «Beagle». Gould la describe en latín y en inglés.",
+    "en": "It was published as *Zapornia notata*. The place of origin is the one given by AviList. The specimen was shot on board the \"Beagle\". Gould describes it in Latin and English.",
+    "pt": "Foi publicado como *Zapornia notata*. O lugar de origem é o dado pela AviList. O exemplar foi caçado a bordo do «Beagle». Gould a descreve em latim e em inglês."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Gould 1841, The Zoology of the Voyage of H.M.S. Beagle, Birds, p. 132, lám. 48",
+     "u": "https://archive.org/details/zoologyofvoyageo03darw/page/n331/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1846",
+   "tipo": "genero",
+   "nombre": "Ortygometra notata",
+   "carril": "Laterallus notatus",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "George Robert Gray",
+   "decision": "1846",
+   "resumen": {
+    "es": "Gray la pone en *Ortygometra*.",
+    "en": "Gray places it in *Ortygometra*.",
+    "pt": "Gray a coloca em *Ortygometra*."
+   },
+   "detalle": {
+    "es": "Sharpe (1894) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Sharpe (1894) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Sharpe (1894) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entrada Ortygops notata",
+      "en": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entry Ortygops notata",
+      "pt": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, verbete Ortygops notata"
+     },
+     "u": "https://archive.org/details/catalogueofbirds23brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1868",
+   "tipo": "genero",
+   "nombre": "Porzana notata",
+   "carril": "Laterallus notatus",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Philip Lutley Sclater & Osbert Salvin",
+   "decision": "1868",
+   "resumen": {
+    "es": "Sclater y Salvin la ponen en *Porzana*.",
+    "en": "Sclater and Salvin place it in *Porzana*.",
+    "pt": "Sclater e Salvin a colocam em *Porzana*."
+   },
+   "detalle": {
+    "es": "Hellmayr y Conover (1942) registran este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Hellmayr and Conover (1942) list this use. There may be earlier uses that we have not checked.",
+    "pt": "Hellmayr e Conover (1942) registram este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Coturnicops notata notata",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, entry Coturnicops notata notata",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, verbete Coturnicops notata notata"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1894",
+   "tipo": "genero",
+   "nombre": "Ortygops notata",
+   "carril": "Laterallus notatus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Richard Bowdler Sharpe",
+   "decision": "1894",
+   "resumen": {
+    "es": "Sharpe la pone en *Ortygops*.",
+    "en": "Sharpe places it in *Ortygops*.",
+    "pt": "Sharpe a coloca em *Ortygops*."
+   },
+   "detalle": {
+    "es": "En su catálogo figura como *Ortygops notata*. Puede haber usos anteriores que no revisamos.",
+    "en": "In his catalogue it appears as *Ortygops notata*. There may be earlier uses that we have not checked.",
+    "pt": "Em seu catálogo figura como *Ortygops notata*. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica el cambio.",
+    "en": "The catalogue does not explain the change.",
+    "pt": "O catálogo não explica a mudança."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entrada Ortygops notata",
+      "en": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entry Ortygops notata",
+      "pt": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, verbete Ortygops notata"
+     },
+     "u": "https://archive.org/details/catalogueofbirds23brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1934",
+   "tipo": "genero",
+   "nombre": "Coturnicops notata",
+   "carril": "Laterallus notatus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1934",
+   "resumen": {
+    "es": "Peters la pone en *Coturnicops*.",
+    "en": "Peters places it in *Coturnicops*.",
+    "pt": "Peters a coloca em *Coturnicops*."
+   },
+   "detalle": {
+    "es": "En su catálogo figura como *Coturnicops notata*. Puede haber usos anteriores que no revisamos.",
+    "en": "In his catalogue it appears as *Coturnicops notata*. There may be earlier uses that we have not checked.",
+    "pt": "Em seu catálogo figura como *Coturnicops notata*. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica el cambio.",
+    "en": "The catalogue does not explain the change.",
+    "pt": "O catálogo não explica a mudança."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1934, Check-list of Birds of the World, vol. 2, entrada Coturnicops notata notata",
+      "en": "Peters 1934, Check-list of Birds of the World, vol. 2, entry Coturnicops notata notata",
+      "pt": "Peters 1934, Check-list of Birds of the World, vol. 2, verbete Coturnicops notata notata"
+     },
+     "u": "https://archive.org/details/checklistofbirds21934pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2024",
+   "tipo": "genero",
+   "nombre": "Laterallus notatus",
+   "carril": "Laterallus notatus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "eBird/Clements y AviList",
+    "en": "eBird/Clements and AviList",
+    "pt": "eBird/Clements e AviList"
+   },
+   "decision": {
+    "es": "Octubre de 2024",
+    "en": "October 2024",
+    "pt": "Outubro de 2024"
+   },
+   "entrada": {
+    "es": "eBird/Clements v2024, octubre de 2024. AviList v2025, junio de 2025",
+    "en": "eBird/Clements v2024, October 2024. AviList v2025, June 2025",
+    "pt": "eBird/Clements v2024, outubro de 2024. AviList v2025, junho de 2025"
+   },
+   "resumen": {
+    "es": "Pasa de *Coturnicops* a *Laterallus*, el género que tiene hoy.",
+    "en": "It moves from *Coturnicops* to *Laterallus*, its genus today.",
+    "pt": "Passa de *Coturnicops* a *Laterallus*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "AviList lo explica en el caso 2025-1159. Clements lo adoptó antes, con las decisiones ya tomadas para AviList.",
+    "en": "AviList explains it in case 2025-1159. Clements adopted it earlier, with the decisions already made for AviList.",
+    "pt": "A AviList o explica no caso 2025-1159. O Clements o adotou antes, com as decisões já tomadas para a AviList."
+   },
+   "motivo": {
+    "es": "El ADN mostró que los géneros anteriores no reflejaban el parentesco entre estas gallinetas.",
+    "en": "DNA showed that the earlier genera did not reflect the relationships among these crakes.",
+    "pt": "O DNA mostrou que os gêneros anteriores não refletiam o parentesco entre estas sanãs."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Clements, correcciones de octubre de 2024",
+      "en": "Clements, corrections of October 2024",
+      "pt": "Clements, correções de outubro de 2024"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/updates-and-corrections-october-2024/",
+     "v": true
+    },
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

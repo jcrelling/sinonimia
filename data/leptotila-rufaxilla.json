@@ -1,0 +1,349 @@
+{
+ "slug": "leptotila-rufaxilla",
+ "nombre": "Leptotila rufaxilla",
+ "otrosNombres": [
+  "Columba frontalis"
+ ],
+ "comunes": {
+  "en": "Grey-fronted Dove",
+  "es": "Paloma montaraz frentiblanca",
+  "es_AR": "Yerutí Colorada",
+  "es_BO": "Paloma Frente Gris",
+  "es_CR": "Paloma Cabeza-Ploma",
+  "es_EC": "Paloma Frentigrís",
+  "es_ES": "Paloma montaraz frentiblanca",
+  "es_MX": "Paloma Cabeza-Ploma",
+  "es_PE": "Paloma de Frente Gris",
+  "es_PY": "Yerutí colorada",
+  "es_UY": "Paloma Montaraz Oscura",
+  "es_VE": "Paloma Pipa",
+  "pt_BR": "juriti-de-testa-branca",
+  "pt_PT": "Juriti-gemedeira",
+  "fr": "Colombe à front gris",
+  "de": "Rotachseltaube"
+ },
+ "familia": "Columbidae",
+ "imagen": "leptotila-rufaxilla.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Leptotila",
+  "L. reichenbachii",
+  "Columba"
+ ],
+ "cambios": [
+  {
+   "anio": "1792",
+   "tipo": "original",
+   "nombre": "Columba rufaxilla",
+   "carril": "Columba",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Louis Claude Richard & Joseph Bernard",
+   "decision": "1792",
+   "resumen": {
+    "es": "Richard y Bernard la nombran con un ave de Cayena.",
+    "en": "Richard and Bernard name it from a bird from Cayenne.",
+    "pt": "Richard e Bernard a nomeiam com uma ave de Caiena."
+   },
+   "detalle": {
+    "es": "En 1811, Temminck le dio otro nombre, *Columba frontalis*, también con aves de la Guayana Francesa. Bonaparte aclaró en 1855 que eran la misma.",
+    "en": "In 1811 Temminck gave it another name, *Columba frontalis*, also from birds from French Guiana. Bonaparte made clear in 1855 that they were the same.",
+    "pt": "Em 1811, Temminck lhe deu outro nome, *Columba frontalis*, também com aves da Guiana Francesa. Bonaparte esclareceu em 1855 que eram a mesma."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el trabajo de Richard y Bernard.",
+    "en": "We have not opened Richard and Bernard's paper.",
+    "pt": "Não abrimos o trabalho de Richard e Bernard."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 591",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 591",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 591"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Bonaparte 1855, Comptes rendus de l'Académie des sciences 40, p. 99",
+     "u": "https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1855-01-15_40_3",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Richard & Bernard 1792, Actes de la Société d'Histoire Naturelle de Paris 1, p. 118",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1837",
+   "tipo": "genero",
+   "nombre": "Leptotila rufaxilla",
+   "carril": "Leptotila",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "William Swainson",
+   "decision": "1837",
+   "resumen": {
+    "es": "Swainson crea para ella el género *Leptotila*, el mismo que tiene hoy.",
+    "en": "Swainson creates for it the genus *Leptotila*, the same as today.",
+    "pt": "Swainson cria para ela o gênero *Leptotila*, o mesmo que tem hoje."
+   },
+   "detalle": {
+    "es": "Bonaparte y muchos otros lo escribieron *Leptoptila*, como lo corrigió Gray en 1841. Hoy vale la forma original.",
+    "en": "Bonaparte and many others spelled it *Leptoptila*, as Gray amended it in 1841. Today the original form stands.",
+    "pt": "Bonaparte e muitos outros o escreveram *Leptoptila*, como Gray o corrigiu em 1841. Hoje vale a forma original."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Swainson 1837 define *Leptotila* por los dedos largos y finos y las patas sin plumas, pero no explica por qué la separa.",
+    "en": "Swainson 1837 defines *Leptotila* by its long, slender toes and unfeathered legs, but does not explain why it is separated.",
+    "pt": "Swainson 1837 define *Leptotila* pelos dedos longos e finos e pelas pernas sem penas, mas não explica por que a separa."
+   },
+   "docs": [
+    {
+     "t": "Bonaparte 1855, Comptes rendus de l'Académie des sciences 40, p. 99",
+     "u": "https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1855-01-15_40_3",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 564, 592",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 564, 592",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 564, 592"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 543, 551",
+     "u": "https://archive.org/details/catalogueofbirds21brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Swainson 1837, On the Natural History and Classification of Birds, vol. 2, p. 349",
+      "en": "Swainson 1837, On the Natural History and Classification of Birds, vol. 2, p. 349",
+      "pt": "Swainson 1837, On the Natural History and Classification of Birds, vol. 2, p. 349"
+     },
+     "v": true,
+     "u": "https://archive.org/details/onnaturalhistor2swai/page/n362/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "1870",
+   "tipo": "sinonimo",
+   "nombre": "Leptoptila reichenbachii",
+   "carril": "L. reichenbachii",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "August von Pelzeln",
+   "decision": "1870",
+   "resumen": {
+    "es": "Pelzeln nombra aparte a las aves del sudeste de Brasil. Hoy es una subespecie.",
+    "en": "Pelzeln gives a separate name to the birds of southeastern Brazil. Today it is a subspecies.",
+    "pt": "Pelzeln nomeia à parte as aves do sudeste do Brasil. Hoje é uma subespécie."
+   },
+   "detalle": {
+    "es": "Salvadori la mantuvo como especie en 1893 y también a *bahiae*, que Berlepsch había descrito en 1885 como subespecie.",
+    "en": "Salvadori kept it as a species in 1893 and also *bahiae*, which Berlepsch had described in 1885 as a subspecies.",
+    "pt": "Salvadori a manteve como espécie em 1893 e também *bahiae*, que Berlepsch havia descrito em 1885 como subespécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Pelzeln 1870 describe el ave con ese nombre y no explica por qué lo eligió.",
+    "en": "Pelzeln 1870 describes the bird under that name and does not explain why it was chosen.",
+    "pt": "Pelzeln 1870 descreve a ave com esse nome e não explica por que o escolheu."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 593-594",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 593-594",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 593-594"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 553",
+     "u": "https://archive.org/details/catalogueofbirds21brit",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 127",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": "Pelzeln 1870, Zur Ornithologie Brasiliens, p. 279, 337",
+     "v": true,
+     "u": "https://archive.org/details/zurornithologieb00pelz/page/n346/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "1937",
+   "tipo": "lump",
+   "nombre": "Leptotila rufaxilla",
+   "carril": "Leptotila",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1937",
+   "hermanas": [
+    "Leptoptila reichenbachii"
+   ],
+   "resumen": {
+    "es": "La lista mundial de Peters junta a las aves del sudeste de Brasil con las de la Guayana y la Amazonia.",
+    "en": "Peters's world list joins the birds of southeastern Brazil with those of Guiana and Amazonia.",
+    "pt": "A lista mundial de Peters junta as aves do sudeste do Brasil com as da Guiana e da Amazônia."
+   },
+   "detalle": {
+    "es": "Elsie Naumburg ya las había tratado así en 1930. Peters también incluyó a la paloma *pallida*, de Colombia y Ecuador, que hoy es otra especie.",
+    "en": "Elsie Naumburg had already treated them that way in 1930. Peters also included the dove *pallida*, of Colombia and Ecuador, which today is another species.",
+    "pt": "Elsie Naumburg já as havia tratado assim em 1930. Peters também incluiu a pomba *pallida*, da Colômbia e do Equador, que hoje é outra espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La lista de Peters no lo explica.",
+    "en": "Peters's list does not explain it.",
+    "pt": "A lista de Peters não o explica."
+   },
+   "docs": [
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 126-127",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 593-594",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 593-594",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 593-594"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre las palomas",
+      "en": "SACC, baseline list, part 2, notes on the pigeons and doves",
+      "pt": "SACC, lista base, parte 2, notas sobre as pombas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1983",
+   "tipo": "lump",
+   "nombre": "Leptotila rufaxilla",
+   "carril": "Leptotila",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "American Ornithologists' Union",
+   "decision": "1983",
+   "entrada": {
+    "es": "No entró: en Clements figuran como dos especies, al menos desde diciembre de 2008",
+    "en": "Not adopted: in Clements they appear as two species, at least since December 2008",
+    "pt": "Não entrou: em Clements figuram como duas espécies, pelo menos desde dezembro de 2008"
+   },
+   "hermanas": [
+    "Leptotila plumbeiceps"
+   ],
+   "resumen": {
+    "es": "La lista de América del Norte le une la paloma *plumbeiceps*, de México a Colombia. En 2005 las volvió a separar.",
+    "en": "The North American list merges with it the dove *plumbeiceps*, found from Mexico to Colombia. In 2005 it separated them again.",
+    "pt": "A lista da América do Norte lhe une a pomba *plumbeiceps*, do México à Colômbia. Em 2005 voltou a separá-las."
+   },
+   "detalle": {
+    "es": "La mayoría de los autores no lo siguió. El SACC votó en contra de unirlas por 9 a 0, con la propuesta 110. El comité de América del Norte las separó por los datos genéticos de Johnson (2004), que mostraban que no eran las parientes más cercanas.",
+    "en": "Most authors did not follow it. The SACC voted against merging them 9 to 0, in proposal 110. The North American committee separated them because of the genetic data of Johnson (2004), which showed they were not each other's closest relatives.",
+    "pt": "A maioria dos autores não o seguiu. O SACC votou contra uni-las por 9 a 0, na proposta 110. O comitê da América do Norte as separou pelos dados genéticos de Johnson (2004), que mostravam que não eram as parentes mais próximas."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La American Ornithologists' Union no dio las razones de la unión, según el SACC y el propio comité en 2005.",
+    "en": "The American Ornithologists' Union gave no reasons for the merger, according to the SACC and the committee itself in 2005.",
+    "pt": "A American Ornithologists' Union não deu as razões da união, segundo o SACC e o próprio comitê em 2005."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre las palomas",
+      "en": "SACC, baseline list, part 2, notes on the pigeons and doves",
+      "pt": "SACC, lista base, parte 2, notas sobre as pombas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 110",
+      "en": "SACC, proposal 110",
+      "pt": "SACC, proposta 110"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccprop110.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "American Ornithologists' Union 2005, The Auk 122, p. 1026-1031",
+      "en": "American Ornithologists' Union 2005, The Auk 122, p. 1026-1031",
+      "pt": "American Ornithologists' Union 2005, The Auk 122, p. 1026-1031"
+     },
+     "u": "https://americanornithology.org/wp-content/uploads/2022/08/NACC_Supplements_2000_2022.pdf",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, tabla de votos 100-218",
+      "en": "SACC, vote chart 100-218",
+      "pt": "SACC, tabela de votos 100-218"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccpropchart100-218.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de diciembre de 2008",
+      "en": "Clements, corrections of December 2008",
+      "pt": "Clements, correções de dezembro de 2008"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/dec08overview/dec08/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de agosto de 2014",
+      "en": "Clements, corrections of August 2014",
+      "pt": "Clements, correções de agosto de 2014"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/2014-overview/updates-corrections-august-2014/",
+     "v": true
+    },
+    {
+     "t": "American Ornithologists' Union 1983, Check-list of North American Birds, 6.ª ed.",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

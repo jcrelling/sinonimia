@@ -18,8 +18,7 @@
  },
  "familia": "Cracidae",
  "imagen": "ortalis-canicollis.webp",
- "aprobada": true,
- "revisada": "2026-12-30",
+ "aprobada": false,
  "vigencia": "v2026",
  "carriles": [
   "Ortalis",
@@ -144,7 +143,7 @@
    "nombre": "Ortalis canicollis",
    "carril": "Ortalis",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Osbert Salvin",
    "decision": "1880",
    "resumen": {
@@ -184,7 +183,8 @@
     },
     {
      "t": "Salvin 1880, Ibis, p. 363",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/ibis441880brit/page/n386/mode/1up"
     },
     {
      "t": "Wharton 1879",

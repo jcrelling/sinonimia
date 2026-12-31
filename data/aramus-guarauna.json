@@ -1,0 +1,246 @@
+{
+ "slug": "aramus-guarauna",
+ "nombre": "Aramus guarauna",
+ "comunes": {
+  "en": "Limpkin",
+  "es": "Carrao",
+  "es_AR": "Carau",
+  "es_BO": "Carau",
+  "es_CL": "Carau",
+  "es_CR": "Carao",
+  "es_CU": "Guareao",
+  "es_DO": "Carrao",
+  "es_EC": "Carrao",
+  "es_ES": "Carrao",
+  "es_HN": "Carao",
+  "es_MX": "Carrao",
+  "es_PA": "Carrao",
+  "es_PE": "Carrao",
+  "es_PR": "Carrao",
+  "es_PY": "Carau",
+  "es_UY": "Carao",
+  "es_VE": "Carrao",
+  "pt_BR": "carão",
+  "pt_PT": "Carão",
+  "fr": "Courlan brun",
+  "de": "Rallenkranich"
+ },
+ "familia": "Aramidae",
+ "imagen": "aramus-guarauna.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Aramus guarauna"
+ ],
+ "cambios": [
+  {
+   "anio": "1766",
+   "tipo": "original",
+   "nombre": "Scolopax guarauna",
+   "carril": "Aramus guarauna",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "Carl von Linné (Linneo)",
+    "en": "Carl Linnaeus",
+    "pt": "Carl von Linné (Lineu)"
+   },
+   "decision": "1766",
+   "resumen": {
+    "es": "Linneo le pone nombre científico. El ave venía de América del Sur.",
+    "en": "Linnaeus gives it its scientific name. The bird came from South America.",
+    "pt": "Lineu lhe dá nome científico. A ave vinha da América do Sul."
+   },
+   "detalle": {
+    "es": "Se publicó como *Scolopax guarauna*. El lugar de origen es el que da AviList. Linneo se basó en Brisson y en Marcgrave, que ya la llamaba «Guarauna», y dio como origen América austral.",
+    "en": "It was published as *Scolopax guarauna*. The place of origin is the one given by AviList. Linnaeus based it on Brisson and on Marcgrave, who already called it “Guarauna”, and gave southern America as its origin.",
+    "pt": "Foi publicado como *Scolopax guarauna*. O lugar de origem é o dado pela AviList. Lineu se baseou em Brisson e em Marcgrave, que já a chamava de “Guarauna”, e deu a América austral como origem."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Linnaeus 1766, Systema Naturae, 12.ª ed., p. 242",
+     "u": "https://archive.org/details/systemanaturaepe01linn/page/n245/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1789",
+   "tipo": "sinonimo",
+   "nombre": "Ardea scolopacea",
+   "carril": "Aramus guarauna",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Johann Friedrich Gmelin",
+   "decision": "1789",
+   "resumen": {
+    "es": "Gmelin usa otro nombre para esta ave: *Ardea scolopacea*.",
+    "en": "Gmelin uses another name for this bird: *Ardea scolopacea*.",
+    "pt": "Gmelin usa outro nome para esta ave: *Ardea scolopacea*."
+   },
+   "detalle": {
+    "es": "Hellmayr y Conover (1942) lo ponen entre los nombres de esta especie.",
+    "en": "Hellmayr and Conover (1942) place it among the names of this species.",
+    "pt": "Hellmayr e Conover (1942) o põem entre os nomes desta espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Aramus guarauna guarauna",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, entry Aramus guarauna guarauna",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, verbete Aramus guarauna guarauna"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1817",
+   "tipo": "genero",
+   "nombre": "Aramus scolopaceus",
+   "carril": "Aramus guarauna",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Louis Jean Pierre Vieillot",
+   "decision": "1817",
+   "resumen": {
+    "es": "Vieillot la pone en *Aramus*, el género que tiene hoy.",
+    "en": "Vieillot places it in *Aramus*, the genus it has today.",
+    "pt": "Vieillot a coloca em *Aramus*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Hellmayr y Conover (1942) registran este uso. Puede haber usos anteriores que no revisamos. Usó el nombre de Gmelin. Peters todavía lo seguía en 1934.",
+    "en": "Hellmayr and Conover (1942) list this use. There may be earlier uses that we have not checked. He used Gmelin's name. Peters still followed him in 1934.",
+    "pt": "Hellmayr e Conover (1942) registram este uso. Pode haver usos anteriores que não verificamos. Usou o nome de Gmelin. Peters ainda o seguia em 1934."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Aramus guarauna guarauna",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, entry Aramus guarauna guarauna",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, verbete Aramus guarauna guarauna"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Peters 1934, Check-list of Birds of the World, vol. 2, entrada Aramus scolopaceus",
+      "en": "Peters 1934, Check-list of Birds of the World, vol. 2, entry Aramus scolopaceus",
+      "pt": "Peters 1934, Check-list of Birds of the World, vol. 2, verbete Aramus scolopaceus"
+     },
+     "u": "https://archive.org/details/checklistofbirds21934pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1833",
+   "tipo": "genero",
+   "nombre": "Numenius guarauna",
+   "carril": "Aramus guarauna",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Maximilian zu Wied-Neuwied",
+   "decision": "1833",
+   "resumen": {
+    "es": "Wied-Neuwied la pone en *Numenius*.",
+    "en": "Wied-Neuwied places it in *Numenius*.",
+    "pt": "Wied-Neuwied a coloca em *Numenius*."
+   },
+   "detalle": {
+    "es": "Hellmayr y Conover (1942) registran este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Hellmayr and Conover (1942) list this use. There may be earlier uses that we have not checked.",
+    "pt": "Hellmayr e Conover (1942) registram este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Aramus guarauna guarauna",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, entry Aramus guarauna guarauna",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, verbete Aramus guarauna guarauna"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1942",
+   "tipo": "sinonimo",
+   "nombre": "Aramus guarauna",
+   "carril": "Aramus guarauna",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Hellmayr & Boardman Conover",
+   "decision": "1942",
+   "resumen": {
+    "es": "Hellmayr y Conover vuelven al nombre de Linneo: *Aramus guarauna*.",
+    "en": "Hellmayr and Conover return to Linnaeus's name: *Aramus guarauna*.",
+    "pt": "Hellmayr e Conover voltam ao nome de Lineu: *Aramus guarauna*."
+   },
+   "detalle": {
+    "es": "Otros autores del siglo XIX ya lo habían usado, como Des Murs en 1856.",
+    "en": "Other 19th-century authors had already used it, such as Des Murs in 1856.",
+    "pt": "Outros autores do século XIX já o haviam usado, como Des Murs em 1856."
+   },
+   "motivo": {
+    "es": "Sostienen que el ave que describió Linneo era un carau. Otros autores la habían identificado mal.",
+    "en": "They argue that the bird Linnaeus described was a Limpkin. Other authors had misidentified it.",
+    "pt": "Sustentam que a ave que Lineu descreveu era um carão. Outros autores a haviam identificado mal."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Aramus guarauna guarauna",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, entry Aramus guarauna guarauna",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, verbete Aramus guarauna guarauna"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 4, notas sobre Aramidae",
+      "en": "SACC, baseline list, part 4, notes on Aramidae",
+      "pt": "SACC, lista base, parte 4, notas sobre Aramidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "slug": "dromococcyx-phasianellus",
+ "nombre": "Dromococcyx phasianellus",
+ "comunes": {
+  "en": "Pheasant Cuckoo",
+  "es": "Cuclillo faisán",
+  "es_AR": "Yasiyateré Grande",
+  "es_BO": "Cuco Faisán",
+  "es_CR": "Cuclillo Faisán",
+  "es_EC": "Cuco Faisán",
+  "es_ES": "Cuclillo faisán",
+  "es_HN": "Cuclillo Faisán",
+  "es_MX": "Cuclillo Faisán",
+  "es_PA": "Cuclillo Faisán",
+  "es_PE": "Cuco Faisán",
+  "es_PY": "Yasiyateré grande",
+  "es_UY": "Yasiyateré Grande",
+  "es_VE": "Cuco Faisán",
+  "pt_BR": "peixe-frito",
+  "pt_PT": "Peixe-frito-verdadeiro",
+  "fr": "Géocoucou faisan",
+  "de": "Fasanenkuckuck"
+ },
+ "familia": "Cuculidae",
+ "imagen": "dromococcyx-phasianellus.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Dromococcyx phasianellus"
+ ],
+ "cambios": [
+  {
+   "anio": "1824",
+   "tipo": "original",
+   "nombre": "Macropus phasianellus",
+   "carril": "Dromococcyx phasianellus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Johann Baptist von Spix",
+   "decision": "1824",
+   "resumen": {
+    "es": "Spix le pone nombre científico. El ave venía de Tonantins, Brasil.",
+    "en": "Spix gives it its scientific name. The bird came from Tonantins, Brazil.",
+    "pt": "Spix lhe dá nome científico. A ave vinha de Tonantins, Brasil."
+   },
+   "detalle": {
+    "es": "Se publicó como *Macropus phasianellus*. El lugar de origen es el que da AviList.",
+    "en": "It was published as *Macropus phasianellus*. The place of origin is the one given by AviList.",
+    "pt": "Foi publicado como *Macropus phasianellus*. O lugar de origem é o dado pela AviList."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Spix 1824, Avium species novae, vol. 1",
+     "v": true,
+     "u": "https://archive.org/details/AviumspeciesnovISpix/page/n72/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "1826",
+   "tipo": "genero",
+   "nombre": "Coccyzus phasianellus",
+   "carril": "Dromococcyx phasianellus",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "James Francis Stephens",
+   "decision": "1826",
+   "resumen": {
+    "es": "Stephens la pone en *Coccyzus*.",
+    "en": "Stephens places it in *Coccyzus*.",
+    "pt": "Stephens a coloca em *Coccyzus*."
+   },
+   "detalle": {
+    "es": "Shelley (1891) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Shelley (1891) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Shelley (1891) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Shelley 1891, Catalogue of the Birds in the British Museum, vol. 19, entrada Dromococcyx phasianellus",
+      "en": "Shelley 1891, Catalogue of the Birds in the British Museum, vol. 19, entry Dromococcyx phasianellus",
+      "pt": "Shelley 1891, Catalogue of the Birds in the British Museum, vol. 19, verbete Dromococcyx phasianellus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds19brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1832",
+   "tipo": "genero",
+   "nombre": "Dromococcyx phasianellus",
+   "carril": "Dromococcyx phasianellus",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Maximilian zu Wied-Neuwied",
+   "decision": "1832",
+   "resumen": {
+    "es": "Wied-Neuwied la pone en *Dromococcyx*, el género que tiene hoy.",
+    "en": "Wied-Neuwied places it in *Dromococcyx*, the genus it has today.",
+    "pt": "Wied-Neuwied a coloca em *Dromococcyx*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Shelley (1891) registra este uso. Puede haber usos anteriores que no revisamos. Wied creó *Dromococcyx* en 1832 y esta es la especie tipo del género.",
+    "en": "Shelley (1891) lists this use. There may be earlier uses that we have not checked. Wied created *Dromococcyx* in 1832 and this is the type species of the genus.",
+    "pt": "Shelley (1891) registra este uso. Pode haver usos anteriores que não verificamos. Wied criou *Dromococcyx* em 1832 e esta é a espécie-tipo do gênero."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Shelley 1891, Catalogue of the Birds in the British Museum, vol. 19, entrada Dromococcyx phasianellus",
+      "en": "Shelley 1891, Catalogue of the Birds in the British Museum, vol. 19, entry Dromococcyx phasianellus",
+      "pt": "Shelley 1891, Catalogue of the Birds in the British Museum, vol. 19, verbete Dromococcyx phasianellus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds19brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1901",
+   "tipo": "sinonimo",
+   "nombre": "Geophilus jasijatere",
+   "carril": "Dromococcyx phasianellus",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Arnoldo de Winkelried Bertoni",
+   "decision": "1901",
+   "resumen": {
+    "es": "Bertoni usa otro nombre para esta ave: *Geophilus jasijatere*.",
+    "en": "Bertoni uses another name for this bird: *Geophilus jasijatere*.",
+    "pt": "Bertoni usa outro nome para esta ave: *Geophilus jasijatere*."
+   },
+   "detalle": {
+    "es": "Peters (1940) lo pone entre los nombres de esta especie.",
+    "en": "Peters (1940) places it among the names of this species.",
+    "pt": "Peters (1940) o põe entre os nomes desta espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1940, Check-list of Birds of the World, vol. 4, entrada Dromococcyx phasianellus",
+      "en": "Peters 1940, Check-list of Birds of the World, vol. 4, entry Dromococcyx phasianellus",
+      "pt": "Peters 1940, Check-list of Birds of the World, vol. 4, verbete Dromococcyx phasianellus"
+     },
+     "u": "https://archive.org/details/checklistofbirds41940pete",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

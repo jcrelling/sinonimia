@@ -95,7 +95,7 @@
    "carril": "Fuligula",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Philip Sclater & Osbert Salvin",
    "decision": "1877",
    "resumen": {
@@ -110,9 +110,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos el trabajo de Sclater y Salvin.",
-    "en": "We have not opened Sclater and Salvin's paper.",
-    "pt": "Não abrimos o trabalho de Sclater e Salvin."
+    "es": "Sclater y Salvin 1877 describe el ave con ese nombre y no explica por qué lo eligió.",
+    "en": "Sclater & Salvin 1877 describes the bird under that name and does not explain why it was chosen.",
+    "pt": "Sclater & Salvin 1877 descreve a ave com esse nome e não explica por que o escolheu."
    },
    "docs": [
     {
@@ -136,7 +136,8 @@
     },
     {
      "t": "Sclater & Salvin 1877, Proceedings of the Zoological Society of London, p. 522",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/per_proceedings-of-the-scientific-meetings-of-the_1877_17/page/n647/mode/1up"
     }
    ]
   },
@@ -155,9 +156,9 @@
     "pt": "Salvadori a passa para *Nyroca*, o gênero dos zarros, e suspeita que as aves do Brasil, do Peru e da África são uma só espécie."
    },
    "detalle": {
-    "es": "Lo dice en una nota al pie. En el catálogo, las de Perú y las de África siguen como especies aparte.",
-    "en": "He says so in a footnote. In the catalogue itself, the Peruvian and African birds remain separate species.",
-    "pt": "Ele o diz em uma nota de rodapé. No catálogo, as do Peru e as da África continuam como espécies à parte."
+    "es": "Lo dice en una nota al pie. En el catálogo, las de Perú y las de África siguen como especies aparte. En 1896, después de que Salvin comparara los ejemplares de Wied, a Salvadori le pareció muy probable que las tres fueran la misma, aunque no las unió.",
+    "en": "He says so in a footnote. In the catalogue itself, the Peruvian and African birds remain separate species. In 1896, after Salvin had compared Wied's specimens, Salvadori thought it very likely that the three were the same, although he did not unite them.",
+    "pt": "Ele o diz em uma nota de rodapé. No catálogo, as do Peru e as da África continuam como espécies à parte. Em 1896, depois de Salvin comparar os exemplares de Wied, a Salvadori pareceu muito provável que as três fossem a mesma, embora não as tenha unido."
    },
    "motivo": null,
    "sinMotivo": {
@@ -178,6 +179,11 @@
       "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, p. 371"
      },
      "u": "https://archive.org/details/catalogueofbirds1312hell",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1896, Ibis, serie 7, tomo 2, p. 99-101",
+     "u": "https://archive.org/details/ibis721896brit/page/n138/mode/1up",
      "v": true
     }
    ]

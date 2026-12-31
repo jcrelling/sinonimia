@@ -1,0 +1,105 @@
+{
+ "slug": "hylocharis-sapphirina",
+ "nombre": "Hylocharis sapphirina",
+ "comunes": {
+  "en": "Rufous-throated Sapphire",
+  "es": "Amazilia gorjirroja",
+  "es_AR": "Picaflor Cola Castaña",
+  "es_BO": "Zafiro Garganta Rufa",
+  "es_EC": "Zafiro Gorgirrufo",
+  "es_ES": "Amazilia gorjirroja",
+  "es_MX": "Amazilia gorjirroja",
+  "es_PE": "Zafiro de Garganta Rufa",
+  "es_PY": "Picaflor cola castaña",
+  "es_UY": "Picaflor Cola Castaña",
+  "es_VE": "Zafiro Gargantirrufo",
+  "pt_BR": "beija-flor-safira",
+  "pt_PT": "Beija-flor-safira",
+  "fr": "Saphir à gorge rousse",
+  "de": "Rotkehl-Saphirkolibri"
+ },
+ "familia": "Trochilidae",
+ "imagen": "hylocharis-sapphirina.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Hylocharis sapphirina"
+ ],
+ "cambios": [
+  {
+   "anio": "1788",
+   "tipo": "original",
+   "nombre": "Trochilus sapphirinus",
+   "carril": "Hylocharis sapphirina",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Johann Friedrich Gmelin",
+   "decision": "1788",
+   "resumen": {
+    "es": "Gmelin le pone nombre científico. El ave venía de la Guayana.",
+    "en": "Gmelin gives it its scientific name. The bird came from Guiana.",
+    "pt": "Gmelin lhe dá nome científico. A ave vinha da Guiana."
+   },
+   "detalle": {
+    "es": "Se publicó como *Trochilus sapphirinus*. El lugar de origen es el que da AviList. Gmelin remite a descripciones anteriores, de Buffon y Latham.",
+    "en": "It was published as *Trochilus sapphirinus*. The place of origin is the one given by AviList. Gmelin refers to earlier descriptions, by Buffon and Latham.",
+    "pt": "Foi publicado como *Trochilus sapphirinus*. O lugar de origem é o dado pela AviList. Gmelin remete a descrições anteriores, de Buffon e Latham."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Gmelin 1788, Systema Naturae, 13.ª ed., vol. 1, p. 496",
+     "u": "https://archive.org/details/carolilinnesyst1linn/page/n511/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1850",
+   "tipo": "genero",
+   "nombre": "Hylocharis sapphirina",
+   "carril": "Hylocharis sapphirina",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1850",
+   "resumen": {
+    "es": "Bonaparte la pone en *Hylocharis*, el género que tiene hoy.",
+    "en": "Bonaparte places it in *Hylocharis*, the genus it has today.",
+    "pt": "Bonaparte a coloca em *Hylocharis*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos. Boie había creado *Hylocharis* en 1831 y Gray también usó este nombre.",
+    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked. Boie had created *Hylocharis* in 1831 and Gray also used this name.",
+    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos. Boie havia criado *Hylocharis* em 1831 e Gray também usou este nome."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Hylocharis sapphirina",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Hylocharis sapphirina",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Hylocharis sapphirina"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

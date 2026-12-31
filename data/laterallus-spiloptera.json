@@ -1,0 +1,211 @@
+{
+ "slug": "laterallus-spiloptera",
+ "nombre": "Laterallus spiloptera",
+ "comunes": {
+  "en": "Dot-winged Crake",
+  "es": "Polluela overa",
+  "es_AR": "Burrito Negruzco",
+  "es_BO": "Burrito Negruzco",
+  "es_CL": "Burrito negruzco",
+  "es_EC": "Burrito negruzco",
+  "es_ES": "Polluela overa",
+  "es_MX": "Polluela overa",
+  "es_PY": "Polluela overa",
+  "es_UY": "Burrito Plomizo",
+  "pt_BR": "sanã-cinza",
+  "pt_PT": "Sanã-cinzenta",
+  "fr": "Râle maillé",
+  "de": "Fleckensumpfhuhn"
+ },
+ "familia": "Rallidae",
+ "imagen": "laterallus-spiloptera.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Laterallus spiloptera"
+ ],
+ "cambios": [
+  {
+   "anio": "1877",
+   "tipo": "original",
+   "nombre": "Porzana spiloptera",
+   "carril": "Laterallus spiloptera",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Henry Durnford",
+   "decision": "1877",
+   "resumen": {
+    "es": "Durnford le pone nombre científico. El ave venía de Belgrano, Buenos Aires.",
+    "en": "Durnford gives it its scientific name. The bird came from Belgrano, Buenos Aires.",
+    "pt": "Durnford lhe dá nome científico. A ave vinha de Belgrano, Buenos Aires."
+   },
+   "detalle": {
+    "es": "Se publicó como *Porzana spiloptera*. El lugar de origen es el que da AviList. El ejemplar lo atrapó un perro en un jardín de Belgrano, en 1876. Durnford la compara con una especie de las Galápagos.",
+    "en": "It was published as *Porzana spiloptera*. The place of origin is the one given by AviList. The specimen was caught by a dog in a garden in Belgrano, in 1876. Durnford compares it with a species from the Galápagos.",
+    "pt": "Foi publicado como *Porzana spiloptera*. O lugar de origem é o dado pela AviList. O exemplar foi capturado por um cachorro em um jardim de Belgrano, em 1876. Durnford a compara com uma espécie das Galápagos."
+   },
+   "motivo": {
+    "es": "El nombre es de Burmeister, que lo tenía en un manuscrito. Según Durnford, el ave se distingue de la especie de las Galápagos por las rayas blancas irregulares de las alas.",
+    "en": "The name is Burmeister's, who had it in a manuscript. According to Durnford, the bird differs from the Galápagos species in the irregular white bars on its wings.",
+    "pt": "O nome é de Burmeister, que o tinha em um manuscrito. Segundo Durnford, a ave se distingue da espécie das Galápagos pelas listras brancas irregulares das asas."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Durnford 1877, Ibis, ser. 4, vol. 1: 194",
+     "u": "https://archive.org/details/ibis411877lond/page/n231/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1942",
+   "tipo": "genero",
+   "nombre": "Laterallus spilopterus",
+   "carril": "Laterallus spiloptera",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Hellmayr & Boardman Conover",
+   "decision": "1942",
+   "resumen": {
+    "es": "Hellmayr y Conover la ponen en *Laterallus*.",
+    "en": "Hellmayr and Conover place it in *Laterallus*.",
+    "pt": "Hellmayr e Conover a colocam em *Laterallus*."
+   },
+   "detalle": {
+    "es": "En su catálogo figura como *Laterallus spilopterus*.",
+    "en": "In their catalogue it appears as *Laterallus spilopterus*.",
+    "pt": "Em seu catálogo figura como *Laterallus spilopterus*."
+   },
+   "motivo": {
+    "es": "Hellmayr y Conover la veían claramente emparentada con otras especies de ese género.",
+    "en": "Hellmayr and Conover saw it as clearly related to other species of that genus.",
+    "pt": "Hellmayr e Conover a viam claramente aparentada com outras espécies desse gênero."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Laterallus spilopterus",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, entry Laterallus spilopterus",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, verbete Laterallus spilopterus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1977",
+   "tipo": "genero",
+   "nombre": "Porzana spiloptera",
+   "carril": "Laterallus spiloptera",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "S. Dillon Ripley",
+   "decision": "1977",
+   "resumen": {
+    "es": "Ripley la devuelve a *Porzana*.",
+    "en": "Ripley returns it to *Porzana*.",
+    "pt": "Ripley a devolve a *Porzana*."
+   },
+   "detalle": {
+    "es": "Lo cuenta la propuesta 652 del SACC, que cita también a Storer (1981). Esa propuesta pedía pasarla a *Laterallus* y no fue aprobada.",
+    "en": "SACC proposal 652 reports this and also cites Storer (1981). That proposal asked to move it to *Laterallus* and did not pass.",
+    "pt": "A proposta 652 do SACC conta isso e também cita Storer (1981). Essa proposta pedia passá-la a *Laterallus* e não foi aprovada."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos esas obras.",
+    "en": "We have not opened those works.",
+    "pt": "Não abrimos essas obras."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 652",
+      "en": "SACC, proposal 652",
+      "pt": "SACC, proposta 652"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop652.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 4, notas sobre Rallidae",
+      "en": "SACC, baseline list, part 4, notes on Rallidae",
+      "pt": "SACC, lista base, parte 4, notas sobre Rallidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista de propuestas con su resultado",
+      "en": "SACC, list of proposals with their outcome",
+      "pt": "SACC, lista de propostas com seu resultado"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2024",
+   "tipo": "genero",
+   "nombre": "Laterallus spiloptera",
+   "carril": "Laterallus spiloptera",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "eBird/Clements y AviList",
+    "en": "eBird/Clements and AviList",
+    "pt": "eBird/Clements e AviList"
+   },
+   "decision": {
+    "es": "Octubre de 2024",
+    "en": "October 2024",
+    "pt": "Outubro de 2024"
+   },
+   "entrada": {
+    "es": "eBird/Clements v2024, octubre de 2024. AviList v2025, junio de 2025",
+    "en": "eBird/Clements v2024, October 2024. AviList v2025, June 2025",
+    "pt": "eBird/Clements v2024, outubro de 2024. AviList v2025, junho de 2025"
+   },
+   "resumen": {
+    "es": "Pasa de *Porzana* a *Laterallus*, el género que tiene hoy.",
+    "en": "It moves from *Porzana* to *Laterallus*, its genus today.",
+    "pt": "Passa de *Porzana* a *Laterallus*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "AviList lo explica en el caso 2025-1159. Clements lo adoptó antes, con las decisiones ya tomadas para AviList. En 2024 Clements escribió *spilopterus*; AviList v2026 usa *spiloptera*.",
+    "en": "AviList explains it in case 2025-1159. Clements adopted it earlier, with the decisions already made for AviList. In 2024 Clements spelled it *spilopterus*; AviList v2026 uses *spiloptera*.",
+    "pt": "A AviList o explica no caso 2025-1159. O Clements o adotou antes, com as decisões já tomadas para a AviList. Em 2024 o Clements escreveu *spilopterus*; a AviList v2026 usa *spiloptera*."
+   },
+   "motivo": {
+    "es": "El ADN mostró que los géneros anteriores no reflejaban el parentesco entre estas gallinetas.",
+    "en": "DNA showed that the earlier genera did not reflect the relationships among these crakes.",
+    "pt": "O DNA mostrou que os gêneros anteriores não refletiam o parentesco entre estas sanãs."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Clements, correcciones de octubre de 2024",
+      "en": "Clements, corrections of October 2024",
+      "pt": "Clements, correções de outubro de 2024"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/updates-and-corrections-october-2024/",
+     "v": true
+    },
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

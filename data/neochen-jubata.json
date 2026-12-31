@@ -22,7 +22,7 @@
  },
  "familia": "Anatidae",
  "imagen": "neochen-jubata.webp",
- "aprobada": true,
+ "aprobada": false,
  "vigencia": "v2026",
  "carriles": [
   "Neochen",
@@ -93,7 +93,7 @@
    "nombre": "Chenalopex jubatus",
    "carril": "Chenalopex",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Johann Georg Wagler",
    "decision": "1832",
    "resumen": {
@@ -106,11 +106,10 @@
     "en": "It was the usual name in the 19th century: Pelzeln, Taczanowski and Salvadori used it, sometimes as *Chenalopex jubata*. In 1871 Gray placed it in another genus, *Chenonetta*, which did not last.",
     "pt": "Foi o nome habitual no século XIX: usaram-no Pelzeln, Taczanowski e Salvadori, às vezes como *Chenalopex jubata*. Em 1871, Gray a colocou em outro gênero, *Chenonetta*, que não permaneceu."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos el trabajo de Wagler.",
-    "en": "We have not opened Wagler's paper.",
-    "pt": "Não abrimos o trabalho de Wagler."
+   "motivo": {
+    "es": "Wagler la puso con el ganso del Nilo porque coincide en los rasgos del género y, de manera llamativa, en la coloración.",
+    "en": "Wagler placed it with the Egyptian goose because it matches the traits of the genus and, strikingly, the colouring.",
+    "pt": "Wagler a colocou com o ganso-do-nilo porque coincide nos traços do gênero e, de modo notável, na coloração."
    },
    "docs": [
     {
@@ -139,7 +138,8 @@
     },
     {
      "t": "Wagler 1832, Isis, col. 1235",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/isisvonoken1832oken/page/n663/mode/1up"
     }
    ]
   },
@@ -149,7 +149,7 @@
    "nombre": "Alopochen jubata",
    "carril": "Alopochen",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Leonhard Stejneger",
    "decision": "1885",
    "resumen": {
@@ -204,7 +204,8 @@
     },
     {
      "t": "Stejneger 1885, The Standard Natural History, vol. 4, p. 141",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/b28059268_0004/page/n168/mode/1up"
     }
    ]
   },
@@ -355,7 +356,7 @@
     {
      "t": "Bulgarella et al. 2014, Bird Conservation International 24: 59-71",
      "u": "https://www.cambridge.org/core/product/000D3885CC8CE57B8CCB485603E4B814",
-     "v": false
+     "v": true
     }
    ]
   },

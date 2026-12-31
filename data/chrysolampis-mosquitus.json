@@ -1,0 +1,194 @@
+{
+ "slug": "chrysolampis-mosquitus",
+ "nombre": "Chrysolampis mosquitus",
+ "comunes": {
+  "en": "Ruby-topaz Hummingbird",
+  "es": "Colibrí rubí",
+  "es_AR": "Picaflor Topacio",
+  "es_BO": "Colibrí Topacio",
+  "es_CR": "Topacio Rubí",
+  "es_EC": "Colibrí Rubí-topacio",
+  "es_ES": "Colibrí rubí",
+  "es_MX": "Colibrí rubí",
+  "es_PA": "Topacio Rubí",
+  "es_PE": "Colibrí Rubí-topacio",
+  "es_PY": "Colibrí rubí",
+  "es_UY": "Picaflor Topacio",
+  "es_VE": "Tucusito Rubí",
+  "pt_BR": "beija-flor-vermelho",
+  "pt_PT": "Beija-flor-vermelho",
+  "fr": "Colibri rubis-topaze",
+  "de": "Moskitokolibri"
+ },
+ "familia": "Trochilidae",
+ "imagen": "chrysolampis-mosquitus.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Chrysolampis mosquitus"
+ ],
+ "cambios": [
+  {
+   "anio": "1758",
+   "tipo": "original",
+   "nombre": "Trochilus mosquitus",
+   "carril": "Chrysolampis mosquitus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "Carl von Linné (Linneo)",
+    "en": "Carl Linnaeus",
+    "pt": "Carl von Linné (Lineu)"
+   },
+   "decision": "1758",
+   "resumen": {
+    "es": "Linneo le pone nombre científico. El ave venía de Surinam.",
+    "en": "Linnaeus gives it its scientific name. The bird came from Suriname.",
+    "pt": "Lineu lhe dá nome científico. A ave vinha do Suriname."
+   },
+   "detalle": {
+    "es": "Se publicó como *Trochilus mosquitus*. El lugar de origen es el que da AviList. Linneo escribió «Indias», por error. La describe en dos líneas, a partir de un ejemplar de la colección del rey de Suecia, Adolfo Federico.",
+    "en": "It was published as *Trochilus mosquitus*. The place of origin is the one given by AviList. Linnaeus wrote \"Indies\", by mistake. He describes it in two lines, from a specimen in the collection of the King of Sweden, Adolf Frederick.",
+    "pt": "Foi publicado como *Trochilus mosquitus*. O lugar de origem é o dado pela AviList. Lineu escreveu «Índias», por erro. Descreve-a em duas linhas, a partir de um exemplar da coleção do rei da Suécia, Adolfo Frederico."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Linnaeus 1758, Systema Naturae, 10.ª ed., p. 120",
+     "u": "https://archive.org/details/bub_gb_E20ZAAAAYAAJ/page/n131/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1831",
+   "tipo": "genero",
+   "nombre": "Chrysolampis mosquitus",
+   "carril": "Chrysolampis mosquitus",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Friedrich Boie",
+   "decision": "1831",
+   "resumen": {
+    "es": "Boie la pone en *Chrysolampis*, el género que tiene hoy.",
+    "en": "Boie places it in *Chrysolampis*, the genus it has today.",
+    "pt": "Boie a coloca em *Chrysolampis*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos. Boie escribió *moschitus*.",
+    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked. Boie spelled it *moschitus*.",
+    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos. Boie escreveu *moschitus*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Chrysolampis moschitus",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Chrysolampis moschitus",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Chrysolampis moschitus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1918",
+   "tipo": "sinonimo",
+   "nombre": "Chrysolampis elatus",
+   "carril": "Chrysolampis mosquitus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Barney Cory",
+   "decision": "1918",
+   "resumen": {
+    "es": "Cory usa otro nombre de Linneo, de 1766: *Chrysolampis elatus*.",
+    "en": "Cory uses another of Linnaeus's names, from 1766: *Chrysolampis elatus*.",
+    "pt": "Cory usa outro nome de Lineu, de 1766: *Chrysolampis elatus*."
+   },
+   "detalle": {
+    "es": "Cory pone en duda que *Trochilus mosquitus* fuera esta ave. Otros autores ya usaban *elatus*.",
+    "en": "Cory doubts that *Trochilus mosquitus* was this bird. Other authors already used *elatus*.",
+    "pt": "Cory põe em dúvida que *Trochilus mosquitus* fosse esta ave. Outros autores já usavam *elatus*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no lo explica.",
+    "en": "The catalogue does not explain it.",
+    "pt": "O catálogo não o explica."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Chrysolampis elatus",
+      "en": "Cory 1918, Catalogue of Birds of the Americas, part II, no. 1, entry Chrysolampis elatus",
+      "pt": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, verbete Chrysolampis elatus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1321hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1945",
+   "tipo": "sinonimo",
+   "nombre": "Chrysolampis mosquitus",
+   "carril": "Chrysolampis mosquitus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1945",
+   "resumen": {
+    "es": "Peters vuelve a un nombre más antiguo: *Chrysolampis mosquitus*.",
+    "en": "Peters returns to an older name: *Chrysolampis mosquitus*.",
+    "pt": "Peters volta a um nome mais antigo: *Chrysolampis mosquitus*."
+   },
+   "detalle": {
+    "es": "Es el nombre que da en su catálogo. Cory (1918) registra que Simon (1901) y Ridgway (1911) también lo usaban.",
+    "en": "It is the name given in his catalogue. Cory (1918) records that Simon (1901) and Ridgway (1911) also used it.",
+    "pt": "É o nome que dá em seu catálogo. Cory (1918) registra que Simon (1901) e Ridgway (1911) também o usavam."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1945, Check-list of Birds of the World, vol. 5, entrada Chrysolampis mosquitus",
+      "en": "Peters 1945, Check-list of Birds of the World, vol. 5, entry Chrysolampis mosquitus",
+      "pt": "Peters 1945, Check-list of Birds of the World, vol. 5, verbete Chrysolampis mosquitus"
+     },
+     "u": "https://archive.org/details/checklistofbirds51945pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Chrysolampis elatus",
+      "en": "Cory 1918, Catalogue of Birds of the Americas, part II, no. 1, entry Chrysolampis elatus",
+      "pt": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, verbete Chrysolampis elatus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1321hell",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

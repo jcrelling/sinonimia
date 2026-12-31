@@ -300,7 +300,7 @@
    "carril": "Penelope",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "François Vuilleumier",
    "decision": "1965",
    "hermanas": [
@@ -319,11 +319,10 @@
     "en": "He called it *Penelope purpurascens*. A year later Vaurie pointed out that, if they were a single species, the correct name would be *Penelope obscura*, as the oldest, but he kept them separate.",
     "pt": "Chamou-a de *Penelope purpurascens*. Um ano depois, Vaurie assinalou que, se fossem uma só, o nome correto seria *Penelope obscura*, por ser o mais antigo, mas as manteve separadas."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos el trabajo de Vuilleumier.",
-    "en": "We have not opened Vuilleumier's paper.",
-    "pt": "Não abrimos o trabalho de Vuilleumier."
+   "motivo": {
+    "es": "Vuilleumier vio que las diferencias entre estas pavas cambian de a poco de una región a otra, y que *obscura* y *bridgesi* se distinguen poco.",
+    "en": "Vuilleumier saw that the differences between these guans change gradually from one region to another, and that *obscura* and *bridgesi* are not very distinct.",
+    "pt": "Vuilleumier viu que as diferenças entre esses jacus mudam aos poucos de uma região a outra, e que *obscura* e *bridgesi* pouco se distinguem."
    },
    "docs": [
     {
@@ -342,7 +341,8 @@
     },
     {
      "t": "Vuilleumier 1965, Bulletin of the Museum of Comparative Zoology 134: 1-27",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/bulletinofmuseum134harv/page/n27/mode/1up"
     }
    ]
   },

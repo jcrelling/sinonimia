@@ -1,0 +1,142 @@
+{
+ "slug": "aeronautes-montivagus",
+ "nombre": "Aeronautes montivagus",
+ "comunes": {
+  "en": "White-tipped Swift",
+  "es": "Vencejo montañés",
+  "es_AR": "Vencejo Montañés",
+  "es_BO": "Vencejo Montañes",
+  "es_EC": "Vencejo Filipunteado",
+  "es_ES": "Vencejo montañés",
+  "es_MX": "Vencejo montañés",
+  "es_PE": "Vencejo Montañés",
+  "es_PY": "Vencejo montañés",
+  "es_UY": "Vencejo Montañés",
+  "es_VE": "Vencejo Montañés",
+  "pt_BR": "andorinhão-serrano",
+  "pt_PT": "Andorinhão-serrano",
+  "fr": "Martinet montagnard",
+  "de": "Bergsegler"
+ },
+ "familia": "Apodidae",
+ "imagen": "aeronautes-montivagus.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Aeronautes montivagus"
+ ],
+ "cambios": [
+  {
+   "anio": "1838",
+   "tipo": "original",
+   "nombre": "Cypselus montivagus",
+   "carril": "Aeronautes montivagus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Alcide d'Orbigny & Frédéric de Lafresnaye",
+   "decision": "1838",
+   "resumen": {
+    "es": "D'Orbigny y Lafresnaye le ponen nombre científico. El ave venía de entre Samaipata y Santa Cruz de la Sierra, Bolivia.",
+    "en": "D'Orbigny and Lafresnaye give it its scientific name. The bird came from between Samaipata and Santa Cruz de la Sierra, Bolivia.",
+    "pt": "D'Orbigny e Lafresnaye lhe dão nome científico. A ave vinha de entre Samaipata e Santa Cruz de la Sierra, Bolívia."
+   },
+   "detalle": {
+    "es": "Se publicó como *Cypselus montivagus*. El lugar de origen es el que da AviList. Los autores la vieron como un paso intermedio entre los vencejos de cola rígida y los de cola blanda.",
+    "en": "It was published as *Cypselus montivagus*. The place of origin is the one given by AviList. The authors saw it as a step between the stiff-tailed and the soft-tailed swifts.",
+    "pt": "Foi publicado como *Cypselus montivagus*. O lugar de origem é o dado pela AviList. Os autores a viram como uma passagem entre os andorinhões de cauda rígida e os de cauda mole."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "d'Orbigny & de Lafresnaye 1838, Magasin de Zoologie 7, cl. 2: 70",
+     "u": "https://archive.org/details/magasindezoologi07pari/page/n185/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1892",
+   "tipo": "genero",
+   "nombre": "Micropus montivagus",
+   "carril": "Aeronautes montivagus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Ernst Hartert",
+   "decision": "1892",
+   "resumen": {
+    "es": "Hartert la pone en *Micropus*.",
+    "en": "Hartert places it in *Micropus*.",
+    "pt": "Hartert a coloca em *Micropus*."
+   },
+   "detalle": {
+    "es": "En su catálogo figura como *Micropus montivagus*. Puede haber usos anteriores que no revisamos.",
+    "en": "In his catalogue it appears as *Micropus montivagus*. There may be earlier uses that we have not checked.",
+    "pt": "Em seu catálogo figura como *Micropus montivagus*. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica el cambio.",
+    "en": "The catalogue does not explain the change.",
+    "pt": "O catálogo não explica a mudança."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Micropus montivagus",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Micropus montivagus",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Micropus montivagus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1940",
+   "tipo": "genero",
+   "nombre": "Aeronautes montivagus",
+   "carril": "Aeronautes montivagus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1940",
+   "resumen": {
+    "es": "Peters la pone en *Aeronautes*, el género que tiene hoy.",
+    "en": "Peters places it in *Aeronautes*, the genus it has today.",
+    "pt": "Peters a coloca em *Aeronautes*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "En su catálogo figura como *Aeronautes montivagus*.",
+    "en": "In his catalogue it appears as *Aeronautes montivagus*.",
+    "pt": "Em seu catálogo figura como *Aeronautes montivagus*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Peters parece remitir a un trabajo de Chapman (1931), que no abrimos.",
+    "en": "Peters seems to refer to a paper by Chapman (1931), which we have not opened.",
+    "pt": "Peters parece remeter a um trabalho de Chapman (1931), que não abrimos."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1940, Check-list of Birds of the World, vol. 4, entrada Aeronautes montivagus montivagus",
+      "en": "Peters 1940, Check-list of Birds of the World, vol. 4, entry Aeronautes montivagus montivagus",
+      "pt": "Peters 1940, Check-list of Birds of the World, vol. 4, verbete Aeronautes montivagus montivagus"
+     },
+     "u": "https://archive.org/details/checklistofbirds41940pete",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

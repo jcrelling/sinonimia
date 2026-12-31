@@ -21,7 +21,7 @@
  },
  "familia": "Anhimidae",
  "imagen": "chauna-torquata.webp",
- "aprobada": true,
+ "aprobada": false,
  "vigencia": "v2026",
  "carriles": [
   "Chauna",
@@ -252,7 +252,7 @@
    "nombre": "Chauna torquata",
    "carril": "Chauna",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Charles Hellmayr",
    "decision": "1917",
    "resumen": {
@@ -261,15 +261,14 @@
     "pt": "Recupera-se o nome que Oken lhe havia dado um século antes, dentro do gênero *Chauna*. É o que leva hoje."
    },
    "detalle": {
-    "es": "El primer paso lo dio Richmond en 1908, cuando incluyó a *Chaja* de Oken en una lista de géneros olvidados. Hellmayr y Conover le atribuyen a él el primer uso de *Chauna torquata*, pero en el texto que pudimos leer solo aparece *Chaja torquata*. Después citan a Hellmayr, en 1917, en una nota de nomenclatura. Wetmore y Peters siguieron ese nombre.",
-    "en": "The first step was taken by Richmond in 1908, when he included Oken's *Chaja* in a list of overlooked genera. Hellmayr and Conover credit him with the first use of *Chauna torquata*, but in the text we could read only *Chaja torquata* appears. They then cite Hellmayr, in 1917, in a note on nomenclature. Wetmore and Peters followed that name.",
-    "pt": "O primeiro passo foi dado por Richmond em 1908, quando incluiu *Chaja*, de Oken, em uma lista de gêneros esquecidos. Hellmayr e Conover atribuem a ele o primeiro uso de *Chauna torquata*, mas no texto que pudemos ler só aparece *Chaja torquata*. Depois citam Hellmayr, em 1917, em uma nota de nomenclatura. Wetmore e Peters seguiram esse nome."
+    "es": "Ya en 1908, Richmond había escrito en una nota al pie que la especie debía llamarse *Chauna torquata*, porque el nombre de Swainson estaba ocupado y el de Oken era mucho más antiguo. Brabourne y Chubb no lo tuvieron en cuenta en 1912. Wetmore y Peters siguieron ese nombre.",
+    "en": "Already in 1908, Richmond had written in a footnote that the species should be called *Chauna torquata*, because Swainson's name was preoccupied and Oken's was much older. Brabourne and Chubb did not take this into account in 1912. Wetmore and Peters followed that name.",
+    "pt": "Já em 1908, Richmond havia escrito em uma nota de rodapé que a espécie devia se chamar *Chauna torquata*, porque o nome de Swainson estava ocupado e o de Oken era muito mais antigo. Brabourne e Chubb não o levaram em conta em 1912. Wetmore e Peters seguiram esse nome."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la nota de Hellmayr de 1917.",
-    "en": "We have not opened Hellmayr's 1917 note.",
-    "pt": "Não abrimos a nota de Hellmayr de 1917."
+   "motivo": {
+    "es": "Hellmayr aplicó la prioridad: Oken había publicado *Chaja torquata* mucho antes de que Brabourne y Chubb propusieran *Chauna salvadorii*, en 1912.",
+    "en": "Hellmayr applied priority: Oken had published *Chaja torquata* long before Brabourne and Chubb proposed *Chauna salvadorii*, in 1912.",
+    "pt": "Hellmayr aplicou a prioridade: Oken havia publicado *Chaja torquata* muito antes de Brabourne e Chubb proporem *Chauna salvadorii*, em 1912."
    },
    "docs": [
     {
@@ -283,7 +282,7 @@
     },
     {
      "t": "Richmond 1908, Generic names applied to birds during the years 1901 to 1905, p. 597",
-     "u": "https://archive.org/details/biostor-79147",
+     "u": "https://archive.org/details/biostor-79147/page/n14/mode/1up",
      "v": true
     },
     {
@@ -293,7 +292,8 @@
     },
     {
      "t": "Hellmayr 1917, Verhandlungen der Ornithologischen Gesellschaft in Bayern 13, p. 200",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/verhandlungender13orni/page/n209/mode/1up"
     }
    ]
   },

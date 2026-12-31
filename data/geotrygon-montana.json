@@ -1,0 +1,387 @@
+{
+ "slug": "geotrygon-montana",
+ "nombre": "Geotrygon montana",
+ "otrosNombres": [
+  "Peristera montana"
+ ],
+ "comunes": {
+  "en": "Ruddy Quail-Dove",
+  "es": "Paloma perdiz común",
+  "es_AR": "Paloma Montera Castaña",
+  "es_BO": "Paloma-Perdiz Rojiza",
+  "es_CR": "Paloma-Perdiz Rojiza",
+  "es_CU": "Boyero",
+  "es_DO": "Perdiz Colorada",
+  "es_EC": "Paloma Perdiz Rojiza",
+  "es_ES": "Paloma perdiz común",
+  "es_HN": "Paloma Rojiza",
+  "es_MX": "Paloma Canela",
+  "es_PA": "Paloma-Perdiz Rojiza",
+  "es_PE": "Paloma-Perdiz Rojiza",
+  "es_PR": "Paloma Perdiz Rojiza",
+  "es_PY": "Paloma montera castaña",
+  "es_UY": "Paloma Montaraz Castaña",
+  "es_VE": "Paloma Perdiz Cara Roja",
+  "pt_BR": "pariri",
+  "pt_PT": "Pariri",
+  "fr": "Colombe rouviolette",
+  "de": "Bergtaube"
+ },
+ "familia": "Columbidae",
+ "imagen": "geotrygon-montana.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Geotrygon",
+  "Oreopeleia",
+  "Columba"
+ ],
+ "cambios": [
+  {
+   "anio": "1758",
+   "tipo": "original",
+   "nombre": "Columba montana",
+   "carril": "Columba",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "Carl von Linné (Linneo)",
+    "en": "Carl Linnaeus",
+    "pt": "Carl von Linné (Lineu)"
+   },
+   "decision": "1758",
+   "resumen": {
+    "es": "Linneo la nombra con aves de Jamaica que otros habían descrito y dibujado.",
+    "en": "Linnaeus names it from birds from Jamaica that others had described and drawn.",
+    "pt": "Lineu a nomeia com aves da Jamaica que outros haviam descrito e desenhado."
+   },
+   "detalle": {
+    "es": "Se basó en la «perdiz de montaña» de George Edwards y en la obra de Hans Sloane sobre Jamaica. Se la confundió muchas veces con la de la Martinica, *martinica*. Entre las obras que cita está la de Ray, que la llamaba *Perdix montana*.",
+    "en": "He relied on the \"Mountain Partridge\" of George Edwards and on Hans Sloane's work on Jamaica. It was often confused with the one from Martinique, *martinica*. Among the works cited is that of Ray, who called it *Perdix montana*.",
+    "pt": "Baseou-se na «perdiz da montanha» de George Edwards e na obra de Hans Sloane sobre a Jamaica. Foi confundida muitas vezes com a da Martinica, *martinica*. Entre as obras citadas está a de Ray, que a chamava *Perdix montana*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 602",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 602",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 602"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Gosse 1847, The Birds of Jamaica, p. 320-321",
+     "u": "https://archive.org/details/birdsofjamaica00gossrich",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Linnaeus 1758, Systema Naturae, 10.ª ed., p. 163",
+     "v": true,
+     "u": "https://archive.org/details/bub_gb_E20ZAAAAYAAJ/page/n174/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "1847",
+   "tipo": "genero",
+   "nombre": "Geotrygon montana",
+   "carril": "Geotrygon",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Philip Henry Gosse",
+   "decision": "1847",
+   "resumen": {
+    "es": "Gosse, que la observó en Jamaica, crea el género *Geotrygon*. Es el mismo nombre que tiene hoy.",
+    "en": "Gosse, who observed it in Jamaica, creates the genus *Geotrygon*. It is the same name as today.",
+    "pt": "Gosse, que a observou na Jamaica, cria o gênero *Geotrygon*. É o mesmo nome que tem hoje."
+   },
+   "detalle": {
+    "es": "Lo creó para otra paloma de la isla y puso ahí también a esta. Aclaró que la suya era la *montana* de Linneo, y no la *martinica*. Bonaparte y Salvadori siguieron usando *Geotrygon*.",
+    "en": "He created it for another dove of the island and also placed this one there. He made clear that his was Linnaeus's *montana*, not *martinica*. Bonaparte and Salvadori went on using *Geotrygon*.",
+    "pt": "Criou-o para outra pomba da ilha e pôs ali também esta. Esclareceu que a sua era a *montana* de Lineu, e não a *martinica*. Bonaparte e Salvadori continuaram usando *Geotrygon*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Gosse describe el género, pero no lo compara con *Columba*.",
+    "en": "Gosse describes the genus but does not compare it with *Columba*.",
+    "pt": "Gosse descreve o gênero, mas não o compara com *Columba*."
+   },
+   "docs": [
+    {
+     "t": "Gosse 1847, The Birds of Jamaica, p. 316, 320-321",
+     "u": "https://archive.org/details/birdsofjamaica00gossrich",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 602",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 602",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 602"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 564-567",
+     "u": "https://archive.org/details/catalogueofbirds21brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1916",
+   "tipo": "genero",
+   "nombre": "Oreopeleia montana",
+   "carril": "Oreopeleia",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Robert Ridgway",
+   "decision": "1916",
+   "resumen": {
+    "es": "Ridgway la pone en *Oreopeleia* y deja *Geotrygon* solo para la especie de Jamaica.",
+    "en": "Ridgway places it in *Oreopeleia* and leaves *Geotrygon* only for the species from Jamaica.",
+    "pt": "Ridgway a põe em *Oreopeleia* e deixa *Geotrygon* só para a espécie da Jamaica."
+   },
+   "detalle": {
+    "es": "Reichenbach había creado *Oreopeleia* en 1852 para la paloma de la Martinica. Ya la había usado Burmeister en 1856. Peters, en 1937, y Hellmayr y Conover, en 1942, mantuvieron la misma división.",
+    "en": "Reichenbach had created *Oreopeleia* in 1852 for the dove of Martinique. Burmeister had already used it in 1856. Peters, in 1937, and Hellmayr and Conover, in 1942, kept the same division.",
+    "pt": "Reichenbach havia criado *Oreopeleia* em 1852 para a pomba da Martinica. Burmeister já o havia usado em 1856. Peters, em 1937, e Hellmayr e Conover, em 1942, mantiveram a mesma divisão."
+   },
+   "motivo": {
+    "es": "Según Ridgway, estas palomas se parecen a la *Geotrygon* de Jamaica, pero tienen el pico más chico y débil, la cola redondeada y las plumas de la nuca sin alargar.",
+    "en": "According to Ridgway, these doves resemble the *Geotrygon* of Jamaica, but have a smaller, weaker bill, a rounded tail, and nape feathers that are not elongated.",
+    "pt": "Segundo Ridgway, estas pombas se parecem com a *Geotrygon* da Jamaica, mas têm o bico menor e mais fraco, a cauda arredondada e as penas da nuca sem alongar."
+   },
+   "docs": [
+    {
+     "t": "Ridgway 1916, The Birds of North and Middle America, vol. 7, p. 467-469, 478",
+     "u": "https://archive.org/details/bulletinunitedst5071916unit",
+     "v": true
+    },
+    {
+     "t": "Reichenbach 1852, Avium systema naturale, p. XXV",
+     "u": "https://archive.org/details/aviumsystemanatu00reic",
+     "v": true
+    },
+    {
+     "t": "Burmeister 1856, Systematische Uebersicht der Thiere Brasiliens, vol. 3, p. 306",
+     "u": "https://archive.org/details/systematischeueb03burm",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 128-130",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 597, 602",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 597, 602",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 597, 602"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1932",
+   "tipo": "lump",
+   "nombre": "Oreopeleia montana",
+   "carril": "Oreopeleia",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Bond",
+   "decision": "1932",
+   "hermanas": [
+    "Oreopeleia martinica"
+   ],
+   "resumen": {
+    "es": "James Bond le une la paloma de la Martinica y otras islas vecinas, que era otra especie.",
+    "en": "James Bond merges with it the dove of Martinique and other nearby islands, which was another species.",
+    "pt": "James Bond lhe une a pomba da Martinica e de outras ilhas vizinhas, que era outra espécie."
+   },
+   "detalle": {
+    "es": "Peters no lo siguió en 1937, pero sí Hellmayr y Conover en 1942. Las aves de la Argentina son de la forma que ya se llamaba *montana*.",
+    "en": "Peters did not follow him in 1937, but Hellmayr and Conover did in 1942. The birds of Argentina belong to the form that was already called *montana*.",
+    "pt": "Peters não o seguiu em 1937, mas Hellmayr e Conover sim em 1942. As aves da Argentina são da forma que já se chamava *montana*."
+   },
+   "motivo": {
+    "es": "Según Hellmayr y Conover, que citan a Bond, la de la Martinica es apenas más grande y oscura, y las aves de San Vicente son intermedias.",
+    "en": "According to Hellmayr and Conover, who cite Bond, the Martinique one is only slightly larger and darker, and the birds of St. Vincent are intermediate.",
+    "pt": "Segundo Hellmayr e Conover, que citam Bond, a da Martinica é só um pouco maior e mais escura, e as aves de São Vicente são intermediárias."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 601-602",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 601-602",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 601-602"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 130",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": "Bond 1932, The Auk 49, p. 494",
+     "v": true,
+     "u": "https://archive.org/details/sim_auk_1932-10_49_4/page/n109/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "antes de 1958",
+   "tipo": "genero",
+   "nombre": "Geotrygon montana",
+   "carril": "Geotrygon",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": {
+    "es": "Sin identificar",
+    "en": "Not identified",
+    "pt": "Não identificada"
+   },
+   "decision": {
+    "es": "Antes de 1958",
+    "en": "Before 1958",
+    "pt": "Antes de 1958"
+   },
+   "resumen": {
+    "es": "Vuelve a *Geotrygon*. Es el nombre que tiene hoy.",
+    "en": "It returns to *Geotrygon*. It is the name used today.",
+    "pt": "Volta a *Geotrygon*. É o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "En 1958, Goodwin ya la cita como *Geotrygon* y suma al género otra paloma, la *Osculatia*. El SACC recuerda que casi todas las especies sudamericanas de *Geotrygon* habían estado en *Oreopeleia*.",
+    "en": "In 1958 Goodwin already cites it as *Geotrygon* and adds another dove, *Osculatia*, to the genus. The SACC recalls that almost all the South American species of *Geotrygon* had been in *Oreopeleia*.",
+    "pt": "Em 1958, Goodwin já a cita como *Geotrygon* e soma ao gênero outra pomba, a *Osculatia*. O SACC lembra que quase todas as espécies sul-americanas de *Geotrygon* haviam estado em *Oreopeleia*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No encontramos quién reunió los dos géneros ni por qué.",
+    "en": "We did not find who joined the two genera or why.",
+    "pt": "Não encontramos quem reuniu os dois gêneros nem por quê."
+   },
+   "docs": [
+    {
+     "t": "Goodwin 1958, The Auk 75, p. 330-334",
+     "u": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=17574&context=auk",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre las palomas",
+      "en": "SACC, baseline list, part 2, notes on the pigeons and doves",
+      "pt": "SACC, lista base, parte 2, notas sobre as pombas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2014",
+   "tipo": "revision",
+   "nombre": "Geotrygon montana",
+   "carril": "Geotrygon",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "NACC y SACC, cada uno con su decisión",
+    "en": "NACC and SACC, each with its own decision",
+    "pt": "NACC e SACC, cada um com sua decisão"
+   },
+   "decision": "2014",
+   "entrada": {
+    "es": "eBird/Clements v2014, agosto de 2014",
+    "en": "eBird/Clements v2014, August 2014",
+    "pt": "eBird/Clements v2014, agosto de 2014"
+   },
+   "resumen": {
+    "es": "*Geotrygon* se achica: varias especies pasan a otros géneros. Esta se queda y su nombre no cambia.",
+    "en": "*Geotrygon* shrinks: several species move to other genera. This one stays and its name does not change.",
+    "pt": "*Geotrygon* encolhe: várias espécies passam a outros gêneros. Esta fica e seu nome não muda."
+   },
+   "detalle": {
+    "es": "Los géneros nuevos son *Zentrygon* y *Leptotrygon*, publicados en 2013. El comité de América del Norte lo aprobó primero, y el SACC después, por 9 a 0, con una propuesta de Richard Banks de agosto de 2014.",
+    "en": "The new genera are *Zentrygon* and *Leptotrygon*, published in 2013. The North American committee approved it first, and the SACC afterwards, 9 to 0, with a proposal by Richard Banks from August 2014.",
+    "pt": "Os gêneros novos são *Zentrygon* e *Leptotrygon*, publicados em 2013. O comitê da América do Norte o aprovou primeiro, e o SACC depois, por 9 a 0, com uma proposta de Richard Banks de agosto de 2014."
+   },
+   "motivo": {
+    "es": "El ADN mostró que las especies de *Geotrygon* no formaban un grupo propio: seis estaban más cerca de *Zenaida*, y una, de *Leptotila*.",
+    "en": "DNA showed that the species of *Geotrygon* did not form a group of their own: six were closer to *Zenaida*, and one to *Leptotila*.",
+    "pt": "O DNA mostrou que as espécies de *Geotrygon* não formavam um grupo próprio: seis estavam mais próximas de *Zenaida*, e uma, de *Leptotila*."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 640",
+      "en": "SACC, proposal 640",
+      "pt": "SACC, proposta 640"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop640.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, tabla de votos 631-696",
+      "en": "SACC, vote chart 631-696",
+      "pt": "SACC, tabela de votos 631-696"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccpropchart631-696.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de agosto de 2014",
+      "en": "Clements, corrections of August 2014",
+      "pt": "Clements, correções de agosto de 2014"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/2014-overview/updates-corrections-august-2014/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre las palomas",
+      "en": "SACC, baseline list, part 2, notes on the pigeons and doves",
+      "pt": "SACC, lista base, parte 2, notas sobre as pombas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    },
+    {
+     "t": "Banks et al. 2013, Zootaxa 3669: 184-188",
+     "v": false
+    },
+    {
+     "t": {
+      "es": "Chesser et al. 2014, The Auk 131: CSi-CSxv",
+      "en": "Chesser et al. 2014, The Auk 131: CSi-CSxv",
+      "pt": "Chesser et al. 2014, The Auk 131: CSi-CSxv"
+     },
+     "v": false
+    }
+   ]
+  }
+ ]
+}

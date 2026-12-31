@@ -19,7 +19,7 @@
  },
  "familia": "Anatidae",
  "imagen": "coscoroba-coscoroba.webp",
- "aprobada": true,
+ "aprobada": false,
  "vigencia": "v2026",
  "carriles": [
   "Coscoroba",
@@ -84,30 +84,29 @@
    ]
   },
   {
-   "anio": "1816",
+   "anio": "1818",
    "tipo": "sinonimo",
    "nombre": "Anser candidus",
    "carril": "Anser",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Louis Pierre Vieillot",
-   "decision": "1816",
+   "decision": "1818",
    "resumen": {
     "es": "Vieillot le da otro nombre a partir del «Ganso blanco» de Azara. Se lo considera un ganso.",
     "en": "Vieillot gives it another name from Azara's “Ganso blanco”. It is taken for a goose.",
     "pt": "Vieillot lhe dá outro nome a partir do “Ganso blanco” de Azara. É considerado um ganso."
    },
    "detalle": {
-    "es": "Es el n.º 426 de Azara, de Paraguay y las lagunas del Río de la Plata. En 1831 recibió un nombre más: King lo llamó *Cygnus anatoides*, «cisne con forma de pato», por un ejemplar del extremo sur.",
-    "en": "It is Azara's no. 426, from Paraguay and the lagoons of the Río de la Plata. In 1831 it received yet another name: King called it *Cygnus anatoides*, “duck-like swan”, from a specimen from the far south.",
-    "pt": "É o n.º 426 de Azara, do Paraguai e das lagoas do Rio da Prata. Em 1831 recebeu mais um nome: King o chamou de *Cygnus anatoides*, “cisne com forma de pato”, por um exemplar do extremo sul."
+    "es": "Es el n.º 426 de Azara, de Paraguay y las lagunas del Río de la Plata. En 1831 recibió un nombre más: King lo llamó *Cygnus anatoides*, «cisne con forma de pato», por un ejemplar del extremo sur. En la página siguiente de su diccionario, el propio Vieillot se pregunta si no será la misma ave que *coscoroba*. La portada del tomo dice 1818; Salvadori y Hellmayr y Conover dan 1816.",
+    "en": "It is Azara's no. 426, from Paraguay and the lagoons of the Río de la Plata. In 1831 it received yet another name: King called it *Cygnus anatoides*, “duck-like swan”, from a specimen from the far south. On the next page of his dictionary, Vieillot himself wonders whether it is the same bird as *coscoroba*. The title page of the volume says 1818; Salvadori and Hellmayr and Conover give 1816.",
+    "pt": "É o n.º 426 de Azara, do Paraguai e das lagoas do Rio da Prata. Em 1831 recebeu mais um nome: King o chamou de *Cygnus anatoides*, “cisne com forma de pato”, por um exemplar do extremo sul. Na página seguinte do seu dicionário, o próprio Vieillot se pergunta se não seria a mesma ave que *coscoroba*. A folha de rosto do tomo diz 1818; Salvadori e Hellmayr e Conover dão 1816."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos el texto de Vieillot.",
-    "en": "We have not opened Vieillot's text.",
-    "pt": "Não abrimos o texto de Vieillot."
+   "motivo": {
+    "es": "Sonnini creía que era el ganso blanco del Ártico. Vieillot no lo aceptó: esta ave es más larga, y su grito y sus costumbres son otros.",
+    "en": "Sonnini believed that it was the white goose of the Arctic. Vieillot did not accept this: this bird is longer, and its call and habits are different.",
+    "pt": "Sonnini acreditava que era o ganso branco do Ártico. Vieillot não aceitou: esta ave é mais comprida, e seu grito e seus costumes são outros."
    },
    "docs": [
     {
@@ -130,8 +129,9 @@
      "v": true
     },
     {
-     "t": "Vieillot 1816, Nouveau dictionnaire d'histoire naturelle, nueva ed., tomo 23, p. 331",
-     "v": false
+     "t": "Vieillot 1818, Nouveau dictionnaire d'histoire naturelle, nueva ed., tomo 23, p. 331",
+     "v": true,
+     "u": "https://archive.org/details/b33488022_0023/page/n342/mode/1up"
     }
    ]
   },
@@ -141,7 +141,7 @@
    "nombre": "Cygnus coscoroba",
    "carril": "Cygnus",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "George Robert Gray & David William Mitchell",
    "decision": "1844",
    "resumen": {
@@ -156,9 +156,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la obra de Gray y Mitchell.",
-    "en": "We have not opened Gray and Mitchell's work.",
-    "pt": "Não abrimos a obra de Gray e Mitchell."
+    "es": "La obra ubica la especie en *Cygnus* sin explicar el cambio.",
+    "en": "The work places the species in *Cygnus* without explaining the change.",
+    "pt": "A obra coloca a espécie em *Cygnus* sem explicar a mudança."
    },
    "docs": [
     {
@@ -178,7 +178,8 @@
     },
     {
      "t": "Gray & Mitchell 1844, The Genera of Birds, vol. 3, p. 610",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/generaofbirdscom03gray/page/n310/mode/1up"
     }
    ]
   },
@@ -246,7 +247,7 @@
    "nombre": "Coscoroba coscoroba",
    "carril": "Coscoroba",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Leonhard Stejneger",
    "decision": "1885",
    "resumen": {
@@ -259,11 +260,10 @@
     "en": "It is the oldest use recorded by Salvadori. It became established in South American lists in the early 20th century. Whether it is closer to swans or to whistling ducks was long debated: in 1945 Delacour and Mayr saw it as an intermediate, and in 1961 Woolfenden argued that its closest relatives are the swans.",
     "pt": "É o uso mais antigo registrado por Salvadori. Nas listas sul-americanas firmou-se no início do século XX. Se está mais perto dos cisnes ou das marrecas assobiadoras foi muito discutido: Delacour e Mayr o viam em 1945 como um intermediário, e Woolfenden sustentou em 1961 que seus parentes mais próximos são os cisnes."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos el texto de Stejneger.",
-    "en": "We have not opened Stejneger's text.",
-    "pt": "Não abrimos o texto de Stejneger."
+   "motivo": {
+    "es": "Stejneger sostuvo que no era un cisne sino un pato verdadero, según sus caracteres externos e internos.",
+    "en": "Stejneger argued that it was not a swan but a true duck, judging by its external and internal characters.",
+    "pt": "Stejneger sustentou que não era um cisne, mas um pato verdadeiro, segundo seus caracteres externos e internos."
    },
    "docs": [
     {
@@ -315,7 +315,8 @@
     },
     {
      "t": "Stejneger 1885, The Standard Natural History, vol. 4, p. 147",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/b28059268_0004/page/n174/mode/1up"
     }
    ]
   }

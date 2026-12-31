@@ -1,0 +1,134 @@
+{
+ "slug": "chaetura-meridionalis",
+ "nombre": "Chaetura meridionalis",
+ "comunes": {
+  "en": "Sick's Swift",
+  "es": "Vencejo de tormenta",
+  "es_AR": "Vencejo de Tormenta",
+  "es_BO": "Vencejo de Sick",
+  "es_CR": "Vencejo de Sick",
+  "es_EC": "Vencejo de Tormenta",
+  "es_ES": "Vencejo de tormenta",
+  "es_MX": "Vencejo de tormenta",
+  "es_PA": "Vencejo de Sick",
+  "es_PY": "Vencejo de tormenta",
+  "es_UY": "Vencejo de Tormenta",
+  "es_VE": "Vencejo de Tormentas",
+  "pt_BR": "andorinhão-do-temporal",
+  "pt_PT": "Andorinhão-dos-temporais",
+  "fr": "Martinet de Sick",
+  "de": "Sicksegler"
+ },
+ "familia": "Apodidae",
+ "imagen": "chaetura-meridionalis.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Chaetura meridionalis"
+ ],
+ "cambios": [
+  {
+   "anio": "1907",
+   "tipo": "original",
+   "nombre": "Chaetura andrei meridionalis",
+   "carril": "Chaetura meridionalis",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Hellmayr",
+   "decision": "1907",
+   "resumen": {
+    "es": "Hellmayr le pone nombre científico. El ave venía de Santiago del Estero, Argentina.",
+    "en": "Hellmayr gives it its scientific name. The bird came from Santiago del Estero, Argentina.",
+    "pt": "Hellmayr lhe dá nome científico. A ave vinha de Santiago del Estero, Argentina."
+   },
+   "detalle": {
+    "es": "Se publicó como *Chaetura andrei meridionalis*. El lugar de origen es el que da AviList. Hellmayr la describió como una subespecie. Dio como lugar de origen el norte de la Argentina y el sur de Brasil.",
+    "en": "It was published as *Chaetura andrei meridionalis*. The place of origin is the one given by AviList. Hellmayr described it as a subspecies. He gave northern Argentina and southern Brazil as its place of origin.",
+    "pt": "Foi publicado como *Chaetura andrei meridionalis*. O lugar de origem é o dado pela AviList. Hellmayr a descreveu como uma subespécie. Deu como lugar de origem o norte da Argentina e o sul do Brasil."
+   },
+   "motivo": {
+    "es": "Según Hellmayr, se parece a *Chaetura andrei*, pero tiene las alas y la cola mucho más largas y el pico más grande.",
+    "en": "According to Hellmayr, it resembles *Chaetura andrei*, but has much longer wings and tail and a larger bill.",
+    "pt": "Segundo Hellmayr, parece-se com *Chaetura andrei*, mas tem asas e cauda muito mais longas e bico maior."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Hellmayr 1907, Bulletin of the British Ornithologists' Club 19: 63",
+     "u": "https://archive.org/details/bulletinofb1620190507brit/page/n486/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1997",
+   "tipo": "split",
+   "nombre": "Chaetura meridionalis",
+   "carril": "Chaetura meridionalis",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Manuel Marín",
+   "decision": "1997",
+   "entrada": {
+    "es": "Clements, diciembre de 2008",
+    "en": "Clements, December 2008",
+    "pt": "Clements, dezembro de 2008"
+   },
+   "hermanas": [
+    "Chaetura andrei"
+   ],
+   "hermanasHoy": [
+    "Chaetura andrei"
+   ],
+   "resumen": {
+    "es": "Pasa a ser una especie propia, separada de *Chaetura andrei*.",
+    "en": "It becomes a species of its own, separate from *Chaetura andrei*.",
+    "pt": "Passa a ser uma espécie própria, separada de *Chaetura andrei*."
+   },
+   "detalle": {
+    "es": "El SACC cita a Marín. Clements siguió al SACC y en ese momento quitó *andrei*, que hoy vuelve a ser una especie en AviList.",
+    "en": "SACC cites Marín. Clements followed SACC and at that point removed *andrei*, which is again a species in AviList today.",
+    "pt": "O SACC cita Marín. O Clements seguiu o SACC e nesse momento retirou *andrei*, que hoje volta a ser uma espécie na AviList."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el trabajo de Marín.",
+    "en": "We have not opened Marín's paper.",
+    "pt": "Não abrimos o trabalho de Marín."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Clements, correcciones de diciembre de 2008",
+      "en": "Clements, corrections of December 2008",
+      "pt": "Clements, correções de dezembro de 2008"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/dec08overview/dec08/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 3, notas sobre Apodidae",
+      "en": "SACC, baseline list, part 3, notes on Apodidae",
+      "pt": "SACC, lista base, parte 3, notas sobre Apodidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline03.htm",
+     "v": true
+    },
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Marín 1997",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

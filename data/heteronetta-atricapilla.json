@@ -98,7 +98,7 @@
    "carril": "Anas",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Blasius Merrem",
    "decision": "1841",
    "resumen": {
@@ -113,9 +113,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos el texto de Merrem.",
-    "en": "We have not opened Merrem's text.",
-    "pt": "Não abrimos o texto de Merrem."
+    "es": "Merrem 1841 lo toma del «pato de cabeza negra» de Azara, pero no dice por qué cambia el nombre anterior.",
+    "en": "Merrem 1841 takes it from Azara's “black-headed duck”, but does not say why the earlier name is changed.",
+    "pt": "Merrem 1841 o toma do “pato de cabeça preta” de Azara, mas não diz por que muda o nome anterior."
    },
    "docs": [
     {
@@ -143,8 +143,8 @@
     },
     {
      "t": "Merrem 1841, en Ersch & Gruber, Allgemeine Encyclopädie der Wissenschaften und Künste, sección 1, tomo 35, p. 26",
-     "u": "https://gdz.sub.uni-goettingen.de/id/PPN351177612",
-     "v": false
+     "u": "https://archive.org/details/allgemeineencycls1b35ersc/page/n39/mode/1up",
+     "v": true
     }
    ]
   },

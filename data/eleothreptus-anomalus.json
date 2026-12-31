@@ -1,0 +1,102 @@
+{
+ "slug": "eleothreptus-anomalus",
+ "nombre": "Eleothreptus anomalus",
+ "comunes": {
+  "en": "Sickle-winged Nightjar",
+  "es": "Chotacabras pantanero",
+  "es_AR": "Atajacaminos Ala Negra",
+  "es_BO": "Atajacaminos Ala Negra",
+  "es_EC": "Atajacaminos Ala Negra",
+  "es_ES": "Chotacabras pantanero",
+  "es_MX": "Chotacabras pantanero",
+  "es_PY": "Atajacaminos ala negra",
+  "es_UY": "Dormilón Ala Negra",
+  "pt_BR": "curiango-do-banhado",
+  "pt_PT": "Curiango-dos-charcos",
+  "fr": "Engoulevent à faucilles",
+  "de": "Sichelschwingen-Nachtschwalbe"
+ },
+ "familia": "Caprimulgidae",
+ "imagen": "eleothreptus-anomalus.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Eleothreptus anomalus"
+ ],
+ "cambios": [
+  {
+   "anio": "1838",
+   "tipo": "original",
+   "nombre": "Amblypterus anomalus",
+   "carril": "Eleothreptus anomalus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "John Gould",
+   "decision": "1838",
+   "resumen": {
+    "es": "Gould le pone nombre científico. El ave venía de San Pablo, Brasil.",
+    "en": "Gould gives it its scientific name. The bird came from São Paulo, Brazil.",
+    "pt": "Gould lhe dá nome científico. A ave vinha de São Paulo, Brasil."
+   },
+   "detalle": {
+    "es": "Se publicó como *Amblypterus anomalus*. El lugar de origen es el que da AviList. Gould dijo que venía de Demerara, en Guyana, pero fue un error. La descripción original es breve, en latín, y da las medidas.",
+    "en": "It was published as *Amblypterus anomalus*. The place of origin is the one given by AviList. Gould said it came from Demerara, in Guyana, but that was a mistake. The original description is short, in Latin, and gives measurements.",
+    "pt": "Foi publicado como *Amblypterus anomalus*. O lugar de origem é o dado pela AviList. Gould disse que vinha de Demerara, na Guiana, mas foi um erro. A descrição original é breve, em latim, e dá as medidas."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Gould 1838, Proceedings of the Zoological Society of London 5: 105",
+     "u": "https://archive.org/details/per_proceedings-of-the-zoological-society-of-londo_proceedings-of-the-zoological-society-o_1837/page/n112/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1840",
+   "tipo": "genero",
+   "nombre": "Eleothreptus anomalus",
+   "carril": "Eleothreptus anomalus",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "George Robert Gray",
+   "decision": "1840",
+   "resumen": {
+    "es": "Gray la pone en *Eleothreptus*, el género que tiene hoy.",
+    "en": "Gray places it in *Eleothreptus*, the genus it has today.",
+    "pt": "Gray a coloca em *Eleothreptus*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Peters (1940) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Peters (1940) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Peters (1940) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": {
+    "es": "Gray cambió *Amblypterus* porque se parecía a un nombre usado para insectos. Además, ya lo llevaba un género de peces fósiles.",
+    "en": "Gray replaced *Amblypterus* because it resembled a name used for insects. It also already belonged to a genus of fossil fish.",
+    "pt": "Gray trocou *Amblypterus* porque se parecia a um nome usado para insetos. Além disso, já pertencia a um gênero de peixes fósseis."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1940, Check-list of Birds of the World, vol. 4, entrada Eleothreptus anomalus",
+      "en": "Peters 1940, Check-list of Birds of the World, vol. 4, entry Eleothreptus anomalus",
+      "pt": "Peters 1940, Check-list of Birds of the World, vol. 4, verbete Eleothreptus anomalus"
+     },
+     "u": "https://archive.org/details/checklistofbirds41940pete",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

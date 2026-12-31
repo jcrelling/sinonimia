@@ -1,0 +1,106 @@
+{
+ "slug": "oreotrochilus-leucopleurus",
+ "nombre": "Oreotrochilus leucopleurus",
+ "comunes": {
+  "en": "White-sided Hillstar",
+  "es": "Colibrí cordillerano",
+  "es_AR": "Picaflor Andino",
+  "es_BO": "Estrella Andina",
+  "es_CL": "Picaflor cordillerano",
+  "es_EC": "Picaflor cordillerano",
+  "es_ES": "Colibrí cordillerano",
+  "es_MX": "Colibrí cordillerano",
+  "es_PY": "Colibrí cordillerano",
+  "es_UY": "Picaflor Andino",
+  "fr": "Colibri à flancs blancs",
+  "de": "Weißflankenkolibri"
+ },
+ "familia": "Trochilidae",
+ "imagen": "oreotrochilus-leucopleurus.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Oreotrochilus leucopleurus"
+ ],
+ "cambios": [
+  {
+   "anio": "1847",
+   "tipo": "original",
+   "nombre": "Oreotrochilus leucopleurus",
+   "carril": "Oreotrochilus leucopleurus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "John Gould",
+   "decision": "1847",
+   "resumen": {
+    "es": "Gould le pone nombre científico. El ave venía de la cordillera de Chile.",
+    "en": "Gould gives it its scientific name. The bird came from the Andes of Chile.",
+    "pt": "Gould lhe dá nome científico. A ave vinha da cordilheira do Chile."
+   },
+   "detalle": {
+    "es": "Se publicó como *Oreotrochilus leucopleurus*. El lugar de origen es el que da AviList. La descripción original es breve, en latín, y da las medidas.",
+    "en": "It was published as *Oreotrochilus leucopleurus*. The place of origin is the one given by AviList. The original description is short, in Latin, and gives measurements.",
+    "pt": "Foi publicado como *Oreotrochilus leucopleurus*. O lugar de origem é o dado pela AviList. A descrição original é breve, em latim, e dá as medidas."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Gould 1847, Proceedings of the Zoological Society of London 15: 10",
+     "u": "https://archive.org/details/per_proceedings-of-the-zoological-society-of-londo_proceedings-of-the-zoological-society-o_1847/page/n15/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1951",
+   "tipo": "lump",
+   "nombre": "Oreotrochilus estella",
+   "carril": "Oreotrochilus leucopleurus",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "John Todd Zimmer",
+   "decision": "1951",
+   "hermanas": [
+    "Oreotrochilus estella"
+   ],
+   "resumen": {
+    "es": "Zimmer la une con el picaflor puneño, *Oreotrochilus estella*, como subespecie.",
+    "en": "Zimmer merges it with the Andean Hillstar, *Oreotrochilus estella*, as a subspecies.",
+    "pt": "Zimmer a une a *Oreotrochilus estella*, como subespécie."
+   },
+   "detalle": {
+    "es": "Lo cuenta el SACC. La lista del comité y AviList las tienen como dos especies.",
+    "en": "SACC reports this. The committee's list and AviList have them as two species.",
+    "pt": "O SACC conta isso. A lista do comitê e a AviList as têm como duas espécies."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos ese trabajo.",
+    "en": "We have not opened that work.",
+    "pt": "Não abrimos esse trabalho."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, lista base, parte 3, notas sobre Trochilidae",
+      "en": "SACC, baseline list, part 3, notes on Trochilidae",
+      "pt": "SACC, lista base, parte 3, notas sobre Trochilidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline03.htm",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

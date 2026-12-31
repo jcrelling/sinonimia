@@ -1,0 +1,263 @@
+{
+ "slug": "sappho-sparganurus",
+ "nombre": "Sappho sparganurus",
+ "comunes": {
+  "en": "Red-tailed Comet",
+  "es": "Colibrí cometa",
+  "es_AR": "Picaflor Cometa",
+  "es_BO": "Colibrí Cola Roja (Colibri Cometa)",
+  "es_CL": "Picaflor cometa",
+  "es_EC": "Picaflor cometa",
+  "es_ES": "Colibrí cometa",
+  "es_MX": "Colibrí cometa",
+  "es_PY": "Colibrí cometa",
+  "es_UY": "Picaflor Cometa",
+  "fr": "Colibri sapho",
+  "de": "Goldschwanzsylphe"
+ },
+ "familia": "Trochilidae",
+ "imagen": "sappho-sparganurus.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Sappho sparganurus"
+ ],
+ "cambios": [
+  {
+   "anio": "1812",
+   "tipo": "original",
+   "nombre": "Trochilus sparganurus",
+   "carril": "Sappho sparganurus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "George Shaw",
+   "decision": "1812",
+   "resumen": {
+    "es": "Shaw le pone nombre científico. El ave venía de Bolivia.",
+    "en": "Shaw gives it its scientific name. The bird came from Bolivia.",
+    "pt": "Shaw lhe dá nome científico. A ave vinha da Bolívia."
+   },
+   "detalle": {
+    "es": "Se publicó como *Trochilus sparganurus*. El lugar de origen es el que da AviList. Shaw escribió «Perú»; AviList lo corrige a Bolivia. Shaw destaca la cola larga y ahorquillada, con una banda dorada y carmesí.",
+    "en": "It was published as *Trochilus sparganurus*. The place of origin is the one given by AviList. Shaw wrote \"Peru\"; AviList corrects this to Bolivia. Shaw points out the long forked tail, with a gold and crimson band.",
+    "pt": "Foi publicado como *Trochilus sparganurus*. O lugar de origem é o dado pela AviList. Shaw escreveu «Peru»; a AviList o corrige para Bolívia. Shaw destaca a cauda longa e bifurcada, com uma faixa dourada e carmesim."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Shaw 1812, General Zoology 8 (1): 291",
+     "u": "https://archive.org/details/p1generalzoology08shawuoft/page/n388/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1850",
+   "tipo": "genero",
+   "nombre": "Cometes sparganurus",
+   "carril": "Sappho sparganurus",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1850",
+   "resumen": {
+    "es": "Bonaparte la pone en *Cometes*.",
+    "en": "Bonaparte places it in *Cometes*.",
+    "pt": "Bonaparte a coloca em *Cometes*."
+   },
+   "detalle": {
+    "es": "Cory (1918) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Cory (1918) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Cory (1918) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Lesbia sparganura",
+      "en": "Cory 1918, Catalogue of Birds of the Americas, part II, no. 1, entry Lesbia sparganura",
+      "pt": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, verbete Lesbia sparganura"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1321hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1854",
+   "tipo": "genero",
+   "nombre": "Sappho sparganura",
+   "carril": "Sappho sparganurus",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Ludwig Reichenbach",
+   "decision": "1854",
+   "resumen": {
+    "es": "Reichenbach la pone en *Sappho*.",
+    "en": "Reichenbach places it in *Sappho*.",
+    "pt": "Reichenbach a coloca em *Sappho*."
+   },
+   "detalle": {
+    "es": "Cory (1918) registra este uso. Puede haber usos anteriores que no revisamos. Reichenbach había creado *Sappho* en 1849.",
+    "en": "Cory (1918) lists this use. There may be earlier uses that we have not checked. Reichenbach had created *Sappho* in 1849.",
+    "pt": "Cory (1918) registra este uso. Pode haver usos anteriores que não verificamos. Reichenbach havia criado *Sappho* em 1849."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Lesbia sparganura",
+      "en": "Cory 1918, Catalogue of Birds of the Americas, part II, no. 1, entry Lesbia sparganura",
+      "pt": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, verbete Lesbia sparganura"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1321hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1918",
+   "tipo": "genero",
+   "nombre": "Lesbia sparganura",
+   "carril": "Sappho sparganurus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Barney Cory",
+   "decision": "1918",
+   "resumen": {
+    "es": "Cory la pone en *Lesbia*.",
+    "en": "Cory places it in *Lesbia*.",
+    "pt": "Cory a coloca em *Lesbia*."
+   },
+   "detalle": {
+    "es": "En su catálogo figura como *Lesbia sparganura*. Puede haber usos anteriores que no revisamos.",
+    "en": "In his catalogue it appears as *Lesbia sparganura*. There may be earlier uses that we have not checked.",
+    "pt": "Em seu catálogo figura como *Lesbia sparganura*. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica el cambio.",
+    "en": "The catalogue does not explain the change.",
+    "pt": "O catálogo não explica a mudança."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Lesbia sparganura",
+      "en": "Cory 1918, Catalogue of Birds of the Americas, part II, no. 1, entry Lesbia sparganura",
+      "pt": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, verbete Lesbia sparganura"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1321hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1945",
+   "tipo": "genero",
+   "nombre": "Sappho sparganura",
+   "carril": "Sappho sparganurus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1945",
+   "resumen": {
+    "es": "Peters la devuelve a *Sappho*, el género que tiene hoy.",
+    "en": "Peters returns it to *Sappho*, the genus it has today.",
+    "pt": "Peters a devolve a *Sappho*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "En su catálogo figura como *Sappho sparganura*. Puede haber usos anteriores que no revisamos.",
+    "en": "In his catalogue it appears as *Sappho sparganura*. There may be earlier uses that we have not checked.",
+    "pt": "Em seu catálogo figura como *Sappho sparganura*. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica el cambio.",
+    "en": "The catalogue does not explain the change.",
+    "pt": "O catálogo não explica a mudança."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1945, Check-list of Birds of the World, vol. 5, entrada Sappho sparganura sparganura",
+      "en": "Peters 1945, Check-list of Birds of the World, vol. 5, entry Sappho sparganura sparganura",
+      "pt": "Peters 1945, Check-list of Birds of the World, vol. 5, verbete Sappho sparganura sparganura"
+     },
+     "u": "https://archive.org/details/checklistofbirds51945pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2013",
+   "tipo": "sinonimo",
+   "nombre": "Sappho sparganurus",
+   "carril": "Sappho sparganurus",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Edward Dickinson & J. V. Remsen",
+   "decision": {
+    "es": "2013",
+    "en": "2013",
+    "pt": "2013"
+   },
+   "entrada": {
+    "es": "eBird/Clements v2014, agosto de 2014",
+    "en": "eBird/Clements v2014, August 2014",
+    "pt": "eBird/Clements v2014, agosto de 2014"
+   },
+   "resumen": {
+    "es": "El nombre se corrige de *sparganura* a *sparganurus*, como lo escribió Shaw.",
+    "en": "The name is corrected from *sparganura* to *sparganurus*, as Shaw wrote it.",
+    "pt": "O nome é corrigido de *sparganura* para *sparganurus*, como Shaw o escreveu."
+   },
+   "detalle": {
+    "es": "Clements los cita al hacer el cambio.",
+    "en": "Clements cites them when making the change.",
+    "pt": "O Clements os cita ao fazer a mudança."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Clements no explica la corrección.",
+    "en": "Clements does not explain the correction.",
+    "pt": "O Clements não explica a correção."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Clements, correcciones de agosto de 2014",
+      "en": "Clements, corrections of August 2014",
+      "pt": "Clements, correções de agosto de 2014"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/2014-overview/updates-corrections-august-2014/",
+     "v": true
+    },
+    {
+     "t": "Dickinson & Remsen 2013",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

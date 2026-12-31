@@ -1,0 +1,281 @@
+{
+ "slug": "antrostomus-rufus",
+ "nombre": "Antrostomus rufus",
+ "comunes": {
+  "en": "Rufous Nightjar",
+  "es": "Chotacabras colorado",
+  "es_AR": "Atajacaminos Colorado",
+  "es_BO": "Atajacaminos Colorado",
+  "es_CR": "Chotacabras Rojizo",
+  "es_EC": "Chotacabras Rufo",
+  "es_ES": "Chotacabras colorado",
+  "es_MX": "Chotacabras colorado",
+  "es_PA": "Tapacamino Moreno",
+  "es_PE": "Chotacabras Rufo",
+  "es_PY": "Atajacaminos colorado",
+  "es_UY": "Dormilón Colorado",
+  "es_VE": "Aguaitacamino Rufo",
+  "pt_BR": "joão-corta-pau",
+  "pt_PT": "João-corta-pau",
+  "fr": "Engoulevent roux",
+  "de": "Rostnachtschwalbe"
+ },
+ "familia": "Caprimulgidae",
+ "imagen": "antrostomus-rufus.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Antrostomus rufus"
+ ],
+ "cambios": [
+  {
+   "anio": "1783",
+   "tipo": "original",
+   "nombre": "Caprimulgus rufus",
+   "carril": "Antrostomus rufus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Pieter Boddaert",
+   "decision": "1783",
+   "resumen": {
+    "es": "Boddaert le pone nombre científico. El ave venía de Cayena.",
+    "en": "Boddaert gives it its scientific name. The bird came from Cayenne.",
+    "pt": "Boddaert lhe dá nome científico. A ave vinha de Caiena."
+   },
+   "detalle": {
+    "es": "Se publicó como *Caprimulgus rufus*. El lugar de origen es el que da AviList. Boddaert nombró la lámina 735 de la obra de Buffon, que la llamaba «Engoulevent roux».",
+    "en": "It was published as *Caprimulgus rufus*. The place of origin is the one given by AviList. Boddaert named plate 735 of Buffon's work, which called it “Engoulevent roux” (rufous nightjar).",
+    "pt": "Foi publicado como *Caprimulgus rufus*. O lugar de origem é o dado pela AviList. Boddaert deu nome à prancha 735 da obra de Buffon, que a chamava “Engoulevent roux” (bacurau ruivo)."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Boddaert 1783, Table des planches enluminéez",
+     "v": true,
+     "u": "https://archive.org/details/tabledesplanches00bodd/page/n67/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "1851",
+   "tipo": "genero",
+   "nombre": "Antrostomus rufus",
+   "carril": "Antrostomus rufus",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "John Cassin",
+   "decision": "1851",
+   "resumen": {
+    "es": "Cassin la pone en *Antrostomus*.",
+    "en": "Cassin places it in *Antrostomus*.",
+    "pt": "Cassin a coloca em *Antrostomus*."
+   },
+   "detalle": {
+    "es": "Hartert (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Caprimulgus rufus",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Caprimulgus rufus",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Caprimulgus rufus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1892",
+   "tipo": "genero",
+   "nombre": "Caprimulgus rufus",
+   "carril": "Antrostomus rufus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Ernst Hartert",
+   "decision": "1892",
+   "resumen": {
+    "es": "Hartert la devuelve a *Caprimulgus*.",
+    "en": "Hartert returns it to *Caprimulgus*.",
+    "pt": "Hartert a devolve a *Caprimulgus*."
+   },
+   "detalle": {
+    "es": "En su catálogo figura como *Caprimulgus rufus*. Puede haber usos anteriores que no revisamos.",
+    "en": "In his catalogue it appears as *Caprimulgus rufus*. There may be earlier uses that we have not checked.",
+    "pt": "Em seu catálogo figura como *Caprimulgus rufus*. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica el cambio.",
+    "en": "The catalogue does not explain the change.",
+    "pt": "O catálogo não explica a mudança."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Caprimulgus rufus",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Caprimulgus rufus",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Caprimulgus rufus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1914",
+   "tipo": "genero",
+   "nombre": "Antrostomus rufus",
+   "carril": "Antrostomus rufus",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Robert Ridgway",
+   "decision": "1914",
+   "resumen": {
+    "es": "Ridgway la devuelve a *Antrostomus*.",
+    "en": "Ridgway returns it to *Antrostomus*.",
+    "pt": "Ridgway a devolve a *Antrostomus*."
+   },
+   "detalle": {
+    "es": "Cory (1918) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Cory (1918) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Cory (1918) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Antrostomus rufus rufus",
+      "en": "Cory 1918, Catalogue of Birds of the Americas, part II, no. 1, entry Antrostomus rufus rufus",
+      "pt": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, verbete Antrostomus rufus rufus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1321hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1940",
+   "tipo": "genero",
+   "nombre": "Caprimulgus rufus",
+   "carril": "Antrostomus rufus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1940",
+   "resumen": {
+    "es": "Peters la devuelve a *Caprimulgus*.",
+    "en": "Peters returns it to *Caprimulgus*.",
+    "pt": "Peters a devolve a *Caprimulgus*."
+   },
+   "detalle": {
+    "es": "En su catálogo figura como *Caprimulgus rufus*. Puede haber usos anteriores que no revisamos.",
+    "en": "In his catalogue it appears as *Caprimulgus rufus*. There may be earlier uses that we have not checked.",
+    "pt": "Em seu catálogo figura como *Caprimulgus rufus*. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica el cambio.",
+    "en": "The catalogue does not explain the change.",
+    "pt": "O catálogo não explica a mudança."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1940, Check-list of Birds of the World, vol. 4, entrada Caprimulgus rufus rufus",
+      "en": "Peters 1940, Check-list of Birds of the World, vol. 4, entry Caprimulgus rufus rufus",
+      "pt": "Peters 1940, Check-list of Birds of the World, vol. 4, verbete Caprimulgus rufus rufus"
+     },
+     "u": "https://archive.org/details/checklistofbirds41940pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2011",
+   "tipo": "genero",
+   "nombre": "Antrostomus rufus",
+   "carril": "Antrostomus rufus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "SACC",
+   "decision": {
+    "es": "3 de marzo de 2011",
+    "en": "3 March 2011",
+    "pt": "3 de março de 2011"
+   },
+   "entrada": {
+    "es": "Clements, septiembre de 2012",
+    "en": "Clements, September 2012",
+    "pt": "Clements, setembro de 2012"
+   },
+   "resumen": {
+    "es": "El gran género *Caprimulgus* se divide y esta especie vuelve a *Antrostomus*, el que tiene hoy.",
+    "en": "The large genus *Caprimulgus* is divided and this species returns to *Antrostomus*, its genus today.",
+    "pt": "O grande gênero *Caprimulgus* é dividido e esta espécie volta a *Antrostomus*, o que tem hoje."
+   },
+   "detalle": {
+    "es": "Es la propuesta 466 del SACC. Clements la cita, junto con una del NACC.",
+    "en": "This is SACC proposal 466. Clements cites it, together with one from NACC.",
+    "pt": "É a proposta 466 do SACC. O Clements a cita, junto com uma do NACC."
+   },
+   "motivo": {
+    "es": "El ADN mostró que las especies reunidas en *Caprimulgus* no formaban un solo grupo.",
+    "en": "DNA showed that the species gathered in *Caprimulgus* did not form a single group.",
+    "pt": "O DNA mostrou que as espécies reunidas em *Caprimulgus* não formavam um único grupo."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 466",
+      "en": "SACC, proposal 466",
+      "pt": "SACC, proposta 466"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop466.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista de propuestas con su resultado",
+      "en": "SACC, list of proposals with their outcome",
+      "pt": "SACC, lista de propostas com seu resultado"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de septiembre de 2012",
+      "en": "Clements, corrections of September 2012",
+      "pt": "Clements, correções de setembro de 2012"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/sep12overview/sept12/",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

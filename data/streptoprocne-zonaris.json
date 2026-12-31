@@ -1,0 +1,262 @@
+{
+ "slug": "streptoprocne-zonaris",
+ "nombre": "Streptoprocne zonaris",
+ "comunes": {
+  "en": "White-collared Swift",
+  "es": "Vencejo acollarado",
+  "es_AR": "Vencejo de Collar",
+  "es_BO": "Vencejo Collar Blanco",
+  "es_CL": "Vencejo de collar",
+  "es_CR": "Vencejón Collarejo",
+  "es_CU": "Vencejo de Collar",
+  "es_DO": "Vencejo de Collar",
+  "es_EC": "Vencejo Cuelliblanco",
+  "es_ES": "Vencejo acollarado",
+  "es_HN": "Vencejo Collar Blanco",
+  "es_MX": "Vencejo Collar Blanco",
+  "es_PA": "Vencejo Cuelliblanco",
+  "es_PE": "Vencejo de Collar Blanco",
+  "es_PR": "Vencejo Acollarado",
+  "es_PY": "Vencejo de collar",
+  "es_UY": "Vencejo de Collar",
+  "es_VE": "Vencejo Grande",
+  "pt_BR": "taperuçu-de-coleira-branca",
+  "pt_PT": "Taperuçu-de-coleira-branca",
+  "fr": "Martinet à collier blanc",
+  "de": "Halsbandsegler"
+ },
+ "familia": "Apodidae",
+ "imagen": "streptoprocne-zonaris.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Streptoprocne zonaris"
+ ],
+ "cambios": [
+  {
+   "anio": "1796",
+   "tipo": "original",
+   "nombre": "Hirundo zonaris",
+   "carril": "Streptoprocne zonaris",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "George Shaw",
+   "decision": "1796",
+   "resumen": {
+    "es": "Shaw le pone nombre científico. El ave venía de Chapada, Mato Grosso, Brasil.",
+    "en": "Shaw gives it its scientific name. The bird came from Chapada, Mato Grosso, Brazil.",
+    "pt": "Shaw lhe dá nome científico. A ave vinha de Chapada, Mato Grosso, Brasil."
+   },
+   "detalle": {
+    "es": "Se publicó como *Hirundo zonaris*. El lugar de origen es el que da AviList. Shaw no indicó un lugar; se fijó después. Shaw la describe en una línea: una golondrina negra con collar blanco.",
+    "en": "It was published as *Hirundo zonaris*. The place of origin is the one given by AviList. Shaw gave no locality; it was fixed later. Shaw describes it in one line: a black swallow with a white collar.",
+    "pt": "Foi publicado como *Hirundo zonaris*. O lugar de origem é o dado pela AviList. Shaw não indicou um lugar; ele foi fixado depois. Shaw a descreve em uma linha: uma andorinha preta com colar branco."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Shaw 1796, Cimelia Physica, p. 100",
+     "u": "https://archive.org/details/b33544001/page/n213/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1817",
+   "tipo": "sinonimo",
+   "nombre": "Hirundo albicollis",
+   "carril": "Streptoprocne zonaris",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Louis Jean Pierre Vieillot",
+   "decision": "1817",
+   "resumen": {
+    "es": "Vieillot usa otro nombre para esta ave: *Hirundo albicollis*.",
+    "en": "Vieillot uses another name for this bird: *Hirundo albicollis*.",
+    "pt": "Vieillot usa outro nome para esta ave: *Hirundo albicollis*."
+   },
+   "detalle": {
+    "es": "Hartert (1892) lo pone entre los nombres de esta especie.",
+    "en": "Hartert (1892) places it among the names of this species.",
+    "pt": "Hartert (1892) o põe entre os nomes desta espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Chaetura zonaris",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Chaetura zonaris",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Chaetura zonaris"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1823",
+   "tipo": "sinonimo",
+   "nombre": "Cypselus collaris",
+   "carril": "Streptoprocne zonaris",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Coenraad Jacob Temminck",
+   "decision": "1823",
+   "resumen": {
+    "es": "Temminck usa otro nombre para esta ave: *Cypselus collaris*.",
+    "en": "Temminck uses another name for this bird: *Cypselus collaris*.",
+    "pt": "Temminck usa outro nome para esta ave: *Cypselus collaris*."
+   },
+   "detalle": {
+    "es": "Hartert (1892) lo pone entre los nombres de esta especie.",
+    "en": "Hartert (1892) places it among the names of this species.",
+    "pt": "Hartert (1892) o põe entre os nomes desta espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Chaetura zonaris",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Chaetura zonaris",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Chaetura zonaris"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1860",
+   "tipo": "genero",
+   "nombre": "Hemiprocne zonaris",
+   "carril": "Streptoprocne zonaris",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Jean Louis Cabanis & Ferdinand Heine",
+   "decision": "1860",
+   "resumen": {
+    "es": "Cabanis y Heine la ponen en *Hemiprocne*.",
+    "en": "Cabanis and Heine place it in *Hemiprocne*.",
+    "pt": "Cabanis e Heine a colocam em *Hemiprocne*."
+   },
+   "detalle": {
+    "es": "Hartert (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Chaetura zonaris",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Chaetura zonaris",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Chaetura zonaris"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1862",
+   "tipo": "genero",
+   "nombre": "Chaetura zonaris",
+   "carril": "Streptoprocne zonaris",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Philip Lutley Sclater",
+   "decision": "1862",
+   "resumen": {
+    "es": "Sclater la pone en *Chaetura*.",
+    "en": "Sclater places it in *Chaetura*.",
+    "pt": "Sclater a coloca em *Chaetura*."
+   },
+   "detalle": {
+    "es": "Hartert (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Chaetura zonaris",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Chaetura zonaris",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Chaetura zonaris"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1911",
+   "tipo": "genero",
+   "nombre": "Streptoprocne zonaris",
+   "carril": "Streptoprocne zonaris",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Robert Ridgway",
+   "decision": "1911",
+   "resumen": {
+    "es": "Ridgway la pone en *Streptoprocne*, el género que tiene hoy.",
+    "en": "Ridgway places it in *Streptoprocne*, the genus it has today.",
+    "pt": "Ridgway a coloca em *Streptoprocne*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Cory (1918) registra este uso. Puede haber usos anteriores que no revisamos. Oberholser había creado *Streptoprocne* en 1906 para esta especie.",
+    "en": "Cory (1918) lists this use. There may be earlier uses that we have not checked. Oberholser had created *Streptoprocne* in 1906 for this species.",
+    "pt": "Cory (1918) registra este uso. Pode haver usos anteriores que não verificamos. Oberholser havia criado *Streptoprocne* em 1906 para esta espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Streptoprocne zonaris zonaris",
+      "en": "Cory 1918, Catalogue of Birds of the Americas, part II, no. 1, entry Streptoprocne zonaris zonaris",
+      "pt": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, verbete Streptoprocne zonaris zonaris"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1321hell",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

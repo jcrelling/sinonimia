@@ -31,7 +31,7 @@
  },
  "familia": "Anatidae",
  "imagen": "dendrocygna-autumnalis.webp",
- "aprobada": true,
+ "aprobada": false,
  "vigencia": "v2026",
  "carriles": [
   "Dendrocygna",
@@ -101,7 +101,7 @@
    "carril": "Dendronessa",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Johann Georg Wagler",
    "decision": "1832",
    "resumen": {
@@ -110,25 +110,29 @@
     "pt": "Wagler a passa para outro gênero de patos. Não prosperou."
    },
    "detalle": {
-    "es": "Salvadori lo registra entre los sinónimos. Wagler hizo lo mismo con el sirirí colorado, al que llamó *Dendronessa fulva*.",
-    "en": "Salvadori records it among the synonyms. Wagler did the same with the Fulvous Whistling Duck, which he called *Dendronessa fulva*.",
-    "pt": "Salvadori o registra entre os sinônimos. Wagler fez o mesmo com a marreca-caneleira, que chamou de *Dendronessa fulva*."
+    "es": "Wagler crea el género en ese trabajo y pone ahí cuatro especies: *arcuata*, *fulva* (el sirirí colorado), *arborea* y *autumnalis*. Separa a esta última de las otras tres por la mancha blanca del ala. Las enumera con sus nombres en *Anas*; Salvadori registra *Dendronessa autumnalis* entre los sinónimos.",
+    "en": "Wagler creates the genus in that paper and places four species in it: *arcuata*, *fulva* (the Fulvous Whistling Duck), *arborea* and *autumnalis*. He sets the last apart from the other three by the white patch on the wing. He lists them under their names in *Anas*; Salvadori records *Dendronessa autumnalis* among the synonyms.",
+    "pt": "Wagler cria o gênero nesse trabalho e inclui nele quatro espécies: *arcuata*, *fulva* (a marreca-caneleira), *arborea* e *autumnalis*. Separa esta última das outras três pela mancha branca da asa. Ele as enumera com seus nomes em *Anas*; Salvadori registra *Dendronessa autumnalis* entre os sinônimos."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos el trabajo de Wagler.",
-    "en": "We have not opened Wagler's paper.",
-    "pt": "Não abrimos o trabalho de Wagler."
+   "motivo": {
+    "es": "Según Wagler, el género se reconoce, entre otros rasgos, por las patas muy altas, los pies grandes con la membrana muy desarrollada y el color pardo o pardo amarillento. Agrega que son patos que anidan en los árboles y suelen posarse en ellos.",
+    "en": "According to Wagler, the genus is recognized by, among other features, its very long legs, its large feet with very well-developed webbing and its brown or yellowish-brown color. He adds that these ducks nest in trees and often perch in them.",
+    "pt": "Segundo Wagler, o gênero se reconhece, entre outros traços, pelas pernas muito altas, pelos pés grandes com a membrana muito desenvolvida e pela cor parda ou pardo-amarelada. Acrescenta que são patos que fazem ninho nas árvores e costumam pousar nelas."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Wagler 1832, Isis, p. 281-282 (reimpresión de 1884, con la paginación original)",
+      "en": "Wagler 1832, Isis, pp. 281-282 (1884 reprint, with the original pagination)",
+      "pt": "Wagler 1832, Isis, p. 281-282 (reimpressão de 1884, com a paginação original)"
+     },
+     "u": "https://www.biodiversitylibrary.org/page/13546751",
+     "v": true
+    },
     {
      "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 150, 159",
      "u": "https://archive.org/details/catalogueofbirds27brit",
      "v": true
-    },
-    {
-     "t": "Wagler 1832, Isis, p. 282",
-     "v": false
     }
    ]
   },
@@ -317,23 +321,24 @@
     "pt": "A espécie não muda, mas os nomes são redistribuídos: *autumnalis* passa a ser a subespécie do sul e a do norte se chama *fulgens*."
    },
    "detalle": {
-    "es": "Friedmann ya lo había propuesto en 1947, cuando nombró *fulgens* a las aves de Texas. Hellmayr y Conover lo rechazaron un año después: para ellos, el dibujo de Edwards podía ser de un ave del norte. Banks coincidió con Friedmann en el uso de *autumnalis*, y *discolor* quedó como sinónimo. También descartó *lucida*, otra subespecie que Friedmann había nombrado en México. eBird agregó las subespecies en 2012 con los nombres viejos y las corrigió en 2013. El SACC anota que, en 2023, Dyer y Howell sugirieron que *fulgens* podría ser otra especie; ninguna de las listas consultadas la separa.",
-    "en": "Friedmann had already proposed it in 1947, when he named the Texas birds *fulgens*. Hellmayr and Conover rejected it a year later: in their view, Edwards's picture could be of a northern bird. Banks agreed with Friedmann on the use of *autumnalis*, and *discolor* became a synonym. He also discarded *lucida*, another subspecies Friedmann had named in Mexico. eBird added the subspecies in 2012 with the old names and corrected them in 2013. SACC notes that in 2023 Dyer and Howell suggested that *fulgens* might be another species; none of the lists consulted separates it.",
-    "pt": "Friedmann já o havia proposto em 1947, quando chamou de *fulgens* as aves do Texas. Hellmayr e Conover o rejeitaram um ano depois: para eles, o desenho de Edwards podia ser de uma ave do norte. Banks concordou com Friedmann no uso de *autumnalis*, e *discolor* ficou como sinônimo. Também descartou *lucida*, outra subespécie que Friedmann havia nomeado no México. O eBird acrescentou as subespécies em 2012 com os nomes antigos e as corrigiu em 2013. O SACC anota que, em 2023, Dyer e Howell sugeriram que *fulgens* poderia ser outra espécie; nenhuma das listas consultadas a separa."
+    "es": "La discusión era a qué forma correspondía el ave que dibujó Edwards. En 1947, Friedmann la relacionó con las de Puerto Rico, el este de Panamá, el norte de Colombia y el oeste de Venezuela, y les dejó el nombre *autumnalis*. Mantuvo *discolor* para el resto de Sudamérica y nombró dos subespecies del norte: *fulgens*, de Texas y el noreste de México, y *lucida*, del resto de México hasta el oeste de Panamá. Hellmayr y Conover lo rechazaron un año después: para ellos, el dibujo podía ser de un ave del norte. Banks encontró una sola forma en Sudamérica y otra al norte: *discolor* quedó como sinónimo de *autumnalis*, y *lucida*, de *fulgens*. eBird agregó las subespecies en 2012 con los nombres viejos y las corrigió en 2013. El SACC anota que, en 2023, Dyer y Howell sugirieron que *fulgens* podría ser otra especie; ninguna de las listas consultadas la separa.",
+    "en": "The debate was about which form the bird Edwards depicted belonged to. In 1947 Friedmann linked it to those of Puerto Rico, eastern Panama, northern Colombia and western Venezuela, and left the name *autumnalis* to them. He kept *discolor* for the rest of South America and named two northern subspecies: *fulgens*, from Texas and northeastern Mexico, and *lucida*, from the rest of Mexico to western Panama. Hellmayr and Conover rejected this a year later: in their view, the picture could be of a northern bird. Banks found a single form in South America and another to the north: *discolor* became a synonym of *autumnalis*, and *lucida* of *fulgens*. eBird added the subspecies in 2012 with the old names and corrected them in 2013. SACC notes that in 2023 Dyer and Howell suggested that *fulgens* might be another species; none of the lists consulted separates it.",
+    "pt": "A discussão era a que forma correspondia a ave que Edwards desenhou. Em 1947, Friedmann a relacionou com as de Porto Rico, do leste do Panamá, do norte da Colômbia e do oeste da Venezuela, e deixou para elas o nome *autumnalis*. Manteve *discolor* para o resto da América do Sul e nomeou duas subespécies do norte: *fulgens*, do Texas e do nordeste do México, e *lucida*, do resto do México até o oeste do Panamá. Hellmayr e Conover o rejeitaram um ano depois: para eles, o desenho podia ser de uma ave do norte. Banks encontrou uma só forma na América do Sul e outra ao norte: *discolor* ficou como sinônimo de *autumnalis*, e *lucida*, de *fulgens*. O eBird acrescentou as subespécies em 2012 com os nomes antigos e as corrigiu em 2013. O SACC anota que, em 2023, Dyer e Howell sugeriram que *fulgens* poderia ser outra espécie; nenhuma das listas consultadas a separa."
    },
    "motivo": {
-    "es": "Según Banks, las aves de las Antillas son vagabundas o llevadas desde Sudamérica, y la descripción original corresponde a la forma del sur.",
-    "en": "According to Banks, the West Indian birds are vagrants or were brought from South America, and the original description matches the southern form.",
-    "pt": "Segundo Banks, as aves das Antilhas são errantes ou levadas da América do Sul, e a descrição original corresponde à forma do sul."
+    "es": "Según Banks, el ave dibujada se parece más a las de Sudamérica por la zona gris del pecho, los muslos negros y el color del ala, aunque le falta la banda gris entre el cuello y el lomo que tienen esas aves. Admite que identificarla a partir del dibujo es en parte especulativo. Agrega que las aves de las Antillas son vagabundas o llevadas desde Sudamérica.",
+    "en": "According to Banks, the depicted bird is more like those of South America because of the gray area on the breast, the black thighs and the color of the wing, although it lacks the gray band between neck and back that those birds have. He admits that identifying it from the picture is partly speculative. He adds that the West Indian birds are vagrants or were brought from South America.",
+    "pt": "Segundo Banks, a ave desenhada se parece mais com as da América do Sul pela área cinza do peito, pelas coxas pretas e pela cor da asa, embora lhe falte a faixa cinza entre o pescoço e o dorso que essas aves têm. Admite que identificá-la a partir do desenho é em parte especulativo. Acrescenta que as aves das Antilhas são errantes ou levadas da América do Sul."
    },
    "docs": [
     {
-     "t": {
-      "es": "Banks 1978, The Auk 95, p. 348-352 (resumen)",
-      "en": "Banks 1978, The Auk 95, pp. 348-352 (abstract)",
-      "pt": "Banks 1978, The Auk 95, p. 348-352 (resumo)"
-     },
-     "u": "https://pubs.usgs.gov/publication/5223484",
+     "t": "Banks 1978, The Auk 95, p. 348-352",
+     "u": "https://digitalcommons.usf.edu/auk/vol95/iss2/15",
+     "v": true
+    },
+    {
+     "t": "Friedmann 1947, The Condor 49, p. 189-191",
+     "u": "https://digitalcommons.usf.edu/condor/vol49/iss5/2/",
      "v": true
     },
     {
@@ -385,11 +390,6 @@
      },
      "u": "https://explore.avilist.org/",
      "v": true
-    },
-    {
-     "t": "Friedmann 1947, The Condor 49, p. 189-195",
-     "u": "https://digitalcommons.usf.edu/condor/vol49/iss5/2/",
-     "v": false
     }
    ]
   }

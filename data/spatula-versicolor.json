@@ -99,7 +99,7 @@
    "carril": "Anas",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Hinrich Lichtenstein",
    "decision": "1823",
    "resumen": {
@@ -114,9 +114,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos el catálogo de Lichtenstein.",
-    "en": "We have not opened Lichtenstein's catalogue.",
-    "pt": "Não abrimos o catálogo de Lichtenstein."
+    "es": "Lichtenstein 1823 remite al «pato pico de tres colores» de Azara y no explica el nombre.",
+    "en": "Lichtenstein 1823 refers to Azara's “duck with a three-coloured bill” and does not explain the name.",
+    "pt": "Lichtenstein 1823 remete ao “pato de bico de três cores” de Azara e não explica o nome."
    },
    "docs": [
     {
@@ -135,7 +135,8 @@
     },
     {
      "t": "Lichtenstein 1823, Verzeichniss der Doubletten des zoologischen Museums, p. 84",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/verzeichnissderd00lich/page/n103/mode/1up"
     }
    ]
   },
@@ -202,7 +203,7 @@
    "nombre": "Querquedula versicolor",
    "carril": "Querquedula",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "John Cassin",
    "decision": "1856",
    "resumen": {
@@ -217,9 +218,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos el trabajo de Cassin.",
-    "en": "We have not opened Cassin's paper.",
-    "pt": "Não abrimos o trabalho de Cassin."
+    "es": "Cassin 1856 usa ese nombre sin explicar el cambio.",
+    "en": "Cassin 1856 uses that name without explaining the change.",
+    "pt": "Cassin 1856 usa esse nome sem explicar a mudança."
    },
    "docs": [
     {
@@ -244,7 +245,8 @@
     },
     {
      "t": "Cassin 1856, U.S. Naval Astronomical Expedition, vol. 2, p. 203",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/usnavalastronomi02unit/page/n256/mode/1up"
     }
    ]
   },
@@ -511,9 +513,9 @@
     "pt": "O DNA mostra que os patos de *Anas* não formavam um só grupo, e o gênero é dividido. Esta espécie fica em *Spatula*, o nome que tem hoje."
    },
    "detalle": {
-    "es": "Es la cuarta edición de Howard y Moore; consultamos su versión en línea. El comité de Norteamérica (NACC) dividió *Anas* en 2017, y Clements lo hizo en agosto de ese año, de acuerdo con el NACC. El SACC aprobó el cambio el 21 de junio de 2018 (propuesta 787). AviList usa el mismo nombre.",
-    "en": "This is the fourth edition of Howard and Moore; we consulted its online version. The North American committee (NACC) divided *Anas* in 2017, and Clements did so in August of that year, in accord with NACC. SACC approved the change on June 21, 2018 (proposal 787). AviList uses the same name.",
-    "pt": "É a quarta edição de Howard e Moore; consultamos sua versão on-line. O comitê da América do Norte (NACC) dividiu *Anas* em 2017, e o Clements o fez em agosto desse ano, de acordo com o NACC. O SACC aprovou a mudança em 21 de junho de 2018 (proposta 787). O AviList usa o mesmo nome."
+    "es": "Es la cuarta edición de Howard y Moore; consultamos su versión en línea. El comité de Norteamérica (NACC) dividió *Anas* en 2017, y Clements lo hizo en agosto de ese año, de acuerdo con el NACC. El SACC aprobó el cambio el 21 de junio de 2018 (propuesta 787). AviList usa el mismo nombre. El NACC se basó en el mismo estudio de 2009: mostraba que *Anas*, como se la definía entonces, no formaba un grupo natural.",
+    "en": "This is the fourth edition of Howard and Moore; we consulted its online version. The North American committee (NACC) divided *Anas* in 2017, and Clements did so in August of that year, in accord with NACC. SACC approved the change on June 21, 2018 (proposal 787). AviList uses the same name. The NACC relied on the same 2009 study: it showed that *Anas*, as then defined, did not form a natural group.",
+    "pt": "É a quarta edição de Howard e Moore; consultamos sua versão on-line. O comitê da América do Norte (NACC) dividiu *Anas* em 2017, e o Clements o fez em agosto desse ano, de acordo com o NACC. O SACC aprovou a mudança em 21 de junho de 2018 (proposta 787). O AviList usa o mesmo nome. O NACC se baseou no mesmo estudo de 2009: mostrava que *Anas*, como era definido então, não formava um grupo natural."
    },
    "motivo": {
     "es": "Howard y Moore remite a las distancias genéticas de un estudio de Gonzalez y otros, de 2009. La propuesta del SACC lo explica: según ese estudio, para dejar a estas especies en *Anas* habría que sumar también a los quetros y a otros patos sudamericanos muy distintos.",
@@ -569,7 +571,7 @@
     {
      "t": "Chesser et al. 2017, The Auk 134: 751-773",
      "u": "https://doi.org/10.1642/AUK-17-72.1",
-     "v": false
+     "v": true
     },
     {
      "t": "Gonzalez, Düttmann & Wink 2009, Journal of Zoology 279: 310-318",

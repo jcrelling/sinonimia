@@ -21,8 +21,7 @@
  },
  "familia": "Cracidae",
  "imagen": "crax-fasciolata.webp",
- "aprobada": true,
- "revisada": "2026-12-30",
+ "aprobada": false,
  "vigencia": "v2026",
  "carriles": [
   "C. fasciolata",
@@ -91,7 +90,7 @@
    "nombre": "Crax sclateri",
    "carril": "C. sclateri",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "George Robert Gray",
    "decision": "1867",
    "resumen": {
@@ -106,9 +105,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la lista de Gray.",
-    "en": "We have not opened Gray's list.",
-    "pt": "Não abrimos a lista de Gray."
+    "es": "Gray 1867 describe el ave con ese nombre y no explica por qué lo eligió.",
+    "en": "Gray 1867 describes the bird under that name and does not explain why it was chosen.",
+    "pt": "Gray 1867 descreve a ave com esse nome e não explica por que o escolheu."
    },
    "docs": [
     {
@@ -137,7 +136,8 @@
     },
     {
      "t": "Gray 1867, List of the specimens of birds in the British Museum, parte 5, Gallinae, p. 14",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/listspeci02britrich/page/n21/mode/1up"
     }
    ]
   },

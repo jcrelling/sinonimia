@@ -1,0 +1,273 @@
+{
+ "slug": "oreotrochilus-estella",
+ "nombre": "Oreotrochilus estella",
+ "comunes": {
+  "en": "Andean Hillstar",
+  "es": "Colibrí puneño",
+  "es_AR": "Picaflor Puneño",
+  "es_BO": "Estrella Puneña",
+  "es_CL": "Picaflor de la puna",
+  "es_EC": "Estrella Andina",
+  "es_ES": "Colibrí puneño",
+  "es_MX": "Colibrí puneño",
+  "es_PE": "Estrella Andina",
+  "es_PY": "Colibrí puneño",
+  "es_UY": "Picaflor Puneño",
+  "fr": "Colibri d'Estelle",
+  "de": "Estellakolibri"
+ },
+ "familia": "Trochilidae",
+ "imagen": "oreotrochilus-estella.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Oreotrochilus estella"
+ ],
+ "cambios": [
+  {
+   "anio": "1839",
+   "tipo": "original",
+   "nombre": "Trochilus estella",
+   "carril": "Oreotrochilus estella",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Alcide d'Orbigny",
+   "decision": "1839",
+   "resumen": {
+    "es": "D'Orbigny le pone nombre científico. El ave venía de La Paz y Potosí, Bolivia.",
+    "en": "D'Orbigny gives it its scientific name. The bird came from La Paz and Potosí, Bolivia.",
+    "pt": "D'Orbigny lhe dá nome científico. A ave vinha de La Paz e Potosí, Bolívia."
+   },
+   "detalle": {
+    "es": "Se publicó como *Trochilus estella*. El lugar de origen es el que da AviList. La descripción está en latín.",
+    "en": "It was published as *Trochilus estella*. The place of origin is the one given by AviList. The description is in Latin.",
+    "pt": "Foi publicado como *Trochilus estella*. O lugar de origem é o dado pela AviList. A descrição está em latim."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "d'Orbigny 1839, Magasin de Zoologie 8, cl. 2: 32",
+     "u": "https://archive.org/details/magasindezoologi08pari/page/n205/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1847",
+   "tipo": "genero",
+   "nombre": "Oreotrochilus estella",
+   "carril": "Oreotrochilus estella",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "John Gould",
+   "decision": "1847",
+   "resumen": {
+    "es": "Gould la pone en *Oreotrochilus*, el género que tiene hoy.",
+    "en": "Gould places it in *Oreotrochilus*, the genus it has today.",
+    "pt": "Gould a coloca em *Oreotrochilus*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos. Gould creó *Oreotrochilus* ese año, con esta especie como tipo.",
+    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked. Gould created *Oreotrochilus* that year, with this species as type.",
+    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos. Gould criou *Oreotrochilus* nesse ano, com esta espécie como tipo."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Oreotrochilus estellae",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Oreotrochilus estellae",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Oreotrochilus estellae"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1951",
+   "tipo": "lump",
+   "nombre": "Oreotrochilus estella",
+   "carril": "Oreotrochilus estella",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "John Todd Zimmer",
+   "decision": "1951",
+   "hermanas": [
+    "Oreotrochilus bolivianus"
+   ],
+   "resumen": {
+    "es": "Zimmer le une un ave de Bolivia, *bolivianus*, que Cory y Peters contaban como otra especie.",
+    "en": "Zimmer merges into it a bird from Bolivia, *bolivianus*, which Cory and Peters counted as another species.",
+    "pt": "Zimmer une a ela uma ave da Bolívia, *bolivianus*, que Cory e Peters contavam como outra espécie."
+   },
+   "detalle": {
+    "es": "Lo cuenta el SACC. Zimmer también propuso unir a *Oreotrochilus leucopleurus*, pero esa idea no se impuso.",
+    "en": "SACC reports this. Zimmer also proposed merging *Oreotrochilus leucopleurus*, but that idea did not prevail.",
+    "pt": "O SACC conta isso. Zimmer também propôs unir *Oreotrochilus leucopleurus*, mas essa ideia não se impôs."
+   },
+   "motivo": {
+    "es": "Según el SACC, Zimmer consideró que no se podía distinguir de *estella*.",
+    "en": "According to SACC, Zimmer considered that it could not be told apart from *estella*.",
+    "pt": "Segundo o SACC, Zimmer considerou que não se podia distinguir de *estella*."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, lista base, parte 3, notas sobre Trochilidae",
+      "en": "SACC, baseline list, part 3, notes on Trochilidae",
+      "pt": "SACC, lista base, parte 3, notas sobre Trochilidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline03.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2008",
+   "tipo": "lump",
+   "nombre": "Oreotrochilus estella",
+   "carril": "Oreotrochilus estella",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "Clements, de acuerdo con el SACC",
+    "en": "Clements, in accord with SACC",
+    "pt": "Clements, de acordo com o SACC"
+   },
+   "decision": {
+    "es": "Diciembre de 2008",
+    "en": "December 2008",
+    "pt": "Dezembro de 2008"
+   },
+   "entrada": {
+    "es": "Clements, diciembre de 2008",
+    "en": "Clements, December 2008",
+    "pt": "Clements, dezembro de 2008"
+   },
+   "hermanas": [
+    "Oreotrochilus stolzmanni"
+   ],
+   "resumen": {
+    "es": "Clements le une otro picaflor de los Andes, *Oreotrochilus stolzmanni*, como subespecie.",
+    "en": "Clements merges another Andean hummingbird, *Oreotrochilus stolzmanni*, into it as a subspecies.",
+    "pt": "O Clements une a ela outro beija-flor dos Andes, *Oreotrochilus stolzmanni*, como subespécie."
+   },
+   "detalle": {
+    "es": "Peters lo tenía como otra especie en 1945.",
+    "en": "Peters had it as another species in 1945.",
+    "pt": "Peters o tinha como outra espécie em 1945."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Clements no da el motivo.",
+    "en": "Clements does not give the reason.",
+    "pt": "O Clements não dá o motivo."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Clements, correcciones de diciembre de 2008",
+      "en": "Clements, corrections of December 2008",
+      "pt": "Clements, correções de dezembro de 2008"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/dec08overview/dec08/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Peters 1945, Check-list of Birds of the World, vol. 5, entrada Oreotrochilus stolzmanni",
+      "en": "Peters 1945, Check-list of Birds of the World, vol. 5, entry Oreotrochilus stolzmanni",
+      "pt": "Peters 1945, Check-list of Birds of the World, vol. 5, verbete Oreotrochilus stolzmanni"
+     },
+     "u": "https://archive.org/details/checklistofbirds51945pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2019",
+   "tipo": "split",
+   "nombre": "Oreotrochilus estella",
+   "carril": "Oreotrochilus estella",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "SACC",
+   "decision": {
+    "es": "5 de junio de 2019",
+    "en": "5 June 2019",
+    "pt": "5 de junho de 2019"
+   },
+   "entrada": {
+    "es": "eBird/Clements v2019, agosto de 2019",
+    "en": "eBird/Clements v2019, August 2019",
+    "pt": "eBird/Clements v2019, agosto de 2019"
+   },
+   "hermanas": [
+    "Oreotrochilus stolzmanni"
+   ],
+   "hermanasHoy": [
+    "Oreotrochilus stolzmanni"
+   ],
+   "resumen": {
+    "es": "El picaflor del sur de Ecuador y el norte y centro de Perú vuelve a ser otra especie, *Oreotrochilus stolzmanni*.",
+    "en": "The hummingbird of southern Ecuador and northern and central Peru is again another species, *Oreotrochilus stolzmanni*.",
+    "pt": "O beija-flor do sul do Equador e do norte e centro do Peru volta a ser outra espécie, *Oreotrochilus stolzmanni*."
+   },
+   "detalle": {
+    "es": "Es la propuesta 808 del SACC. Clements la cita, junto con un estudio de Sornoza-Molina y otros (2018).",
+    "en": "This is SACC proposal 808. Clements cites it, together with a study by Sornoza-Molina and others (2018).",
+    "pt": "É a proposta 808 do SACC. O Clements a cita, junto com um estudo de Sornoza-Molina e outros (2018)."
+   },
+   "motivo": {
+    "es": "Según el ADN, *stolzmanni* es más cercano a otras especies que a *estella*. También cambia el plumaje.",
+    "en": "According to DNA, *stolzmanni* is closer to other species than to *estella*. The plumage also differs.",
+    "pt": "Segundo o DNA, *stolzmanni* é mais próximo de outras espécies que de *estella*. A plumagem também muda."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 808",
+      "en": "SACC, proposal 808",
+      "pt": "SACC, proposta 808"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop808.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista de propuestas con su resultado",
+      "en": "SACC, list of proposals with their outcome",
+      "pt": "SACC, lista de propostas com seu resultado"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de agosto de 2019",
+      "en": "Clements, corrections of August 2019",
+      "pt": "Clements, correções de agosto de 2019"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/overview-august-2019/updates-corrections-august-2019/",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

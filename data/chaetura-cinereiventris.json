@@ -1,0 +1,164 @@
+{
+ "slug": "chaetura-cinereiventris",
+ "nombre": "Chaetura cinereiventris",
+ "comunes": {
+  "en": "Grey-rumped Swift",
+  "es": "Vencejo ceniciento",
+  "es_AR": "Vencejo Chico",
+  "es_BO": "Vencejo Lomo Gris",
+  "es_CL": "Vencejo ceniciento",
+  "es_CR": "Vencejo Lomigrís",
+  "es_EC": "Vencejo Lomigrís",
+  "es_ES": "Vencejo ceniciento",
+  "es_HN": "Vencejito Rabadilla Gris",
+  "es_MX": "Vencejo ceniciento",
+  "es_PA": "Vencejo Lomigrís",
+  "es_PE": "Vencejo de Lomo Gris",
+  "es_PY": "Vencejo chico",
+  "es_UY": "Vencejo Chico",
+  "es_VE": "Vencejo Ceniciento",
+  "pt_BR": "andorinhão-de-sobre-cinzento",
+  "pt_PT": "Andorinhão-de-sobre-cinzento",
+  "fr": "Martinet à croupion gris",
+  "de": "Graubürzelsegler"
+ },
+ "familia": "Apodidae",
+ "imagen": "chaetura-cinereiventris.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Chaetura cinereiventris"
+ ],
+ "cambios": [
+  {
+   "anio": "1862",
+   "tipo": "original",
+   "nombre": "Chaetura cinereiventris",
+   "carril": "Chaetura cinereiventris",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Philip Lutley Sclater",
+   "decision": "1862",
+   "resumen": {
+    "es": "Sclater le pone nombre científico. El ave venía de Bahía, Brasil.",
+    "en": "Sclater gives it its scientific name. The bird came from Bahia, Brazil.",
+    "pt": "Sclater lhe dá nome científico. A ave vinha da Bahia, Brasil."
+   },
+   "detalle": {
+    "es": "Se publicó como *Chaetura cinereiventris*. El lugar de origen es el que da AviList. Según Peters, reemplaza a dos nombres anteriores que ya estaban ocupados. No cambió desde entonces. Sclater no la describe: solo la nombra en la lista de su colección, junto con los dos nombres anteriores.",
+    "en": "It was published as *Chaetura cinereiventris*. The place of origin is the one given by AviList. According to Peters, it replaces two earlier names that were already taken. It has not changed since. Sclater does not describe it: he only names it in the list of his collection, along with the two earlier names.",
+    "pt": "Foi publicado como *Chaetura cinereiventris*. O lugar de origem é o dado pela AviList. Segundo Peters, substitui dois nomes anteriores que já estavam ocupados. Não mudou desde então. Sclater não a descreve: apenas a nomeia na lista de sua coleção, junto com os dois nomes anteriores."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Peters 1940, Check-list of Birds of the World, vol. 4, entrada Chaetura cinereiventris",
+      "en": "Peters 1940, Check-list of Birds of the World, vol. 4, entry Chaetura cinereiventris",
+      "pt": "Peters 1940, Check-list of Birds of the World, vol. 4, verbete Chaetura cinereiventris"
+     },
+     "u": "https://archive.org/details/checklistofbirds41940pete",
+     "v": true
+    },
+    {
+     "t": "Sclater 1862, Catalogue of a Collection of American Birds: 283",
+     "u": "https://archive.org/details/catalogueofcolle00scla/page/n592/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1940",
+   "tipo": "lump",
+   "nombre": "Chaetura cinereiventris",
+   "carril": "Chaetura cinereiventris",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1940",
+   "hermanas": [
+    "Chaetura egregia"
+   ],
+   "resumen": {
+    "es": "Peters le une otro vencejo del oeste de la Amazonia, *egregia*, como subespecie.",
+    "en": "Peters merges another swift of western Amazonia, *egregia*, into it as a subspecies.",
+    "pt": "Peters une a ela outro andorinhão do oeste da Amazônia, *egregia*, como subespécie."
+   },
+   "detalle": {
+    "es": "Lo cuenta también el SACC. Cory la tenía como otra especie en 1918.",
+    "en": "SACC also reports this. Cory had it as another species in 1918.",
+    "pt": "O SACC também conta isso. Cory a tinha como outra espécie em 1918."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica la unión.",
+    "en": "The catalogue does not explain the merger.",
+    "pt": "O catálogo não explica a união."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1940, Check-list of Birds of the World, vol. 4, entrada Chaetura cinereiventris",
+      "en": "Peters 1940, Check-list of Birds of the World, vol. 4, entry Chaetura cinereiventris",
+      "pt": "Peters 1940, Check-list of Birds of the World, vol. 4, verbete Chaetura cinereiventris"
+     },
+     "u": "https://archive.org/details/checklistofbirds41940pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1954",
+   "tipo": "split",
+   "nombre": "Chaetura cinereiventris",
+   "carril": "Chaetura cinereiventris",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Olivério Pinto & Eurico de Camargo",
+   "decision": "1954",
+   "hermanas": [
+    "Chaetura egregia"
+   ],
+   "hermanasHoy": [
+    "Chaetura egregia"
+   ],
+   "resumen": {
+    "es": "*Chaetura egregia* vuelve a contarse como otra especie.",
+    "en": "*Chaetura egregia* is again counted as another species.",
+    "pt": "*Chaetura egregia* volta a ser contada como outra espécie."
+   },
+   "detalle": {
+    "es": "El SACC cita ese trabajo como apoyo. No revisamos cuándo entró en Clements.",
+    "en": "SACC cites that work in support. We have not checked when it entered Clements.",
+    "pt": "O SACC cita esse trabalho como apoio. Não verificamos quando entrou no Clements."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la obra.",
+    "en": "We have not opened the work.",
+    "pt": "Não abrimos a obra."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, lista base, parte 3, notas sobre Apodidae",
+      "en": "SACC, baseline list, part 3, notes on Apodidae",
+      "pt": "SACC, lista base, parte 3, notas sobre Apodidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline03.htm",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

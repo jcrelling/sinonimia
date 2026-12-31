@@ -20,7 +20,7 @@
  },
  "familia": "Anatidae",
  "imagen": "tachyeres-pteneres.webp",
- "aprobada": true,
+ "aprobada": false,
  "vigencia": "v2026",
  "carriles": [
   "Tachyeres",
@@ -95,7 +95,7 @@
    "carril": "Micropterus",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Marc Des Murs",
    "decision": "1847",
    "resumen": {
@@ -110,9 +110,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos el texto de Des Murs.",
-    "en": "We have not opened Des Murs's text.",
-    "pt": "Não abrimos o texto de Des Murs."
+    "es": "Des Murs 1847 atribuye el nombre a Gray y no explica por qué lo usa.",
+    "en": "Des Murs 1847 attributes the name to Gray and does not explain why it is used.",
+    "pt": "Des Murs 1847 atribui o nome a Gray e não explica por que o usa."
    },
    "docs": [
     {
@@ -146,7 +146,8 @@
     },
     {
      "t": "Des Murs 1847, en Gay, Historia física y política de Chile, Zoología, tomo 1, p. 457",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/gri_33125013852781/page/n462/mode/1up"
     }
    ]
   },
@@ -156,7 +157,7 @@
    "nombre": "Micropterus cinereus",
    "carril": "Micropterus",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Robert O. Cunningham",
    "decision": "1871",
    "hermanas": [
@@ -195,7 +196,8 @@
     },
     {
      "t": "Cunningham 1871, Transactions of the Zoological Society of London 7, p. 493-501",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/transactionsofzo07zool/page/n624/mode/1up"
     }
    ]
   },
@@ -205,7 +207,7 @@
    "nombre": "Tachyeres cinereus",
    "carril": "Tachyeres",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Richard Owen",
    "decision": "1875",
    "resumen": {
@@ -250,7 +252,8 @@
     },
     {
      "t": "Owen 1875, Transactions of the Zoological Society of London 9, p. 254",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/transactionsofzo09zool/page/n329/mode/1up"
     }
    ]
   },

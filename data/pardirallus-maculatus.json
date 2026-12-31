@@ -1,0 +1,185 @@
+{
+ "slug": "pardirallus-maculatus",
+ "nombre": "Pardirallus maculatus",
+ "comunes": {
+  "en": "Spotted Rail",
+  "es": "Rascón overo",
+  "es_AR": "Gallineta Overa",
+  "es_BO": "Rascón Moteado",
+  "es_CL": "Pidén moteado",
+  "es_CR": "Rascón Moteado",
+  "es_CU": "Gallinuela Escribano",
+  "es_DO": "Gallito Manchado",
+  "es_EC": "Rascón Moteado",
+  "es_ES": "Rascón overo",
+  "es_HN": "Rascón Empedrado",
+  "es_MX": "Rascón Pinto",
+  "es_PA": "Rascón Moteado",
+  "es_PE": "Rascón Moteado",
+  "es_PY": "Gallineta overa",
+  "es_UY": "Gallineta Overa",
+  "es_VE": "Polla Pintada",
+  "pt_BR": "saracura-carijó",
+  "pt_PT": "Saracura-carijó",
+  "fr": "Râle tacheté",
+  "de": "Fleckenralle"
+ },
+ "familia": "Rallidae",
+ "imagen": "pardirallus-maculatus.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Pardirallus maculatus"
+ ],
+ "cambios": [
+  {
+   "anio": "1783",
+   "tipo": "original",
+   "nombre": "Rallus maculatus",
+   "carril": "Pardirallus maculatus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Pieter Boddaert",
+   "decision": "1783",
+   "resumen": {
+    "es": "Boddaert le pone nombre científico. El ave venía de Cayena.",
+    "en": "Boddaert gives it its scientific name. The bird came from Cayenne.",
+    "pt": "Boddaert lhe dá nome científico. A ave vinha de Caiena."
+   },
+   "detalle": {
+    "es": "Se publicó como *Rallus maculatus*. El lugar de origen es el que da AviList. Boddaert no la describe: le pone nombre al ave de la lámina 775 de Buffon y Daubenton.",
+    "en": "It was published as *Rallus maculatus*. The place of origin is the one given by AviList. Boddaert does not describe it: he names the bird in plate 775 of Buffon and Daubenton.",
+    "pt": "Foi publicado como *Rallus maculatus*. O lugar de origem é o dado pela AviList. Boddaert não a descreve: dá nome à ave da prancha 775 de Buffon e Daubenton."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Boddaert 1783, Table des planches enluminéez, lám. 775",
+     "u": "https://archive.org/details/tabledesplanches00bodd/page/n69/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1847",
+   "tipo": "genero",
+   "nombre": "Aramides maculatus",
+   "carril": "Pardirallus maculatus",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Gustav Hartlaub",
+   "decision": "1847",
+   "resumen": {
+    "es": "Hartlaub la pone en *Aramides*.",
+    "en": "Hartlaub places it in *Aramides*.",
+    "pt": "Hartlaub a coloca em *Aramides*."
+   },
+   "detalle": {
+    "es": "Hellmayr y Conover (1942) registran este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Hellmayr and Conover (1942) list this use. There may be earlier uses that we have not checked.",
+    "pt": "Hellmayr e Conover (1942) registram este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Pardirallus maculatus maculatus",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, entry Pardirallus maculatus maculatus",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, verbete Pardirallus maculatus maculatus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1894",
+   "tipo": "genero",
+   "nombre": "Limnopardalus maculatus",
+   "carril": "Pardirallus maculatus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Richard Bowdler Sharpe",
+   "decision": "1894",
+   "resumen": {
+    "es": "Sharpe la pone en *Limnopardalus*.",
+    "en": "Sharpe places it in *Limnopardalus*.",
+    "pt": "Sharpe a coloca em *Limnopardalus*."
+   },
+   "detalle": {
+    "es": "En su catálogo figura como *Limnopardalus maculatus*. Puede haber usos anteriores que no revisamos. Cabanis había creado *Limnopardalus* en 1856 para esta especie.",
+    "en": "In his catalogue it appears as *Limnopardalus maculatus*. There may be earlier uses that we have not checked. Cabanis had created *Limnopardalus* in 1856 for this species.",
+    "pt": "Em seu catálogo figura como *Limnopardalus maculatus*. Pode haver usos anteriores que não verificamos. Cabanis havia criado *Limnopardalus* em 1856 para esta espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica el cambio.",
+    "en": "The catalogue does not explain the change.",
+    "pt": "O catálogo não explica a mudança."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entrada Limnopardalus maculatus",
+      "en": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entry Limnopardalus maculatus",
+      "pt": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, verbete Limnopardalus maculatus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds23brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1919",
+   "tipo": "genero",
+   "nombre": "Pardirallus maculatus",
+   "carril": "Pardirallus maculatus",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Charles Chubb",
+   "decision": "1919",
+   "resumen": {
+    "es": "Chubb la pone en *Pardirallus*, el género que tiene hoy.",
+    "en": "Chubb places it in *Pardirallus*, the genus it has today.",
+    "pt": "Chubb a coloca em *Pardirallus*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Hellmayr y Conover (1942) registran este uso. Puede haber usos anteriores que no revisamos. Bonaparte había creado *Pardirallus* en 1856.",
+    "en": "Hellmayr and Conover (1942) list this use. There may be earlier uses that we have not checked. Bonaparte had created *Pardirallus* in 1856.",
+    "pt": "Hellmayr e Conover (1942) registram este uso. Pode haver usos anteriores que não verificamos. Bonaparte havia criado *Pardirallus* em 1856."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Pardirallus maculatus maculatus",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, entry Pardirallus maculatus maculatus",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, verbete Pardirallus maculatus maculatus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

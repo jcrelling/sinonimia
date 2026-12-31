@@ -26,8 +26,7 @@
  },
  "familia": "Columbidae",
  "imagen": "patagioenas-speciosa.webp",
- "aprobada": true,
- "revisada": "2026-12-30",
+ "aprobada": false,
  "vigencia": "v2026",
  "carriles": [
   "Patagioenas",
@@ -41,7 +40,7 @@
    "nombre": "Columba speciosa",
    "carril": "Columba",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Johann Friedrich Gmelin",
    "decision": "1789",
    "resumen": {
@@ -56,9 +55,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No pudimos leer la página de Gmelin.",
-    "en": "We could not read Gmelin's page.",
-    "pt": "Não pudemos ler a página de Gmelin."
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
    },
    "docs": [
     {
@@ -86,7 +85,8 @@
     },
     {
      "t": "Gmelin 1789, Systema Naturae, 13.ª ed., vol. 1, parte 2, p. 783",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/carolilinnesyst2linn/page/n288/mode/1up"
     }
    ]
   },

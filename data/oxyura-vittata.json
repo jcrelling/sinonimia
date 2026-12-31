@@ -123,7 +123,7 @@
    "nombre": "Oxyura vittata",
    "carril": "Oxyura",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": {
     "es": "Lord Brabourne y Charles Chubb",
     "en": "Lord Brabourne and Charles Chubb",
@@ -142,9 +142,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos el libro de Brabourne y Chubb.",
-    "en": "We have not opened Brabourne and Chubb's book.",
-    "pt": "Não abrimos o livro de Brabourne e Chubb."
+    "es": "Brabourne y Chubb 1912 usa ese nombre sin explicar el cambio.",
+    "en": "Brabourne & Chubb 1912 uses that name without explaining the change.",
+    "pt": "Brabourne & Chubb 1912 usa esse nome sem explicar a mudança."
    },
    "docs": [
     {
@@ -163,7 +163,8 @@
     },
     {
      "t": "Brabourne & Chubb 1912, The Birds of South America, vol. 1, p. 58",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/birdsofsouthamer01brab/page/n89/mode/1up"
     }
    ]
   },

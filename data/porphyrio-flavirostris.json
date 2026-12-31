@@ -1,0 +1,246 @@
+{
+ "slug": "porphyrio-flavirostris",
+ "nombre": "Porphyrio flavirostris",
+ "comunes": {
+  "en": "Azure Gallinule",
+  "es": "Calamoncillo celeste",
+  "es_AR": "Pollona Celeste",
+  "es_BO": "Polla de Agua Celeste",
+  "es_EC": "Gallareta Azulada",
+  "es_ES": "Calamoncillo celeste",
+  "es_MX": "Calamoncillo celeste",
+  "es_PE": "Polla de Agua Azulada",
+  "es_PY": "Polla celeste",
+  "es_UY": "Polla Celeste",
+  "es_VE": "Gallito Claro",
+  "pt_BR": "frango-d'água-pequeno",
+  "pt_PT": "Camão-pequeno-americano",
+  "fr": "Talève favorite",
+  "de": "Azursultanshuhn"
+ },
+ "familia": "Rallidae",
+ "imagen": "porphyrio-flavirostris.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Porphyrio flavirostris"
+ ],
+ "cambios": [
+  {
+   "anio": "1789",
+   "tipo": "original",
+   "nombre": "Fulica flavirostris",
+   "carril": "Porphyrio flavirostris",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Johann Friedrich Gmelin",
+   "decision": "1789",
+   "resumen": {
+    "es": "Gmelin le pone nombre científico. El ave venía de Cayena.",
+    "en": "Gmelin gives it its scientific name. The bird came from Cayenne.",
+    "pt": "Gmelin lhe dá nome científico. A ave vinha de Caiena."
+   },
+   "detalle": {
+    "es": "Se publicó como *Fulica flavirostris*. El lugar de origen es el que da AviList. Gmelin remite a descripciones anteriores, de Buffon y Latham.",
+    "en": "It was published as *Fulica flavirostris*. The place of origin is the one given by AviList. Gmelin refers to earlier descriptions, by Buffon and Latham.",
+    "pt": "Foi publicado como *Fulica flavirostris*. O lugar de origem é o dado pela AviList. Gmelin remete a descrições anteriores, de Buffon e Latham."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Gmelin 1789, Systema Naturae, 13.ª ed., vol. 1, p. 699",
+     "u": "https://archive.org/details/carolilinnesyst2linn/page/n204/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1819",
+   "tipo": "genero",
+   "nombre": "Porphyrio flavirostris",
+   "carril": "Porphyrio flavirostris",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Louis Jean Pierre Vieillot",
+   "decision": "1819",
+   "resumen": {
+    "es": "Vieillot la pone en *Porphyrio*.",
+    "en": "Vieillot places it in *Porphyrio*.",
+    "pt": "Vieillot a coloca em *Porphyrio*."
+   },
+   "detalle": {
+    "es": "Sharpe (1894) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Sharpe (1894) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Sharpe (1894) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entrada Porphyriola parva",
+      "en": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entry Porphyriola parva",
+      "pt": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, verbete Porphyriola parva"
+     },
+     "u": "https://archive.org/details/catalogueofbirds23brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1894",
+   "tipo": "sinonimo",
+   "nombre": "Porphyriola parva",
+   "carril": "Porphyrio flavirostris",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Richard Bowdler Sharpe",
+   "decision": "1894",
+   "resumen": {
+    "es": "Sharpe usa otro nombre, *Porphyriola parva*, publicado por Boddaert en 1783.",
+    "en": "Sharpe uses another name, *Porphyriola parva*, published by Boddaert in 1783.",
+    "pt": "Sharpe usa outro nome, *Porphyriola parva*, publicado por Boddaert em 1783."
+   },
+   "detalle": {
+    "es": "Peters también usó *parva* en 1934, en el género *Porphyrula*.",
+    "en": "Peters also used *parva* in 1934, in the genus *Porphyrula*.",
+    "pt": "Peters também usou *parva* em 1934, no gênero *Porphyrula*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no lo explica.",
+    "en": "The catalogue does not explain it.",
+    "pt": "O catálogo não o explica."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entrada Porphyriola parva",
+      "en": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entry Porphyriola parva",
+      "pt": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, verbete Porphyriola parva"
+     },
+     "u": "https://archive.org/details/catalogueofbirds23brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Peters 1934, Check-list of Birds of the World, vol. 2, entrada Porphyrula parva",
+      "en": "Peters 1934, Check-list of Birds of the World, vol. 2, entry Porphyrula parva",
+      "pt": "Peters 1934, Check-list of Birds of the World, vol. 2, verbete Porphyrula parva"
+     },
+     "u": "https://archive.org/details/checklistofbirds21934pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1942",
+   "tipo": "sinonimo",
+   "nombre": "Porphyrula flavirostris",
+   "carril": "Porphyrio flavirostris",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Hellmayr & Boardman Conover",
+   "decision": "1942",
+   "resumen": {
+    "es": "Hellmayr y Conover vuelven al nombre de Gmelin, *flavirostris*.",
+    "en": "Hellmayr and Conover return to Gmelin's name, *flavirostris*.",
+    "pt": "Hellmayr e Conover voltam ao nome de Gmelin, *flavirostris*."
+   },
+   "detalle": {
+    "es": "Peters no aceptaba el nombre de Pennant y por eso conservaba *parva*. El SACC sigue a Hellmayr y Conover.",
+    "en": "Peters did not accept Pennant's name and so kept *parva*. SACC follows Hellmayr and Conover.",
+    "pt": "Peters não aceitava o nome de Pennant e por isso conservava *parva*. O SACC segue Hellmayr e Conover."
+   },
+   "motivo": {
+    "es": "Pennant ya había usado *Fulica parva* en 1781, así que el nombre de Boddaert estaba ocupado.",
+    "en": "Pennant had already used *Fulica parva* in 1781, so Boddaert's name was taken.",
+    "pt": "Pennant já havia usado *Fulica parva* em 1781, então o nome de Boddaert estava ocupado."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Porphyrula flavirostris",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, entry Porphyrula flavirostris",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, verbete Porphyrula flavirostris"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Peters 1934, Check-list of Birds of the World, vol. 2, entrada Porphyrula parva",
+      "en": "Peters 1934, Check-list of Birds of the World, vol. 2, entry Porphyrula parva",
+      "pt": "Peters 1934, Check-list of Birds of the World, vol. 2, verbete Porphyrula parva"
+     },
+     "u": "https://archive.org/details/checklistofbirds21934pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 4, notas sobre Rallidae",
+      "en": "SACC, baseline list, part 4, notes on Rallidae",
+      "pt": "SACC, lista base, parte 4, notas sobre Rallidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1973",
+   "tipo": "genero",
+   "nombre": "Porphyrio flavirostris",
+   "carril": "Porphyrio flavirostris",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Storrs Olson",
+   "decision": "1973",
+   "resumen": {
+    "es": "Olson la devuelve a *Porphyrio*, el género que tiene hoy.",
+    "en": "Olson returns it to *Porphyrio*, its genus today.",
+    "pt": "Olson a devolve a *Porphyrio*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Lo cuenta el SACC en sus notas. No revisamos cuándo entró en Clements.",
+    "en": "SACC reports this in its notes. We have not checked when it entered Clements.",
+    "pt": "O SACC conta isso em suas notas. Não verificamos quando entrou no Clements."
+   },
+   "motivo": {
+    "es": "Olson vio que *Porphyrula* se distingue de *Porphyrio* solo por el tamaño menor, el pico menos macizo y la narina más ovalada, y que comparten rasgos especiales, sobre todo en las patas.",
+    "en": "Olson saw that *Porphyrula* differs from *Porphyrio* only in its smaller size, less massive bill and more oval nostril, and that the two share special traits, above all in the legs.",
+    "pt": "Olson viu que *Porphyrula* se distingue de *Porphyrio* apenas pelo tamanho menor, pelo bico menos maciço e pela narina mais oval, e que compartilham traços especiais, sobretudo nas pernas."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, lista base, parte 4, notas sobre Rallidae",
+      "en": "SACC, baseline list, part 4, notes on Rallidae",
+      "pt": "SACC, lista base, parte 4, notas sobre Rallidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+     "v": true
+    },
+    {
+     "t": "Olson 1973, The Wilson Bulletin 85: 381-416",
+     "v": true,
+     "u": "https://archive.org/details/wilsonbulletin8519wils/page/n438/mode/1up"
+    }
+   ]
+  }
+ ]
+}

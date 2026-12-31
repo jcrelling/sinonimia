@@ -1,0 +1,179 @@
+{
+ "slug": "laterallus-melanophaius",
+ "nombre": "Laterallus melanophaius",
+ "comunes": {
+  "en": "Rufous-sided Crake",
+  "es": "Polluela burrito",
+  "es_AR": "Burrito Canela",
+  "es_BO": "Gallineta Costado Rufo",
+  "es_EC": "Polluela Flanquirrufa",
+  "es_ES": "Polluela burrito",
+  "es_MX": "Polluela burrito",
+  "es_PE": "Gallineta de Flanco Rufo",
+  "es_PY": "Burrito silbón",
+  "es_UY": "Burrito Patas Verdes",
+  "es_VE": "Cotarita Pechiblanca",
+  "pt_BR": "sanã-parda",
+  "pt_PT": "Sanã-parda",
+  "fr": "Râle brunoir",
+  "de": "Rothalsralle"
+ },
+ "familia": "Rallidae",
+ "imagen": "laterallus-melanophaius.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Laterallus melanophaius"
+ ],
+ "cambios": [
+  {
+   "anio": "1819",
+   "tipo": "original",
+   "nombre": "Rallus melanophaius",
+   "carril": "Laterallus melanophaius",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Louis Jean Pierre Vieillot",
+   "decision": "1819",
+   "resumen": {
+    "es": "Vieillot le pone nombre científico. El ave venía de Paraguay.",
+    "en": "Vieillot gives it its scientific name. The bird came from Paraguay.",
+    "pt": "Vieillot lhe dá nome científico. A ave vinha do Paraguai."
+   },
+   "detalle": {
+    "es": "Se publicó como *Rallus melanophaius*. El lugar de origen es el que da AviList. Vieillot la tomó de Azara, que la había descrito en Paraguay.",
+    "en": "It was published as *Rallus melanophaius*. The place of origin is the one given by AviList. Vieillot took it from Azara, who had described it from Paraguay.",
+    "pt": "Foi publicado como *Rallus melanophaius*. O lugar de origem é o dado pela AviList. Vieillot a tomou de Azara, que a havia descrito no Paraguai."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Vieillot 1819, Nouveau dictionnaire d'histoire naturelle, t. 28, p. 549-550",
+     "u": "https://archive.org/details/b33488022_0028/page/n580/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1865",
+   "tipo": "genero",
+   "nombre": "Porzana melanophaia",
+   "carril": "Laterallus melanophaius",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Hermann Schlegel",
+   "decision": "1865",
+   "resumen": {
+    "es": "Schlegel la pone en *Porzana*.",
+    "en": "Schlegel places it in *Porzana*.",
+    "pt": "Schlegel a coloca em *Porzana*."
+   },
+   "detalle": {
+    "es": "Hellmayr y Conover (1942) registran este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Hellmayr and Conover (1942) list this use. There may be earlier uses that we have not checked.",
+    "pt": "Hellmayr e Conover (1942) registram este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Laterallus melanophaius melanophaius",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, entry Laterallus melanophaius melanophaius",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, verbete Laterallus melanophaius melanophaius"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1894",
+   "tipo": "genero",
+   "nombre": "Creciscus melanophaeus",
+   "carril": "Laterallus melanophaius",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Richard Bowdler Sharpe",
+   "decision": "1894",
+   "resumen": {
+    "es": "Sharpe la pone en *Creciscus*.",
+    "en": "Sharpe places it in *Creciscus*.",
+    "pt": "Sharpe a coloca em *Creciscus*."
+   },
+   "detalle": {
+    "es": "En su catálogo figura como *Creciscus melanophaeus*. Puede haber usos anteriores que no revisamos.",
+    "en": "In his catalogue it appears as *Creciscus melanophaeus*. There may be earlier uses that we have not checked.",
+    "pt": "Em seu catálogo figura como *Creciscus melanophaeus*. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica el cambio.",
+    "en": "The catalogue does not explain the change.",
+    "pt": "O catálogo não explica a mudança."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entrada Creciscus melanophaeus",
+      "en": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entry Creciscus melanophaeus",
+      "pt": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, verbete Creciscus melanophaeus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds23brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1934",
+   "tipo": "genero",
+   "nombre": "Laterallus melanophaius",
+   "carril": "Laterallus melanophaius",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1934",
+   "resumen": {
+    "es": "Peters la pone en *Laterallus*, el género que tiene hoy.",
+    "en": "Peters places it in *Laterallus*, the genus it has today.",
+    "pt": "Peters a coloca em *Laterallus*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "En su catálogo figura como *Laterallus melanophaius*. Gray había creado *Laterallus* en 1855, con esta especie como tipo.",
+    "en": "In his catalogue it appears as *Laterallus melanophaius*. Gray had created *Laterallus* in 1855, with this species as type.",
+    "pt": "Em seu catálogo figura como *Laterallus melanophaius*. Gray havia criado *Laterallus* em 1855, com esta espécie como tipo."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Peters remite a un artículo suyo de 1932, que no abrimos.",
+    "en": "Peters refers to a 1932 paper of his, which we have not opened.",
+    "pt": "Peters remete a um artigo seu de 1932, que não abrimos."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1934, Check-list of Birds of the World, vol. 2, entrada Laterallus melanophaius melanophaius",
+      "en": "Peters 1934, Check-list of Birds of the World, vol. 2, entry Laterallus melanophaius melanophaius",
+      "pt": "Peters 1934, Check-list of Birds of the World, vol. 2, verbete Laterallus melanophaius melanophaius"
+     },
+     "u": "https://archive.org/details/checklistofbirds21934pete",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

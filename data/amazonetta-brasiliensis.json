@@ -21,7 +21,7 @@
  },
  "familia": "Anatidae",
  "imagen": "amazonetta-brasiliensis.webp",
- "aprobada": true,
+ "aprobada": false,
  "vigencia": "v2026",
  "carriles": [
   "Amazonetta",
@@ -94,7 +94,7 @@
    "carril": "Anas",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Louis Pierre Vieillot",
    "decision": "1816",
    "resumen": {
@@ -107,11 +107,10 @@
     "en": "It is Azara's no. 437. There were more names: in 1790 Bonnaterre called it *Anas mareca*, and in 1825 Spix called a bird from the São Francisco River, in Brazil, *Anas paturi*.",
     "pt": "É o n.º 437 de Azara. Houve mais nomes: em 1790, Bonnaterre a chamou de *Anas mareca*, e em 1825, Spix chamou de *Anas paturi* uma ave do rio São Francisco, no Brasil."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos el texto de Vieillot.",
-    "en": "We have not opened Vieillot's text.",
-    "pt": "Não abrimos o texto de Vieillot."
+   "motivo": {
+    "es": "El nombre viene del grito agudo del ave: así la llamaban los habitantes del Paraguay.",
+    "en": "The name comes from the bird's shrill cry: that is what the people of Paraguay called it.",
+    "pt": "O nome vem do grito agudo da ave: era assim que os habitantes do Paraguai a chamavam."
    },
    "docs": [
     {
@@ -144,7 +143,8 @@
     },
     {
      "t": "Vieillot 1816, Nouveau dictionnaire d'histoire naturelle, nueva ed., tomo 5, p. 120",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/b33488022_0005/page/n139/mode/1up"
     }
    ]
   },
@@ -155,7 +155,7 @@
    "carril": "Mareca",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "James Francis Stephens",
    "decision": "1824",
    "resumen": {
@@ -170,9 +170,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos el libro de Stephens.",
-    "en": "We have not opened Stephens's book.",
-    "pt": "Não abrimos o livro de Stephens."
+    "es": "Stephens 1824 usa ese nombre sin explicar el cambio.",
+    "en": "Stephens 1824 uses that name without explaining the change.",
+    "pt": "Stephens 1824 usa esse nome sem explicar a mudança."
    },
    "docs": [
     {
@@ -182,7 +182,8 @@
     },
     {
      "t": "Stephens 1824, General Zoology, vol. 12, parte 2, p. 138",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/p1generalzoology10shawuoft/page/n179/mode/1up"
     }
    ]
   },
@@ -389,7 +390,7 @@
    "carril": "Amazonetta",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Jean-Marie Derscheid",
    "decision": "1938",
    "resumen": {
@@ -402,11 +403,10 @@
     "en": "In 1943 Zimmer and Mayr showed that it was the dark form of the same species. The second edition of Peters's list, from 1979, listed *vittata* as a synonym of *ipecutiri*, the southern subspecies.",
     "pt": "Em 1943, Zimmer e Mayr mostraram que era a variante escura da mesma espécie. A segunda edição da lista de Peters, de 1979, pôs *vittata* como sinônimo de *ipecutiri*, a subespécie do sul."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos el trabajo de Derscheid.",
-    "en": "We have not opened Derscheid's paper.",
-    "pt": "Não abrimos o trabalho de Derscheid."
+   "motivo": {
+    "es": "Derscheid la vio más grande que *brasiliensis*, con la frente negra en vez de castaña, un collar negro y el pecho rayado.",
+    "en": "Derscheid found it larger than *brasiliensis*, with a black rather than chestnut forehead, a black collar and a barred breast.",
+    "pt": "Derscheid a considerou maior que *brasiliensis*, com a testa preta em vez de castanha, um colar preto e o peito barrado."
    },
    "docs": [
     {
@@ -430,7 +430,8 @@
     },
     {
      "t": "Derscheid 1938, Bulletin of the British Ornithologists' Club 58, p. 60",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/bulletinofbritis58tayl/page/n95/mode/1up"
     }
    ]
   },

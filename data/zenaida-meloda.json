@@ -1,0 +1,333 @@
+{
+ "slug": "zenaida-meloda",
+ "nombre": "Zenaida meloda",
+ "otrosNombres": [
+  "Zenaida souleyetiana"
+ ],
+ "comunes": {
+  "en": "West Peruvian Dove",
+  "es": "Zenaida peruana",
+  "es_AR": "Torcaza Ala Blanca",
+  "es_BO": "Tórtola Melódica",
+  "es_CL": "Paloma de alas blancas",
+  "es_EC": "Tórtola Melódica",
+  "es_ES": "Zenaida peruana",
+  "es_MX": "Zenaida peruana",
+  "es_PE": "Tórtola Melódica",
+  "es_PY": "Zenaida peruana",
+  "es_UY": "Torcaza Ala Blanca",
+  "fr": "Tourterelle côtière",
+  "de": "Perutaube"
+ },
+ "familia": "Columbidae",
+ "imagen": "zenaida-meloda.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Z. meloda",
+  "Z. asiatica",
+  "M. meloda",
+  "M. asiatica",
+  "Columba"
+ ],
+ "cambios": [
+  {
+   "anio": "1843",
+   "tipo": "original",
+   "nombre": "Columba meloda",
+   "carril": "Columba",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Johann Jakob von Tschudi",
+   "decision": "1843",
+   "resumen": {
+    "es": "Tschudi la describe con aves del lado oeste de los Andes de Perú. *Meloda* alude a su canto.",
+    "en": "Tschudi describes it from birds from the western side of the Andes in Peru. *Meloda* refers to its song.",
+    "pt": "Tschudi a descreve com aves do lado oeste dos Andes do Peru. *Meloda* alude a seu canto."
+   },
+   "detalle": {
+    "es": "En 1847, Des Murs la nombró de nuevo en Chile, como *Zenaida souleyetiana*. Bonaparte aclaró en 1855 que era la misma.",
+    "en": "In 1847 Des Murs named it again in Chile, as *Zenaida souleyetiana*. Bonaparte made clear in 1855 that it was the same.",
+    "pt": "Em 1847, Des Murs a nomeou de novo no Chile, como *Zenaida souleyetiana*. Bonaparte esclareceu em 1855 que era a mesma."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 502",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 502",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 502"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Bonaparte 1855, Comptes rendus de l'Académie des sciences 40, p. 98",
+     "u": "https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1855-01-15_40_3",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Tschudi 1843, Archiv für Naturgeschichte 9, p. 385",
+     "v": true,
+     "u": "https://archive.org/details/archivfrnaturg43berl/page/n394/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "1855",
+   "tipo": "genero",
+   "nombre": "Melopelia meloda",
+   "carril": "M. meloda",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1855",
+   "resumen": {
+    "es": "Bonaparte crea el género *Melopelia* para esta y para la paloma de ala blanca de México y el Caribe.",
+    "en": "Bonaparte creates the genus *Melopelia* for this one and for the White-winged Dove of Mexico and the Caribbean.",
+    "pt": "Bonaparte cria o gênero *Melopelia* para esta e para a pomba-de-asa-branca do México e do Caribe."
+   },
+   "detalle": {
+    "es": "Reichenbach ya la había llamado *Zenaida meloda* en 1847, el nombre que tiene hoy. Bonaparte las consideraba dos especies distintas, igual que Salvadori en 1893.",
+    "en": "Reichenbach had already called it *Zenaida meloda* in 1847, the name used today. Bonaparte considered them two different species, as did Salvadori in 1893.",
+    "pt": "Reichenbach já a havia chamado de *Zenaida meloda* em 1847, o nome que tem hoje. Bonaparte as considerava duas espécies distintas, assim como Salvadori em 1893."
+   },
+   "motivo": {
+    "es": "Las dos son grandes, tienen piel desnuda alrededor del ojo y la cola larga y ancha, apenas redondeada.",
+    "en": "Both are large, have bare skin around the eye, and a long, broad, barely rounded tail.",
+    "pt": "As duas são grandes, têm pele nua ao redor do olho e a cauda longa e larga, só um pouco arredondada."
+   },
+   "docs": [
+    {
+     "t": "Bonaparte 1855, Comptes rendus de l'Académie des sciences 40, p. 98",
+     "u": "https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1855-01-15_40_3",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 495, 502",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 495, 502",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 495, 502"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 391, 395",
+     "u": "https://archive.org/details/catalogueofbirds21brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1932",
+   "tipo": "lump",
+   "nombre": "Melopelia asiatica",
+   "carril": "M. asiatica",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Hellmayr",
+   "decision": "1932",
+   "hermanas": [
+    "Melopelia asiatica"
+   ],
+   "hermanasHoy": {
+    "Melopelia asiatica": "Zenaida asiatica"
+   },
+   "resumen": {
+    "es": "Hellmayr la une con la paloma de ala blanca de América del Norte y Central.",
+    "en": "Hellmayr merges it with the White-winged Dove of North and Central America.",
+    "pt": "Hellmayr a une com a pomba-de-asa-branca da América do Norte e Central."
+   },
+   "detalle": {
+    "es": "Lo hizo en un trabajo sobre las aves de Chile. El nombre *asiatica* es un error viejo: Linneo puso como origen «las Indias», y era de Jamaica.",
+    "en": "He did so in a paper on the birds of Chile. The name *asiatica* is an old mistake: Linnaeus gave its origin as \"the Indies\", and it was from Jamaica.",
+    "pt": "Fez isso em um trabalho sobre as aves do Chile. O nome *asiatica* é um erro antigo: Lineu pôs como origem «as Índias», e era da Jamaica."
+   },
+   "motivo": {
+    "es": "Para Hellmayr era claramente una forma de *asiatica*: solo le encontró el pico algo más fuerte y las puntas de la cola grises en vez de blancas.",
+    "en": "For Hellmayr it was clearly a form of *asiatica*: he only found a somewhat stronger bill and grey rather than white tips to the tail.",
+    "pt": "Para Hellmayr era claramente uma forma de *asiatica*: só encontrou o bico um pouco mais forte e as pontas da cauda cinzentas em vez de brancas."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 503",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 503",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 503"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 87-88",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre las palomas",
+      "en": "SACC, baseline list, part 2, notes on the pigeons and doves",
+      "pt": "SACC, lista base, parte 2, notas sobre as pombas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    },
+    {
+     "t": "Hellmayr 1932, Field Museum of Natural History, Zoological Series 19, p. 347",
+     "v": true,
+     "u": "https://archive.org/details/birdsofchile191hell/page/n354/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "1934",
+   "tipo": "genero",
+   "nombre": "Zenaida asiatica",
+   "carril": "Z. asiatica",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1934",
+   "resumen": {
+    "es": "Peters elimina *Melopelia* y pasa la especie a *Zenaida*, con la torcaza del Caribe.",
+    "en": "Peters eliminates *Melopelia* and moves the species to *Zenaida*, with the Zenaida Dove of the Caribbean.",
+    "pt": "Peters elimina *Melopelia* e passa a espécie a *Zenaida*, com a pomba do Caribe."
+   },
+   "detalle": {
+    "es": "Hellmayr y Conover lo siguieron en 1942. En 1958, Goodwin estuvo de acuerdo: le parecía la más distinta del grupo, pero no tanto como para tener un género.",
+    "en": "Hellmayr and Conover followed him in 1942. In 1958 Goodwin agreed: he thought it the most distinct of the group, but not enough to have a genus of its own.",
+    "pt": "Hellmayr e Conover o seguiram em 1942. Em 1958, Goodwin concordou: parecia-lhe a mais distinta do grupo, mas não a ponto de ter um gênero."
+   },
+   "motivo": {
+    "es": "Peters no encontró rasgos que justificaran dos géneros: las proporciones de *Melopelia* son casi iguales a las de *Zenaida*. Dejó *Zenaida*, el nombre más antiguo.",
+    "en": "Peters found no traits that justified two genera: the proportions of *Melopelia* are almost the same as those of *Zenaida*. He kept *Zenaida*, the older name.",
+    "pt": "Peters não encontrou traços que justificassem dois gêneros: as proporções de *Melopelia* são quase iguais às de *Zenaida*. Manteve *Zenaida*, o nome mais antigo."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 503",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 503",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 503"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 86-88",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": "Goodwin 1958, The Auk 75, p. 330-334",
+     "u": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=17574&context=auk",
+     "v": true
+    },
+    {
+     "t": "Peters 1934, The Condor 36, p. 213-215",
+     "v": true,
+     "u": "https://archive.org/details/sim_condor_september-october-1934_36_5/page/n33/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "2002",
+   "tipo": "split",
+   "nombre": "Zenaida meloda",
+   "carril": "Z. meloda",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "NACC",
+   "decision": {
+    "es": "10 de septiembre de 2002",
+    "en": "10 September 2002",
+    "pt": "10 de setembro de 2002"
+   },
+   "entrada": {
+    "es": "Clements ya la trataba aparte en diciembre de 2009; falta confirmar desde cuándo",
+    "en": "Clements already treated it separately in December 2009; since when remains to be confirmed",
+    "pt": "Clements já a tratava à parte em dezembro de 2009; falta confirmar desde quando"
+   },
+   "hermanas": [
+    "Zenaida asiatica"
+   ],
+   "resumen": {
+    "es": "El comité de América del Norte la vuelve a separar de *asiatica*. Es el nombre que tiene hoy.",
+    "en": "The North American committee separates it from *asiatica* again. It is the name used today.",
+    "pt": "O comitê da América do Norte volta a separá-la de *asiatica*. É o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "Se publicó el 10 de septiembre de 2002, con una propuesta de Richard Banks. El SACC ya la trataba aparte y lo confirmó después: la propuesta 111, de unirlas, perdió por 9 a 0.",
+    "en": "It was published on 10 September 2002, from a proposal by Richard Banks. The SACC already treated it separately and later confirmed this: proposal 111, to merge them, lost 9 to 0.",
+    "pt": "Foi publicado em 10 de setembro de 2002, com uma proposta de Richard Banks. O SACC já a tratava à parte e o confirmou depois: a proposta 111, de uni-las, perdeu por 9 a 0."
+   },
+   "motivo": {
+    "es": "Se diferencian en el ADN, la voz y la forma del cuerpo. *Meloda* es más grande y tiene otros colores en las partes sin plumas.",
+    "en": "They differ in DNA, voice and body form. *Meloda* is larger and has different colors on the bare parts.",
+    "pt": "Diferenciam-se no DNA, na voz e na forma do corpo. *Meloda* é maior e tem outras cores nas partes sem penas."
+   },
+   "docs": [
+    {
+     "t": "American Ornithologists' Union 2002, The Auk 119, p. 897-906",
+     "u": "https://americanornithology.org/wp-content/uploads/2022/08/NACC_Supplements_2000_2022.pdf",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 111",
+      "en": "SACC, proposal 111",
+      "pt": "SACC, proposta 111"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop111.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, tabla de votos 100-218",
+      "en": "SACC, vote chart 100-218",
+      "pt": "SACC, tabela de votos 100-218"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccpropchart100-218.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre las palomas",
+      "en": "SACC, baseline list, part 2, notes on the pigeons and doves",
+      "pt": "SACC, lista base, parte 2, notas sobre as pombas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de diciembre de 2009",
+      "en": "Clements, corrections of December 2009",
+      "pt": "Clements, correções de dezembro de 2009"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/dec09overview/dec09/",
+     "v": true
+    },
+    {
+     "t": "Johnson & Clayton 2000, The Condor 102: 864-870",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,199 @@
+{
+ "slug": "nyctibius-griseus",
+ "nombre": "Nyctibius griseus",
+ "comunes": {
+  "en": "Common Potoo",
+  "es": "Nictibio urutaú",
+  "es_AR": "Urutaú",
+  "es_BO": "Guajojó Común",
+  "es_CL": "Urutaú",
+  "es_CR": "Nictibio Común",
+  "es_EC": "Nictibio (Puntepalo) Común",
+  "es_ES": "Nictibio urutaú",
+  "es_MX": "Nictibio urutaú",
+  "es_PA": "Nictibio Común",
+  "es_PE": "Nictibio Común",
+  "es_PY": "Urutaú común",
+  "es_UY": "Urutaú",
+  "es_VE": "Nictibio Grisáceo",
+  "pt_BR": "urutau",
+  "pt_PT": "Mãe-da-lua",
+  "fr": "Ibijau gris",
+  "de": "Klagetagschläfer"
+ },
+ "familia": "Nyctibiidae",
+ "imagen": "nyctibius-griseus.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Nyctibius griseus"
+ ],
+ "cambios": [
+  {
+   "anio": "1789",
+   "tipo": "original",
+   "nombre": "Caprimulgus griseus",
+   "carril": "Nyctibius griseus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Johann Friedrich Gmelin",
+   "decision": "1789",
+   "resumen": {
+    "es": "Gmelin le pone nombre científico. El ave venía de Cayena.",
+    "en": "Gmelin gives it its scientific name. The bird came from Cayenne.",
+    "pt": "Gmelin lhe dá nome científico. A ave vinha de Caiena."
+   },
+   "detalle": {
+    "es": "Se publicó como *Caprimulgus griseus*. El lugar de origen es el que da AviList. Gmelin remite a descripciones anteriores, de Buffon y Latham.",
+    "en": "It was published as *Caprimulgus griseus*. The place of origin is the one given by AviList. Gmelin refers to earlier descriptions, by Buffon and Latham.",
+    "pt": "Foi publicado como *Caprimulgus griseus*. O lugar de origem é o dado pela AviList. Gmelin remete a descrições anteriores, de Buffon e Latham."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Gmelin 1789, Systema Naturae, 13.ª ed., vol. 1, p. 1029",
+     "u": "https://archive.org/details/carolilinnesyst2linn/page/n534/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1892",
+   "tipo": "lump",
+   "nombre": "Nyctibius jamaicensis",
+   "carril": "Nyctibius griseus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Ernst Hartert",
+   "decision": "1892",
+   "hermanas": [
+    "Nyctibius jamaicensis"
+   ],
+   "resumen": {
+    "es": "Hartert la cuenta junto con el urutaú de Jamaica, *Nyctibius jamaicensis*.",
+    "en": "Hartert counts it together with the potoo of Jamaica, *Nyctibius jamaicensis*.",
+    "pt": "Hartert a conta junto com o urutau da Jamaica, *Nyctibius jamaicensis*."
+   },
+   "detalle": {
+    "es": "La trata como una forma más chica de esa especie. Otros autores ya la llamaban así.",
+    "en": "He treats it as a smaller form of that species. Other authors already used that name for it.",
+    "pt": "Ele a trata como uma forma menor dessa espécie. Outros autores já a chamavam assim."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No resumimos la discusión de Hartert sobre las medidas.",
+    "en": "We have not summarised Hartert's discussion of the measurements.",
+    "pt": "Não resumimos a discussão de Hartert sobre as medidas."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Nyctibius jamaicensis",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Nyctibius jamaicensis",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Nyctibius jamaicensis"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1906",
+   "tipo": "sinonimo",
+   "nombre": "Nyctibius griseus",
+   "carril": "Nyctibius griseus",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Charles Hellmayr",
+   "decision": "1906",
+   "resumen": {
+    "es": "Hellmayr usa *griseus*, el nombre que tiene hoy.",
+    "en": "Hellmayr uses *griseus*, the name it has today.",
+    "pt": "Hellmayr usa *griseus*, o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "Lo registra Cory (1918). La llamó *Nyctibius griseus griseus*. Puede haber usos anteriores que no revisamos.",
+    "en": "Cory (1918) records this. He called it *Nyctibius griseus griseus*. There may be earlier uses that we have not checked.",
+    "pt": "Cory (1918) registra isso. Ele a chamou de *Nyctibius griseus griseus*. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la obra.",
+    "en": "We have not opened the work.",
+    "pt": "Não abrimos a obra."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Nyctibius griseus griseus",
+      "en": "Cory 1918, Catalogue of Birds of the Americas, part II, no. 1, entry Nyctibius griseus griseus",
+      "pt": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, verbete Nyctibius griseus griseus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1321hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1978",
+   "tipo": "split",
+   "nombre": "Nyctibius griseus",
+   "carril": "Nyctibius griseus",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "L. Irby Davis",
+   "decision": "1978",
+   "hermanas": [
+    "Nyctibius jamaicensis"
+   ],
+   "hermanasHoy": [
+    "Nyctibius jamaicensis"
+   ],
+   "resumen": {
+    "es": "El urutaú de América Central pasa a ser otra especie, *Nyctibius jamaicensis*.",
+    "en": "The potoo of Central America becomes another species, *Nyctibius jamaicensis*.",
+    "pt": "O urutau da América Central passa a ser outra espécie, *Nyctibius jamaicensis*."
+   },
+   "detalle": {
+    "es": "El SACC cita a Davis y a autores posteriores. AviList incluye en *jamaicensis* a las aves de las Antillas. No revisamos cuándo entró en Clements.",
+    "en": "SACC cites Davis and later authors. AviList includes the birds of the Antilles in *jamaicensis*. We have not checked when it entered Clements.",
+    "pt": "O SACC cita Davis e autores posteriores. A AviList inclui em *jamaicensis* as aves das Antilhas. Não verificamos quando entrou no Clements."
+   },
+   "motivo": {
+    "es": "Las voces de las dos son distintas.",
+    "en": "Their voices are different.",
+    "pt": "As vozes das duas são diferentes."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre Nyctibiidae",
+      "en": "SACC, baseline list, part 2, notes on Nyctibiidae",
+      "pt": "SACC, lista base, parte 2, notas sobre Nyctibiidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    },
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Davis 1978",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

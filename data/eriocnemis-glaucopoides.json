@@ -1,0 +1,212 @@
+{
+ "slug": "eriocnemis-glaucopoides",
+ "nombre": "Eriocnemis glaucopoides",
+ "comunes": {
+  "en": "Blue-capped Puffleg",
+  "es": "Calzadito frentiazul",
+  "es_AR": "Picaflor Frente Azul",
+  "es_BO": "Calzadito Frente Azul",
+  "es_EC": "Picaflor Frente Azul",
+  "es_ES": "Calzadito frentiazul",
+  "es_MX": "Calzadito frentiazul",
+  "es_PY": "Calzadito frentiazul",
+  "es_UY": "Picaflor Frente Azul",
+  "fr": "Érione à front bleu",
+  "de": "Blaustirn-Höschenkolibri"
+ },
+ "familia": "Trochilidae",
+ "imagen": "eriocnemis-glaucopoides.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Eriocnemis glaucopoides"
+ ],
+ "cambios": [
+  {
+   "anio": "1839",
+   "tipo": "original",
+   "nombre": "Trochilus glaucopoides",
+   "carril": "Eriocnemis glaucopoides",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Alcide d'Orbigny & Frédéric de Lafresnaye",
+   "decision": "1839",
+   "resumen": {
+    "es": "D'Orbigny y Lafresnaye le ponen nombre científico. El ave venía de Valle Grande, Bolivia.",
+    "en": "D'Orbigny and Lafresnaye give it its scientific name. The bird came from Valle Grande, Bolivia.",
+    "pt": "D'Orbigny e Lafresnaye lhe dão nome científico. A ave vinha de Valle Grande, Bolívia."
+   },
+   "detalle": {
+    "es": "Se publicó como *Trochilus glaucopoides*. El lugar de origen es el que da AviList. Los autores la comparan con *Trochilus glaucopis*, a la que se parece en la forma y los colores.",
+    "en": "It was published as *Trochilus glaucopoides*. The place of origin is the one given by AviList. The authors compare it with *Trochilus glaucopis*, which it resembles in shape and colors.",
+    "pt": "Foi publicado como *Trochilus glaucopoides*. O lugar de origem é o dado pela AviList. Os autores a comparam com *Trochilus glaucopis*, com a qual se parece na forma e nas cores."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "d'Orbigny & de Lafresnaye 1839, Magasin de Zoologie 8, cl. 2: 27",
+     "u": "https://archive.org/details/magasindezoologi08pari/page/n200/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1854",
+   "tipo": "genero",
+   "nombre": "Thalurania glaucopoides",
+   "carril": "Eriocnemis glaucopoides",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1854",
+   "resumen": {
+    "es": "Bonaparte la pone en *Thalurania*.",
+    "en": "Bonaparte places it in *Thalurania*.",
+    "pt": "Bonaparte a coloca em *Thalurania*."
+   },
+   "detalle": {
+    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Eriocnemis glaucopoides",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Eriocnemis glaucopoides",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Eriocnemis glaucopoides"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1877",
+   "tipo": "genero",
+   "nombre": "Eriocnemis glaucopoides",
+   "carril": "Eriocnemis glaucopoides",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Daniel Giraud Elliot",
+   "decision": "1877",
+   "resumen": {
+    "es": "Elliot la pone en *Eriocnemis*.",
+    "en": "Elliot places it in *Eriocnemis*.",
+    "pt": "Elliot a coloca em *Eriocnemis*."
+   },
+   "detalle": {
+    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos. Reichenbach había creado *Eriocnemis* en 1849.",
+    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked. Reichenbach had created *Eriocnemis* in 1849.",
+    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos. Reichenbach havia criado *Eriocnemis* em 1849."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Eriocnemis glaucopoides",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Eriocnemis glaucopoides",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Eriocnemis glaucopoides"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1918",
+   "tipo": "genero",
+   "nombre": "Vestipedes glaucopoides",
+   "carril": "Eriocnemis glaucopoides",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Barney Cory",
+   "decision": "1918",
+   "resumen": {
+    "es": "Cory la pone en *Vestipedes*.",
+    "en": "Cory places it in *Vestipedes*.",
+    "pt": "Cory a coloca em *Vestipedes*."
+   },
+   "detalle": {
+    "es": "En su catálogo figura como *Vestipedes glaucopoides*. Puede haber usos anteriores que no revisamos.",
+    "en": "In his catalogue it appears as *Vestipedes glaucopoides*. There may be earlier uses that we have not checked.",
+    "pt": "Em seu catálogo figura como *Vestipedes glaucopoides*. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica el cambio.",
+    "en": "The catalogue does not explain the change.",
+    "pt": "O catálogo não explica a mudança."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Vestipedes glaucopoides",
+      "en": "Cory 1918, Catalogue of Birds of the Americas, part II, no. 1, entry Vestipedes glaucopoides",
+      "pt": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, verbete Vestipedes glaucopoides"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1321hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1945",
+   "tipo": "genero",
+   "nombre": "Eriocnemis glaucopoides",
+   "carril": "Eriocnemis glaucopoides",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1945",
+   "resumen": {
+    "es": "Peters la devuelve a *Eriocnemis*, el género que tiene hoy.",
+    "en": "Peters returns it to *Eriocnemis*, the genus it has today.",
+    "pt": "Peters a devolve a *Eriocnemis*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "En su catálogo figura como *Eriocnemis glaucopoides*. Puede haber usos anteriores que no revisamos.",
+    "en": "In his catalogue it appears as *Eriocnemis glaucopoides*. There may be earlier uses that we have not checked.",
+    "pt": "Em seu catálogo figura como *Eriocnemis glaucopoides*. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica el cambio.",
+    "en": "The catalogue does not explain the change.",
+    "pt": "O catálogo não explica a mudança."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1945, Check-list of Birds of the World, vol. 5, entrada Eriocnemis glaucopoides",
+      "en": "Peters 1945, Check-list of Birds of the World, vol. 5, entry Eriocnemis glaucopoides",
+      "pt": "Peters 1945, Check-list of Birds of the World, vol. 5, verbete Eriocnemis glaucopoides"
+     },
+     "u": "https://archive.org/details/checklistofbirds51945pete",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

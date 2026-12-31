@@ -1,0 +1,140 @@
+{
+ "slug": "chordeiles-pusillus",
+ "nombre": "Chordeiles pusillus",
+ "comunes": {
+  "en": "Least Nighthawk",
+  "es": "Añapero menudo",
+  "es_AR": "Añapero Chico",
+  "es_BO": "Atajacaminos Menudo",
+  "es_EC": "Añapero Chico",
+  "es_ES": "Añapero menudo",
+  "es_MX": "Añapero menudo",
+  "es_PY": "Añapero menudo",
+  "es_UY": "Añapero Chico",
+  "es_VE": "Aguaitacamino Menudo",
+  "pt_BR": "bacurauzinho",
+  "pt_PT": "Bacurauzinho",
+  "fr": "Engoulevent nain",
+  "de": "Gnomennachtschwalbe"
+ },
+ "familia": "Caprimulgidae",
+ "imagen": "chordeiles-pusillus.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Chordeiles pusillus"
+ ],
+ "cambios": [
+  {
+   "anio": "1861",
+   "tipo": "original",
+   "nombre": "Chordeiles pusillus",
+   "carril": "Chordeiles pusillus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "John Gould",
+   "decision": "1861",
+   "resumen": {
+    "es": "Gould le pone nombre científico. El ave venía de Bahía, Brasil, según se supuso.",
+    "en": "Gould gives it its scientific name. The bird came from Bahia, Brazil, as was supposed.",
+    "pt": "Gould lhe dá nome científico. A ave vinha da Bahia, Brasil, segundo se supôs."
+   },
+   "detalle": {
+    "es": "Se publicó como *Chordeiles pusillus*. El lugar de origen es el que da AviList. Gould puso un signo de duda junto al género.",
+    "en": "It was published as *Chordeiles pusillus*. The place of origin is the one given by AviList. Gould put a question mark next to the genus.",
+    "pt": "Foi publicado como *Chordeiles pusillus*. O lugar de origem é o dado pela AviList. Gould pôs um sinal de dúvida junto ao gênero."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Gould 1861, Proceedings of the Zoological Society of London 1861: 182",
+     "v": true,
+     "u": "https://archive.org/details/per_proceedings-of-the-scientific-meetings-of-the_1861_1/page/n243/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "1896",
+   "tipo": "genero",
+   "nombre": "Nannochordeiles pusillus",
+   "carril": "Chordeiles pusillus",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Ernst Hartert",
+   "decision": "1896",
+   "resumen": {
+    "es": "Hartert la pone en *Nannochordeiles*.",
+    "en": "Hartert places it in *Nannochordeiles*.",
+    "pt": "Hartert a coloca em *Nannochordeiles*."
+   },
+   "detalle": {
+    "es": "Cory (1918) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Cory (1918) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Cory (1918) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Nannochordeiles pusillus",
+      "en": "Cory 1918, Catalogue of Birds of the Americas, part II, no. 1, entry Nannochordeiles pusillus",
+      "pt": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, verbete Nannochordeiles pusillus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1321hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1940",
+   "tipo": "genero",
+   "nombre": "Chordeiles pusillus",
+   "carril": "Chordeiles pusillus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1940",
+   "resumen": {
+    "es": "Peters la devuelve a *Chordeiles*, el género que tiene hoy.",
+    "en": "Peters returns it to *Chordeiles*, the genus it has today.",
+    "pt": "Peters a devolve a *Chordeiles*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "En su catálogo figura como *Chordeiles pusillus*.",
+    "en": "In his catalogue it appears as *Chordeiles pusillus*.",
+    "pt": "Em seu catálogo figura como *Chordeiles pusillus*."
+   },
+   "motivo": {
+    "es": "Según Peters, las diferencias de *Nannochordeiles* son muy leves. Sirven para distinguir especies, no géneros.",
+    "en": "According to Peters, the differences of *Nannochordeiles* are very slight. They serve to tell species apart, not genera.",
+    "pt": "Segundo Peters, as diferenças de *Nannochordeiles* são muito leves. Servem para distinguir espécies, não gêneros."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1940, Check-list of Birds of the World, vol. 4, entrada Chordeiles pusillus pusillus",
+      "en": "Peters 1940, Check-list of Birds of the World, vol. 4, entry Chordeiles pusillus pusillus",
+      "pt": "Peters 1940, Check-list of Birds of the World, vol. 4, verbete Chordeiles pusillus pusillus"
+     },
+     "u": "https://archive.org/details/checklistofbirds41940pete",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

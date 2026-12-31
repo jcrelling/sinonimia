@@ -19,7 +19,7 @@
  },
  "familia": "Tinamidae",
  "imagen": "crypturellus-parvirostris.webp",
- "aprobada": true,
+ "aprobada": false,
  "vigencia": "v2026",
  "carriles": [
   "Crypturellus",
@@ -89,29 +89,28 @@
    ]
   },
   {
-   "anio": "1919",
+   "anio": "1914",
    "tipo": "genero",
    "nombre": "Crypturellus parvirostris",
    "carril": "Crypturellus",
    "estado": "respaldo",
-   "evidencia": "posteriores",
-   "autoridad": "Charles Chubb",
-   "decision": "1919",
+   "evidencia": "original",
+   "autoridad": "Lord Brabourne & Charles Chubb",
+   "decision": "1914",
    "resumen": {
-    "es": "Pasa a *Crypturellus*, un género creado en 1914.",
-    "en": "It moves to *Crypturellus*, a genus created in 1914.",
-    "pt": "Passa para *Crypturellus*, um gênero criado em 1914."
+    "es": "Pasa a *Crypturellus*, un género que se crea en ese mismo trabajo.",
+    "en": "It moves to *Crypturellus*, a genus created in that same paper.",
+    "pt": "Passa para *Crypturellus*, um gênero criado nesse mesmo trabalho."
    },
    "detalle": {
-    "es": "Brabourne y Chubb habían creado el género en 1914, con el tataupá como modelo. El uso más antiguo de *Crypturellus parvirostris* que registran Hellmayr y Conover es el de Chubb, para un ave de Bolivia. Ese mismo año, Dabbene lo usó para un ave de Misiones.",
-    "en": "Brabourne and Chubb had created the genus in 1914, with the Tataupa Tinamou as its model. The oldest use of *Crypturellus parvirostris* recorded by Hellmayr and Conover is Chubb's, for a bird from Bolivia. That same year Dabbene used it for a bird from Misiones.",
-    "pt": "Brabourne e Chubb haviam criado o gênero em 1914, com o inhambu-chintã como modelo. O uso mais antigo de *Crypturellus parvirostris* registrado por Hellmayr e Conover é o de Chubb, para uma ave da Bolívia. No mesmo ano, Dabbene o usou para uma ave de Misiones."
+    "es": "Brabourne y Chubb crearon el género con el tataupá como modelo y escribieron *Crypturellus parvirostris* en la misma página. Hellmayr y Conover registran como uso más antiguo el de Chubb, de 1919, para un ave de Bolivia; ese texto cita el de 1914.",
+    "en": "Brabourne and Chubb created the genus with the Tataupa Tinamou as its model and wrote *Crypturellus parvirostris* on the same page. Hellmayr and Conover record Chubb's 1919 use, for a bird from Bolivia, as the oldest; that text cites the 1914 one.",
+    "pt": "Brabourne e Chubb criaram o gênero com o inhambu-chintã como modelo e escreveram *Crypturellus parvirostris* na mesma página. Hellmayr e Conover registram como uso mais antigo o de Chubb, de 1919, para uma ave da Bolívia; esse texto cita o de 1914."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos ni a Chubb 1919 ni la descripción del género, de 1914.",
-    "en": "We have opened neither Chubb 1919 nor the 1914 description of the genus.",
-    "pt": "Não abrimos nem Chubb 1919 nem a descrição do gênero, de 1914."
+   "motivo": {
+    "es": "Brabourne y Chubb separaron a *tataupa* y *parvirostris* porque tienen las narinas en la mitad posterior del pico; en los otros *Crypturus* de Sudamérica están en la anterior.",
+    "en": "Brabourne & Chubb separated *tataupa* and *parvirostris* because their nostrils lie in the rear half of the bill; in the other South American *Crypturus* they lie in the front half.",
+    "pt": "Brabourne & Chubb separaram *tataupa* e *parvirostris* porque têm as narinas na metade posterior do bico; nos demais *Crypturus* da América do Sul elas ficam na anterior."
    },
    "docs": [
     {
@@ -130,12 +129,13 @@
     },
     {
      "t": "Chubb 1919, Ibis, p. 10",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/ibis1111919brit/page/n57/mode/1up"
     },
     {
      "t": "Brabourne & Chubb 1914, Annals and Magazine of Natural History, serie 8, tomo 14, p. 319-322",
-     "u": "https://www.biodiversitylibrary.org/item/61720#page/334/mode/1up",
-     "v": false
+     "u": "https://archive.org/details/ser8annalsmagazi14londuoft/page/n333/mode/1up",
+     "v": true
     }
    ]
   },

@@ -1,0 +1,188 @@
+{
+ "slug": "metriopelia-melanoptera",
+ "nombre": "Metriopelia melanoptera",
+ "otrosNombres": [
+  "Zenaida boliviana",
+  "Zenaida innotata"
+ ],
+ "comunes": {
+  "en": "Black-winged Ground Dove",
+  "es": "Palomita alinegra",
+  "es_AR": "Palomita Cordillerana",
+  "es_BO": "Tortolita Ala Dorada",
+  "es_CL": "Tortolita cordillerana",
+  "es_EC": "Tortolita Alinegra",
+  "es_ES": "Palomita alinegra",
+  "es_MX": "Palomita alinegra",
+  "es_PE": "Tortolita de Ala Negra",
+  "es_PY": "Palomita alinegra",
+  "es_UY": "Palomita Cordillerana",
+  "fr": "Colombe à ailes noires",
+  "de": "Weißbugtäubchen"
+ },
+ "familia": "Columbidae",
+ "imagen": "metriopelia-melanoptera.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Metriopelia",
+  "C. melanoptera",
+  "C. boliviana"
+ ],
+ "cambios": [
+  {
+   "anio": "1782",
+   "tipo": "original",
+   "nombre": "Columba melanoptera",
+   "carril": "C. melanoptera",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Juan Ignacio Molina",
+   "decision": "1782",
+   "resumen": {
+    "es": "Molina la nombra en su historia natural de Chile. *Melanoptera* quiere decir de alas negras.",
+    "en": "Molina names it in his natural history of Chile. *Melanoptera* means black-winged.",
+    "pt": "Molina a nomeia em sua história natural do Chile. *Melanoptera* quer dizer de asas pretas."
+   },
+   "detalle": {
+    "es": "La describe en pocas palabras: una tórtola de cuerpo plomizo y alas negras. En 1813, Temminck le puso el mismo nombre a una paloma del Paraguay que hoy es *Patagioenas cayennensis*.",
+    "en": "He describes it in a few words: a dove with a lead-colored body and black wings. In 1813 Temminck gave the same name to a pigeon from Paraguay that today is *Patagioenas cayennensis*.",
+    "pt": "Descreve-a em poucas palavras: uma rola de corpo plúmbeo e asas pretas. Em 1813, Temminck deu o mesmo nome a uma pomba do Paraguai que hoje é *Patagioenas cayennensis*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Molina solo la diferencia de otra tórtola que consideraba igual a la de Europa.",
+    "en": "Molina only distinguishes it from another dove he considered the same as the European one.",
+    "pt": "Molina só a diferencia de outra rola que considerava igual à da Europa."
+   },
+   "docs": [
+    {
+     "t": "Molina 1782, Saggio sulla storia naturale del Chili, p. 236, 345",
+     "u": "https://archive.org/details/saggiosullastori01moli",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 458, 561",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 458, 561",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 458, 561"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1836",
+   "tipo": "sinonimo",
+   "nombre": "Columba boliviana",
+   "carril": "C. boliviana",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Fortuné Eydoux & Paul Gervais",
+   "decision": "1836",
+   "resumen": {
+    "es": "Eydoux y Gervais la describen de nuevo con un ave de las montañas de Bolivia.",
+    "en": "Eydoux and Gervais describe it again from a bird from the mountains of Bolivia.",
+    "pt": "Eydoux e Gervais a descrevem de novo com uma ave das montanhas da Bolívia."
+   },
+   "detalle": {
+    "es": "El nombre lo habían ideado d'Orbigny y Lafresnaye. Como *Zenaida boliviana* lo usaron Darwin en 1841 y Rodulfo Philippi en Chile hasta 1888.",
+    "en": "The name had been devised by d'Orbigny and Lafresnaye. As *Zenaida boliviana* it was used by Darwin in 1841 and by Rodulfo Philippi in Chile until 1888.",
+    "pt": "O nome havia sido idealizado por d'Orbigny e Lafresnaye. Como *Zenaida boliviana* foi usado por Darwin em 1841 e por Rodulfo Philippi no Chile até 1888."
+   },
+   "motivo": {
+    "es": "Eydoux y Gervais tomaron el nombre que usaron d'Orbigny y Lafresnaye, que indica la procedencia del ave: las montañas de Bolivia.",
+    "en": "Eydoux & Gervais took up the name used by d'Orbigny and Lafresnaye, which points to the bird's origin: the mountains of Bolivia.",
+    "pt": "Eydoux & Gervais adotaram o nome usado por d'Orbigny e Lafresnaye, que indica a procedência da ave: as montanhas da Bolívia."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 561",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 561",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 561"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Bonaparte 1855, Comptes rendus de l'Académie des sciences 40, p. 23",
+     "u": "https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1855-01-03_40_1",
+     "v": true
+    },
+    {
+     "t": "Eydoux & Gervais 1836, Magasin de Zoologie 6, p. 33, lám. 75",
+     "v": true,
+     "u": "https://archive.org/details/magasindezoologi06pari/page/n112/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "1855",
+   "tipo": "genero",
+   "nombre": "Metriopelia melanoptera",
+   "carril": "Metriopelia",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1855",
+   "resumen": {
+    "es": "Bonaparte crea el género *Metriopelia* para esta y otras palomitas de colores sencillos. Es el nombre que tiene hoy.",
+    "en": "Bonaparte creates the genus *Metriopelia* for this and other plain-colored small doves. It is the name used today.",
+    "pt": "Bonaparte cria o gênero *Metriopelia* para esta e outras rolinhas de cores simples. É o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "La eligió como la especie que representa al género y consideró que la *boliviana* era la misma ave. Lo siguieron Salvadori, Peters y Hellmayr y Conover.",
+    "en": "He chose it as the species that represents the genus and considered that *boliviana* was the same bird. Salvadori, Peters, and Hellmayr and Conover followed him.",
+    "pt": "Escolheu-a como a espécie que representa o gênero e considerou que a *boliviana* era a mesma ave. Foi seguido por Salvadori, Peters e Hellmayr e Conover."
+   },
+   "motivo": {
+    "es": "Reunió aves de plumaje pardo o gris, con el pico fino, las patas débiles, las alas largas y la cola corta y casi cuadrada.",
+    "en": "He grouped birds with brown or gray plumage, a thin bill, weak legs, long wings, and a short, almost square tail.",
+    "pt": "Reuniu aves de plumagem parda ou cinza, com o bico fino, as patas fracas, as asas longas e a cauda curta e quase quadrada."
+   },
+   "docs": [
+    {
+     "t": "Bonaparte 1855, Comptes rendus de l'Académie des sciences 40, p. 23",
+     "u": "https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1855-01-03_40_1",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 561-562",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 561-562",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 561-562"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 497",
+     "u": "https://archive.org/details/catalogueofbirds21brit",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 102-103",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": "Goodwin 1959, The Auk 76, p. 510-516",
+     "u": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=17759&context=auk",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

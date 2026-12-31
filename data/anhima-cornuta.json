@@ -21,7 +21,7 @@
  },
  "familia": "Anhimidae",
  "imagen": "anhima-cornuta.webp",
- "aprobada": true,
+ "aprobada": false,
  "vigencia": "v2026",
  "carriles": [
   "Anhima",
@@ -90,7 +90,7 @@
    "carril": "Palamedea",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Alexander von Humboldt",
    "decision": "1805",
    "resumen": {
@@ -105,9 +105,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos el texto de Humboldt.",
-    "en": "We have not opened Humboldt's text.",
-    "pt": "Não abrimos o texto de Humboldt."
+    "es": "Humboldt 1805 usa ese nombre sin explicar el cambio.",
+    "en": "Humboldt 1805 uses that name without explaining the change.",
+    "pt": "Humboldt 1805 usa esse nome sem explicar a mudança."
    },
    "docs": [
     {
@@ -121,7 +121,8 @@
     },
     {
      "t": "Humboldt 1805, Recueil d'observations de zoologie et d'anatomie comparée, tomo 1, p. 5",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/bnf-bpt6k10405675/page/n24/mode/1up"
     }
    ]
   },
@@ -131,7 +132,7 @@
    "nombre": "Anhima cornuta",
    "carril": "Anhima",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Witmer Stone",
    "decision": "1913",
    "resumen": {
@@ -146,9 +147,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos el trabajo de Stone. *Anhima* es más antiguo, pero no tenemos un texto que diga que ese fue el motivo.",
-    "en": "We have not opened Stone's paper. *Anhima* is older, but we have no text saying that this was the reason.",
-    "pt": "Não abrimos o trabalho de Stone. *Anhima* é mais antigo, mas não temos um texto que diga que esse foi o motivo."
+    "es": "Stone 1913 usa ese nombre sin explicar el cambio.",
+    "en": "Stone 1913 uses that name without explaining the change.",
+    "pt": "Stone 1913 usa esse nome sem explicar a mudança."
    },
    "docs": [
     {
@@ -186,12 +187,13 @@
     },
     {
      "t": "Stone 1913, Proceedings of the Academy of Natural Sciences of Philadelphia 65, p. 194",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/proceedingsofaca65acad/page/n211/mode/1up"
     },
     {
      "t": "Brisson 1760, Ornithologia, tomo 5, p. 518",
-     "u": "https://www.biodiversitylibrary.org/item/111091#page/91/mode/1up",
-     "v": false
+     "u": "https://archive.org/details/ornithologieoumt05bris/page/n695/mode/1up",
+     "v": true
     }
    ]
   }

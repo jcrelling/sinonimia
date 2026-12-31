@@ -1,0 +1,359 @@
+{
+ "slug": "hydropsalis-forcipata",
+ "nombre": "Hydropsalis forcipata",
+ "comunes": {
+  "en": "Long-trained Nightjar",
+  "es": "Chotacabras coludo",
+  "es_AR": "Atajacaminos Coludo",
+  "es_BO": "Atajacaminos Coludo",
+  "es_EC": "Atajacaminos Coludo",
+  "es_ES": "Chotacabras coludo",
+  "es_MX": "Chotacabras coludo",
+  "es_PY": "Atajacaminos coludo",
+  "es_UY": "Atajacaminos Coludo",
+  "pt_BR": "bacurau-tesourão",
+  "pt_PT": "Bacurau-tesoura-gigante",
+  "fr": "Engoulevent à traîne",
+  "de": "Gabelschwanz-Nachtschwalbe"
+ },
+ "familia": "Caprimulgidae",
+ "imagen": "hydropsalis-forcipata.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Hydropsalis forcipata"
+ ],
+ "cambios": [
+  {
+   "anio": "1840",
+   "tipo": "original",
+   "nombre": "Caprimulgus forcipatus",
+   "carril": "Hydropsalis forcipata",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Christian Ludwig Nitzsch",
+   "decision": "1840",
+   "resumen": {
+    "es": "Nitzsch le pone nombre científico. El ave venía del sur de Brasil.",
+    "en": "Nitzsch gives it its scientific name. The bird came from southern Brazil.",
+    "pt": "Nitzsch lhe dá nome científico. A ave vinha do sul do Brasil."
+   },
+   "detalle": {
+    "es": "Se publicó como *Caprimulgus forcipatus*. El lugar de origen es el que da AviList. Nitzsch la nombra al pasar, en un libro sobre la disposición de las plumas, y remite a una lámina de Temminck.",
+    "en": "It was published as *Caprimulgus forcipatus*. The place of origin is the one given by AviList. Nitzsch names it in passing, in a book on the arrangement of feathers, and refers to a plate by Temminck.",
+    "pt": "Foi publicado como *Caprimulgus forcipatus*. O lugar de origem é o dado pela AviList. Nitzsch a nomeia de passagem, em um livro sobre a disposição das penas, e remete a uma prancha de Temminck."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Nitzsch 1840, System der Pterylographie, p. 125",
+     "u": "https://archive.org/details/systemderpterylo00nitz/page/n140/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1850",
+   "tipo": "sinonimo",
+   "nombre": "Hydropsalis creagra",
+   "carril": "Hydropsalis forcipata",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1850",
+   "resumen": {
+    "es": "Bonaparte usa otro nombre para esta ave: *Hydropsalis creagra*.",
+    "en": "Bonaparte uses another name for this bird: *Hydropsalis creagra*.",
+    "pt": "Bonaparte usa outro nome para esta ave: *Hydropsalis creagra*."
+   },
+   "detalle": {
+    "es": "Hartert (1892) lo pone entre los nombres de esta especie.",
+    "en": "Hartert (1892) places it among the names of this species.",
+    "pt": "Hartert (1892) o põe entre os nomes desta espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Macropsalis forcipata",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Macropsalis forcipata",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Macropsalis forcipata"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1856",
+   "tipo": "genero",
+   "nombre": "Hydropsalis forcipatus",
+   "carril": "Hydropsalis forcipata",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Hermann Burmeister",
+   "decision": "1856",
+   "resumen": {
+    "es": "Burmeister la pone en *Hydropsalis*.",
+    "en": "Burmeister places it in *Hydropsalis*.",
+    "pt": "Burmeister a coloca em *Hydropsalis*."
+   },
+   "detalle": {
+    "es": "Hartert (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Macropsalis forcipata",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Macropsalis forcipata",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Macropsalis forcipata"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1892",
+   "tipo": "genero",
+   "nombre": "Macropsalis forcipata",
+   "carril": "Hydropsalis forcipata",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Ernst Hartert",
+   "decision": "1892",
+   "resumen": {
+    "es": "Hartert la pone en *Macropsalis*.",
+    "en": "Hartert places it in *Macropsalis*.",
+    "pt": "Hartert a coloca em *Macropsalis*."
+   },
+   "detalle": {
+    "es": "En su catálogo figura como *Macropsalis forcipata*. Puede haber usos anteriores que no revisamos. Sclater había creado *Macropsalis* en 1866.",
+    "en": "In his catalogue it appears as *Macropsalis forcipata*. There may be earlier uses that we have not checked. Sclater had created *Macropsalis* in 1866.",
+    "pt": "Em seu catálogo figura como *Macropsalis forcipata*. Pode haver usos anteriores que não verificamos. Sclater havia criado *Macropsalis* em 1866."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica el cambio.",
+    "en": "The catalogue does not explain the change.",
+    "pt": "O catálogo não explica a mudança."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Macropsalis forcipata",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Macropsalis forcipata",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Macropsalis forcipata"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1940",
+   "tipo": "sinonimo",
+   "nombre": "Macropsalis creagra",
+   "carril": "Hydropsalis forcipata",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1940",
+   "resumen": {
+    "es": "Peters usa el nombre que le había dado Bonaparte, *creagra*.",
+    "en": "Peters uses the name Bonaparte had given it, *creagra*.",
+    "pt": "Peters usa o nome que Bonaparte lhe havia dado, *creagra*."
+   },
+   "detalle": {
+    "es": "Goeldi ya lo había usado en 1906. Otros autores siguieron con *forcipata*.",
+    "en": "Goeldi had already used it in 1906. Other authors kept *forcipata*.",
+    "pt": "Goeldi já o havia usado em 1906. Outros autores seguiram com *forcipata*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La lista no explica el cambio.",
+    "en": "The list does not explain the change.",
+    "pt": "A lista não explica a mudança."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1940, Check-list of Birds of the World, vol. 4, entrada Macropsalis creagra",
+      "en": "Peters 1940, Check-list of Birds of the World, vol. 4, entry Macropsalis creagra",
+      "pt": "Peters 1940, Check-list of Birds of the World, vol. 4, verbete Macropsalis creagra"
+     },
+     "u": "https://archive.org/details/checklistofbirds41940pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Macropsalis forcipata",
+      "en": "Cory 1918, Catalogue of Birds of the Americas, part II, no. 1, entry Macropsalis forcipata",
+      "pt": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, verbete Macropsalis forcipata"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1321hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 266",
+      "en": "SACC, proposal 266",
+      "pt": "SACC, proposta 266"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop266.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2007",
+   "tipo": "sinonimo",
+   "nombre": "Macropsalis forcipata",
+   "carril": "Hydropsalis forcipata",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "SACC",
+   "decision": {
+    "es": "8 de julio de 2007",
+    "en": "8 July 2007",
+    "pt": "8 de julho de 2007"
+   },
+   "resumen": {
+    "es": "El comité sudamericano recupera *forcipata*, el nombre más antiguo.",
+    "en": "The South American committee restores *forcipata*, the older name.",
+    "pt": "O comitê sul-americano recupera *forcipata*, o nome mais antigo."
+   },
+   "detalle": {
+    "es": "Es la propuesta 266, de Edward Dickinson. Pacheco y Whitney lo habían señalado en 1998. No revisamos cuándo entró en Clements.",
+    "en": "This is proposal 266, by Edward Dickinson. Pacheco and Whitney had pointed it out in 1998. We have not checked when it entered Clements.",
+    "pt": "É a proposta 266, de Edward Dickinson. Pacheco e Whitney o haviam apontado em 1998. Não verificamos quando entrou no Clements."
+   },
+   "motivo": {
+    "es": "Nitzsch había publicado *forcipatus* en 1840, diez años antes que *creagra*, y tiene prioridad.",
+    "en": "Nitzsch had published *forcipatus* in 1840, ten years before *creagra*, so it has priority.",
+    "pt": "Nitzsch havia publicado *forcipatus* em 1840, dez anos antes de *creagra*, e tem prioridade."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 266",
+      "en": "SACC, proposal 266",
+      "pt": "SACC, proposta 266"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop266.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista de propuestas con su resultado",
+      "en": "SACC, list of proposals with their outcome",
+      "pt": "SACC, lista de propostas com seu resultado"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre Caprimulgidae",
+      "en": "SACC, baseline list, part 2, notes on Caprimulgidae",
+      "pt": "SACC, lista base, parte 2, notas sobre Caprimulgidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2024",
+   "tipo": "genero",
+   "nombre": "Hydropsalis forcipata",
+   "carril": "Hydropsalis forcipata",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "SACC",
+   "decision": {
+    "es": "18 de noviembre de 2024",
+    "en": "18 November 2024",
+    "pt": "18 de novembro de 2024"
+   },
+   "entrada": {
+    "es": "AviList: figura así en la v2026. No encontramos cuándo entró en eBird/Clements",
+    "en": "AviList: it appears this way in v2026. We did not find when it entered eBird/Clements",
+    "pt": "AviList: figura assim na v2026. Não encontramos quando entrou no eBird/Clements"
+   },
+   "resumen": {
+    "es": "El comité sudamericano la devuelve a *Hydropsalis*, el género que tiene hoy.",
+    "en": "The South American committee returns it to *Hydropsalis*, its genus today.",
+    "pt": "O comitê sul-americano a devolve a *Hydropsalis*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Es la parte E de la propuesta 1005. AviList la trató aparte, en su caso 1199.",
+    "en": "This is part E of proposal 1005. AviList dealt with it separately, in its case 1199.",
+    "pt": "É a parte E da proposta 1005. A AviList a tratou à parte, em seu caso 1199."
+   },
+   "motivo": {
+    "es": "En el debate de AviList se señaló que estas especies tienen voces y despliegues parecidos.",
+    "en": "In the AviList debate it was pointed out that these species have similar voices and displays.",
+    "pt": "No debate da AviList apontou-se que estas espécies têm vozes e exibições parecidas."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 1005",
+      "en": "SACC, proposal 1005",
+      "pt": "SACC, proposta 1005"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop1005.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista de propuestas con su resultado",
+      "en": "SACC, list of proposals with their outcome",
+      "pt": "SACC, lista de propostas com seu resultado"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+     "v": true
+    },
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList, caso 1199 (2024)",
+      "en": "AviList, case 1199 (2024)",
+      "pt": "AviList, caso 1199 (2024)"
+     },
+     "u": "https://github.com/aviantaxonomy/Proposals-Public/blob/main/v2025/taxonomic/issues/1199.md",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

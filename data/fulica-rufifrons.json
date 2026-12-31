@@ -1,0 +1,68 @@
+{
+ "slug": "fulica-rufifrons",
+ "nombre": "Fulica rufifrons",
+ "comunes": {
+  "en": "Red-fronted Coot",
+  "es": "Focha frentirroja",
+  "es_AR": "Gallareta Escudete Rojo",
+  "es_BO": "Gallareta Frente Roja",
+  "es_CL": "Tagua de frente roja",
+  "es_EC": "Gallareta de Frente Roja",
+  "es_ES": "Focha frentirroja",
+  "es_MX": "Focha frentirroja",
+  "es_PE": "Gallareta de Frente Roja",
+  "es_PY": "Gallareta escudete rojo",
+  "es_UY": "Gallareta Escudete Rojo",
+  "pt_BR": "carqueja-de-escudo-vermelho",
+  "pt_PT": "Carqueja-de-escudo-vermelho",
+  "fr": "Foulque à front rouge",
+  "de": "Rotstirn-Blässhuhn"
+ },
+ "familia": "Rallidae",
+ "imagen": "fulica-rufifrons.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Fulica rufifrons"
+ ],
+ "cambios": [
+  {
+   "anio": "1861",
+   "tipo": "original",
+   "nombre": "Fulica rufifrons",
+   "carril": "Fulica rufifrons",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Rodolfo Philippi & Luis Landbeck",
+   "decision": "1861",
+   "resumen": {
+    "es": "Philippi y Landbeck le ponen nombre científico. El ave venía de Chile.",
+    "en": "Philippi and Landbeck give it its scientific name. The bird came from Chile.",
+    "pt": "Philippi e Landbeck lhe dão nome científico. A ave vinha do Chile."
+   },
+   "detalle": {
+    "es": "Se publicó como *Fulica rufifrons*. El lugar de origen es el que da AviList. La publicación trae la errata *Tulica*. El nombre no cambió desde entonces. La separan de otras dos gallaretas de Chile por la placa de la frente, angosta y puntiaguda, de color rojo sangre.",
+    "en": "It was published as *Fulica rufifrons*. The place of origin is the one given by AviList. The publication has the misprint *Tulica*. The name has not changed since. They separate it from two other Chilean coots by the narrow, pointed, blood-red shield on the forehead.",
+    "pt": "Foi publicado como *Fulica rufifrons*. O lugar de origem é o dado pela AviList. A publicação traz a errata *Tulica*. O nome não mudou desde então. Separam-na de outras duas carquejas do Chile pela placa da testa, estreita e pontiaguda, de cor vermelho-sangue."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Philippi & Landbeck 1861, Anales de la Universidad de Chile 19: 507",
+     "u": "https://archive.org/details/analesdelauniver1918univ/page/n518/mode/1up",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

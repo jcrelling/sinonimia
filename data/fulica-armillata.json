@@ -1,0 +1,67 @@
+{
+ "slug": "fulica-armillata",
+ "nombre": "Fulica armillata",
+ "comunes": {
+  "en": "Red-gartered Coot",
+  "es": "Focha de ligas",
+  "es_AR": "Gallareta Ligas Rojas",
+  "es_BO": "Gallareta Ligas Roja",
+  "es_CL": "Tagua común",
+  "es_EC": "Tagua común",
+  "es_ES": "Focha de ligas",
+  "es_MX": "Focha de ligas",
+  "es_PY": "Gallareta ligas rojas",
+  "es_UY": "Gallareta Grande",
+  "pt_BR": "carqueja-de-bico-manchado",
+  "pt_PT": "Carqueja-de-bico-manchado",
+  "fr": "Foulque à jarretières",
+  "de": "Gelbschnabel-Blässhuhn"
+ },
+ "familia": "Rallidae",
+ "imagen": "fulica-armillata.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Fulica armillata"
+ ],
+ "cambios": [
+  {
+   "anio": "1817",
+   "tipo": "original",
+   "nombre": "Fulica armillata",
+   "carril": "Fulica armillata",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Louis Jean Pierre Vieillot",
+   "decision": "1817",
+   "resumen": {
+    "es": "Vieillot le pone nombre científico. El ave venía de Paraguay.",
+    "en": "Vieillot gives it its scientific name. The bird came from Paraguay.",
+    "pt": "Vieillot lhe dá nome científico. A ave vinha do Paraguai."
+   },
+   "detalle": {
+    "es": "Se publicó como *Fulica armillata*. El lugar de origen es el que da AviList. El nombre no cambió desde entonces. Vieillot la tomó de Azara, que la separaba de la otra gallareta de Paraguay por el tamaño, la cola y las patas.",
+    "en": "It was published as *Fulica armillata*. The place of origin is the one given by AviList. The name has not changed since. Vieillot took it from Azara, who separated it from the other coot of Paraguay by its size, tail and legs.",
+    "pt": "Foi publicado como *Fulica armillata*. O lugar de origem é o dado pela AviList. O nome não mudou desde então. Vieillot a tomou de Azara, que a separava da outra carqueja do Paraguai pelo tamanho, pela cauda e pelas pernas."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Vieillot 1817, Nouveau dictionnaire d'histoire naturelle, t. 12, p. 47-48",
+     "u": "https://archive.org/details/b33488022_0012/page/n58/mode/1up",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

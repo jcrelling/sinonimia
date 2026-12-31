@@ -1,0 +1,307 @@
+{
+ "slug": "aramides-cajaneus",
+ "nombre": "Aramides cajaneus",
+ "comunes": {
+  "en": "Grey-cowled Wood Rail",
+  "es": "Cotara chiricote",
+  "es_AR": "Chiricote",
+  "es_BO": "Taracoé",
+  "es_CR": "Rascón Cuelligrís",
+  "es_EC": "Rascón Montés Cuelligrís",
+  "es_ES": "Cotara chiricote",
+  "es_MX": "Rascón Chiricote",
+  "es_PA": "Rascón Montés Capuchigrís",
+  "es_PE": "Rascón-Montés de Capucha Gris",
+  "es_PY": "Chiricoe",
+  "es_UY": "Chiricote",
+  "es_VE": "Cotara Caracolera",
+  "pt_BR": "saracura-três-potes",
+  "pt_PT": "Saracura-três-potes",
+  "fr": "Râle de Cayenne",
+  "de": "Cayenneralle"
+ },
+ "familia": "Rallidae",
+ "imagen": "aramides-cajaneus.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Aramides cajaneus"
+ ],
+ "cambios": [
+  {
+   "anio": "1776",
+   "tipo": "original",
+   "nombre": "Fulica cajanea",
+   "carril": "Aramides cajaneus",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Philipp Ludwig Statius Müller",
+   "decision": "1776",
+   "resumen": {
+    "es": "Müller le pone nombre científico. El ave venía de Cayena.",
+    "en": "Müller gives it its scientific name. The bird came from Cayenne.",
+    "pt": "Müller lhe dá nome científico. A ave vinha de Caiena."
+   },
+   "detalle": {
+    "es": "Se publicó como *Fulica cajanea*. El lugar de origen es el que da AviList.",
+    "en": "It was published as *Fulica cajanea*. The place of origin is the one given by AviList.",
+    "pt": "Foi publicado como *Fulica cajanea*. O lugar de origem é o dado pela AviList."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la descripción original.",
+    "en": "We have not opened the original description.",
+    "pt": "Não abrimos a descrição original."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Müller 1776, Natursystems Supplements- und Register-Band: 119",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1846",
+   "tipo": "sinonimo",
+   "nombre": "Aramides cayennensis",
+   "carril": "Aramides cajaneus",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "George Robert Gray",
+   "decision": "1846",
+   "resumen": {
+    "es": "Gray usa otro nombre para esta ave: *Aramides cayennensis*.",
+    "en": "Gray uses another name for this bird: *Aramides cayennensis*.",
+    "pt": "Gray usa outro nome para esta ave: *Aramides cayennensis*."
+   },
+   "detalle": {
+    "es": "Sharpe (1894) lo pone entre los nombres de esta especie. Pucheran había creado *Aramides* en 1845.",
+    "en": "Sharpe (1894) places it among the names of this species. Pucheran had created *Aramides* in 1845.",
+    "pt": "Sharpe (1894) o põe entre os nomes desta espécie. Pucheran havia criado *Aramides* em 1845."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entrada Aramides cayennensis",
+      "en": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entry Aramides cayennensis",
+      "pt": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, verbete Aramides cayennensis"
+     },
+     "u": "https://archive.org/details/catalogueofbirds23brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1902",
+   "tipo": "sinonimo",
+   "nombre": "Aramides cajanea",
+   "carril": "Aramides cajaneus",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Hans von Berlepsch & Ernst Hartert",
+   "decision": "1902",
+   "resumen": {
+    "es": "Berlepsch y Hartert vuelven a un nombre más antiguo: *Aramides cajanea*.",
+    "en": "Berlepsch and Hartert return to an older name: *Aramides cajanea*.",
+    "pt": "Berlepsch e Hartert voltam a um nome mais antigo: *Aramides cajanea*."
+   },
+   "detalle": {
+    "es": "Hellmayr y Conover (1942) lo ponen entre los nombres de esta especie.",
+    "en": "Hellmayr and Conover (1942) place it among the names of this species.",
+    "pt": "Hellmayr e Conover (1942) o põem entre os nomes desta espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Aramides cajanea cajanea",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, entry Aramides cajanea cajanea",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, verbete Aramides cajanea cajanea"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1934",
+   "tipo": "lump",
+   "nombre": "Aramides cajanea",
+   "carril": "Aramides cajaneus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1934",
+   "hermanas": [
+    "Aramides albiventris"
+   ],
+   "resumen": {
+    "es": "Peters le une las formas de México y América Central, como *albiventris*, como subespecies.",
+    "en": "Peters merges the forms of Mexico and Central America, such as *albiventris*, into it as subspecies.",
+    "pt": "Peters une a ela as formas do México e da América Central, como *albiventris*, como subespécies."
+   },
+   "detalle": {
+    "es": "Lo cuenta también la propuesta 797 del SACC.",
+    "en": "SACC proposal 797 also reports this.",
+    "pt": "A proposta 797 do SACC também conta isso."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica la unión.",
+    "en": "The catalogue does not explain the merger.",
+    "pt": "O catálogo não explica a união."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1934, Check-list of Birds of the World, vol. 2, entrada Aramides cajanea",
+      "en": "Peters 1934, Check-list of Birds of the World, vol. 2, entry Aramides cajanea",
+      "pt": "Peters 1934, Check-list of Birds of the World, vol. 2, verbete Aramides cajanea"
+     },
+     "u": "https://archive.org/details/checklistofbirds21934pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 797",
+      "en": "SACC, proposal 797",
+      "pt": "SACC, proposta 797"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop797.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2011",
+   "tipo": "sinonimo",
+   "nombre": "Aramides cajaneus",
+   "carril": "Aramides cajaneus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Normand David & Michel Gosselin",
+   "decision": {
+    "es": "2011",
+    "en": "2011",
+    "pt": "2011"
+   },
+   "entrada": {
+    "es": "Clements, septiembre de 2012",
+    "en": "Clements, September 2012",
+    "pt": "Clements, setembro de 2012"
+   },
+   "resumen": {
+    "es": "El nombre se corrige de *cajanea* a *cajaneus*.",
+    "en": "The name is corrected from *cajanea* to *cajaneus*.",
+    "pt": "O nome é corrigido de *cajanea* para *cajaneus*."
+   },
+   "detalle": {
+    "es": "Clements los cita. Su trabajo trata de la concordancia de género en los nombres de las aves.",
+    "en": "Clements cites them. Their paper deals with gender agreement in bird names.",
+    "pt": "O Clements os cita. O trabalho deles trata da concordância de gênero nos nomes das aves."
+   },
+   "motivo": {
+    "es": "David y Gosselin lo tomaron como un adjetivo, que debe concordar con *Aramides*, de género masculino.",
+    "en": "David & Gosselin took it as an adjective, which must agree with *Aramides*, a masculine name.",
+    "pt": "David & Gosselin o tomaram como um adjetivo, que deve concordar com *Aramides*, de gênero masculino."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Clements, correcciones de septiembre de 2012",
+      "en": "Clements, corrections of September 2012",
+      "pt": "Clements, correções de setembro de 2012"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/sep12overview/sept12/",
+     "v": true
+    },
+    {
+     "t": "David & Gosselin 2011, Bulletin of the British Ornithologists' Club 131: 103-115",
+     "v": true,
+     "u": "https://archive.org/details/biostor-246876/page/n8/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "2015",
+   "tipo": "split",
+   "nombre": "Aramides cajaneus",
+   "carril": "Aramides cajaneus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Rafael Marcondes & Luís Fábio Silveira",
+   "decision": {
+    "es": "2015",
+    "en": "2015",
+    "pt": "2015"
+   },
+   "entrada": {
+    "es": "eBird/Clements v2016, agosto de 2016",
+    "en": "eBird/Clements v2016, August 2016",
+    "pt": "eBird/Clements v2016, agosto de 2016"
+   },
+   "hermanas": [
+    "Aramides albiventris"
+   ],
+   "hermanasHoy": [
+    "Aramides albiventris"
+   ],
+   "resumen": {
+    "es": "La forma de México y América Central pasa a ser otra especie, *Aramides albiventris*. Esta conserva el nombre.",
+    "en": "The form of Mexico and Central America becomes another species, *Aramides albiventris*. This one keeps its name.",
+    "pt": "A forma do México e da América Central passa a ser outra espécie, *Aramides albiventris*. Esta conserva o nome."
+   },
+   "detalle": {
+    "es": "Clements siguió al NACC, que lo adoptó en 2016. El SACC lo aprobó el 29 de octubre de 2018.",
+    "en": "Clements followed NACC, which adopted it in 2016. SACC approved it on 29 October 2018.",
+    "pt": "O Clements seguiu o NACC, que o adotou em 2016. O SACC o aprovou em 29 de outubro de 2018."
+   },
+   "motivo": {
+    "es": "Las voces son distintas y el plumaje también, aunque menos. Una reemplaza a la otra de golpe.",
+    "en": "Their voices are different and so is their plumage, though less so. One replaces the other abruptly.",
+    "pt": "As vozes são diferentes e a plumagem também, embora menos. Uma substitui a outra de forma brusca."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Clements, correcciones de agosto de 2016",
+      "en": "Clements, corrections of August 2016",
+      "pt": "Clements, correções de agosto de 2016"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/overview-august-2016/updates-corrections-august-2016/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista de propuestas con su resultado",
+      "en": "SACC, list of proposals with their outcome",
+      "pt": "SACC, lista de propostas com seu resultado"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+     "v": true
+    },
+    {
+     "t": "Marcondes & Silveira 2015, ZooKeys 500: 111-140",
+     "v": true,
+     "u": "https://zookeys.pensoft.net/article/5182/"
+    }
+   ]
+  }
+ ]
+}

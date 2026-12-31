@@ -1,0 +1,105 @@
+{
+ "slug": "leucochloris-albicollis",
+ "nombre": "Leucochloris albicollis",
+ "comunes": {
+  "en": "White-throated Hummingbird",
+  "es": "Colibrí gargantilla",
+  "es_AR": "Picaflor Garganta Blanca",
+  "es_BO": "Picaflor de Garganta Blanca",
+  "es_CL": "Picaflor de garganta blanca",
+  "es_EC": "Picaflor de Garganta Blanca",
+  "es_ES": "Colibrí gargantilla",
+  "es_MX": "Colibrí gargantilla",
+  "es_PE": "Picaflor de Garganta Blanca",
+  "es_PY": "Picaflor garganta blanca",
+  "es_UY": "Picaflor Garganta Blanca",
+  "pt_BR": "beija-flor-de-papo-branco",
+  "pt_PT": "Beija-flor-de-papo-branco",
+  "fr": "Colibri à gorge blanche",
+  "de": "Weißkehlkolibri"
+ },
+ "familia": "Trochilidae",
+ "imagen": "leucochloris-albicollis.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Leucochloris albicollis"
+ ],
+ "cambios": [
+  {
+   "anio": "1818",
+   "tipo": "original",
+   "nombre": "Trochilus albicollis",
+   "carril": "Leucochloris albicollis",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Louis Jean Pierre Vieillot",
+   "decision": "1818",
+   "resumen": {
+    "es": "Vieillot le pone nombre científico. El ave venía de San Pablo, Brasil.",
+    "en": "Vieillot gives it its scientific name. The bird came from São Paulo, Brazil.",
+    "pt": "Vieillot lhe dá nome científico. A ave vinha de São Paulo, Brasil."
+   },
+   "detalle": {
+    "es": "Se publicó como *Trochilus albicollis*. El lugar de origen es el que da AviList. Vieillot la llama en francés «picaflor de garganta blanca» y describe ese color como blanco de nieve.",
+    "en": "It was published as *Trochilus albicollis*. The place of origin is the one given by AviList. Vieillot calls it in French “white-throated hummingbird” and describes that color as snow white.",
+    "pt": "Foi publicado como *Trochilus albicollis*. O lugar de origem é o dado pela AviList. Vieillot a chama em francês de “beija-flor de garganta branca” e descreve essa cor como branco de neve."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Vieillot 1818, Nouveau dictionnaire d'histoire naturelle, t. 23, p. 426",
+     "u": "https://archive.org/details/b33488022_0023/page/n437/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1854",
+   "tipo": "genero",
+   "nombre": "Leucochloris albicollis",
+   "carril": "Leucochloris albicollis",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Ludwig Reichenbach",
+   "decision": "1854",
+   "resumen": {
+    "es": "Reichenbach la pone en *Leucochloris*, el género que tiene hoy.",
+    "en": "Reichenbach places it in *Leucochloris*, the genus it has today.",
+    "pt": "Reichenbach a coloca em *Leucochloris*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos. Reichenbach creó *Leucochloris* ese año para esta especie.",
+    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked. Reichenbach created *Leucochloris* that year for this species.",
+    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos. Reichenbach criou *Leucochloris* nesse ano para esta espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Leucochloris albicollis",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Leucochloris albicollis",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Leucochloris albicollis"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,360 @@
+{
+ "slug": "zenaida-auriculata",
+ "nombre": "Zenaida auriculata",
+ "otrosNombres": [
+  "Peristera chrysauchenia",
+  "Columba maculata",
+  "Columba meridionalis",
+  "Zenaida virgata"
+ ],
+ "comunes": {
+  "en": "Eared Dove",
+  "es": "Zenaida torcaza",
+  "es_AR": "Torcaza",
+  "es_BO": "Torcaza (Totaqui)",
+  "es_CL": "Tórtola",
+  "es_CR": "Paloma Torcaza",
+  "es_EC": "Tórtola Orejuda",
+  "es_ES": "Zenaida torcaza",
+  "es_MX": "Zenaida torcaza",
+  "es_PA": "Tórtola Sabanera",
+  "es_PE": "Tórtola Orejuda",
+  "es_PY": "Torcaza",
+  "es_UY": "Torcaza",
+  "es_VE": "Paloma Sabanera",
+  "pt_BR": "avoante",
+  "pt_PT": "Rola-de-bando",
+  "fr": "Tourterelle oreillarde",
+  "de": "Ohrflecktaube"
+ },
+ "familia": "Columbidae",
+ "imagen": "zenaida-auriculata.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Zenaida",
+  "Z. maculata",
+  "Zenaidura",
+  "Peristera"
+ ],
+ "cambios": [
+  {
+   "anio": "1847",
+   "tipo": "original",
+   "nombre": "Peristera auriculata",
+   "carril": "Peristera",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Marc Athanase Parfait Œillet des Murs",
+   "decision": "1847",
+   "resumen": {
+    "es": "Des Murs la describe con aves de Chile, en la historia natural de Claudio Gay. El nombre alude a la mancha negra junto al oído.",
+    "en": "Des Murs describes it from birds from Chile, in Claudio Gay's natural history. The name refers to the black spot by the ear.",
+    "pt": "Des Murs a descreve com aves do Chile, na história natural de Claudio Gay. O nome alude à mancha preta junto ao ouvido."
+   },
+   "detalle": {
+    "es": "Ya tenía otros nombres, que no valen porque eran de otras palomas: Vieillot la había llamado *Columba maculata* en 1818, y King, *Columba meridionalis* en 1828.",
+    "en": "It already had other names, which are not valid because they belonged to other pigeons: Vieillot had called it *Columba maculata* in 1818, and King *Columba meridionalis* in 1828.",
+    "pt": "Já tinha outros nomes, que não valem porque eram de outras pombas: Vieillot a havia chamado de *Columba maculata* em 1818, e King, de *Columba meridionalis* em 1828."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 483-485",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 483-485",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 483-485"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 85",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 384",
+     "u": "https://archive.org/details/catalogueofbirds21brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Des Murs, en Gay 1847, Historia física y política de Chile, Zoología, vol. 1, p. 381",
+     "v": true,
+     "u": "https://archive.org/details/gri_33125013852781/page/n386/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "1855",
+   "tipo": "genero",
+   "nombre": "Zenaida auriculata",
+   "carril": "Zenaida",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1855",
+   "resumen": {
+    "es": "Bonaparte la pone en *Zenaida*, el mismo género que tiene hoy.",
+    "en": "Bonaparte places it in *Zenaida*, the same genus as today.",
+    "pt": "Bonaparte a põe em *Zenaida*, o mesmo gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Usó *auriculata* solo para las aves de Chile. Salvadori lo mantuvo en 1893 y contó como la misma especie a las de la Argentina y Brasil.",
+    "en": "He used *auriculata* only for the birds of Chile. Salvadori kept it in 1893 and counted those of Argentina and Brazil as the same species.",
+    "pt": "Usou *auriculata* só para as aves do Chile. Salvadori o manteve em 1893 e contou como a mesma espécie as da Argentina e do Brasil."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Bonaparte no explica por qué la pone en ese género.",
+    "en": "Bonaparte does not explain why he places it in that genus.",
+    "pt": "Bonaparte não explica por que a põe nesse gênero."
+   },
+   "docs": [
+    {
+     "t": "Bonaparte 1855, Comptes rendus de l'Académie des sciences 40, p. 96-97",
+     "u": "https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1855-01-15_40_3",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 384-386",
+     "u": "https://archive.org/details/catalogueofbirds21brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 483",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 483",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 483"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1855",
+   "tipo": "sinonimo",
+   "nombre": "Zenaida maculata",
+   "carril": "Z. maculata",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1855",
+   "resumen": {
+    "es": "En el mismo trabajo, Bonaparte llama *maculata* a las aves del Paraguay y Brasil. El nombre se usó también en la Argentina.",
+    "en": "In the same paper, Bonaparte calls the birds of Paraguay and Brazil *maculata*. The name was also used in Argentina.",
+    "pt": "No mesmo trabalho, Bonaparte chama de *maculata* as aves do Paraguai e do Brasil. O nome também foi usado na Argentina."
+   },
+   "detalle": {
+    "es": "Era el nombre que Vieillot había dado en 1818 a una paloma de Azara. No se puede usar, porque Gmelin ya tenía una *Columba maculata*. Hermann Burmeister lo usó para las aves argentinas desde 1860.",
+    "en": "It was the name Vieillot had given in 1818 to one of Azara's pigeons. It cannot be used, because Gmelin already had a *Columba maculata*. Hermann Burmeister used it for Argentine birds from 1860.",
+    "pt": "Era o nome que Vieillot havia dado em 1818 a uma pomba de Azara. Não pode ser usado, porque Gmelin já tinha uma *Columba maculata*. Hermann Burmeister o usou para as aves argentinas desde 1860."
+   },
+   "motivo": {
+    "es": "La consideraba una especie chica, distinta de la de Chile, y quiso devolverle el nombre antiguo de Vieillot.",
+    "en": "He considered it a small species, different from the Chilean one, and wanted to restore Vieillot's old name.",
+    "pt": "Considerava-a uma espécie pequena, distinta da do Chile, e quis devolver-lhe o nome antigo de Vieillot."
+   },
+   "docs": [
+    {
+     "t": "Bonaparte 1855, Comptes rendus de l'Académie des sciences 40, p. 97",
+     "u": "https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1855-01-15_40_3",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 485-486",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 485-486",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 485-486"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 85",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1933",
+   "tipo": "lump",
+   "nombre": "Zenaida auriculata",
+   "carril": "Zenaida",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Elsie Naumburg",
+   "decision": "1933",
+   "hermanas": [
+    "Zenaida ruficauda"
+   ],
+   "resumen": {
+    "es": "Naumburg le une *ruficauda*, la torcaza de los Andes de Colombia y Venezuela.",
+    "en": "Naumburg merges with it *ruficauda*, the dove of the Andes of Colombia and Venezuela.",
+    "pt": "Naumburg lhe une *ruficauda*, a pomba dos Andes da Colômbia e da Venezuela."
+   },
+   "detalle": {
+    "es": "Peters la siguió en 1934 y en su lista mundial de 1937. Olivério Pinto todavía las contaba aparte en 1938. Según el SACC, todas las clasificaciones posteriores las mantuvieron unidas.",
+    "en": "Peters followed her in 1934 and in his 1937 world list. Olivério Pinto still counted them separately in 1938. According to the SACC, all later classifications kept them together.",
+    "pt": "Peters a seguiu em 1934 e em sua lista mundial de 1937. Olivério Pinto ainda as contava à parte em 1938. Segundo o SACC, todas as classificações posteriores as mantiveram unidas."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el trabajo de Naumburg.",
+    "en": "We have not opened Naumburg's paper.",
+    "pt": "Não abrimos o trabalho de Naumburg."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 494-495",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 494-495",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 494-495"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 86",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre las palomas",
+      "en": "SACC, baseline list, part 2, notes on the pigeons and doves",
+      "pt": "SACC, lista base, parte 2, notas sobre as pombas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Naumburg 1933, American Museum Novitates 630, p. 13",
+      "en": "Naumburg 1933, American Museum Novitates 630, p. 13",
+      "pt": "Naumburg 1933, American Museum Novitates 630, p. 13"
+     },
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1934",
+   "tipo": "genero",
+   "nombre": "Zenaidura auriculata",
+   "carril": "Zenaidura",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1934",
+   "resumen": {
+    "es": "Peters la pasa a *Zenaidura*, con la huilota de América del Norte.",
+    "en": "Peters moves it to *Zenaidura*, with the Mourning Dove of North America.",
+    "pt": "Peters a passa a *Zenaidura*, com a pomba-carpideira da América do Norte."
+   },
+   "detalle": {
+    "es": "Lo usaron su lista mundial de 1937 y Hellmayr y Conover en 1942.",
+    "en": "It was used in his 1937 world list and by Hellmayr and Conover in 1942.",
+    "pt": "Foi usado em sua lista mundial de 1937 e por Hellmayr e Conover em 1942."
+   },
+   "motivo": {
+    "es": "Peters vio que tiene catorce plumas en la cola, como la huilota, y que se le parece en el color y las proporciones. Las otras *Zenaida* tienen doce.",
+    "en": "Peters saw that it has fourteen tail feathers, like the Mourning Dove, and resembles it in colour and proportions. The other *Zenaida* have twelve.",
+    "pt": "Peters viu que tem catorze penas na cauda, como a rola-carpideira, e que se parece com ela na cor e nas proporções. As outras *Zenaida* têm doze."
+   },
+   "docs": [
+    {
+     "t": "Goodwin 1958, The Auk 75, p. 330-334",
+     "u": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=17574&context=auk",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 83-86",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 476, 480-487",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 476, 480-487",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 476, 480-487"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Peters 1934, The Condor 36, p. 213-215",
+     "v": true,
+     "u": "https://archive.org/details/sim_condor_september-october-1934_36_5/page/n33/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "1958",
+   "tipo": "genero",
+   "nombre": "Zenaida auriculata",
+   "carril": "Zenaida",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Derek Goodwin",
+   "decision": {
+    "es": "Julio de 1958",
+    "en": "July 1958",
+    "pt": "Julho de 1958"
+   },
+   "resumen": {
+    "es": "Goodwin reúne todas estas palomas en *Zenaida*. Es el nombre que tiene hoy.",
+    "en": "Goodwin brings all these doves together in *Zenaida*. It is the name used today.",
+    "pt": "Goodwin reúne todas essas pombas em *Zenaida*. É o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "La American Ornithologists' Union unió los dos géneros en 1973. Los estudios de ADN que cita el SACC lo confirman: si se usara *Zenaidura*, las demás *Zenaida* no formarían un grupo propio.",
+    "en": "The American Ornithologists' Union joined the two genera in 1973. The DNA studies cited by the SACC confirm it: if *Zenaidura* were used, the other *Zenaida* would not form a group of their own.",
+    "pt": "A American Ornithologists' Union uniu os dois gêneros em 1973. Os estudos de DNA citados pelo SACC o confirmam: se *Zenaidura* fosse usado, as demais *Zenaida* não formariam um grupo próprio."
+   },
+   "motivo": {
+    "es": "El número de plumas de la cola no le parecía razón suficiente para separarlas. Pesaba más el dibujo del plumaje: la banda de la cara y las marcas del cuello, las alas y la cola.",
+    "en": "He did not consider the number of tail feathers reason enough to separate them. The plumage pattern weighed more: the band on the face and the marks on the neck, wings and tail.",
+    "pt": "O número de penas da cauda não lhe parecia razão suficiente para separá-las. Pesava mais o desenho da plumagem: a faixa da face e as marcas do pescoço, das asas e da cauda."
+   },
+   "docs": [
+    {
+     "t": "Goodwin 1958, The Auk 75, p. 330-334",
+     "u": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=17574&context=auk",
+     "v": true
+    },
+    {
+     "t": "American Ornithologists' Union 1973, The Auk 90, p. 411-419",
+     "u": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=19460&context=auk",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre las palomas",
+      "en": "SACC, baseline list, part 2, notes on the pigeons and doves",
+      "pt": "SACC, lista base, parte 2, notas sobre as pombas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

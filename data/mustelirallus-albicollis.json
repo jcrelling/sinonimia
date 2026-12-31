@@ -1,0 +1,242 @@
+{
+ "slug": "mustelirallus-albicollis",
+ "nombre": "Mustelirallus albicollis",
+ "comunes": {
+  "en": "Ash-throated Crake",
+  "es": "Polluela turura",
+  "es_AR": "Burrito Grande",
+  "es_BO": "Gallienta Garganta Ceniza",
+  "es_EC": "Polluela Piquiceniza",
+  "es_ES": "Polluela turura",
+  "es_MX": "Polluela turura",
+  "es_PE": "Gallineta de Garganta Ceniza",
+  "es_PY": "Burrito grande",
+  "es_UY": "Burrito Grande",
+  "es_VE": "Turura Gargantiblanca",
+  "pt_BR": "sanã-carijó",
+  "pt_PT": "Sanã-carijó",
+  "fr": "Râle plombé",
+  "de": "Weißkehl-Sumpfhuhn"
+ },
+ "familia": "Rallidae",
+ "imagen": "mustelirallus-albicollis.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Mustelirallus albicollis"
+ ],
+ "cambios": [
+  {
+   "anio": "1819",
+   "tipo": "original",
+   "nombre": "Rallus albicollis",
+   "carril": "Mustelirallus albicollis",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Louis Jean Pierre Vieillot",
+   "decision": "1819",
+   "resumen": {
+    "es": "Vieillot le pone nombre científico. El ave venía de Paraguay.",
+    "en": "Vieillot gives it its scientific name. The bird came from Paraguay.",
+    "pt": "Vieillot lhe dá nome científico. A ave vinha do Paraguai."
+   },
+   "detalle": {
+    "es": "Se publicó como *Rallus albicollis*. El lugar de origen es el que da AviList. Vieillot la tomó de Azara, que la había descrito en Paraguay.",
+    "en": "It was published as *Rallus albicollis*. The place of origin is the one given by AviList. Vieillot took it from Azara, who had described it from Paraguay.",
+    "pt": "Foi publicado como *Rallus albicollis*. O lugar de origem é o dado pela AviList. Vieillot a tomou de Azara, que a havia descrito no Paraguai."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Vieillot 1819, Nouveau dictionnaire d'histoire naturelle, t. 28, p. 561",
+     "u": "https://archive.org/details/b33488022_0028/page/n592/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1846",
+   "tipo": "genero",
+   "nombre": "Ortygometra albicollis",
+   "carril": "Mustelirallus albicollis",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "George Robert Gray",
+   "decision": "1846",
+   "resumen": {
+    "es": "Gray la pone en *Ortygometra*.",
+    "en": "Gray places it in *Ortygometra*.",
+    "pt": "Gray a coloca em *Ortygometra*."
+   },
+   "detalle": {
+    "es": "Sharpe (1894) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Sharpe (1894) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Sharpe (1894) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entrada Porzana albicollis",
+      "en": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entry Porzana albicollis",
+      "pt": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, verbete Porzana albicollis"
+     },
+     "u": "https://archive.org/details/catalogueofbirds23brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1856",
+   "tipo": "genero",
+   "nombre": "Mustelirallus albicollis",
+   "carril": "Mustelirallus albicollis",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1856",
+   "resumen": {
+    "es": "Bonaparte la pone en *Mustelirallus*.",
+    "en": "Bonaparte places it in *Mustelirallus*.",
+    "pt": "Bonaparte a coloca em *Mustelirallus*."
+   },
+   "detalle": {
+    "es": "Sharpe (1894) registra este uso. Puede haber usos anteriores que no revisamos. Bonaparte creó *Mustelirallus* ese año para esta especie.",
+    "en": "Sharpe (1894) lists this use. There may be earlier uses that we have not checked. Bonaparte created *Mustelirallus* that year for this species.",
+    "pt": "Sharpe (1894) registra este uso. Pode haver usos anteriores que não verificamos. Bonaparte criou *Mustelirallus* nesse ano para esta espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entrada Porzana albicollis",
+      "en": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entry Porzana albicollis",
+      "pt": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, verbete Porzana albicollis"
+     },
+     "u": "https://archive.org/details/catalogueofbirds23brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1865",
+   "tipo": "genero",
+   "nombre": "Porzana albicollis",
+   "carril": "Mustelirallus albicollis",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Hermann Schlegel",
+   "decision": "1865",
+   "resumen": {
+    "es": "Schlegel la pone en *Porzana*.",
+    "en": "Schlegel places it in *Porzana*.",
+    "pt": "Schlegel a coloca em *Porzana*."
+   },
+   "detalle": {
+    "es": "Sharpe (1894) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Sharpe (1894) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Sharpe (1894) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entrada Porzana albicollis",
+      "en": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entry Porzana albicollis",
+      "pt": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, verbete Porzana albicollis"
+     },
+     "u": "https://archive.org/details/catalogueofbirds23brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2015",
+   "tipo": "genero",
+   "nombre": "Mustelirallus albicollis",
+   "carril": "Mustelirallus albicollis",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "SACC",
+   "decision": {
+    "es": "20 de enero de 2015",
+    "en": "20 January 2015",
+    "pt": "20 de janeiro de 2015"
+   },
+   "entrada": {
+    "es": "eBird/Clements v2015, agosto de 2015",
+    "en": "eBird/Clements v2015, August 2015",
+    "pt": "eBird/Clements v2015, agosto de 2015"
+   },
+   "resumen": {
+    "es": "El comité sudamericano la devuelve a *Mustelirallus*, el género que tiene hoy.",
+    "en": "The South American committee returns it to *Mustelirallus*, its genus today.",
+    "pt": "O comitê sul-americano a devolve a *Mustelirallus*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Es la propuesta 650 del SACC. Clements la cita.",
+    "en": "This is SACC proposal 650. Clements cites it.",
+    "pt": "É a proposta 650 do SACC. O Clements a cita."
+   },
+   "motivo": {
+    "es": "El ADN la separa de *Porzana*. También es distinta su voz, un dúo.",
+    "en": "DNA separates it from *Porzana*. Its voice, a duet, is also different.",
+    "pt": "O DNA a separa de *Porzana*. Sua voz, um dueto, também é diferente."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 650",
+      "en": "SACC, proposal 650",
+      "pt": "SACC, proposta 650"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop650.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista de propuestas con su resultado",
+      "en": "SACC, list of proposals with their outcome",
+      "pt": "SACC, lista de propostas com seu resultado"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de agosto de 2015",
+      "en": "Clements, corrections of August 2015",
+      "pt": "Clements, correções de agosto de 2015"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/overview-august-2015/2015-updates-corrections/",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

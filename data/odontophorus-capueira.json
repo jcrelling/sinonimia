@@ -23,8 +23,7 @@
  },
  "familia": "Odontophoridae",
  "imagen": "odontophorus-capueira.webp",
- "aprobada": true,
- "revisada": "2026-12-30",
+ "aprobada": false,
  "vigencia": "v2026",
  "carriles": [
   "O. capueira",
@@ -91,7 +90,7 @@
    "carril": "Ortyx",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "William Jardine & Prideaux John Selby",
    "decision": "1828",
    "resumen": {
@@ -106,9 +105,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la obra de Jardine y Selby.",
-    "en": "We have not opened Jardine and Selby's work.",
-    "pt": "Não abrimos a obra de Jardine e Selby."
+    "es": "Jardine y Selby 1828 describe el ave con ese nombre y no explica por qué lo eligió.",
+    "en": "Jardine & Selby 1828 describes the bird under that name and does not explain why it was chosen.",
+    "pt": "Jardine & Selby 1828 descreve a ave com esse nome e não explica por que o escolheu."
    },
    "docs": [
     {
@@ -127,7 +126,8 @@
     },
     {
      "t": "Jardine & Selby 1828, Illustrations of Ornithology, vol. 1, lám. 38",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/illustrationsofo01jard/page/n255/mode/1up"
     },
     {
      "t": "Gray 1844, List of the specimens of birds in the British Museum, parte 3, p. 43",
@@ -141,7 +141,7 @@
    "nombre": "Odontophorus dentatus",
    "carril": "O. dentatus",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "John Gould",
    "decision": "1846",
    "resumen": {
@@ -156,9 +156,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la monografía de Gould.",
-    "en": "We have not opened Gould's monograph.",
-    "pt": "Não abrimos a monografia de Gould."
+    "es": "Gould 1846 usa ese nombre sin explicar el cambio.",
+    "en": "Gould 1846 uses that name without explaining the change.",
+    "pt": "Gould 1846 usa esse nome sem explicar a mudança."
    },
    "docs": [
     {
@@ -182,7 +182,8 @@
     },
     {
      "t": "Gould 1846, A Monograph of the Odontophorinae, parte 2, lám. 26",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/monographodonto00goul/page/n132/mode/1up"
     }
    ]
   },
@@ -238,7 +239,7 @@
    "nombre": "Odontophorus capueira",
    "carril": "O. capueira",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Charles Hellmayr",
    "decision": "1929",
    "hermanas": [
@@ -254,11 +255,10 @@
     "en": "Charles Cory had called it *Odontophorus plumbeicollis* in 1915, from a single specimen in poor condition. In 1942 Hellmayr and Conover found it very similar to the southern bird and asked for more material to confirm whether it was valid as a subspecies. AviList recognizes no subspecies.",
     "pt": "Charles Cory o havia chamado de *Odontophorus plumbeicollis* em 1915, com um só exemplar em mau estado. Em 1942, Hellmayr e Conover o acharam muito parecido com o do sul e pediram mais material para confirmar se valia como subespécie. A AviList não reconhece subespécies."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos el trabajo de Hellmayr de 1929.",
-    "en": "We have not opened Hellmayr's 1929 paper.",
-    "pt": "Não abrimos o trabalho de Hellmayr de 1929."
+   "motivo": {
+    "es": "Hellmayr comparó el único ejemplar de *plumbeicollis* con catorce *capueira* y encontró diferencias mínimas. Lo veía, como mucho, como una subespecie poco marcada, y pidió más material para confirmarla.",
+    "en": "Hellmayr compared the only specimen of *plumbeicollis* with fourteen *capueira* and found very slight differences. He saw it as a poorly marked subspecies at best, and asked for more material to confirm it.",
+    "pt": "Hellmayr comparou o único exemplar de *plumbeicollis* com catorze *capueira* e encontrou diferenças mínimas. Via-o, no máximo, como uma subespécie pouco marcada, e pediu mais material para confirmá-la."
    },
    "docs": [
     {
@@ -285,8 +285,9 @@
      "v": true
     },
     {
-     "t": "Hellmayr 1929, Field Museum of Natural History, Zoological Series 12, p. 474",
-     "v": false
+     "t": "Hellmayr 1929, Field Museum of Natural History, Zoological Series 12, p. 474-475",
+     "v": true,
+     "u": "https://archive.org/details/contributiontoor1218hell/page/n247/mode/1up"
     }
    ]
   }

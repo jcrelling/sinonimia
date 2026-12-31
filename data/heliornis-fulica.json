@@ -1,0 +1,145 @@
+{
+ "slug": "heliornis-fulica",
+ "nombre": "Heliornis fulica",
+ "comunes": {
+  "en": "Sungrebe",
+  "es": "Avesol americano",
+  "es_AR": "Ipequí",
+  "es_BO": "Ave del Sol",
+  "es_CR": "Pato Cantil",
+  "es_EC": "Ave Sol",
+  "es_ES": "Avesol americano",
+  "es_HN": "Patito Sol",
+  "es_MX": "Pájaro Cantil",
+  "es_PA": "Zambullidor Sol",
+  "es_PE": "Ave de Sol Americana",
+  "es_PY": "Ipequí",
+  "es_UY": "Ipequí",
+  "es_VE": "Zambullidor del Sol",
+  "pt_BR": "picaparra",
+  "pt_PT": "Picaparra",
+  "fr": "Grébifoulque d'Amérique",
+  "de": "Zwergbinsenralle"
+ },
+ "familia": "Heliornithidae",
+ "imagen": "heliornis-fulica.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Heliornis fulica"
+ ],
+ "cambios": [
+  {
+   "anio": "1783",
+   "tipo": "original",
+   "nombre": "Colymbus fulica",
+   "carril": "Heliornis fulica",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Pieter Boddaert",
+   "decision": "1783",
+   "resumen": {
+    "es": "Boddaert le pone nombre científico. El ave venía de Cayena.",
+    "en": "Boddaert gives it its scientific name. The bird came from Cayenne.",
+    "pt": "Boddaert lhe dá nome científico. A ave vinha de Caiena."
+   },
+   "detalle": {
+    "es": "Se publicó como *Colymbus fulica*. El lugar de origen es el que da AviList. Boddaert no la describe: le pone nombre al ave de la lámina 893 de Buffon y Daubenton.",
+    "en": "It was published as *Colymbus fulica*. The place of origin is the one given by AviList. Boddaert does not describe it: he names the bird in plate 893 of Buffon and Daubenton.",
+    "pt": "Foi publicado como *Colymbus fulica*. O lugar de origem é o dado pela AviList. Boddaert não a descreve: dá nome à ave da prancha 893 de Buffon e Daubenton."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Boddaert 1783, Table des planches enluminéez, lám. 893",
+     "u": "https://archive.org/details/tabledesplanches00bodd/page/n75/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1791",
+   "tipo": "genero",
+   "nombre": "Heliornis fulicarius",
+   "carril": "Heliornis fulica",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Pierre Joseph Bonnaterre",
+   "decision": "1791",
+   "resumen": {
+    "es": "Bonnaterre la pone en *Heliornis*, el género que tiene hoy.",
+    "en": "Bonnaterre places it in *Heliornis*, the genus it has today.",
+    "pt": "Bonnaterre a coloca em *Heliornis*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Hellmayr y Conover (1942) registran este uso. Puede haber usos anteriores que no revisamos. Bonnaterre creó *Heliornis* ese año para esta ave.",
+    "en": "Hellmayr and Conover (1942) list this use. There may be earlier uses that we have not checked. Bonnaterre created *Heliornis* that year for this bird.",
+    "pt": "Hellmayr e Conover (1942) registram este uso. Pode haver usos anteriores que não verificamos. Bonnaterre criou *Heliornis* nesse ano para esta ave."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Heliornis fulica",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, entry Heliornis fulica",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, verbete Heliornis fulica"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1859",
+   "tipo": "sinonimo",
+   "nombre": "Heliornis fulica",
+   "carril": "Heliornis fulica",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Philip Lutley Sclater & Osbert Salvin",
+   "decision": "1859",
+   "resumen": {
+    "es": "Sclater y Salvin vuelven a un nombre más antiguo: *Heliornis fulica*.",
+    "en": "Sclater and Salvin return to an older name: *Heliornis fulica*.",
+    "pt": "Sclater e Salvin voltam a um nome mais antigo: *Heliornis fulica*."
+   },
+   "detalle": {
+    "es": "Hellmayr y Conover (1942) lo ponen entre los nombres de esta especie.",
+    "en": "Hellmayr and Conover (1942) place it among the names of this species.",
+    "pt": "Hellmayr e Conover (1942) o põem entre os nomes desta espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Heliornis fulica",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, entry Heliornis fulica",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, verbete Heliornis fulica"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "slug": "thalurania-glaucopis",
+ "nombre": "Thalurania glaucopis",
+ "comunes": {
+  "en": "Violet-capped Woodnymph",
+  "es": "Zafiro capirotado",
+  "es_AR": "Picaflor Corona Violácea",
+  "es_BO": "Picaflor Corona Violácea",
+  "es_EC": "Picaflor Corona Violácea",
+  "es_ES": "Zafiro capirotado",
+  "es_MX": "Zafiro capirotado",
+  "es_PY": "Picaflor corona violácea",
+  "es_UY": "Picaflor Corona Violácea",
+  "pt_BR": "beija-flor-de-fronte-violeta",
+  "pt_PT": "Beija-flor-de-testa-violeta",
+  "fr": "Dryade glaucope",
+  "de": "Blaukronennymphe"
+ },
+ "familia": "Trochilidae",
+ "imagen": "thalurania-glaucopis.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Thalurania glaucopis"
+ ],
+ "cambios": [
+  {
+   "anio": "1788",
+   "tipo": "original",
+   "nombre": "Trochilus glaucopis",
+   "carril": "Thalurania glaucopis",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Johann Friedrich Gmelin",
+   "decision": "1788",
+   "resumen": {
+    "es": "Gmelin le pone nombre científico. El ave venía de Brasil.",
+    "en": "Gmelin gives it its scientific name. The bird came from Brazil.",
+    "pt": "Gmelin lhe dá nome científico. A ave vinha do Brasil."
+   },
+   "detalle": {
+    "es": "Se publicó como *Trochilus glaucopis*. El lugar de origen es el que da AviList. Gmelin remite a descripciones anteriores, de Brisson y Latham.",
+    "en": "It was published as *Trochilus glaucopis*. The place of origin is the one given by AviList. Gmelin refers to earlier descriptions, by Brisson and Latham.",
+    "pt": "Foi publicado como *Trochilus glaucopis*. O lugar de origem é o dado pela AviList. Gmelin remete a descrições anteriores, de Brisson e Latham."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Gmelin 1788, Systema Naturae, 13.ª ed., vol. 1, p. 497",
+     "u": "https://archive.org/details/carolilinnesyst1linn/page/n512/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1850",
+   "tipo": "genero",
+   "nombre": "Thalurania glaucopis",
+   "carril": "Thalurania glaucopis",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1850",
+   "resumen": {
+    "es": "Bonaparte la pone en *Thalurania*, el género que tiene hoy.",
+    "en": "Bonaparte places it in *Thalurania*, the genus it has today.",
+    "pt": "Bonaparte a coloca em *Thalurania*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos. Gould había creado *Thalurania* en 1848.",
+    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked. Gould had created *Thalurania* in 1848.",
+    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos. Gould havia criado *Thalurania* em 1848."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Thalurania glaucopis",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Thalurania glaucopis",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Thalurania glaucopis"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

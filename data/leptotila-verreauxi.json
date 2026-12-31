@@ -1,0 +1,209 @@
+{
+ "slug": "leptotila-verreauxi",
+ "nombre": "Leptotila verreauxi",
+ "otrosNombres": [
+  "Homoptila decipiens",
+  "Leptoptila ochroptera",
+  "Leptoptila chalcauchenia",
+  "Engyptila chalcauchenia"
+ ],
+ "comunes": {
+  "en": "White-tipped Dove",
+  "es": "Paloma montaraz común",
+  "es_AR": "Yerutí Gris",
+  "es_BO": "Paloma Punta Blanca",
+  "es_CR": "Paloma Coliblanca",
+  "es_EC": "Paloma Apical",
+  "es_ES": "Paloma montaraz común",
+  "es_HN": "Paloma Barranquera",
+  "es_MX": "Paloma Arroyera",
+  "es_PA": "Paloma Rabiblanca",
+  "es_PE": "Paloma de Puntas Blancas",
+  "es_PY": "Yerutí común",
+  "es_UY": "Paloma Montaraz Común",
+  "es_VE": "Paloma Turca",
+  "pt_BR": "juriti-pupu",
+  "pt_PT": "Juriti-pupu",
+  "fr": "Colombe de Verreaux",
+  "de": "Blauringtaube"
+ },
+ "familia": "Columbidae",
+ "imagen": "leptotila-verreauxi.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "L. verreauxi",
+  "L. chlorauchenia"
+ ],
+ "cambios": [
+  {
+   "anio": "1855",
+   "tipo": "original",
+   "nombre": "Leptoptila verreauxi",
+   "carril": "L. verreauxi",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1855",
+   "resumen": {
+    "es": "Bonaparte la nombra con aves de Colombia.",
+    "en": "Bonaparte names it from birds from Colombia.",
+    "pt": "Bonaparte a nomeia com aves da Colômbia."
+   },
+   "detalle": {
+    "es": "Apenas la comparó con la paloma de Jamaica, *jamaicensis*. La descripción completa salió dos años después. Escribió el género *Leptoptila*, como lo había corregido Gray, y no *Leptotila*, como lo publicó Swainson en 1837.",
+    "en": "He only compared it with the dove of Jamaica, *jamaicensis*. The full description appeared two years later. He spelled the genus *Leptoptila*, as Gray had amended it, not *Leptotila*, as Swainson published it in 1837.",
+    "pt": "Apenas a comparou com a pomba da Jamaica, *jamaicensis*. A descrição completa saiu dois anos depois. Escreveu o gênero *Leptoptila*, como Gray o havia corrigido, e não *Leptotila*, como Swainson o publicou em 1837."
+   },
+   "motivo": {
+    "es": "Tiene el tamaño de la paloma de Jamaica, pero es mucho más pálida.",
+    "en": "It is the size of the Jamaican dove, but much paler.",
+    "pt": "Tem o tamanho da pomba da Jamaica, mas é muito mais pálida."
+   },
+   "docs": [
+    {
+     "t": "Bonaparte 1855, Comptes rendus de l'Académie des sciences 40, p. 99",
+     "u": "https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1855-01-15_40_3",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 564, 575",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 564, 575",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 564, 575"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1870",
+   "tipo": "sinonimo",
+   "nombre": "Leptoptila chlorauchenia",
+   "carril": "L. chlorauchenia",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Enrico Giglioli & Tommaso Salvadori",
+   "decision": "1870",
+   "resumen": {
+    "es": "Giglioli y Salvadori describen como otra especie a las aves del Uruguay. Hoy es la subespecie de la Argentina.",
+    "en": "Giglioli and Salvadori describe the birds of Uruguay as another species. Today it is the subspecies of Argentina.",
+    "pt": "Giglioli e Salvadori descrevem como outra espécie as aves do Uruguai. Hoje é a subespécie da Argentina."
+   },
+   "detalle": {
+    "es": "Las aves del sur del continente recibieron varios nombres: Sclater y Salvin las llamaron *chalcauchenia* ese mismo año, Pelzeln usó *ochroptera* sin describirla y Salvadori publicó *Homoptila decipiens*, de Brasil, en 1871. Hellmayr y Conover ponían a las del norte argentino en *decipiens*; AviList las pone en *chlorauchenia*.",
+    "en": "The birds of the south of the continent received several names: Sclater and Salvin called them *chalcauchenia* that same year, Pelzeln used *ochroptera* without describing it, and Salvadori published *Homoptila decipiens*, from Brazil, in 1871. Hellmayr and Conover placed those of northern Argentina in *decipiens*; AviList places them in *chlorauchenia*.",
+    "pt": "As aves do sul do continente receberam vários nomes: Sclater e Salvin as chamaram de *chalcauchenia* no mesmo ano, Pelzeln usou *ochroptera* sem descrevê-la e Salvadori publicou *Homoptila decipiens*, do Brasil, em 1871. Hellmayr e Conover punham as do norte argentino em *decipiens*; a AviList as põe em *chlorauchenia*."
+   },
+   "motivo": {
+    "es": "Giglioli y Salvadori la vieron muy parecida a *rufaxilla*, pero lo bastante distinta como para considerarla otra especie.",
+    "en": "Giglioli & Salvadori found it very similar to *rufaxilla*, but different enough to be considered another species.",
+    "pt": "Giglioli & Salvadori a acharam muito parecida com *rufaxilla*, mas diferente o bastante para ser considerada outra espécie."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 580-584",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 580-584",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 580-584"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 124",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Giglioli & Salvadori 1870, Atti della Reale Accademia delle Scienze di Torino 5, p. 274",
+      "en": "Giglioli & Salvadori 1870, Atti della Reale Accademia delle Scienze di Torino 5, p. 274",
+      "pt": "Giglioli & Salvadori 1870, Atti della Reale Accademia delle Scienze di Torino 5, p. 274"
+     },
+     "v": true,
+     "u": "https://archive.org/details/AttiDellaRAccademiaDelleScienzeTorino5/page/n314/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "1930",
+   "tipo": "lump",
+   "nombre": "Leptotila verreauxi",
+   "carril": "L. verreauxi",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "John T. Zimmer",
+   "decision": "1930",
+   "hermanas": [
+    "Leptotila ochroptera"
+   ],
+   "resumen": {
+    "es": "Las palomas de Brasil, Paraguay y la Argentina, que eran otra especie, pasan a ser parte de *verreauxi*.",
+    "en": "The doves of Brazil, Paraguay and Argentina, which were another species, become part of *verreauxi*.",
+    "pt": "As pombas do Brasil, do Paraguai e da Argentina, que eram outra espécie, passam a ser parte de *verreauxi*."
+   },
+   "detalle": {
+    "es": "Zimmer es el primero que registran Hellmayr y Conover con *verreauxi decipiens*, para aves de Perú. Ridgway ya había puesto en *verreauxi* a las de Bolivia en 1916. En 1930, Alfred Laubmann lo usó para Formosa, y Peters lo adoptó en su lista de 1937. Para entonces, el género ya se escribía *Leptotila*.",
+    "en": "Zimmer is the first recorded by Hellmayr and Conover with *verreauxi decipiens*, for birds from Peru. Ridgway had already placed those of Bolivia in *verreauxi* in 1916. In 1930 Alfred Laubmann used it for Formosa, Argentina, and Peters adopted it in his 1937 list. By then the genus was already spelled *Leptotila*.",
+    "pt": "Zimmer é o primeiro registrado por Hellmayr e Conover com *verreauxi decipiens*, para aves do Peru. Ridgway já havia posto em *verreauxi* as da Bolívia em 1916. Em 1930, Alfred Laubmann o usou para Formosa, na Argentina, e Peters o adotou em sua lista de 1937. A essa altura, o gênero já se escrevia *Leptotila*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Zimmer 1930 no lo explica, aunque señala ejemplares con rasgos intermedios entre *verreauxi* y las aves del sur.",
+    "en": "Zimmer 1930 does not explain it, although it points out specimens with traits intermediate between *verreauxi* and the southern birds.",
+    "pt": "Zimmer 1930 não explica, embora aponte exemplares com traços intermediários entre *verreauxi* e as aves do sul."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 580-584",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 580-584",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 580-584"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 124",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre las palomas",
+      "en": "SACC, baseline list, part 2, notes on the pigeons and doves",
+      "pt": "SACC, lista base, parte 2, notas sobre as pombas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    },
+    {
+     "t": "Zimmer 1930, Field Museum of Natural History, Zoological Series 17, p. 258",
+     "v": true,
+     "u": "https://archive.org/details/birdsofmarshallf177zimm/page/n37/mode/1up"
+    }
+   ]
+  }
+ ]
+}

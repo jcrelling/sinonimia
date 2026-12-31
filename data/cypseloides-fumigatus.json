@@ -1,0 +1,267 @@
+{
+ "slug": "cypseloides-fumigatus",
+ "nombre": "Cypseloides fumigatus",
+ "comunes": {
+  "en": "Sooty Swift",
+  "es": "Vencejo negruzco",
+  "es_AR": "Vencejo Negruzco",
+  "es_BO": "Vencejo Negruzco",
+  "es_EC": "Vencejo Negruzco",
+  "es_ES": "Vencejo negruzco",
+  "es_MX": "Vencejo negruzco",
+  "es_PY": "Vencejo negruzco",
+  "es_UY": "Vencejo Negruzco",
+  "pt_BR": "taperuçu-preto",
+  "pt_PT": "Taperuçu-preto",
+  "fr": "Martinet fuligineux",
+  "de": "Rauchsegler"
+ },
+ "familia": "Apodidae",
+ "imagen": "cypseloides-fumigatus.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Cypseloides fumigatus"
+ ],
+ "cambios": [
+  {
+   "anio": "1848",
+   "tipo": "original",
+   "nombre": "Hemiprocne fumigata",
+   "carril": "Cypseloides fumigatus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "August Vollrath Streubel",
+   "decision": "1848",
+   "resumen": {
+    "es": "Streubel le pone nombre científico. El ave venía de Brasil.",
+    "en": "Streubel gives it its scientific name. The bird came from Brazil.",
+    "pt": "Streubel lhe dá nome científico. A ave vinha do Brasil."
+   },
+   "detalle": {
+    "es": "Se publicó como *Hemiprocne fumigata*. El lugar de origen es el que da AviList. Streubel la compara con *Cypselus senex*, de Temminck, y concluye que probablemente sean dos especies.",
+    "en": "It was published as *Hemiprocne fumigata*. The place of origin is the one given by AviList. Streubel compares it with Temminck's *Cypselus senex* and concludes that they are probably two species.",
+    "pt": "Foi publicado como *Hemiprocne fumigata*. O lugar de origem é o dado pela AviList. Streubel a compara com *Cypselus senex*, de Temminck, e conclui que provavelmente sejam duas espécies."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Streubel 1848, Isis von Oken 41: 366",
+     "u": "https://archive.org/details/isisvonoken1848oken/page/n205/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1865",
+   "tipo": "genero",
+   "nombre": "Cypseloides fumigatus",
+   "carril": "Cypseloides fumigatus",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Philip Lutley Sclater",
+   "decision": "1865",
+   "resumen": {
+    "es": "Sclater la pone en *Cypseloides*, el género que tiene hoy.",
+    "en": "Sclater places it in *Cypseloides*, the genus it has today.",
+    "pt": "Sclater a coloca em *Cypseloides*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Hartert (1892) registra este uso. Puede haber usos anteriores que no revisamos. Streubel había creado *Cypseloides* en 1848.",
+    "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked. Streubel had created *Cypseloides* in 1848.",
+    "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos. Streubel havia criado *Cypseloides* em 1848."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Cypseloides fumigatus",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Cypseloides fumigatus",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Cypseloides fumigatus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1867",
+   "tipo": "genero",
+   "nombre": "Nephoecetes fumigatus",
+   "carril": "Cypseloides fumigatus",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "August von Pelzeln",
+   "decision": "1867",
+   "resumen": {
+    "es": "Pelzeln la pone en *Nephoecetes*.",
+    "en": "Pelzeln places it in *Nephoecetes*.",
+    "pt": "Pelzeln a coloca em *Nephoecetes*."
+   },
+   "detalle": {
+    "es": "Hartert (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Cypseloides fumigatus",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Cypseloides fumigatus",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Cypseloides fumigatus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1869",
+   "tipo": "genero",
+   "nombre": "Chaetura fumigata",
+   "carril": "Cypseloides fumigatus",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "George Robert Gray",
+   "decision": "1869",
+   "resumen": {
+    "es": "Gray la pone en *Chaetura*.",
+    "en": "Gray places it in *Chaetura*.",
+    "pt": "Gray a coloca em *Chaetura*."
+   },
+   "detalle": {
+    "es": "Hartert (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Cypseloides fumigatus",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Cypseloides fumigatus",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Cypseloides fumigatus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1945",
+   "tipo": "lump",
+   "nombre": "Cypseloides fumigatus",
+   "carril": "Cypseloides fumigatus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "John Todd Zimmer",
+   "decision": "1945",
+   "hermanas": [
+    "Cypseloides major"
+   ],
+   "resumen": {
+    "es": "Zimmer le une el vencejo pardo, *rothschildi*, como subespecie. Peters lo tenía como otra especie.",
+    "en": "Zimmer merges Rothschild's Swift, *rothschildi*, into it as a subspecies. Peters had it as another species.",
+    "pt": "Zimmer une a ela a forma *rothschildi*, como subespécie. Peters a tinha como outra espécie."
+   },
+   "detalle": {
+    "es": "Rothschild ya lo había descrito como subespecie en 1931.",
+    "en": "Rothschild had already described it as a subspecies in 1931.",
+    "pt": "Rothschild já a havia descrito como subespécie em 1931."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Zimmer solo indica que vuelve a tratarlas como subespecies.",
+    "en": "Zimmer only states that he goes back to treating them as subspecies.",
+    "pt": "Zimmer só indica que volta a tratá-las como subespécies."
+   },
+   "docs": [
+    {
+     "t": "Zimmer 1945, The Auk 62: 586-592",
+     "u": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=15833&context=auk",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Peters 1940, Check-list of Birds of the World, vol. 4, entrada Cypseloides major",
+      "en": "Peters 1940, Check-list of Birds of the World, vol. 4, entry Cypseloides major",
+      "pt": "Peters 1940, Check-list of Birds of the World, vol. 4, verbete Cypseloides major"
+     },
+     "u": "https://archive.org/details/checklistofbirds41940pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1975",
+   "tipo": "split",
+   "nombre": "Cypseloides fumigatus",
+   "carril": "Cypseloides fumigatus",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Lester Short",
+   "decision": "1975",
+   "hermanas": [
+    "Cypseloides rothschildi"
+   ],
+   "hermanasHoy": [
+    "Cypseloides rothschildi"
+   ],
+   "resumen": {
+    "es": "El vencejo pardo vuelve a contarse como otra especie, *Cypseloides rothschildi*.",
+    "en": "Rothschild's Swift is again counted as another species, *Cypseloides rothschildi*.",
+    "pt": "A forma *rothschildi* volta a ser contada como outra espécie, *Cypseloides rothschildi*."
+   },
+   "detalle": {
+    "es": "El SACC cita a Short (1975) como apoyo. No revisamos cuándo entró en Clements.",
+    "en": "SACC cites Short (1975) in support. We have not checked when it entered Clements.",
+    "pt": "O SACC cita Short (1975) como apoio. Não verificamos quando entrou no Clements."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la obra.",
+    "en": "We have not opened the work.",
+    "pt": "Não abrimos a obra."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, lista base, parte 3, notas sobre Apodidae",
+      "en": "SACC, baseline list, part 3, notes on Apodidae",
+      "pt": "SACC, lista base, parte 3, notas sobre Apodidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline03.htm",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

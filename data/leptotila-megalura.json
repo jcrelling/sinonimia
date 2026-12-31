@@ -1,0 +1,193 @@
+{
+ "slug": "leptotila-megalura",
+ "nombre": "Leptotila megalura",
+ "comunes": {
+  "en": "Yungas Dove",
+  "es": "Paloma montaraz de los yungas",
+  "es_AR": "Yerutí Yungueña",
+  "es_BO": "Paloma Yungeña",
+  "es_EC": "Yerutí Yungueña",
+  "es_ES": "Paloma montaraz de los yungas",
+  "es_MX": "Paloma montaraz de los yungas",
+  "es_PY": "Paloma montaraz de los yungas",
+  "es_UY": "Yerutí Yungueña",
+  "fr": "Colombe à face blanche",
+  "de": "Yungastaube"
+ },
+ "familia": "Columbidae",
+ "imagen": "leptotila-megalura.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "L. megalura",
+  "L. saturata"
+ ],
+ "cambios": [
+  {
+   "anio": "1879",
+   "tipo": "original",
+   "nombre": "Leptoptila megalura",
+   "carril": "L. megalura",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Philip Lutley Sclater & Osbert Salvin",
+   "decision": "1879",
+   "resumen": {
+    "es": "Sclater y Salvin la describen con un ave de las yungas de La Paz, en Bolivia. *Megalura* quiere decir de cola grande.",
+    "en": "Sclater and Salvin describe it from a bird from the Yungas of La Paz, in Bolivia. *Megalura* means large-tailed.",
+    "pt": "Sclater e Salvin a descrevem com uma ave das yungas de La Paz, na Bolívia. *Megalura* quer dizer de cauda grande."
+   },
+   "detalle": {
+    "es": "El trabajo es de 1879, pero salió publicado en marzo de 1880. Ernest White usó el nombre en 1882 para aves de Salta y Catamarca que en realidad eran otra especie, *Leptotila verreauxi*. Entre las diferencias con *rufaxilla*, los autores destacan que la cola es mucho más larga.",
+    "en": "The paper is from 1879, but it was published in March 1880. Ernest White used the name in 1882 for birds from Salta and Catamarca that were actually another species, *Leptotila verreauxi*. Among the differences from *rufaxilla*, the authors stress that the tail is much longer.",
+    "pt": "O trabalho é de 1879, mas foi publicado em março de 1880. Ernest White usou o nome em 1882 para aves de Salta e Catamarca que na verdade eram outra espécie, *Leptotila verreauxi*. Entre as diferenças em relação a *rufaxilla*, os autores destacam que a cauda é muito mais longa."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 581, 585",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 581, 585",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 581, 585"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 125",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1879, Proceedings of the Zoological Society of London, p. 640",
+     "v": true,
+     "u": "https://archive.org/details/per_proceedings-of-the-scientific-meetings-of-the_1879_19/page/n749/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "1897",
+   "tipo": "sinonimo",
+   "nombre": "Leptoptila saturata",
+   "carril": "L. saturata",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Tommaso Salvadori",
+   "decision": "1897",
+   "resumen": {
+    "es": "Salvadori describe como otra especie a las aves de Jujuy y Salta, en la Argentina. AviList no la distingue ni como subespecie.",
+    "en": "Salvadori describes the birds of Jujuy and Salta, Argentina, as another species. AviList does not distinguish it even as a subspecies.",
+    "pt": "Salvadori descreve como outra espécie as aves de Jujuy e Salta, na Argentina. A AviList não a distingue nem como subespécie."
+   },
+   "detalle": {
+    "es": "Según Hellmayr y Conover, se distingue de la de Bolivia por el dorso más pardo y el pecho más oscuro.",
+    "en": "According to Hellmayr and Conover, it differs from the Bolivian one in its browner back and darker breast.",
+    "pt": "Segundo Hellmayr e Conover, distingue-se da da Bolívia pelo dorso mais pardo e o peito mais escuro."
+   },
+   "motivo": {
+    "es": "Salvadori la separó de *megalura* porque la parte de arriba es mucho más oscura.",
+    "en": "Salvadori separated it from *megalura* because its upperparts are much darker.",
+    "pt": "Salvadori a separou de *megalura* porque as partes superiores são muito mais escuras."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 585-586",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 585-586",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 585-586"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 125",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1897, Bollettino dei Musei di Zoologia ed Anatomia comparata di Torino 12 (292), p. 33",
+     "v": true,
+     "u": "https://archive.org/details/bollettinodeimus1297univ/page/n174/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "1937",
+   "tipo": "lump",
+   "nombre": "Leptotila megalura",
+   "carril": "L. megalura",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1937",
+   "hermanas": [
+    "Leptoptila saturata"
+   ],
+   "resumen": {
+    "es": "La lista mundial de Peters une a las dos en una sola especie, con el nombre que tiene hoy.",
+    "en": "Peters's world list merges the two in a single species, under the name used today.",
+    "pt": "A lista mundial de Peters une as duas em uma só espécie, com o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "También usa la forma original del género: *Leptotila*, como lo publicó Swainson, y no *Leptoptila*. Hellmayr y Conover no sabían bien de quién era pariente. Un estudio genético de 2011, citado por el SACC, encontró que es la hermana de *Leptotila rufaxilla*.",
+    "en": "It also uses the original form of the genus: *Leptotila*, as Swainson published it, not *Leptoptila*. Hellmayr and Conover were unsure of its relatives. A 2011 genetic study cited by the SACC found that it is the sister of *Leptotila rufaxilla*.",
+    "pt": "Também usa a forma original do gênero: *Leptotila*, como Swainson o publicou, e não *Leptoptila*. Hellmayr e Conover não sabiam bem de quem era parente. Um estudo genético de 2011, citado pelo SACC, encontrou que é a irmã de *Leptotila rufaxilla*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La lista de Peters no lo explica.",
+    "en": "Peters's list does not explain it.",
+    "pt": "A lista de Peters não o explica."
+   },
+   "docs": [
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 125",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 564, 585-586",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 564, 585-586",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 564, 585-586"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre las palomas",
+      "en": "SACC, baseline list, part 2, notes on the pigeons and doves",
+      "pt": "SACC, lista base, parte 2, notas sobre as pombas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

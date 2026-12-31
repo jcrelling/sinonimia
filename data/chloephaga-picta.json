@@ -22,7 +22,7 @@
  },
  "familia": "Anatidae",
  "imagen": "chloephaga-picta.webp",
- "aprobada": true,
+ "aprobada": false,
  "vigencia": "v2026",
  "carriles": [
   "Chloephaga",
@@ -36,7 +36,7 @@
    "nombre": "Anas picta",
    "carril": "Anas",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Johann Friedrich Gmelin",
    "decision": "1789",
    "resumen": {
@@ -51,9 +51,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No leímos la p. 504 de Gmelin, donde está *picta*, ni la descripción de Latham.",
-    "en": "We have not read p. 504 of Gmelin, where *picta* is, or Latham's description.",
-    "pt": "Não lemos a p. 504 de Gmelin, onde está *picta*, nem a descrição de Latham."
+    "es": "Gmelin 1789 no lo explica. Cita al «Painted Duck» de Cook y al «Painted Goose» de Latham (pato y ganso pintados); la descripción de Latham no la leímos.",
+    "en": "Gmelin 1789 does not explain it. He cites Cook's “Painted Duck” and Latham's “Painted Goose”; we have not read Latham's description.",
+    "pt": "Gmelin 1789 não explica. Cita o “Painted Duck” de Cook e o “Painted Goose” de Latham (pato e ganso pintados); não lemos a descrição de Latham."
    },
    "docs": [
     {
@@ -160,7 +160,7 @@
    "carril": "Bernicla",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Rudolph Amandus Philippi & Luis Landbeck",
    "decision": "1862",
    "resumen": {
@@ -210,7 +210,8 @@
     },
     {
      "t": "Philippi & Landbeck 1862, Anales de la Universidad de Chile 21, p. 431",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/analesdelauniver2118univ/page/n442/mode/1up"
     }
    ]
   },
@@ -269,29 +270,28 @@
    ]
   },
   {
-   "anio": "antes de 1979",
+   "anio": "1950",
    "tipo": "revision",
    "nombre": "Chloephaga picta",
    "carril": "Chloephaga",
    "estado": "respaldo",
-   "evidencia": "posteriores",
-   "autoridad": "Check-list of Birds of the World",
-   "decision": "1979",
+   "evidencia": "original",
+   "autoridad": "Jean Delacour",
+   "decision": "1950",
    "resumen": {
     "es": "Se reconocen dos subespecies: *picta* en el continente y *leucoptera* en las Islas Malvinas.",
     "en": "Two subspecies are recognized: *picta* on the mainland and *leucoptera* on the Falkland Islands (Malvinas).",
     "pt": "Reconhecem-se duas subespécies: *picta* no continente e *leucoptera* nas Ilhas Malvinas."
    },
    "detalle": {
-    "es": "La Check-list de 1979 remite a un trabajo de Delacour, de 1950. Clements mantuvo las dos en 2009 y aclaró que, aparte, hay dos variantes de color en los machos. AviList también las reconoce. En 2003, Jaramillo sugirió que podría haber más de una especie, y en 2014 Bulgarella y sus colegas encontraron diferencias genéticas entre las aves de las islas y las del continente. El SACC lo registra, sin ningún cambio aprobado.",
-    "en": "The 1979 Check-list refers to a 1950 paper by Delacour. Clements kept both in 2009 and noted that, separately, there are two color morphs in males. AviList also recognizes them. In 2003 Jaramillo suggested there might be more than one species, and in 2014 Bulgarella and colleagues found genetic differences between the birds of the islands and those of the mainland. SACC records this, with no change approved.",
-    "pt": "A Check-list de 1979 remete a um trabalho de Delacour, de 1950. O Clements manteve as duas em 2009 e esclareceu que, à parte, há duas variantes de cor nos machos. O AviList também as reconhece. Em 2003, Jaramillo sugeriu que poderia haver mais de uma espécie, e em 2014 Bulgarella e seus colegas encontraram diferenças genéticas entre as aves das ilhas e as do continente. O SACC o registra, sem nenhuma mudança aprovada."
+    "es": "La segunda edición de la Check-list of Birds of the World lo siguió en 1979. Clements mantuvo las dos en 2009 y aclaró que, aparte, hay dos variantes de color en los machos. AviList también las reconoce. En 2003, Jaramillo sugirió que podría haber más de una especie, y en 2014 Bulgarella y sus colegas encontraron diferencias genéticas entre las aves de las islas y las del continente. El SACC lo registra, sin ningún cambio aprobado.",
+    "en": "The second edition of the Check-list of Birds of the World followed him in 1979. Clements kept both in 2009 and noted that, separately, there are two color morphs in males. AviList also recognizes them. In 2003 Jaramillo suggested there might be more than one species, and in 2014 Bulgarella and colleagues found genetic differences between the birds of the islands and those of the mainland. SACC records this, with no change approved.",
+    "pt": "A segunda edição da Check-list of Birds of the World o seguiu em 1979. O Clements manteve as duas em 2009 e esclareceu que, à parte, há duas variantes de cor nos machos. O AviList também as reconhece. Em 2003, Jaramillo sugeriu que poderia haver mais de uma espécie, e em 2014 Bulgarella e seus colegas encontraram diferenças genéticas entre as aves das ilhas e as do continente. O SACC o registra, sem nenhuma mudança aprovada."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos el trabajo de Delacour de 1950, donde estaría la explicación.",
-    "en": "We have not opened Delacour's 1950 paper, where the explanation should be.",
-    "pt": "Não abrimos o trabalho de Delacour de 1950, onde estaria a explicação."
+   "motivo": {
+    "es": "Delacour midió ejemplares de las dos zonas: las aves de las Malvinas son bastante más grandes y las hembras tienen el barrado negro más angosto.",
+    "en": "Delacour measured specimens from both areas: the birds of the Falkland Islands are considerably larger and the females have narrower black barring.",
+    "pt": "Delacour mediu exemplares das duas áreas: as aves das Malvinas são bem maiores e as fêmeas têm o barrado preto mais estreito."
    },
    "docs": [
     {
@@ -328,12 +328,13 @@
     },
     {
      "t": "Delacour 1950, American Museum Novitates 1478",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/variabilitychlo1478dela/page/n2/mode/1up"
     },
     {
      "t": "Bulgarella et al. 2014, Bird Conservation International 24: 59-71",
      "u": "https://www.cambridge.org/core/product/000D3885CC8CE57B8CCB485603E4B814",
-     "v": false
+     "v": true
     }
    ]
   }

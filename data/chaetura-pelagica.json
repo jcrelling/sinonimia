@@ -1,0 +1,195 @@
+{
+ "slug": "chaetura-pelagica",
+ "nombre": "Chaetura pelagica",
+ "comunes": {
+  "en": "Chimney Swift",
+  "es": "Vencejo de chimenea",
+  "es_AR": "Vencejo de Chimenea",
+  "es_BO": "Vencejo Chimenea",
+  "es_CL": "Vencejo de chimenea",
+  "es_CR": "Vencejo de Paso",
+  "es_CU": "Vencejo de Chimenea",
+  "es_DO": "Vencejo de Chimenea",
+  "es_EC": "Vencejo de Chimenea",
+  "es_ES": "Vencejo de chimenea",
+  "es_HN": "Vencejo Migratorio",
+  "es_MX": "Vencejo de Chimenea",
+  "es_PA": "Vencejo de Chimenea",
+  "es_PE": "Vencejo de Chimenea",
+  "es_PR": "Vencejo de Chimeneas",
+  "es_PY": "Vencejo de chimenea",
+  "es_UY": "Vencejo de Chimenea",
+  "es_VE": "Vencejo de Chimenea",
+  "pt_BR": "andorinhão-peregrino",
+  "pt_PT": "Rabo-espinhoso",
+  "fr": "Martinet ramoneur",
+  "de": "Schornsteinsegler"
+ },
+ "familia": "Apodidae",
+ "imagen": "chaetura-pelagica.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Chaetura pelagica"
+ ],
+ "cambios": [
+  {
+   "anio": "1758",
+   "tipo": "original",
+   "nombre": "Hirundo pelagica",
+   "carril": "Chaetura pelagica",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "Carl von Linné (Linneo)",
+    "en": "Carl Linnaeus",
+    "pt": "Carl von Linné (Lineu)"
+   },
+   "decision": "1758",
+   "resumen": {
+    "es": "Linneo le pone nombre científico. El ave venía de Carolina del Sur.",
+    "en": "Linnaeus gives it its scientific name. The bird came from South Carolina.",
+    "pt": "Lineu lhe dá nome científico. A ave vinha da Carolina do Sul."
+   },
+   "detalle": {
+    "es": "Se publicó como *Hirundo pelagica*. El lugar de origen es el que da AviList. Linneo se basó en una lámina de Catesby. Dice solo que vive en América y destaca las puntas desnudas de las plumas de la cola.",
+    "en": "It was published as *Hirundo pelagica*. The place of origin is the one given by AviList. Linnaeus based it on a plate by Catesby. He says only that it lives in America and points out the bare tips of the tail feathers.",
+    "pt": "Foi publicado como *Hirundo pelagica*. O lugar de origem é o dado pela AviList. Lineu se baseou em uma prancha de Catesby. Diz apenas que vive na América e destaca as pontas nuas das penas da cauda."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Linnaeus 1758, Systema Naturae, 10.ª ed., p. 192",
+     "u": "https://archive.org/details/bub_gb_E20ZAAAAYAAJ/page/n203/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1766",
+   "tipo": "sinonimo",
+   "nombre": "Hirundo pelasgia",
+   "carril": "Chaetura pelagica",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": {
+    "es": "Carl von Linné (Linneo)",
+    "en": "Carl Linnaeus",
+    "pt": "Carl von Linné (Lineu)"
+   },
+   "decision": "1766",
+   "resumen": {
+    "es": "Linneo usa otro nombre para esta ave: *Hirundo pelasgia*.",
+    "en": "Linnaeus uses another name for this bird: *Hirundo pelasgia*.",
+    "pt": "Lineu usa outro nome para esta ave: *Hirundo pelasgia*."
+   },
+   "detalle": {
+    "es": "Hartert (1892) lo pone entre los nombres de esta especie. Es otra grafía que usó el mismo Linneo.",
+    "en": "Hartert (1892) places it among the names of this species. It is another spelling used by Linnaeus himself.",
+    "pt": "Hartert (1892) o põe entre os nomes desta espécie. É outra grafia usada pelo próprio Lineu."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Chaetura pelagica",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Chaetura pelagica",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Chaetura pelagica"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1826",
+   "tipo": "genero",
+   "nombre": "Chaetura pelasgia",
+   "carril": "Chaetura pelagica",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "James Francis Stephens",
+   "decision": "1826",
+   "resumen": {
+    "es": "Stephens la pone en *Chaetura*.",
+    "en": "Stephens places it in *Chaetura*.",
+    "pt": "Stephens a coloca em *Chaetura*."
+   },
+   "detalle": {
+    "es": "Peters (1940) registra este uso. Puede haber usos anteriores que no revisamos. Stephens creó *Chaetura* en esa obra.",
+    "en": "Peters (1940) lists this use. There may be earlier uses that we have not checked. Stephens created *Chaetura* in that work.",
+    "pt": "Peters (1940) registra este uso. Pode haver usos anteriores que não verificamos. Stephens criou *Chaetura* nessa obra."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1940, Check-list of Birds of the World, vol. 4, entrada Chaetura",
+      "en": "Peters 1940, Check-list of Birds of the World, vol. 4, entry Chaetura",
+      "pt": "Peters 1940, Check-list of Birds of the World, vol. 4, verbete Chaetura"
+     },
+     "u": "https://archive.org/details/checklistofbirds41940pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1874",
+   "tipo": "sinonimo",
+   "nombre": "Chaetura pelagica",
+   "carril": "Chaetura pelagica",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Spencer Fullerton Baird, Thomas Brewer & Robert Ridgway",
+   "decision": "1874",
+   "resumen": {
+    "es": "Baird, Brewer y Ridgway vuelven al nombre más antiguo: *Chaetura pelagica*.",
+    "en": "Baird, Brewer and Ridgway return to the older name: *Chaetura pelagica*.",
+    "pt": "Baird, Brewer e Ridgway voltam ao nome mais antigo: *Chaetura pelagica*."
+   },
+   "detalle": {
+    "es": "Hartert (1892) lo pone entre los nombres de esta especie. Otros autores pueden haberlo hecho antes.",
+    "en": "Hartert (1892) places it among the names of this species. Other authors may have done so earlier.",
+    "pt": "Hartert (1892) o põe entre os nomes desta espécie. Outros autores podem tê-lo feito antes."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Chaetura pelagica",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Chaetura pelagica",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Chaetura pelagica"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

@@ -16,8 +16,7 @@
  },
  "familia": "Cracidae",
  "imagen": "penelope-dabbenei.webp",
- "aprobada": true,
- "revisada": "2026-12-30",
+ "aprobada": false,
  "vigencia": "v2026",
  "carriles": [
   "P. dabbenei",
@@ -31,7 +30,7 @@
    "nombre": "Penelope nigrifrons",
    "carril": "P. nigrifrons",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Roberto Dabbene",
    "decision": "1918",
    "resumen": {
@@ -44,11 +43,10 @@
     "en": "It appeared in May in the journal *Physis* and was reprinted in *El Hornero* that same year. The specimen stayed in the Buenos Aires museum. Peters included it under this name in his 1934 world list, for southern Bolivia and Jujuy.",
     "pt": "Saiu em maio na revista *Physis* e foi reimpressa em *El Hornero* no mesmo ano. O exemplar ficou no museu de Buenos Aires. Peters a incluiu com este nome em sua lista mundial de 1934, para o sul da Bolívia e Jujuy."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la descripción de Dabbene.",
-    "en": "We have not opened Dabbene's description.",
-    "pt": "Não abrimos a descrição de Dabbene."
+   "motivo": {
+    "es": "Dabbene la vio intermedia entre otras dos pavas, pero con una franja negra angosta en la frente y un color más parejo en todo el cuerpo.",
+    "en": "Dabbene found it intermediate between two other guans, but with a narrow black band on the forehead and more even colouring over the whole body.",
+    "pt": "Dabbene a achou intermediária entre outros dois jacus, mas com uma faixa preta estreita na testa e uma cor mais uniforme em todo o corpo."
    },
    "docs": [
     {
@@ -80,7 +78,8 @@
     },
     {
      "t": "Dabbene 1918, El Hornero 1, p. 178",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/elhornero1191719asoc/page/n215/mode/1up"
     }
    ]
   },
@@ -154,7 +153,7 @@
    "carril": "P. montagnii",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "François Vuilleumier",
    "decision": "1965",
    "hermanas": [
@@ -172,9 +171,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos el trabajo de Vuilleumier ni el de Olrog. Según Vaurie, Olrog comparó solo el plumaje y las medidas, y no encontró diferencias importantes.",
-    "en": "We have not opened Vuilleumier's paper or Olrog's. According to Vaurie, Olrog compared only plumage and measurements, and found no important differences.",
-    "pt": "Não abrimos o trabalho de Vuilleumier nem o de Olrog. Segundo Vaurie, Olrog comparou só a plumagem e as medidas, e não encontrou diferenças importantes."
+    "es": "Vuilleumier 1965 dice que Olrog había mostrado con razón que era una subespecie de *montagnii*, y no agrega pruebas. No abrimos el trabajo de Olrog. Según Vaurie, Olrog comparó solo el plumaje y las medidas, y no encontró diferencias importantes.",
+    "en": "Vuilleumier 1965 says that Olrog had rightly shown that it was a subspecies of *montagnii*, and adds no evidence. We did not open Olrog's paper. According to Vaurie, Olrog compared only plumage and measurements, and found no important differences.",
+    "pt": "Vuilleumier 1965 diz que Olrog havia mostrado com razão que era uma subespécie de *montagnii*, e não acrescenta provas. Não abrimos o trabalho de Olrog. Segundo Vaurie, Olrog comparou apenas a plumagem e as medidas, e não encontrou diferenças importantes."
    },
    "docs": [
     {
@@ -193,7 +192,8 @@
     },
     {
      "t": "Vuilleumier 1965, Bulletin of the Museum of Comparative Zoology 134: 1-27",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/bulletinofmuseum134harv/page/n29/mode/1up"
     },
     {
      "t": "Olrog 1960",

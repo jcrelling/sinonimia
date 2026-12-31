@@ -1,0 +1,297 @@
+{
+ "slug": "stephanoxis-loddigesii",
+ "nombre": "Stephanoxis loddigesii",
+ "comunes": {
+  "en": "Purple-crowned Plovercrest",
+  "es": "Colibrí copetón sureño",
+  "es_AR": "Picaflor Copetón",
+  "es_BO": "Picaflor Copetón",
+  "es_EC": "Picaflor Copetón",
+  "es_ES": "Colibrí copetón sureño",
+  "es_MX": "Colibrí copetón sureño",
+  "es_PY": "Picaflor copetón",
+  "es_UY": "Picaflor Copetón",
+  "pt_BR": "beija-flor-de-topete-azul",
+  "pt_PT": "Beija-flor-de-topete-azul",
+  "fr": "Colibri à huppe bleue",
+  "de": "Violetthaubenelfe"
+ },
+ "familia": "Trochilidae",
+ "imagen": "stephanoxis-loddigesii.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Stephanoxis loddigesii"
+ ],
+ "cambios": [
+  {
+   "anio": "1831",
+   "tipo": "original",
+   "nombre": "Trochilus loddigesii",
+   "carril": "Stephanoxis loddigesii",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "John Gould",
+   "decision": "1831",
+   "resumen": {
+    "es": "Gould le pone nombre científico. El ave venía de Rio Grande, Brasil.",
+    "en": "Gould gives it its scientific name. The bird came from Rio Grande, Brazil.",
+    "pt": "Gould lhe dá nome científico. A ave vinha do Rio Grande, Brasil."
+   },
+   "detalle": {
+    "es": "Se publicó como *Trochilus loddigesii*. El lugar de origen es el que da AviList. Gould la comparó con *Trochilus lalandei*, que tiene la cresta verde en lugar de violácea.",
+    "en": "It was published as *Trochilus loddigesii*. The place of origin is the one given by AviList. Gould compared it with *Trochilus lalandei*, which has a green rather than purplish crest.",
+    "pt": "Foi publicado como *Trochilus loddigesii*. O lugar de origem é o dado pela AviList. Gould a comparou com *Trochilus lalandei*, que tem a crista verde em vez de violácea."
+   },
+   "motivo": {
+    "es": "Gould se la dedicó a George Loddiges.",
+    "en": "Gould named it in honor of George Loddiges.",
+    "pt": "Gould a dedicou a George Loddiges."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Gould 1831, Proceedings of the Committee of Science of the Zoological Society of London 1, p. 12",
+     "u": "https://archive.org/details/proceedingsofcom183032zool/page/n27/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1850",
+   "tipo": "genero",
+   "nombre": "Cephalepis loddigesii",
+   "carril": "Stephanoxis loddigesii",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1850",
+   "resumen": {
+    "es": "Bonaparte la pone en *Cephalepis*.",
+    "en": "Bonaparte places it in *Cephalepis*.",
+    "pt": "Bonaparte a coloca em *Cephalepis*."
+   },
+   "detalle": {
+    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Cephalolepis loddigesi",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Cephalolepis loddigesi",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Cephalolepis loddigesi"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1860",
+   "tipo": "genero",
+   "nombre": "Cephalolepis loddigesii",
+   "carril": "Stephanoxis loddigesii",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Jean Louis Cabanis & Ferdinand Heine",
+   "decision": "1860",
+   "resumen": {
+    "es": "Cabanis y Heine la ponen en *Cephalolepis*.",
+    "en": "Cabanis and Heine place it in *Cephalolepis*.",
+    "pt": "Cabanis e Heine a colocam em *Cephalolepis*."
+   },
+   "detalle": {
+    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Cephalolepis loddigesi",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Cephalolepis loddigesi",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Cephalolepis loddigesi"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1900",
+   "tipo": "genero",
+   "nombre": "Stephanoxis loddigesii",
+   "carril": "Stephanoxis loddigesii",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Ernst Hartert",
+   "decision": "1900",
+   "resumen": {
+    "es": "Hartert la pone en *Stephanoxis*, el género que tiene hoy.",
+    "en": "Hartert places it in *Stephanoxis*, the genus it has today.",
+    "pt": "Hartert a coloca em *Stephanoxis*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Cory (1918) registra este uso. Puede haber usos anteriores que no revisamos. Simon había creado *Stephanoxis* en 1897.",
+    "en": "Cory (1918) lists this use. There may be earlier uses that we have not checked. Simon had created *Stephanoxis* in 1897.",
+    "pt": "Cory (1918) registra este uso. Pode haver usos anteriores que não verificamos. Simon havia criado *Stephanoxis* em 1897."
+   },
+   "motivo": {
+    "es": "Simon reemplazó el nombre anterior del género porque ya estaba ocupado.",
+    "en": "Simon replaced the earlier genus name because it was already taken.",
+    "pt": "Simon substituiu o nome anterior do gênero porque já estava ocupado."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Stephanoxis loddigesi",
+      "en": "Cory 1918, Catalogue of Birds of the Americas, part II, no. 1, entry Stephanoxis loddigesi",
+      "pt": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, verbete Stephanoxis loddigesi"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1321hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1945",
+   "tipo": "lump",
+   "nombre": "Stephanoxis lalandi",
+   "carril": "Stephanoxis loddigesii",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1945",
+   "hermanas": [
+    "Stephanoxis lalandi"
+   ],
+   "resumen": {
+    "es": "Peters la une con el picaflor de copete verde del sudeste de Brasil, *Stephanoxis lalandi*.",
+    "en": "Peters merges it with the green-crested hummingbird of southeastern Brazil, *Stephanoxis lalandi*.",
+    "pt": "Peters a une ao beija-flor-de-topete-verde do sudeste do Brasil, *Stephanoxis lalandi*."
+   },
+   "detalle": {
+    "es": "Queda como subespecie. La propuesta 664 del SACC cita un estudio según el cual Peters no dio razones.",
+    "en": "It becomes a subspecies. SACC proposal 664 cites a study saying that Peters gave no reasons.",
+    "pt": "Fica como subespécie. A proposta 664 do SACC cita um estudo segundo o qual Peters não deu razões."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica la unión.",
+    "en": "The catalogue does not explain the merger.",
+    "pt": "O catálogo não explica a união."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1945, Check-list of Birds of the World, vol. 5, entrada Stephanoxis lalandi loddigesii",
+      "en": "Peters 1945, Check-list of Birds of the World, vol. 5, entry Stephanoxis lalandi loddigesii",
+      "pt": "Peters 1945, Check-list of Birds of the World, vol. 5, verbete Stephanoxis lalandi loddigesii"
+     },
+     "u": "https://archive.org/details/checklistofbirds51945pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 664",
+      "en": "SACC, proposal 664",
+      "pt": "SACC, proposta 664"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop664.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2015",
+   "tipo": "split",
+   "nombre": "Stephanoxis loddigesii",
+   "carril": "Stephanoxis loddigesii",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "SACC",
+   "decision": {
+    "es": "Mayo de 2015",
+    "en": "May 2015",
+    "pt": "Maio de 2015"
+   },
+   "entrada": {
+    "es": "eBird/Clements v2015, agosto de 2015",
+    "en": "eBird/Clements v2015, August 2015",
+    "pt": "eBird/Clements v2015, agosto de 2015"
+   },
+   "hermanas": [
+    "Stephanoxis lalandi"
+   ],
+   "hermanasHoy": [
+    "Stephanoxis lalandi"
+   ],
+   "resumen": {
+    "es": "El comité sudamericano vuelve a contarlas como dos especies.",
+    "en": "The South American committee counts them as two species again.",
+    "pt": "O comitê sul-americano volta a contá-las como duas espécies."
+   },
+   "detalle": {
+    "es": "Es la propuesta 664, basada en el trabajo de Cavarzere y otros (2014).",
+    "en": "This is proposal 664, based on the work of Cavarzere and others (2014).",
+    "pt": "É a proposta 664, baseada no trabalho de Cavarzere e outros (2014)."
+   },
+   "motivo": {
+    "es": "Los machos tienen la cresta y la garganta distintas, sin casos intermedios.",
+    "en": "The males have different crests and throats, with no intermediate cases.",
+    "pt": "Os machos têm a crista e a garganta diferentes, sem casos intermediários."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 664",
+      "en": "SACC, proposal 664",
+      "pt": "SACC, proposta 664"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop664.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista de propuestas con su resultado",
+      "en": "SACC, list of proposals with their outcome",
+      "pt": "SACC, lista de propostas com seu resultado"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de agosto de 2015",
+      "en": "Clements, corrections of August 2015",
+      "pt": "Clements, correções de agosto de 2015"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/overview-august-2015/2015-updates-corrections/",
+     "v": true
+    },
+    {
+     "t": "Cavarzere et al. 2014",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

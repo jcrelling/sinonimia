@@ -21,7 +21,7 @@
  },
  "familia": "Rheidae",
  "imagen": "rhea-americana.webp",
- "aprobada": true,
+ "aprobada": false,
  "vigencia": "v2026",
  "carriles": [
   "Rhea",
@@ -86,7 +86,7 @@
    "carril": "Struthio",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Carl Linnaeus",
    "decision": "1766",
    "resumen": {
@@ -101,9 +101,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la edición de 1766: falta ver si Linnaeus explica el cambio.",
-    "en": "We have not opened the 1766 edition: it remains to be seen whether Linnaeus explains the change.",
-    "pt": "Não abrimos a edição de 1766: falta ver se Lineu explica a mudança."
+    "es": "Linneo 1766 no lo explica. Entre las obras que cita está la de Brisson, que ya la llamaba Rhea.",
+    "en": "Linnaeus 1766 does not explain it. Among the works cited is that of Brisson, who already called it Rhea.",
+    "pt": "Lineu 1766 não explica. Entre as obras que cita está a de Brisson, que já a chamava Rhea."
    },
    "docs": [
     {
@@ -122,7 +122,8 @@
     },
     {
      "t": "Linnaeus 1766, Systema Naturae, 12.ª ed., tomo I, p. 266",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/systemanaturaepe01linn/page/n269/mode/1up"
     }
    ]
   },
@@ -178,7 +179,8 @@
     },
     {
      "t": "Brisson 1760, Ornithologia, tomo 5, p. 8",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/ornithologieoumt05bris/page/n21/mode/1up"
     }
    ]
   },

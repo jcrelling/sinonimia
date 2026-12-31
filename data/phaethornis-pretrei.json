@@ -1,0 +1,104 @@
+{
+ "slug": "phaethornis-pretrei",
+ "nombre": "Phaethornis pretrei",
+ "comunes": {
+  "en": "Planalto Hermit",
+  "es": "Ermitaño del Planalto",
+  "es_AR": "Ermitaño Canela",
+  "es_BO": "Ermitaño del Planalto",
+  "es_EC": "Ermitaño del Planalto",
+  "es_ES": "Ermitaño del Planalto",
+  "es_MX": "Ermitaño del Planalto",
+  "es_PE": "Ermitaño del Planalto",
+  "es_PY": "Ermitaño canela",
+  "es_UY": "Ermitaño Canela",
+  "pt_BR": "rabo-branco-acanelado",
+  "pt_PT": "Rabo-branco-acanelado",
+  "fr": "Ermite de Prêtre",
+  "de": "Zimtrot-Schattenkolibri"
+ },
+ "familia": "Trochilidae",
+ "imagen": "phaethornis-pretrei.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Phaethornis pretrei"
+ ],
+ "cambios": [
+  {
+   "anio": "1839",
+   "tipo": "original",
+   "nombre": "Trochilus pretrei",
+   "carril": "Phaethornis pretrei",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "René Primevère Lesson & Adolphe Delattre",
+   "decision": "1839",
+   "resumen": {
+    "es": "Lesson y Delattre le ponen nombre científico. El ave venía de Minas Gerais, Brasil.",
+    "en": "Lesson and Delattre give it its scientific name. The bird came from Minas Gerais, Brazil.",
+    "pt": "Lesson e Delattre lhe dão nome científico. A ave vinha de Minas Gerais, Brasil."
+   },
+   "detalle": {
+    "es": "Se publicó como *Trochilus pretrei*. El lugar de origen es el que da AviList. La describen con el nombre francés «Colibri Prêtre».",
+    "en": "It was published as *Trochilus pretrei*. The place of origin is the one given by AviList. They describe it under the French name “Colibri Prêtre”.",
+    "pt": "Foi publicado como *Trochilus pretrei*. O lugar de origem é o dado pela AviList. Descrevem-na com o nome francês “Colibri Prêtre”."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Lesson & Delattre 1839, Revue Zoologique 2: 20",
+     "u": "https://archive.org/details/revueetmagasinde2183soci/page/n25/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1850",
+   "tipo": "genero",
+   "nombre": "Phaethornis pretrei",
+   "carril": "Phaethornis pretrei",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1850",
+   "resumen": {
+    "es": "Bonaparte la pone en *Phaethornis*, el género que tiene hoy.",
+    "en": "Bonaparte places it in *Phaethornis*, the genus it has today.",
+    "pt": "Bonaparte a coloca em *Phaethornis*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos. Varios autores escribieron *pretrii*.",
+    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked. Several authors spelled it *pretrii*.",
+    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos. Vários autores escreveram *pretrii*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Phaethornis pretrii",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Phaethornis pretrii",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Phaethornis pretrii"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

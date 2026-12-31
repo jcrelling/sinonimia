@@ -1,0 +1,244 @@
+{
+ "slug": "metriopelia-ceciliae",
+ "nombre": "Metriopelia ceciliae",
+ "otrosNombres": [
+  "Columba erythrothorax",
+  "Columba anais",
+  "Gymnopelia anais"
+ ],
+ "comunes": {
+  "en": "Bare-faced Ground Dove",
+  "es": "Palomita cascabelita",
+  "es_AR": "Palomita Moteada",
+  "es_BO": "Tortolita Moteada",
+  "es_CL": "Tortolita boliviana",
+  "es_EC": "Tortolita Moteada",
+  "es_ES": "Palomita cascabelita",
+  "es_MX": "Palomita cascabelita",
+  "es_PE": "Tortolita Moteada",
+  "es_PY": "Palomita cascabelita",
+  "es_UY": "Palomita Moteada",
+  "fr": "Colombe de Cécile",
+  "de": "Nacktgesichttäubchen"
+ },
+ "familia": "Columbidae",
+ "imagen": "metriopelia-ceciliae.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Metriopelia",
+  "G. ceciliae",
+  "G. erythrothorax",
+  "Columba"
+ ],
+ "cambios": [
+  {
+   "anio": "1845",
+   "tipo": "original",
+   "nombre": "Columba ceciliae",
+   "carril": "Columba",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "René Primevère Lesson",
+   "decision": "1845",
+   "resumen": {
+    "es": "Lesson la nombra con un ave de Perú, en un diario científico de París.",
+    "en": "Lesson names it from a bird from Peru, in a Paris science newspaper.",
+    "pt": "Lesson a nomeia com uma ave do Peru, em um jornal científico de Paris."
+   },
+   "detalle": {
+    "es": "No era la primera descripción: Franz Meyen la había llamado *Columba erythrothorax* en 1834, pero ese nombre ya era de otra paloma. El propio Lesson la volvió a nombrar en 1847, como *anais*.",
+    "en": "It was not the first description: Franz Meyen had called it *Columba erythrothorax* in 1834, but that name already belonged to another pigeon. Lesson himself named it again in 1847, as *anais*.",
+    "pt": "Não era a primeira descrição: Franz Meyen a havia chamado de *Columba erythrothorax* em 1834, mas esse nome já era de outra pomba. O próprio Lesson a nomeou de novo em 1847, como *anais*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos el artículo de Lesson.",
+    "en": "We have not opened Lesson's article.",
+    "pt": "Não abrimos o artigo de Lesson."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 511-512",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 511-512",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 511-512"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 102",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Lesson 1845, L'Écho du Monde Savant 12, col. 8",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1873",
+   "tipo": "genero",
+   "nombre": "Gymnopelia erythrothorax",
+   "carril": "G. erythrothorax",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Philip Lutley Sclater & Osbert Salvin",
+   "decision": "1873",
+   "resumen": {
+    "es": "Sclater y Salvin le crean un género, *Gymnopelia*, por la piel desnuda alrededor del ojo. Usan el nombre de Meyen.",
+    "en": "Sclater and Salvin create a genus for it, *Gymnopelia*, for the bare skin around the eye. They use Meyen's name.",
+    "pt": "Sclater e Salvin lhe criam um gênero, *Gymnopelia*, pela pele nua ao redor do olho. Usam o nome de Meyen."
+   },
+   "detalle": {
+    "es": "Salvadori los siguió en 1893. Antes había pasado por varios géneros, entre ellos *Metriopelia*, donde la puso Bonaparte en 1855.",
+    "en": "Salvadori followed them in 1893. Before that it had passed through several genera, among them *Metriopelia*, where Bonaparte placed it in 1855.",
+    "pt": "Salvadori os seguiu em 1893. Antes havia passado por vários gêneros, entre eles *Metriopelia*, onde a pôs Bonaparte em 1855."
+   },
+   "motivo": {
+    "es": "Se parece a las tortolitas *Chamaepelia*, pero se distingue por las órbitas desnudas.",
+    "en": "It resembles the *Chamaepelia* ground doves, but is distinguished by its bare orbits.",
+    "pt": "Parece-se com as rolinhas *Chamaepelia*, mas se distingue pelas órbitas nuas."
+   },
+   "docs": [
+    {
+     "t": "Sclater & Salvin 1873, Nomenclator avium neotropicalium, p. 133, 156",
+     "u": "https://archive.org/details/Nomenclatoraviu00n",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 468-469",
+     "u": "https://archive.org/details/catalogueofbirds21brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 510-512",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 510-512",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 510-512"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Bonaparte 1855, Comptes rendus de l'Académie des sciences 40, p. 23-24",
+     "u": "https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1855-01-03_40_1",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1917",
+   "tipo": "sinonimo",
+   "nombre": "Gymnopelia ceciliae",
+   "carril": "G. ceciliae",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Chubb",
+   "decision": "1917",
+   "resumen": {
+    "es": "Chubb recupera el nombre de Lesson para la especie.",
+    "en": "Chubb brings back Lesson's name for the species.",
+    "pt": "Chubb recupera o nome de Lesson para a espécie."
+   },
+   "detalle": {
+    "es": "Lo usó al describir las aves de Bolivia como una subespecie, *gymnops*. Es el uso más antiguo de esa combinación que registran Hellmayr y Conover.",
+    "en": "He used it when describing the birds of Bolivia as a subspecies, *gymnops*. It is the earliest use of that combination recorded by Hellmayr and Conover.",
+    "pt": "Usou-o ao descrever as aves da Bolívia como uma subespécie, *gymnops*. É o uso mais antigo dessa combinação registrado por Hellmayr e Conover."
+   },
+   "motivo": {
+    "es": "El nombre de Meyen no vale: Temminck ya había llamado *Columba erythrothorax* a otra paloma en 1811. Lo señalan Peters y Hellmayr y Conover.",
+    "en": "Meyen's name is not valid: Temminck had already called another pigeon *Columba erythrothorax* in 1811. Peters, and Hellmayr and Conover, point this out.",
+    "pt": "O nome de Meyen não vale: Temminck já havia chamado outra pomba de *Columba erythrothorax* em 1811. Apontam-no Peters e Hellmayr e Conover."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 511-512",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 511-512",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 511-512"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 102",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": "Chubb 1917, Bulletin of the British Ornithologists' Club 38, p. 18",
+     "v": true,
+     "u": "https://archive.org/details/bulletinofb3840191720brit/page/n43/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "1937",
+   "tipo": "genero",
+   "nombre": "Metriopelia ceciliae",
+   "carril": "Metriopelia",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1937",
+   "resumen": {
+    "es": "Peters la pone en *Metriopelia*, con otras palomitas de los Andes. Es el nombre que tiene hoy.",
+    "en": "Peters places it in *Metriopelia*, with other small doves of the Andes. It is the name used today.",
+    "pt": "Peters a põe em *Metriopelia*, com outras rolinhas dos Andes. É o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "Hellmayr y Conover no lo siguieron en 1942 y mantuvieron *Gymnopelia*. En 1959, Goodwin le dio la razón a Peters: para él, todas estas palomitas vienen de las tortolitas *Columbina* y se adaptaron a la altura.",
+    "en": "Hellmayr and Conover did not follow him in 1942 and kept *Gymnopelia*. In 1959 Goodwin agreed with Peters: for him, all these small doves derive from the *Columbina* ground doves and adapted to high altitude.",
+    "pt": "Hellmayr e Conover não o seguiram em 1942 e mantiveram *Gymnopelia*. Em 1959, Goodwin deu razão a Peters: para ele, todas essas rolinhas vêm das *Columbina* e se adaptaram à altitude."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La lista de Peters no lo explica.",
+    "en": "Peters's list does not explain it.",
+    "pt": "A lista de Peters não o explica."
+   },
+   "docs": [
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 102",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 510-512",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 510-512",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 510-512"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Goodwin 1959, The Auk 76, p. 510-516",
+     "u": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=17759&context=auk",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre las palomas",
+      "en": "SACC, baseline list, part 2, notes on the pigeons and doves",
+      "pt": "SACC, lista base, parte 2, notas sobre as pombas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

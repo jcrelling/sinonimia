@@ -1,0 +1,312 @@
+{
+ "slug": "pardirallus-nigricans",
+ "nombre": "Pardirallus nigricans",
+ "comunes": {
+  "en": "Blackish Rail",
+  "es": "Rascón negruzco",
+  "es_AR": "Gallineta Negruzca",
+  "es_BO": "Rascón Negruzco",
+  "es_EC": "Rascón Negruzco",
+  "es_ES": "Rascón negruzco",
+  "es_MX": "Rascón negruzco",
+  "es_PE": "Rascón Negruzco",
+  "es_PY": "Gallineta negruzca",
+  "es_UY": "Gallineta Negruzca",
+  "es_VE": "Polla Negra",
+  "pt_BR": "saracura-sanã",
+  "pt_PT": "Saracura-sanã",
+  "fr": "Râle noirâtre",
+  "de": "Dunkelralle"
+ },
+ "familia": "Rallidae",
+ "imagen": "pardirallus-nigricans.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Pardirallus nigricans"
+ ],
+ "cambios": [
+  {
+   "anio": "1819",
+   "tipo": "original",
+   "nombre": "Rallus nigricans",
+   "carril": "Pardirallus nigricans",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Louis Jean Pierre Vieillot",
+   "decision": "1819",
+   "resumen": {
+    "es": "Vieillot le pone nombre científico. El ave venía de Paraguay.",
+    "en": "Vieillot gives it its scientific name. The bird came from Paraguay.",
+    "pt": "Vieillot lhe dá nome científico. A ave vinha do Paraguai."
+   },
+   "detalle": {
+    "es": "Se publicó como *Rallus nigricans*. El lugar de origen es el que da AviList. Vieillot la tomó de Azara, que la había descrito en Paraguay.",
+    "en": "It was published as *Rallus nigricans*. The place of origin is the one given by AviList. Vieillot took it from Azara, who had described it from Paraguay.",
+    "pt": "Foi publicado como *Rallus nigricans*. O lugar de origem é o dado pela AviList. Vieillot a tomou de Azara, que a havia descrito no Paraguai."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Vieillot 1819, Nouveau dictionnaire d'histoire naturelle, t. 28, p. 560",
+     "u": "https://archive.org/details/b33488022_0028/page/n591/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1847",
+   "tipo": "genero",
+   "nombre": "Aramides nigricans",
+   "carril": "Pardirallus nigricans",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Gustav Hartlaub",
+   "decision": "1847",
+   "resumen": {
+    "es": "Hartlaub la pone en *Aramides*.",
+    "en": "Hartlaub places it in *Aramides*.",
+    "pt": "Hartlaub a coloca em *Aramides*."
+   },
+   "detalle": {
+    "es": "Sharpe (1894) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Sharpe (1894) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Sharpe (1894) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entrada Limnopardalus nigricans",
+      "en": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entry Limnopardalus nigricans",
+      "pt": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, verbete Limnopardalus nigricans"
+     },
+     "u": "https://archive.org/details/catalogueofbirds23brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1893",
+   "tipo": "genero",
+   "nombre": "Limnopardalus nigricans",
+   "carril": "Pardirallus nigricans",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Richard Bowdler Sharpe",
+   "decision": "1893",
+   "resumen": {
+    "es": "Sharpe la pone en *Limnopardalus*.",
+    "en": "Sharpe places it in *Limnopardalus*.",
+    "pt": "Sharpe a coloca em *Limnopardalus*."
+   },
+   "detalle": {
+    "es": "Hellmayr y Conover (1942) registran este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Hellmayr and Conover (1942) list this use. There may be earlier uses that we have not checked.",
+    "pt": "Hellmayr e Conover (1942) registram este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Rallus nigricans nigricans",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, entry Rallus nigricans nigricans",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, verbete Rallus nigricans nigricans"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1917",
+   "tipo": "genero",
+   "nombre": "Pardirallus nigricans",
+   "carril": "Pardirallus nigricans",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Frank Chapman",
+   "decision": "1917",
+   "resumen": {
+    "es": "Chapman la pone en *Pardirallus*.",
+    "en": "Chapman places it in *Pardirallus*.",
+    "pt": "Chapman a coloca em *Pardirallus*."
+   },
+   "detalle": {
+    "es": "Hellmayr y Conover (1942) registran este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Hellmayr and Conover (1942) list this use. There may be earlier uses that we have not checked.",
+    "pt": "Hellmayr e Conover (1942) registram este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Rallus nigricans nigricans",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, entry Rallus nigricans nigricans",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, verbete Rallus nigricans nigricans"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1925",
+   "tipo": "genero",
+   "nombre": "Ortygonax nigricans",
+   "carril": "Pardirallus nigricans",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Percy Lowe",
+   "decision": "1925",
+   "resumen": {
+    "es": "Lowe la pone en *Ortygonax*.",
+    "en": "Lowe places it in *Ortygonax*.",
+    "pt": "Lowe a coloca em *Ortygonax*."
+   },
+   "detalle": {
+    "es": "Hellmayr y Conover (1942) registran este uso. Puede haber usos anteriores que no revisamos. Peters lo siguió en 1934.",
+    "en": "Hellmayr and Conover (1942) list this use. There may be earlier uses that we have not checked. Peters followed him in 1934.",
+    "pt": "Hellmayr e Conover (1942) registram este uso. Pode haver usos anteriores que não verificamos. Peters o seguiu em 1934."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Rallus nigricans nigricans",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, entry Rallus nigricans nigricans",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, verbete Rallus nigricans nigricans"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Peters 1934, Check-list of Birds of the World, vol. 2, entrada Ortygonax nigricans",
+      "en": "Peters 1934, Check-list of Birds of the World, vol. 2, entry Ortygonax nigricans",
+      "pt": "Peters 1934, Check-list of Birds of the World, vol. 2, verbete Ortygonax nigricans"
+     },
+     "u": "https://archive.org/details/checklistofbirds21934pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1936",
+   "tipo": "genero",
+   "nombre": "Rallus nigricans",
+   "carril": "Pardirallus nigricans",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Olivério Pinto",
+   "decision": "1936",
+   "resumen": {
+    "es": "Pinto la devuelve a *Rallus*.",
+    "en": "Pinto returns it to *Rallus*.",
+    "pt": "Pinto a devolve a *Rallus*."
+   },
+   "detalle": {
+    "es": "Hellmayr y Conover (1942) registran este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Hellmayr and Conover (1942) list this use. There may be earlier uses that we have not checked.",
+    "pt": "Hellmayr e Conover (1942) registram este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Rallus nigricans nigricans",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, entry Rallus nigricans nigricans",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, verbete Rallus nigricans nigricans"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1973",
+   "tipo": "genero",
+   "nombre": "Pardirallus nigricans",
+   "carril": "Pardirallus nigricans",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Storrs Olson",
+   "decision": "1973",
+   "resumen": {
+    "es": "Olson la devuelve a *Pardirallus*, el género que tiene hoy.",
+    "en": "Olson returns it to *Pardirallus*, its genus today.",
+    "pt": "Olson a devolve a *Pardirallus*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Lo cuenta el SACC. Chapman ya la llamaba así en 1917. No revisamos cuándo entró en Clements.",
+    "en": "SACC reports this. Chapman already used this name in 1917. We have not checked when it entered Clements.",
+    "pt": "O SACC conta isso. Chapman já a chamava assim em 1917. Não verificamos quando entrou no Clements."
+   },
+   "motivo": {
+    "es": "Olson no encontró diferencias importantes de estructura con *maculatus*, la especie de *Pardirallus* de plumaje manchado.",
+    "en": "Olson found no important structural differences from *maculatus*, the *Pardirallus* species with variegated plumage.",
+    "pt": "Olson não encontrou diferenças importantes de estrutura em relação a *maculatus*, a espécie de *Pardirallus* de plumagem manchada."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, lista base, parte 4, notas sobre Rallidae",
+      "en": "SACC, baseline list, part 4, notes on Rallidae",
+      "pt": "SACC, lista base, parte 4, notas sobre Rallidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Rallus nigricans",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, entry Rallus nigricans",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, verbete Rallus nigricans"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Olson 1973, The Wilson Bulletin 85: 381-416",
+     "v": true,
+     "u": "https://archive.org/details/wilsonbulletin8519wils/page/n434/mode/1up"
+    }
+   ]
+  }
+ ]
+}

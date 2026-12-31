@@ -21,7 +21,7 @@
  },
  "familia": "Tinamidae",
  "imagen": "nothura-maculosa.webp",
- "aprobada": true,
+ "aprobada": false,
  "vigencia": "v2026",
  "carriles": [
   "Nothura",
@@ -49,9 +49,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "Leímos la página donde Temminck presenta el nombre, no el resto de la descripción. Ahí no explica por qué lo eligió.",
-    "en": "We read the page where Temminck introduces the name, not the rest of the description. There he does not explain why he chose it.",
-    "pt": "Lemos a página em que Temminck apresenta o nome, não o resto da descrição. Ali ele não explica por que o escolheu."
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
    },
    "docs": [
     {
@@ -79,7 +79,7 @@
     },
     {
      "t": "Temminck 1815, Histoire naturelle générale des pigeons et des gallinacés, tomo 3, p. 557",
-     "u": "https://www.biodiversitylibrary.org/item/148605#page/571/mode/1up",
+     "u": "https://archive.org/details/bub_gb_TRAOAAAAQAAJ/page/n566/mode/1up",
      "v": true
     }
    ]

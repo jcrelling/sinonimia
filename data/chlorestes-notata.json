@@ -1,0 +1,329 @@
+{
+ "slug": "chlorestes-notata",
+ "nombre": "Chlorestes notata",
+ "comunes": {
+  "en": "Blue-chinned Sapphire",
+  "es": "Esmeralda gorjiazul",
+  "es_BO": "Zafiro de Barbilla Azul",
+  "es_EC": "Zafiro Barbiazul",
+  "es_ES": "Esmeralda gorjiazul",
+  "es_MX": "Esmeralda gorjiazul",
+  "es_PE": "Zafiro de Barbilla Azul",
+  "es_PY": "Esmeralda gorjiazul",
+  "es_UY": "Esmeralda gorjiazul",
+  "es_VE": "Colibrí Verdecito",
+  "pt_BR": "beija-flor-de-garganta-azul",
+  "pt_PT": "Beija-flor-de-garganta-azul",
+  "fr": "Colibri à menton bleu",
+  "de": "Blaukinn-Smaragdkolibri"
+ },
+ "familia": "Trochilidae",
+ "imagen": "chlorestes-notata.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Chlorestes notata"
+ ],
+ "cambios": [
+  {
+   "anio": "1793",
+   "tipo": "original",
+   "nombre": "Trochilus notatus",
+   "carril": "Chlorestes notata",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "G. C. Reich",
+   "decision": "1793",
+   "resumen": {
+    "es": "Reich le pone nombre científico. El ave venía de Cayena.",
+    "en": "Reich gives it its scientific name. The bird came from Cayenne.",
+    "pt": "Reich lhe dá nome científico. A ave vinha de Caiena."
+   },
+   "detalle": {
+    "es": "Se publicó como *Trochilus notatus*. El lugar de origen es el que da AviList. Cory y Peters la fechan en 1795. La descripción es de dos líneas, en latín, en una lista de aves de Cayena.",
+    "en": "It was published as *Trochilus notatus*. The place of origin is the one given by AviList. Cory and Peters date it to 1795. The description is two lines long, in Latin, in a list of birds from Cayenne.",
+    "pt": "Foi publicado como *Trochilus notatus*. O lugar de origem é o dado pela AviList. Cory e Peters a datam de 1795. A descrição tem duas linhas, em latim, em uma lista de aves de Caiena."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Reich 1793, Magazin des Thierreichs 1: 129",
+     "u": "https://archive.org/details/magazindes11317931795reic/page/n146/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1817",
+   "tipo": "sinonimo",
+   "nombre": "Trochilus caeruleus",
+   "carril": "Chlorestes notata",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Louis Jean Pierre Vieillot",
+   "decision": "1817",
+   "resumen": {
+    "es": "Vieillot usa otro nombre para esta ave: *Trochilus caeruleus*.",
+    "en": "Vieillot uses another name for this bird: *Trochilus caeruleus*.",
+    "pt": "Vieillot usa outro nome para esta ave: *Trochilus caeruleus*."
+   },
+   "detalle": {
+    "es": "Salvin (1892) lo pone entre los nombres de esta especie.",
+    "en": "Salvin (1892) places it among the names of this species.",
+    "pt": "Salvin (1892) o põe entre os nomes desta espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Eucephala caerulea",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Eucephala caerulea",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Eucephala caerulea"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1854",
+   "tipo": "genero",
+   "nombre": "Chlorestes caerulea",
+   "carril": "Chlorestes notata",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Ludwig Reichenbach",
+   "decision": "1854",
+   "resumen": {
+    "es": "Reichenbach la pone en *Chlorestes*.",
+    "en": "Reichenbach places it in *Chlorestes*.",
+    "pt": "Reichenbach a coloca em *Chlorestes*."
+   },
+   "detalle": {
+    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos. Reichenbach creó *Chlorestes* en esa obra.",
+    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked. Reichenbach created *Chlorestes* in that work.",
+    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos. Reichenbach criou *Chlorestes* nessa obra."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Eucephala caerulea",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Eucephala caerulea",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Eucephala caerulea"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1857",
+   "tipo": "genero",
+   "nombre": "Eucephala caerulea",
+   "carril": "Chlorestes notata",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "John Gould",
+   "decision": "1857",
+   "resumen": {
+    "es": "Gould la pone en *Eucephala*.",
+    "en": "Gould places it in *Eucephala*.",
+    "pt": "Gould a coloca em *Eucephala*."
+   },
+   "detalle": {
+    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Eucephala caerulea",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Eucephala caerulea",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Eucephala caerulea"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1908",
+   "tipo": "genero",
+   "nombre": "Chlorestes notatus",
+   "carril": "Chlorestes notata",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Hans von Berlepsch",
+   "decision": "1908",
+   "resumen": {
+    "es": "Berlepsch la pone en *Chlorestes*.",
+    "en": "Berlepsch places it in *Chlorestes*.",
+    "pt": "Berlepsch a coloca em *Chlorestes*."
+   },
+   "detalle": {
+    "es": "Cory (1918) registra este uso. Puede haber usos anteriores que no revisamos. Recupera también el nombre de Reich.",
+    "en": "Cory (1918) lists this use. There may be earlier uses that we have not checked. He also restores Reich's name.",
+    "pt": "Cory (1918) registra este uso. Pode haver usos anteriores que não verificamos. Recupera também o nome de Reich."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Chlorestes notatus",
+      "en": "Cory 1918, Catalogue of Birds of the Americas, part II, no. 1, entry Chlorestes notatus",
+      "pt": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, verbete Chlorestes notatus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1321hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1999",
+   "tipo": "genero",
+   "nombre": "Chlorostilbon notatus",
+   "carril": "Chlorestes notata",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Karl-Ludwig Schuchmann",
+   "decision": "1999",
+   "resumen": {
+    "es": "Schuchmann la pone en *Chlorostilbon*.",
+    "en": "Schuchmann places it in *Chlorostilbon*.",
+    "pt": "Schuchmann a coloca em *Chlorostilbon*."
+   },
+   "detalle": {
+    "es": "Lo cuenta el SACC. Clements también la tuvo ahí hasta 2008.",
+    "en": "SACC reports this. Clements also had it there until 2008.",
+    "pt": "O SACC conta isso. O Clements também a teve ali até 2008."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la obra.",
+    "en": "We have not opened the work.",
+    "pt": "Não abrimos a obra."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, lista base, parte 3, notas sobre Trochilidae",
+      "en": "SACC, baseline list, part 3, notes on Trochilidae",
+      "pt": "SACC, lista base, parte 3, notas sobre Trochilidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline03.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de diciembre de 2008",
+      "en": "Clements, corrections of December 2008",
+      "pt": "Clements, correções de dezembro de 2008"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/dec08overview/dec08/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2008",
+   "tipo": "genero",
+   "nombre": "Chlorestes notata",
+   "carril": "Chlorestes notata",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "Clements, de acuerdo con el SACC",
+    "en": "Clements, in accord with SACC",
+    "pt": "Clements, de acordo com o SACC"
+   },
+   "decision": {
+    "es": "Diciembre de 2008",
+    "en": "December 2008",
+    "pt": "Dezembro de 2008"
+   },
+   "entrada": {
+    "es": "Clements, diciembre de 2008",
+    "en": "Clements, December 2008",
+    "pt": "Clements, dezembro de 2008"
+   },
+   "resumen": {
+    "es": "Clements la devuelve a *Chlorestes*, el género que tiene hoy.",
+    "en": "Clements returns it to *Chlorestes*, its genus today.",
+    "pt": "O Clements a devolve a *Chlorestes*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "El SACC había aprobado mantener *Chlorestes* en la propuesta 55, de 2003.",
+    "en": "SACC had approved keeping *Chlorestes* in proposal 55, of 2003.",
+    "pt": "O SACC havia aprovado manter *Chlorestes* na proposta 55, de 2003."
+   },
+   "motivo": {
+    "es": "Según el SACC, la cola es redondeada y las hembras no tienen el dibujo de la cara de *Chlorostilbon*.",
+    "en": "According to SACC, the tail is rounded and the females lack the face pattern of *Chlorostilbon*.",
+    "pt": "Segundo o SACC, a cauda é arredondada e as fêmeas não têm o desenho da face de *Chlorostilbon*."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Clements, correcciones de diciembre de 2008",
+      "en": "Clements, corrections of December 2008",
+      "pt": "Clements, correções de dezembro de 2008"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/dec08overview/dec08/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 55",
+      "en": "SACC, proposal 55",
+      "pt": "SACC, proposta 55"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop55.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista de propuestas con su resultado",
+      "en": "SACC, list of proposals with their outcome",
+      "pt": "SACC, lista de propostas com seu resultado"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

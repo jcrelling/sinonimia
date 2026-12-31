@@ -17,7 +17,7 @@
  },
  "familia": "Anatidae",
  "imagen": "chloephaga-rubidiceps.webp",
- "aprobada": true,
+ "aprobada": false,
  "vigencia": "v2026",
  "carriles": [
   "Chloephaga",
@@ -133,7 +133,7 @@
    "carril": "Bernicla",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Philip Lutley Sclater & Osbert Salvin",
    "decision": "1876",
    "resumen": {
@@ -148,9 +148,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos el trabajo de 1876.",
-    "en": "We have not opened the 1876 paper.",
-    "pt": "Não abrimos o trabalho de 1876."
+    "es": "Sclater y Salvin 1876 usa ese nombre sin explicar el cambio.",
+    "en": "Sclater & Salvin 1876 uses that name without explaining the change.",
+    "pt": "Sclater & Salvin 1876 usa esse nome sem explicar a mudança."
    },
    "docs": [
     {
@@ -170,7 +170,8 @@
     },
     {
      "t": "Sclater & Salvin 1876, Proceedings of the Zoological Society of London, p. 367",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/proceedingsofzoo1876zool/page/n456/mode/1up"
     }
    ]
   },
@@ -194,9 +195,9 @@
     "pt": "Um estudo mostra que as aves das Malvinas e as do continente estão separadas. O nome não muda."
    },
    "detalle": {
-    "es": "Los autores proponen tratar a la población del continente como una unidad de conservación aparte y revisar su grado de amenaza. AviList no reconoce subespecies. El mismo estudio encontró que su pariente más cercano es *Chloephaga poliocephala*.",
-    "en": "The authors propose treating the mainland population as a separate conservation unit and reviewing its threat status. AviList recognizes no subspecies. The same study found that its closest relative is *Chloephaga poliocephala*.",
-    "pt": "Os autores propõem tratar a população do continente como uma unidade de conservação à parte e revisar seu grau de ameaça. O AviList não reconhece subespécies. O mesmo estudo constatou que seu parente mais próximo é *Chloephaga poliocephala*."
+    "es": "Los autores proponen tratar a la población del continente como una unidad de conservación aparte y revisar su grado de amenaza. AviList no reconoce subespecies. El mismo estudio encontró que su pariente más cercano es *Chloephaga poliocephala*. En 2016, Kopuchian y otros confirmaron la diferencia en el ADN mitocondrial, pero no la encontraron en el nuclear, así que no propusieron separarlas.",
+    "en": "The authors propose treating the mainland population as a separate conservation unit and reviewing its threat status. AviList recognizes no subspecies. The same study found that its closest relative is *Chloephaga poliocephala*. In 2016, Kopuchian and others confirmed the difference in mitochondrial DNA but did not find it in nuclear DNA, so they did not propose separating them.",
+    "pt": "Os autores propõem tratar a população do continente como uma unidade de conservação à parte e revisar seu grau de ameaça. O AviList não reconhece subespécies. O mesmo estudo constatou que seu parente mais próximo é *Chloephaga poliocephala*. Em 2016, Kopuchian e outros confirmaram a diferença no DNA mitocondrial, mas não a encontraram no nuclear, então não propuseram separá-las."
    },
    "motivo": {
     "es": "Difieren un 1 % en la parte del ADN mitocondrial que analizaron y no comparten ninguna variante.",
@@ -225,6 +226,11 @@
       "pt": "AviList v2026, explorador: nome vigente"
      },
      "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Kopuchian et al. 2016, Journal of Biogeography 43: 1979-1989",
+     "u": "http://hdl.handle.net/11336/26532",
      "v": true
     }
    ]

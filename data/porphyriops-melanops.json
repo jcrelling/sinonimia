@@ -1,0 +1,217 @@
+{
+ "slug": "porphyriops-melanops",
+ "nombre": "Porphyriops melanops",
+ "comunes": {
+  "en": "Spot-flanked Gallinule",
+  "es": "Gallineta pintada",
+  "es_AR": "Pollona Pintada",
+  "es_BO": "Polla de Agua Pintada",
+  "es_CL": "Tagüita común",
+  "es_EC": "Tagüita común",
+  "es_ES": "Gallineta pintada",
+  "es_MX": "Gallineta pintada",
+  "es_PY": "Polla pintada",
+  "es_UY": "Polla Pintada",
+  "pt_BR": "galinha-d'água-carijó",
+  "pt_PT": "Galinha-d'água-carijó",
+  "fr": "Gallinule à face noire",
+  "de": "Maskenteichhuhn"
+ },
+ "familia": "Rallidae",
+ "imagen": "porphyriops-melanops.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Porphyriops melanops"
+ ],
+ "cambios": [
+  {
+   "anio": "1819",
+   "tipo": "original",
+   "nombre": "Rallus melanops",
+   "carril": "Porphyriops melanops",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Louis Jean Pierre Vieillot",
+   "decision": "1819",
+   "resumen": {
+    "es": "Vieillot le pone nombre científico. El ave venía de Paraguay.",
+    "en": "Vieillot gives it its scientific name. The bird came from Paraguay.",
+    "pt": "Vieillot lhe dá nome científico. A ave vinha do Paraguai."
+   },
+   "detalle": {
+    "es": "Se publicó como *Rallus melanops*. El lugar de origen es el que da AviList. Vieillot la tomó de Azara, que la llamaba «ypacaha cara negra». Ya notó que, por el borde de piel de los dedos, se acercaba a las pollas de agua.",
+    "en": "It was published as *Rallus melanops*. The place of origin is the one given by AviList. Vieillot took it from Azara, who called it “ypacaha cara negra”, black-faced ypacaha. He already noticed that the skin along its toes brought it close to the gallinules.",
+    "pt": "Foi publicado como *Rallus melanops*. O lugar de origem é o dado pela AviList. Vieillot a tomou de Azara, que a chamava de “ypacaha cara negra”. Já notou que, pela borda de pele dos dedos, se aproximava das galinhas-d'água."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Vieillot 1819, Nouveau dictionnaire d'histoire naturelle, t. 28, p. 553",
+     "u": "https://archive.org/details/b33488022_0028/page/n584/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1868",
+   "tipo": "genero",
+   "nombre": "Porphyriops melanops",
+   "carril": "Porphyriops melanops",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Philip Lutley Sclater & Osbert Salvin",
+   "decision": "1868",
+   "resumen": {
+    "es": "Sclater y Salvin la ponen en *Porphyriops*.",
+    "en": "Sclater and Salvin place it in *Porphyriops*.",
+    "pt": "Sclater e Salvin a colocam em *Porphyriops*."
+   },
+   "detalle": {
+    "es": "Hellmayr y Conover (1942) registran este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Hellmayr and Conover (1942) list this use. There may be earlier uses that we have not checked.",
+    "pt": "Hellmayr e Conover (1942) registram este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Porphyriops melanops melanops",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, entry Porphyriops melanops melanops",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, verbete Porphyriops melanops melanops"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1973",
+   "tipo": "genero",
+   "nombre": "Gallinula melanops",
+   "carril": "Porphyriops melanops",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Storrs Olson",
+   "decision": "1973",
+   "resumen": {
+    "es": "Olson la pone en *Gallinula*, con las pollonas.",
+    "en": "Olson places it in *Gallinula*, with the moorhens.",
+    "pt": "Olson a coloca em *Gallinula*, com as galinhas-d'água."
+   },
+   "detalle": {
+    "es": "Lo cuentan las notas y la propuesta 651 del SACC. Ripley (1977) hizo lo mismo. No revisamos cuándo entró en Clements.",
+    "en": "SACC's notes and proposal 651 report this. Ripley (1977) did the same. We have not checked when it entered Clements.",
+    "pt": "As notas e a proposta 651 do SACC contam isso. Ripley (1977) fez o mesmo. Não verificamos quando entrou no Clements."
+   },
+   "motivo": {
+    "es": "Según la propuesta 651, no halló en el esqueleto diferencias para un género aparte. El plumaje y el escudo se parecen a los de otra *Gallinula*.",
+    "en": "According to proposal 651, he found no differences in the skeleton to justify a separate genus. The plumage and shield resemble those of another *Gallinula*.",
+    "pt": "Segundo a proposta 651, não achou no esqueleto diferenças para um gênero à parte. A plumagem e o escudo se parecem aos de outra *Gallinula*."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 651",
+      "en": "SACC, proposal 651",
+      "pt": "SACC, proposta 651"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop651.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 4, notas sobre Rallidae",
+      "en": "SACC, baseline list, part 4, notes on Rallidae",
+      "pt": "SACC, lista base, parte 4, notas sobre Rallidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+     "v": true
+    },
+    {
+     "t": "Olson 1973, The Wilson Bulletin 85: 381-416",
+     "v": true,
+     "u": "https://archive.org/details/wilsonbulletin8519wils/page/n439/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "2015",
+   "tipo": "genero",
+   "nombre": "Porphyriops melanops",
+   "carril": "Porphyriops melanops",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "SACC",
+   "decision": {
+    "es": "20 de enero de 2015",
+    "en": "20 January 2015",
+    "pt": "20 de janeiro de 2015"
+   },
+   "entrada": {
+    "es": "eBird/Clements v2015, agosto de 2015",
+    "en": "eBird/Clements v2015, August 2015",
+    "pt": "eBird/Clements v2015, agosto de 2015"
+   },
+   "resumen": {
+    "es": "El comité sudamericano recupera *Porphyriops*, el género que tiene hoy.",
+    "en": "The South American committee restores *Porphyriops*, its genus today.",
+    "pt": "O comitê sul-americano recupera *Porphyriops*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Es la propuesta 651 del SACC. Clements cita también a Garcia-R y otros (2014).",
+    "en": "This is SACC proposal 651. Clements also cites Garcia-R and others (2014).",
+    "pt": "É a proposta 651 do SACC. O Clements cita também Garcia-R e outros (2014)."
+   },
+   "motivo": {
+    "es": "Según el ADN, no es pariente cercana de las demás *Gallinula*.",
+    "en": "According to DNA, it is not a close relative of the other *Gallinula*.",
+    "pt": "Segundo o DNA, não é parente próxima das demais *Gallinula*."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 651",
+      "en": "SACC, proposal 651",
+      "pt": "SACC, proposta 651"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop651.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista de propuestas con su resultado",
+      "en": "SACC, list of proposals with their outcome",
+      "pt": "SACC, lista de propostas com seu resultado"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de agosto de 2015",
+      "en": "Clements, corrections of August 2015",
+      "pt": "Clements, correções de agosto de 2015"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/overview-august-2015/2015-updates-corrections/",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

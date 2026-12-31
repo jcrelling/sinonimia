@@ -21,7 +21,7 @@
  },
  "familia": "Anatidae",
  "imagen": "callonetta-leucophrys.webp",
- "aprobada": true,
+ "aprobada": false,
  "vigencia": "v2026",
  "carriles": [
   "Callonetta",
@@ -36,7 +36,7 @@
    "nombre": "Anas leucophrys",
    "carril": "Anas",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Louis Pierre Vieillot",
    "decision": "1816",
    "resumen": {
@@ -51,9 +51,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la descripción original, así que no sabemos si el autor explica su decisión.",
-    "en": "We have not opened the original description, so we do not know whether the author explains the decision.",
-    "pt": "Não abrimos a descrição original, por isso não sabemos se o autor explica sua decisão."
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
    },
    "docs": [
     {
@@ -86,8 +86,8 @@
     },
     {
      "t": "Vieillot 1816, Nouveau dictionnaire d'histoire naturelle, nueva ed., tomo 5, p. 156",
-     "u": "https://www.biodiversitylibrary.org/item/60103#page/176/mode/1up",
-     "v": false
+     "u": "https://archive.org/details/b33488022_0005/page/n175/mode/1up",
+     "v": true
     }
    ]
   },
@@ -98,13 +98,13 @@
    "carril": "Anas",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Louis Pierre Vieillot",
    "decision": "1816",
    "resumen": {
-    "es": "En el mismo libro, Vieillot llama *torquata* al macho, por su collar negro. Ese nombre se usó durante más de un siglo.",
-    "en": "In the same book Vieillot calls the male *torquata*, for its black collar. That name was used for more than a century.",
-    "pt": "No mesmo livro, Vieillot chama o macho de *torquata*, por seu colar preto. Esse nome foi usado por mais de um século."
+    "es": "En el mismo libro, Vieillot llama *torquata* al macho, que tiene un collar negro. Ese nombre se usó durante más de un siglo.",
+    "en": "In the same book Vieillot calls the male, which has a black collar, *torquata*. That name was used for more than a century.",
+    "pt": "No mesmo livro, Vieillot chama de *torquata* o macho, que tem um colar preto. Esse nome foi usado por mais de um século."
    },
    "detalle": {
     "es": "Es el «Pato collar negro» de Azara. Aparecieron otros nombres: *Anas rubidoptera*, de Dubois, en 1839, y *Anas rhodopus*, de Merrem, en 1841. Eyton la llamó por error *Querquedula manillensis* y creyó que vivía en las Filipinas.",
@@ -113,9 +113,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos el texto de Vieillot.",
-    "en": "We have not opened Vieillot's text.",
-    "pt": "Não abrimos o texto de Vieillot."
+    "es": "Vieillot 1816 describe el ave con ese nombre y no explica por qué lo eligió; en francés la llama «pato de collar negro».",
+    "en": "Vieillot 1816 describes the bird under that name and does not explain why it was chosen; in French it is called “duck with a black collar”.",
+    "pt": "Vieillot 1816 descreve a ave com esse nome e não explica por que o escolheu; em francês a chama “pato de colar preto”."
    },
    "docs": [
     {
@@ -134,7 +134,8 @@
     },
     {
      "t": "Vieillot 1816, Nouveau dictionnaire d'histoire naturelle, nueva ed., tomo 5, p. 110",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/b33488022_0005/page/n129/mode/1up"
     }
    ]
   },
@@ -286,29 +287,28 @@
    ]
   },
   {
-   "anio": "1979",
+   "anio": "1960",
    "tipo": "genero",
    "nombre": "Callonetta leucophrys",
    "carril": "Callonetta",
    "estado": "respaldo",
-   "evidencia": "posteriores",
-   "autoridad": "Paul A. Johnsgard",
-   "decision": "1979",
+   "evidencia": "original",
+   "autoridad": "Paul Johnsgard",
+   "decision": "1960",
    "resumen": {
-    "es": "La segunda edición de la lista mundial de Peters la pone en un género propio, *Callonetta*. Es el nombre que tiene hoy.",
-    "en": "The second edition of Peters's world list places it in a genus of its own, *Callonetta*. It is the name it has today.",
-    "pt": "A segunda edição da lista mundial de Peters a põe em um gênero próprio, *Callonetta*. É o nome que tem hoje."
+    "es": "Johnsgard la pone en un género propio, *Callonetta*. Es el nombre que tiene hoy.",
+    "en": "Johnsgard places it in a genus of its own, *Callonetta*. It is the name it has today.",
+    "pt": "Johnsgard a coloca em um gênero próprio, *Callonetta*. É o nome que tem hoje."
    },
    "detalle": {
-    "es": "Delacour había creado *Callonetta* en 1936, como una división dentro de *Anas*. En 1945, con Mayr, todavía la dejaba en *Anas*, pero la llamaron una especie desconcertante: por su cortejo y su voz se parece más a los patos buceadores. No sabemos quién usó primero *Callonetta leucophrys*; el SACC cita trabajos de 1960 y 1961 a favor del género.",
-    "en": "Delacour had created *Callonetta* in 1936, as a division within *Anas*. In 1945, with Mayr, he still left it in *Anas*, but they called it a puzzling species: in courtship and voice it is more like the pochards. We do not know who first used *Callonetta leucophrys*; SACC cites papers from 1960 and 1961 in favor of the genus.",
-    "pt": "Delacour havia criado *Callonetta* em 1936, como uma divisão dentro de *Anas*. Em 1945, com Mayr, ainda a deixava em *Anas*, mas a chamaram de espécie desconcertante: pela corte e pela voz, parece-se mais com os patos mergulhadores. Não sabemos quem usou primeiro *Callonetta leucophrys*; o SACC cita trabalhos de 1960 e 1961 a favor do gênero."
+    "es": "Delacour había propuesto *Callonetta* en 1936, pero en 1945, con Mayr, y otra vez en 1956 la dejó en *Anas*. Johnsgard cuenta que Boetticher ya había sugerido en 1952 mantenerla aparte. La segunda edición de la lista mundial de Peters la adoptó en 1979.",
+    "en": "Delacour had proposed *Callonetta* in 1936, but in 1945, with Mayr, and again in 1956 he left it in *Anas*. Johnsgard reports that Boetticher had already suggested keeping it apart in 1952. The second edition of Peters's world list adopted it in 1979.",
+    "pt": "Delacour havia proposto *Callonetta* em 1936, mas em 1945, com Mayr, e novamente em 1956 a deixou em *Anas*. Johnsgard conta que Boetticher já havia sugerido em 1952 mantê-la à parte. A segunda edição da lista mundial de Peters a adotou em 1979."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "La lista no explica el cambio. Cita un artículo de Johnsgard, de 1960, que no abrimos.",
-    "en": "The list does not explain the change. It cites a 1960 article by Johnsgard, which we have not opened.",
-    "pt": "A lista não explica a mudança. Cita um artigo de Johnsgard, de 1960, que não abrimos."
+   "motivo": {
+    "es": "Johnsgard la separó de *Anas* porque se parece a los patos arborícolas: se posa y anida en huecos, no tiene el cortejo elaborado de *Anas* y las plumas metálicas del ala son otras.",
+    "en": "Johnsgard separated it from *Anas* because it resembles the perching ducks: it perches and nests in holes, lacks the elaborate courtship of *Anas*, and its metallic wing feathers are different ones.",
+    "pt": "Johnsgard a separou de *Anas* porque se parece com os patos arborícolas: pousa em galhos e faz ninho em ocos, não tem o cortejo elaborado de *Anas* e as penas metálicas da asa são outras."
    },
    "docs": [
     {
@@ -350,7 +350,8 @@
     },
     {
      "t": "Johnsgard 1960, Bulletin of the British Ornithologists' Club 80, p. 165-167",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/bulletinofbritis80tayl/page/n218/mode/1up"
     }
    ]
   }

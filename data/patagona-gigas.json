@@ -1,0 +1,223 @@
+{
+ "slug": "patagona-gigas",
+ "nombre": "Patagona gigas",
+ "comunes": {
+  "en": "Southern Giant Hummingbird",
+  "es": "Colibrí gigante sureño",
+  "es_BO": "Colibrí Gigante Sureño",
+  "es_CL": "Picaflor gigante",
+  "es_EC": "Colibrí Gigante Austral",
+  "es_ES": "Colibrí gigante sureño",
+  "es_MX": "Colibrí gigante sureño",
+  "es_PE": "Colibrí Gigante Sureño",
+  "es_PY": "Colibrí gigante sureño",
+  "es_UY": "Picaflor Gigante",
+  "fr": "Colibri géant",
+  "de": "Riesenkolibri"
+ },
+ "familia": "Trochilidae",
+ "imagen": "patagona-gigas.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Patagona gigas"
+ ],
+ "cambios": [
+  {
+   "anio": "1824",
+   "tipo": "original",
+   "nombre": "Trochilus gigas",
+   "carril": "Patagona gigas",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Louis Jean Pierre Vieillot",
+   "decision": "1824",
+   "resumen": {
+    "es": "Vieillot le pone nombre científico. El ave venía de Valparaíso, Chile.",
+    "en": "Vieillot gives it its scientific name. The bird came from Valparaíso, Chile.",
+    "pt": "Vieillot lhe dá nome científico. A ave vinha de Valparaíso, Chile."
+   },
+   "detalle": {
+    "es": "Se publicó como *Trochilus gigas*. El lugar de origen es el que da AviList. Vieillot dijo que venía de Brasil, pero fue un error. Vieillot creía que el ejemplar era un macho joven.",
+    "en": "It was published as *Trochilus gigas*. The place of origin is the one given by AviList. Vieillot said it came from Brazil, but that was a mistake. Vieillot believed the specimen was a young male.",
+    "pt": "Foi publicado como *Trochilus gigas*. O lugar de origem é o dado pela AviList. Vieillot disse que vinha do Brasil, mas foi um erro. Vieillot acreditava que o exemplar era um macho jovem."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Vieillot 1824, La Galerie des Oiseaux 1: 296",
+     "u": "https://archive.org/details/galeriedesoisea1viei/page/n728/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1829",
+   "tipo": "sinonimo",
+   "nombre": "Ornismya tristis",
+   "carril": "Patagona gigas",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "René Primevère Lesson",
+   "decision": "1829",
+   "resumen": {
+    "es": "Lesson usa otro nombre para esta ave: *Ornismya tristis*.",
+    "en": "Lesson uses another name for this bird: *Ornismya tristis*.",
+    "pt": "Lesson usa outro nome para esta ave: *Ornismya tristis*."
+   },
+   "detalle": {
+    "es": "Cory (1918) lo pone entre los nombres de esta especie.",
+    "en": "Cory (1918) places it among the names of this species.",
+    "pt": "Cory (1918) o põe entre os nomes desta espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Patagona gigas",
+      "en": "Cory 1918, Catalogue of Birds of the Americas, part II, no. 1, entry Patagona gigas",
+      "pt": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, verbete Patagona gigas"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1321hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1850",
+   "tipo": "genero",
+   "nombre": "Patagona gigas",
+   "carril": "Patagona gigas",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1850",
+   "resumen": {
+    "es": "Bonaparte la pone en *Patagona*, el género que tiene hoy.",
+    "en": "Bonaparte places it in *Patagona*, the genus it has today.",
+    "pt": "Bonaparte a coloca em *Patagona*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos. Gray había creado *Patagona* en 1840.",
+    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked. Gray had created *Patagona* in 1840.",
+    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos. Gray havia criado *Patagona* em 1840."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Patagona gigas",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Patagona gigas",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Patagona gigas"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2025",
+   "tipo": "split",
+   "nombre": "Patagona gigas",
+   "carril": "Patagona gigas",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "SACC",
+   "decision": {
+    "es": "29 de septiembre de 2025",
+    "en": "29 September 2025",
+    "pt": "29 de setembro de 2025"
+   },
+   "entrada": {
+    "es": "AviList v2026 y eBird/Clements v2026, octubre de 2026",
+    "en": "AviList v2026 and eBird/Clements v2026, October 2026",
+    "pt": "AviList v2026 e eBird/Clements v2026, outubro de 2026"
+   },
+   "hermanas": [
+    "Patagona peruviana"
+   ],
+   "hermanasHoy": [
+    "Patagona peruviana"
+   ],
+   "resumen": {
+    "es": "El picaflor gigante se separa en dos. El del norte pasa a ser *Patagona peruviana*; el del sur conserva el nombre.",
+    "en": "The giant hummingbird is split in two. The northern one becomes *Patagona peruviana*; the southern one keeps the name.",
+    "pt": "O beija-flor-gigante se separa em dois. O do norte passa a ser *Patagona peruviana*; o do sul conserva o nome."
+   },
+   "detalle": {
+    "es": "Es la propuesta 1059 del SACC. AviList lo trató en el caso 2026-048. En 2024 al del norte se lo había llamado *Patagona chaski*, pero *peruviana* es un nombre más antiguo.",
+    "en": "This is SACC proposal 1059. AviList dealt with it in case 2026-048. In 2024 the northern one had been called *Patagona chaski*, but *peruviana* is an older name.",
+    "pt": "É a proposta 1059 do SACC. A AviList o tratou no caso 2026-048. Em 2024 o do norte havia sido chamado de *Patagona chaski*, mas *peruviana* é um nome mais antigo."
+   },
+   "motivo": {
+    "es": "Las dos difieren en el genoma y en la voz. También en dónde crían y en cómo migran.",
+    "en": "The two differ in their genome and voice. They also differ in where they breed and how they migrate.",
+    "pt": "As duas diferem no genoma e na voz. Também em onde se reproduzem e em como migram."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 1059",
+      "en": "SACC, proposal 1059",
+      "pt": "SACC, proposta 1059"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop1059.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista de propuestas con su resultado",
+      "en": "SACC, list of proposals with their outcome",
+      "pt": "SACC, lista de propostas com seu resultado"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+     "v": true
+    },
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de octubre de 2026",
+      "en": "Clements, corrections of October 2026",
+      "pt": "Clements, correções de outubro de 2026"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/updates-and-corrections-october-2026/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 3, notas sobre Trochilidae",
+      "en": "SACC, baseline list, part 3, notes on Trochilidae",
+      "pt": "SACC, lista base, parte 3, notas sobre Trochilidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline03.htm",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

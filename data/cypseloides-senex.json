@@ -1,0 +1,360 @@
+{
+ "slug": "cypseloides-senex",
+ "nombre": "Cypseloides senex",
+ "comunes": {
+  "en": "Great Dusky Swift",
+  "es": "Vencejo canoso",
+  "es_AR": "Vencejo de Cascada",
+  "es_BO": "Vencejo de Cascada",
+  "es_EC": "Vencejo de Cascada",
+  "es_ES": "Vencejo canoso",
+  "es_MX": "Vencejo canoso",
+  "es_PY": "Vencejo de cascada",
+  "es_UY": "Vencejo de Cascada",
+  "pt_BR": "taperuçu-velho",
+  "pt_PT": "Taperuçu-velho",
+  "fr": "Martinet à tête grise",
+  "de": "Rußsegler"
+ },
+ "familia": "Apodidae",
+ "imagen": "cypseloides-senex.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Cypseloides senex"
+ ],
+ "cambios": [
+  {
+   "anio": "1826",
+   "tipo": "original",
+   "nombre": "Cypselus senex",
+   "carril": "Cypseloides senex",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Coenraad Jacob Temminck",
+   "decision": "1826",
+   "resumen": {
+    "es": "Temminck le pone nombre científico. El ave venía de Brasil.",
+    "en": "Temminck gives it its scientific name. The bird came from Brazil.",
+    "pt": "Temminck lhe dá nome científico. A ave vinha do Brasil."
+   },
+   "detalle": {
+    "es": "Se publicó como *Cypselus senex*. El lugar de origen es el que da AviList. La había traído de Brasil Auguste de Saint-Hilaire.",
+    "en": "It was published as *Cypselus senex*. The place of origin is the one given by AviList. Auguste de Saint-Hilaire had brought it from Brazil.",
+    "pt": "Foi publicado como *Cypselus senex*. O lugar de origem é o dado pela AviList. Auguste de Saint-Hilaire a havia trazido do Brasil."
+   },
+   "motivo": {
+    "es": "*Senex* significa «anciano»: según Temminck, la cabeza parece gris porque las plumas tienen el borde blanco.",
+    "en": "*Senex* means “old man”: according to Temminck, the head looks gray because the feathers have white edges.",
+    "pt": "*Senex* significa “ancião”: segundo Temminck, a cabeça parece cinza porque as penas têm a borda branca."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Temminck 1826, Nouveau recueil de planches coloriées d'oiseaux, lám. 397",
+     "u": "https://archive.org/details/Nouveaurecueild4Temm/page/n364/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1848",
+   "tipo": "sinonimo",
+   "nombre": "Hemiprocne temminckii",
+   "carril": "Cypseloides senex",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "August Vollrath Streubel",
+   "decision": "1848",
+   "resumen": {
+    "es": "Streubel usa otro nombre para esta ave: *Hemiprocne temminckii*.",
+    "en": "Streubel uses another name for this bird: *Hemiprocne temminckii*.",
+    "pt": "Streubel usa outro nome para esta ave: *Hemiprocne temminckii*."
+   },
+   "detalle": {
+    "es": "Hartert (1892) lo pone entre los nombres de esta especie.",
+    "en": "Hartert (1892) places it among the names of this species.",
+    "pt": "Hartert (1892) o põe entre os nomes desta espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Cypseloides senex",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Cypseloides senex",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Cypseloides senex"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1850",
+   "tipo": "genero",
+   "nombre": "Acanthylis senex",
+   "carril": "Cypseloides senex",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1850",
+   "resumen": {
+    "es": "Bonaparte la pone en *Acanthylis*.",
+    "en": "Bonaparte places it in *Acanthylis*.",
+    "pt": "Bonaparte a coloca em *Acanthylis*."
+   },
+   "detalle": {
+    "es": "Hartert (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Cypseloides senex",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Cypseloides senex",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Cypseloides senex"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1865",
+   "tipo": "genero",
+   "nombre": "Cypseloides senex",
+   "carril": "Cypseloides senex",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Philip Lutley Sclater",
+   "decision": "1865",
+   "resumen": {
+    "es": "Sclater la pone en *Cypseloides*.",
+    "en": "Sclater places it in *Cypseloides*.",
+    "pt": "Sclater a coloca em *Cypseloides*."
+   },
+   "detalle": {
+    "es": "Hartert (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Cypseloides senex",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Cypseloides senex",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Cypseloides senex"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1867",
+   "tipo": "genero",
+   "nombre": "Chaetura senex",
+   "carril": "Cypseloides senex",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "August von Pelzeln",
+   "decision": "1867",
+   "resumen": {
+    "es": "Pelzeln la pone en *Chaetura*.",
+    "en": "Pelzeln places it in *Chaetura*.",
+    "pt": "Pelzeln a coloca em *Chaetura*."
+   },
+   "detalle": {
+    "es": "Hartert (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Cypseloides senex",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Cypseloides senex",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Cypseloides senex"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1900",
+   "tipo": "sinonimo",
+   "nombre": "Chaetura major",
+   "carril": "Cypseloides senex",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Arnoldo de Winkelried Bertoni",
+   "decision": "1900",
+   "resumen": {
+    "es": "Bertoni usa otro nombre para esta ave: *Chaetura major*.",
+    "en": "Bertoni uses another name for this bird: *Chaetura major*.",
+    "pt": "Bertoni usa outro nome para esta ave: *Chaetura major*."
+   },
+   "detalle": {
+    "es": "Peters (1940) lo pone entre los nombres de esta especie.",
+    "en": "Peters (1940) places it among the names of this species.",
+    "pt": "Peters (1940) o põe entre os nomes desta espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1940, Check-list of Birds of the World, vol. 4, entrada Aerornis senex",
+      "en": "Peters 1940, Check-list of Birds of the World, vol. 4, entry Aerornis senex",
+      "pt": "Peters 1940, Check-list of Birds of the World, vol. 4, verbete Aerornis senex"
+     },
+     "u": "https://archive.org/details/checklistofbirds41940pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1901",
+   "tipo": "sinonimo",
+   "nombre": "Aerornis niveifrons",
+   "carril": "Cypseloides senex",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Arnoldo de Winkelried Bertoni",
+   "decision": "1901",
+   "resumen": {
+    "es": "Bertoni usa otro nombre para esta ave: *Aerornis niveifrons*.",
+    "en": "Bertoni uses another name for this bird: *Aerornis niveifrons*.",
+    "pt": "Bertoni usa outro nome para esta ave: *Aerornis niveifrons*."
+   },
+   "detalle": {
+    "es": "Peters (1940) lo pone entre los nombres de esta especie.",
+    "en": "Peters (1940) places it among the names of this species.",
+    "pt": "Peters (1940) o põe entre os nomes desta espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1940, Check-list of Birds of the World, vol. 4, entrada Aerornis senex",
+      "en": "Peters 1940, Check-list of Birds of the World, vol. 4, entry Aerornis senex",
+      "pt": "Peters 1940, Check-list of Birds of the World, vol. 4, verbete Aerornis senex"
+     },
+     "u": "https://archive.org/details/checklistofbirds41940pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1940",
+   "tipo": "genero",
+   "nombre": "Aerornis senex",
+   "carril": "Cypseloides senex",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1940",
+   "resumen": {
+    "es": "Peters la pone en *Aerornis*.",
+    "en": "Peters places it in *Aerornis*.",
+    "pt": "Peters a coloca em *Aerornis*."
+   },
+   "detalle": {
+    "es": "En su catálogo figura como *Aerornis senex*. Puede haber usos anteriores que no revisamos.",
+    "en": "In his catalogue it appears as *Aerornis senex*. There may be earlier uses that we have not checked.",
+    "pt": "Em seu catálogo figura como *Aerornis senex*. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica el cambio.",
+    "en": "The catalogue does not explain the change.",
+    "pt": "O catálogo não explica a mudança."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1940, Check-list of Birds of the World, vol. 4, entrada Aerornis senex",
+      "en": "Peters 1940, Check-list of Birds of the World, vol. 4, entry Aerornis senex",
+      "pt": "Peters 1940, Check-list of Birds of the World, vol. 4, verbete Aerornis senex"
+     },
+     "u": "https://archive.org/details/checklistofbirds41940pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1945",
+   "tipo": "genero",
+   "nombre": "Cypseloides senex",
+   "carril": "Cypseloides senex",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "John Todd Zimmer",
+   "decision": "1945",
+   "resumen": {
+    "es": "Zimmer la devuelve a *Cypseloides*, el género que tiene hoy.",
+    "en": "Zimmer returns it to *Cypseloides*, its genus today.",
+    "pt": "Zimmer a devolve a *Cypseloides*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "No revisamos cuándo entró en Clements.",
+    "en": "We have not checked when it entered Clements.",
+    "pt": "Não verificamos quando entrou no Clements."
+   },
+   "motivo": {
+    "es": "No encontró rasgos suficientes para mantener *Aerornis* como un género aparte.",
+    "en": "He found no features good enough to keep *Aerornis* as a separate genus.",
+    "pt": "Não encontrou características suficientes para manter *Aerornis* como um gênero à parte."
+   },
+   "docs": [
+    {
+     "t": "Zimmer 1945, The Auk 62: 586-592",
+     "u": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=15833&context=auk",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

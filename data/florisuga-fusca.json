@@ -1,0 +1,240 @@
+{
+ "slug": "florisuga-fusca",
+ "nombre": "Florisuga fusca",
+ "comunes": {
+  "en": "Black Jacobin",
+  "es": "Colibrí negro",
+  "es_AR": "Picaflor Negro",
+  "es_ES": "Colibrí negro",
+  "es_MX": "Colibrí negro",
+  "es_PY": "Picaflor negro",
+  "es_UY": "Picaflor Negro",
+  "pt_BR": "beija-flor-preto",
+  "pt_PT": "Beija-flor-preto",
+  "fr": "Colibri demi-deuil",
+  "de": "Schwarzkolibri"
+ },
+ "familia": "Trochilidae",
+ "imagen": "florisuga-fusca.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Florisuga fusca"
+ ],
+ "cambios": [
+  {
+   "anio": "1817",
+   "tipo": "original",
+   "nombre": "Trochilus fuscus",
+   "carril": "Florisuga fusca",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Louis Jean Pierre Vieillot",
+   "decision": "1817",
+   "resumen": {
+    "es": "Vieillot le pone nombre científico. El ave venía de Brasil.",
+    "en": "Vieillot gives it its scientific name. The bird came from Brazil.",
+    "pt": "Vieillot lhe dá nome científico. A ave vinha do Brasil."
+   },
+   "detalle": {
+    "es": "Se publicó como *Trochilus fuscus*. El lugar de origen es el que da AviList. Vieillot dice que se encuentra en Brasil y describe sus colores.",
+    "en": "It was published as *Trochilus fuscus*. The place of origin is the one given by AviList. Vieillot says it is found in Brazil and describes its colors.",
+    "pt": "Foi publicado como *Trochilus fuscus*. O lugar de origem é o dado pela AviList. Vieillot diz que se encontra no Brasil e descreve suas cores."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Vieillot 1817, Nouveau dictionnaire d'histoire naturelle, t. 7, p. 348",
+     "u": "https://archive.org/details/b33488022_0007/page/n365/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1850",
+   "tipo": "sinonimo",
+   "nombre": "Florisuga atra",
+   "carril": "Florisuga fusca",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1850",
+   "resumen": {
+    "es": "Bonaparte usa otro nombre para esta ave: *Florisuga atra*.",
+    "en": "Bonaparte uses another name for this bird: *Florisuga atra*.",
+    "pt": "Bonaparte usa outro nome para esta ave: *Florisuga atra*."
+   },
+   "detalle": {
+    "es": "Salvin (1892) lo pone entre los nombres de esta especie. El nombre *atra* venía de autores anteriores.",
+    "en": "Salvin (1892) places it among the names of this species. The name *atra* came from earlier authors.",
+    "pt": "Salvin (1892) o põe entre os nomes desta espécie. O nome *atra* vinha de autores anteriores."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Florisuga fusca",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Florisuga fusca",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Florisuga fusca"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1854",
+   "tipo": "genero",
+   "nombre": "Florisuga fusca",
+   "carril": "Florisuga fusca",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Ludwig Reichenbach",
+   "decision": "1854",
+   "resumen": {
+    "es": "Reichenbach la pone en *Florisuga*.",
+    "en": "Reichenbach places it in *Florisuga*.",
+    "pt": "Reichenbach a coloca em *Florisuga*."
+   },
+   "detalle": {
+    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos. El año sale de otras citas de la misma obra.",
+    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked. The year comes from other citations of the same work.",
+    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos. O ano vem de outras citações da mesma obra."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Florisuga fusca",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Florisuga fusca",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Florisuga fusca"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1880",
+   "tipo": "genero",
+   "nombre": "Melanotrochilus fuscus",
+   "carril": "Florisuga fusca",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Eugène Eudes-Deslongchamps",
+   "decision": "1880",
+   "resumen": {
+    "es": "Eudes-Deslongchamps la pone en *Melanotrochilus*.",
+    "en": "Eudes-Deslongchamps places it in *Melanotrochilus*.",
+    "pt": "Eudes-Deslongchamps a coloca em *Melanotrochilus*."
+   },
+   "detalle": {
+    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos. Creó *Melanotrochilus* solo para esta especie. Cory lo siguió en 1918 y Peters en 1945.",
+    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked. He created *Melanotrochilus* for this species alone. Cory followed him in 1918 and Peters in 1945.",
+    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos. Criou *Melanotrochilus* só para esta espécie. Cory o seguiu em 1918 e Peters em 1945."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Florisuga fusca",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Florisuga fusca",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Florisuga fusca"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Peters 1945, Check-list of Birds of the World, vol. 5, entrada Melanotrochilus fuscus",
+      "en": "Peters 1945, Check-list of Birds of the World, vol. 5, entry Melanotrochilus fuscus",
+      "pt": "Peters 1945, Check-list of Birds of the World, vol. 5, verbete Melanotrochilus fuscus"
+     },
+     "u": "https://archive.org/details/checklistofbirds51945pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1999",
+   "tipo": "genero",
+   "nombre": "Florisuga fusca",
+   "carril": "Florisuga fusca",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Karl-Ludwig Schuchmann",
+   "decision": "1999",
+   "entrada": {
+    "es": "No encontramos la fecha en Clements: ya figuraba en *Florisuga* en diciembre de 2009",
+    "en": "We did not find the date in Clements: it was already in *Florisuga* in December 2009",
+    "pt": "Não encontramos a data no Clements: já figurava em *Florisuga* em dezembro de 2009"
+   },
+   "resumen": {
+    "es": "Schuchmann une *Melanotrochilus* con *Florisuga*, el género que tiene hoy.",
+    "en": "Schuchmann merges *Melanotrochilus* into *Florisuga*, its genus today.",
+    "pt": "Schuchmann une *Melanotrochilus* a *Florisuga*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Lo cuenta el SACC. Según el comité, siguió a Zimmer (1950).",
+    "en": "SACC reports this. According to the committee, he followed Zimmer (1950).",
+    "pt": "O SACC conta isso. Segundo o comitê, ele seguiu Zimmer (1950)."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la obra.",
+    "en": "We have not opened the work.",
+    "pt": "Não abrimos a obra."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, lista base, parte 3, notas sobre Trochilidae",
+      "en": "SACC, baseline list, part 3, notes on Trochilidae",
+      "pt": "SACC, lista base, parte 3, notas sobre Trochilidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline03.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de diciembre de 2009",
+      "en": "Clements, corrections of December 2009",
+      "pt": "Clements, correções de dezembro de 2009"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/dec09overview/dec09/",
+     "v": true
+    },
+    {
+     "t": "Schuchmann 1999, Handbook of the Birds of the World, vol. 5",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "slug": "heliomaster-furcifer",
+ "nombre": "Heliomaster furcifer",
+ "comunes": {
+  "en": "Blue-tufted Starthroat",
+  "es": "Colibrí de barbijo",
+  "es_AR": "Picaflor de Barbijo",
+  "es_BO": "Colibrí Barbijo",
+  "es_EC": "Heliomáster Barbado",
+  "es_ES": "Colibrí de barbijo",
+  "es_MX": "Colibrí de barbijo",
+  "es_PE": "Colibri de Pecho Azul",
+  "es_PY": "Picaflor de barbijo",
+  "es_UY": "Picaflor de Barbijo",
+  "pt_BR": "bico-reto-azul",
+  "pt_PT": "Bico-direito-azul",
+  "fr": "Colibri d'Angèle",
+  "de": "Blaubartkolibri"
+ },
+ "familia": "Trochilidae",
+ "imagen": "heliomaster-furcifer.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Heliomaster furcifer"
+ ],
+ "cambios": [
+  {
+   "anio": "1812",
+   "tipo": "original",
+   "nombre": "Trochilus furcifer",
+   "carril": "Heliomaster furcifer",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "George Shaw",
+   "decision": "1812",
+   "resumen": {
+    "es": "Shaw le pone nombre científico. El ave venía de Paraguay.",
+    "en": "Shaw gives it its scientific name. The bird came from Paraguay.",
+    "pt": "Shaw lhe dá nome científico. A ave vinha do Paraguai."
+   },
+   "detalle": {
+    "es": "Se publicó como *Trochilus furcifer*. El lugar de origen es el que da AviList. Shaw cita como fuente a Azara, que la había descrito en Paraguay.",
+    "en": "It was published as *Trochilus furcifer*. The place of origin is the one given by AviList. Shaw cites as his source Azara, who had described it from Paraguay.",
+    "pt": "Foi publicado como *Trochilus furcifer*. O lugar de origem é o dado pela AviList. Shaw cita como fonte Azara, que a havia descrito no Paraguai."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Shaw 1812, General Zoology 8 (1): 280",
+     "u": "https://archive.org/details/p1generalzoology08shawuoft/page/n373/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1833",
+   "tipo": "sinonimo",
+   "nombre": "Ornismya angelae",
+   "carril": "Heliomaster furcifer",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "René Primevère Lesson",
+   "decision": "1833",
+   "resumen": {
+    "es": "Lesson usa otro nombre para esta ave: *Ornismya angelae*.",
+    "en": "Lesson uses another name for this bird: *Ornismya angelae*.",
+    "pt": "Lesson usa outro nome para esta ave: *Ornismya angelae*."
+   },
+   "detalle": {
+    "es": "Cory (1918) lo pone entre los nombres de esta especie.",
+    "en": "Cory (1918) places it among the names of this species.",
+    "pt": "Cory (1918) o põe entre os nomes desta espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Heliomaster furcifer",
+      "en": "Cory 1918, Catalogue of Birds of the Americas, part II, no. 1, entry Heliomaster furcifer",
+      "pt": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, verbete Heliomaster furcifer"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1321hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1850",
+   "tipo": "genero",
+   "nombre": "Heliomaster angelae",
+   "carril": "Heliomaster furcifer",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1850",
+   "resumen": {
+    "es": "Bonaparte la pone en *Heliomaster*, el género que tiene hoy.",
+    "en": "Bonaparte places it in *Heliomaster*, the genus it has today.",
+    "pt": "Bonaparte a coloca em *Heliomaster*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos. Bonaparte creó *Heliomaster* en 1850 para esta ave.",
+    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked. Bonaparte created *Heliomaster* in 1850 for this bird.",
+    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos. Bonaparte criou *Heliomaster* em 1850 para esta ave."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Heliomaster furcifer",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Heliomaster furcifer",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Heliomaster furcifer"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1879",
+   "tipo": "sinonimo",
+   "nombre": "Heliomaster furcifer",
+   "carril": "Heliomaster furcifer",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Daniel Giraud Elliot",
+   "decision": "1879",
+   "resumen": {
+    "es": "Elliot vuelve a un nombre más antiguo: *Heliomaster furcifer*.",
+    "en": "Elliot returns to an older name: *Heliomaster furcifer*.",
+    "pt": "Elliot volta a um nome mais antigo: *Heliomaster furcifer*."
+   },
+   "detalle": {
+    "es": "Salvin (1892) lo pone entre los nombres de esta especie.",
+    "en": "Salvin (1892) places it among the names of this species.",
+    "pt": "Salvin (1892) o põe entre os nomes desta espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Heliomaster furcifer",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Heliomaster furcifer",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Heliomaster furcifer"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

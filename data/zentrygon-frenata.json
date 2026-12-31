@@ -1,0 +1,440 @@
+{
+ "slug": "zentrygon-frenata",
+ "nombre": "Zentrygon frenata",
+ "otrosNombres": [
+  "Geotrygon bourcieri"
+ ],
+ "comunes": {
+  "en": "White-throated Quail-Dove",
+  "es": "Paloma perdiz gorjiblanca",
+  "es_AR": "Paloma Montera Grande",
+  "es_BO": "Paloma-Perdiz Garganta Blanca",
+  "es_EC": "Paloma Perdiz Goliblanca",
+  "es_ES": "Paloma perdiz gorjiblanca",
+  "es_MX": "Paloma perdiz gorjiblanca",
+  "es_PE": "Paloma-Perdiz de Garganta Blanca",
+  "es_PY": "Paloma perdiz gorjiblanca",
+  "es_UY": "Paloma Montera Grande",
+  "fr": "Colombe à gorge blanche",
+  "de": "Zügeltaube"
+ },
+ "familia": "Columbidae",
+ "imagen": "zentrygon-frenata.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Zentrygon",
+  "Geotrygon",
+  "O. frenata",
+  "O. bourcieri",
+  "Columba"
+ ],
+ "cambios": [
+  {
+   "anio": "1843",
+   "tipo": "original",
+   "nombre": "Columba frenata",
+   "carril": "Columba",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Johann Jakob von Tschudi",
+   "decision": "1843",
+   "resumen": {
+    "es": "Tschudi la describe con aves de las selvas del este de los Andes de Perú. *Frenata* quiere decir con freno, por la línea de la cara.",
+    "en": "Tschudi describes it from birds from the forests east of the Andes in Peru. *Frenata* means bridled, for the line on its face.",
+    "pt": "Tschudi a descreve com aves das florestas do leste dos Andes do Peru. *Frenata* quer dizer com freio, pela linha da face."
+   },
+   "detalle": {
+    "es": "Hellmayr y Conover creían que venía del valle de Chanchamayo.",
+    "en": "Hellmayr and Conover thought it came from the Chanchamayo valley.",
+    "pt": "Hellmayr e Conover achavam que vinha do vale de Chanchamayo."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 617",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 617",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 617"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 132",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Tschudi 1843, Archiv für Naturgeschichte 9, p. 386",
+     "v": true,
+     "u": "https://archive.org/details/archivfrnaturg43berl/page/n395/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "1855",
+   "tipo": "genero",
+   "nombre": "Geotrygon frenata",
+   "carril": "Geotrygon",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1855",
+   "resumen": {
+    "es": "Bonaparte la pone en *Geotrygon*, el género que Gosse había creado para unas palomas de suelo de Jamaica.",
+    "en": "Bonaparte places it in *Geotrygon*, the genus Gosse had created for some ground-dwelling doves of Jamaica.",
+    "pt": "Bonaparte a põe em *Geotrygon*, o gênero que Gosse havia criado para umas pombas de solo da Jamaica."
+   },
+   "detalle": {
+    "es": "En el mismo trabajo describió a las aves de Ecuador como otra especie, *Geotrygon bourcieri*. Salvadori mantuvo las dos en 1893.",
+    "en": "In the same paper he described the birds of Ecuador as another species, *Geotrygon bourcieri*. Salvadori kept both in 1893.",
+    "pt": "No mesmo trabalho descreveu as aves do Equador como outra espécie, *Geotrygon bourcieri*. Salvadori manteve as duas em 1893."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Bonaparte no explica por qué la pone en ese género.",
+    "en": "Bonaparte does not explain why he places it in that genus.",
+    "pt": "Bonaparte não explica por que a põe nesse gênero."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Bonaparte 1855, Comptes rendus de l'Académie des sciences 40, p. 100-101",
+      "en": "Bonaparte 1855, Comptes rendus de l'Académie des sciences 40, p. 100-101",
+      "pt": "Bonaparte 1855, Comptes rendus de l'Académie des sciences 40, p. 100-101"
+     },
+     "u": "https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1855-01-15_40_3",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 618",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 618",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 618"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 577-578",
+     "u": "https://archive.org/details/catalogueofbirds21brit",
+     "v": true
+    },
+    {
+     "t": "Sclater & Salvin 1873, Nomenclator avium neotropicalium, p. 134",
+     "u": "https://archive.org/details/Nomenclatoraviu00n",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1921",
+   "tipo": "genero",
+   "nombre": "Oreopeleia frenata",
+   "carril": "O. frenata",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Frank Chapman",
+   "decision": "1921",
+   "resumen": {
+    "es": "Chapman la pasa a *Oreopeleia*, como había hecho Ridgway con las palomas parecidas de América Central.",
+    "en": "Chapman moves it to *Oreopeleia*, as Ridgway had done with the similar doves of Central America.",
+    "pt": "Chapman a passa a *Oreopeleia*, como Ridgway havia feito com as pombas parecidas da América Central."
+   },
+   "detalle": {
+    "es": "La usó para aves de Perú. Reichenbach ya había usado ese nombre en 1862, pero Salvadori siguió con *Geotrygon* en 1893.",
+    "en": "He used it for birds from Peru. Reichenbach had already used that name in 1862, but Salvadori kept *Geotrygon* in 1893.",
+    "pt": "Usou-o para aves do Peru. Reichenbach já havia usado esse nome em 1862, mas Salvadori continuou com *Geotrygon* em 1893."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Chapman 1921 usa ese nombre sin explicar el cambio.",
+    "en": "Chapman 1921 uses that name without explaining the change.",
+    "pt": "Chapman 1921 usa esse nome sem explicar a mudança."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 597, 618",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 597, 618",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 597, 618"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Ridgway 1916, The Birds of North and Middle America, vol. 7, p. 467-469",
+     "u": "https://archive.org/details/bulletinunitedst5071916unit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 579",
+      "en": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 579",
+      "pt": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 579"
+     },
+     "u": "https://archive.org/details/catalogueofbirds21brit",
+     "v": true
+    },
+    {
+     "t": "Chapman 1921, Bulletin of the United States National Museum 117, p. 47",
+     "v": true,
+     "u": "https://archive.org/details/distributionofbi00chap/page/n68/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "1937",
+   "tipo": "lump",
+   "nombre": "Oreopeleia bourcieri",
+   "carril": "O. bourcieri",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1937",
+   "hermanas": [
+    "Oreopeleia bourcieri"
+   ],
+   "resumen": {
+    "es": "Peters junta a las aves de Perú y Bolivia con las de Ecuador y Colombia, con el nombre de estas últimas.",
+    "en": "Peters joins the birds of Peru and Bolivia with those of Ecuador and Colombia, under the name of the latter.",
+    "pt": "Peters junta as aves do Peru e da Bolívia com as do Equador e da Colômbia, com o nome destas últimas."
+   },
+   "detalle": {
+    "es": "El nombre *bourcieri* era más nuevo: Bonaparte lo publicó en 1855, doce años después que *frenata*.",
+    "en": "The name *bourcieri* was newer: Bonaparte published it in 1855, twelve years after *frenata*.",
+    "pt": "O nome *bourcieri* era mais novo: Bonaparte o publicou em 1855, doze anos depois de *frenata*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La lista de Peters no lo explica.",
+    "en": "Peters's list does not explain it.",
+    "pt": "A lista de Peters não o explica."
+   },
+   "docs": [
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 131-132",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 618-619",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 618-619",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 618-619"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1942",
+   "tipo": "sinonimo",
+   "nombre": "Oreopeleia frenata",
+   "carril": "O. frenata",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "Charles Hellmayr y Boardman Conover",
+    "en": "Charles Hellmayr and Boardman Conover",
+    "pt": "Charles Hellmayr e Boardman Conover"
+   },
+   "decision": "1942",
+   "resumen": {
+    "es": "Hellmayr y Conover mantienen una sola especie, pero con el nombre de Tschudi.",
+    "en": "Hellmayr and Conover keep a single species, but under Tschudi's name.",
+    "pt": "Hellmayr e Conover mantêm uma só espécie, mas com o nome de Tschudi."
+   },
+   "detalle": {
+    "es": "Dejaron a *bourcieri* como subespecie. También sumaron, con dudas, a *erythropareia*, un ave de Ecuador que Peters contaba aparte.",
+    "en": "They left *bourcieri* as a subspecies. They also added, with doubts, *erythropareia*, a bird from Ecuador that Peters counted separately.",
+    "pt": "Deixaram *bourcieri* como subespécie. Também somaram, com dúvidas, *erythropareia*, uma ave do Equador que Peters contava à parte."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No explican por qué cambian el nombre.",
+    "en": "They do not explain why they change the name.",
+    "pt": "Não explicam por que mudam o nome."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 617-620",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 617-620",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 617-620"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 132",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre las palomas",
+      "en": "SACC, baseline list, part 2, notes on the pigeons and doves",
+      "pt": "SACC, lista base, parte 2, notas sobre as pombas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "antes de 1958",
+   "tipo": "genero",
+   "nombre": "Geotrygon frenata",
+   "carril": "Geotrygon",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": {
+    "es": "Sin identificar",
+    "en": "Not identified",
+    "pt": "Não identificada"
+   },
+   "decision": {
+    "es": "Antes de 1958",
+    "en": "Before 1958",
+    "pt": "Antes de 1958"
+   },
+   "resumen": {
+    "es": "Vuelve a *Geotrygon*, el nombre que llevó hasta 2014.",
+    "en": "It returns to *Geotrygon*, the name it carried until 2014.",
+    "pt": "Volta a *Geotrygon*, o nome que levou até 2014."
+   },
+   "detalle": {
+    "es": "En 1958, Goodwin ya la cita así. El SACC recuerda que casi todas las especies sudamericanas de *Geotrygon* habían estado en *Oreopeleia*.",
+    "en": "In 1958 Goodwin already cites it that way. The SACC recalls that almost all the South American species of *Geotrygon* had been in *Oreopeleia*.",
+    "pt": "Em 1958, Goodwin já a cita assim. O SACC lembra que quase todas as espécies sul-americanas de *Geotrygon* haviam estado em *Oreopeleia*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No encontramos quién reunió los dos géneros ni por qué.",
+    "en": "We did not find who joined the two genera or why.",
+    "pt": "Não encontramos quem reuniu os dois gêneros nem por quê."
+   },
+   "docs": [
+    {
+     "t": "Goodwin 1958, The Auk 75, p. 330-334",
+     "u": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=17574&context=auk",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre las palomas",
+      "en": "SACC, baseline list, part 2, notes on the pigeons and doves",
+      "pt": "SACC, lista base, parte 2, notas sobre as pombas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2014",
+   "tipo": "genero",
+   "nombre": "Zentrygon frenata",
+   "carril": "Zentrygon",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "NACC y SACC, cada uno con su decisión",
+    "en": "NACC and SACC, each with its own decision",
+    "pt": "NACC e SACC, cada um com sua decisão"
+   },
+   "decision": "2014",
+   "entrada": {
+    "es": "eBird/Clements v2014, agosto de 2014",
+    "en": "eBird/Clements v2014, August 2014",
+    "pt": "eBird/Clements v2014, agosto de 2014"
+   },
+   "resumen": {
+    "es": "Pasa a un género nuevo, *Zentrygon*, con otras palomas parecidas. Es el nombre que tiene hoy.",
+    "en": "It moves to a new genus, *Zentrygon*, with other similar doves. It is the name used today.",
+    "pt": "Passa a um gênero novo, *Zentrygon*, com outras pombas parecidas. É o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "Lo habían creado Richard Banks y otros autores en 2013. El comité de América del Norte lo aprobó primero, y el SACC después, por 9 a 0, con una propuesta de agosto de 2014.",
+    "en": "Richard Banks and other authors had created it in 2013. The North American committee approved it first, and the SACC afterwards, 9 to 0, with a proposal from August 2014.",
+    "pt": "Richard Banks e outros autores o haviam criado em 2013. O comitê da América do Norte o aprovou primeiro, e o SACC depois, por 9 a 0, com uma proposta de agosto de 2014."
+   },
+   "motivo": {
+    "es": "El ADN mostró que las especies de *Geotrygon* no formaban un grupo propio. Un conjunto, en el que está esta, era pariente más cercano de las torcazas *Zenaida*.",
+    "en": "DNA showed that the species of *Geotrygon* did not form a group of their own. One set, which includes this one, was more closely related to the *Zenaida* doves.",
+    "pt": "O DNA mostrou que as espécies de *Geotrygon* não formavam um grupo próprio. Um conjunto, no qual está esta, era parente mais próximo das pombas *Zenaida*."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 640",
+      "en": "SACC, proposal 640",
+      "pt": "SACC, proposta 640"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop640.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, tabla de votos 631-696",
+      "en": "SACC, vote chart 631-696",
+      "pt": "SACC, tabela de votos 631-696"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccpropchart631-696.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de agosto de 2014",
+      "en": "Clements, corrections of August 2014",
+      "pt": "Clements, correções de agosto de 2014"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/2014-overview/updates-corrections-august-2014/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre las palomas",
+      "en": "SACC, baseline list, part 2, notes on the pigeons and doves",
+      "pt": "SACC, lista base, parte 2, notas sobre as pombas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    },
+    {
+     "t": "Banks et al. 2013, Zootaxa 3669: 184-188",
+     "v": false
+    },
+    {
+     "t": "Johnson & Weckstein 2011, Journal of Biogeography 38: 1069-1076",
+     "v": false
+    },
+    {
+     "t": {
+      "es": "Chesser et al. 2014, The Auk 131: CSi-CSxv",
+      "en": "Chesser et al. 2014, The Auk 131: CSi-CSxv",
+      "pt": "Chesser et al. 2014, The Auk 131: CSi-CSxv"
+     },
+     "v": false
+    }
+   ]
+  }
+ ]
+}

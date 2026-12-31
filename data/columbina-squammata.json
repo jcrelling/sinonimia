@@ -1,0 +1,363 @@
+{
+ "slug": "columbina-squammata",
+ "nombre": "Columbina squammata",
+ "otrosNombres": [
+  "Columbula squamosa",
+  "Scardafella brasiliensis"
+ ],
+ "comunes": {
+  "en": "Scaled Dove",
+  "es": "Tortolita escamosa",
+  "es_AR": "Torcacita Escamada",
+  "es_BO": "Tortolita Escamada",
+  "es_EC": "Tortolita Escamada",
+  "es_ES": "Tortolita escamosa",
+  "es_MX": "Tortolita escamosa",
+  "es_PY": "Palomita escamada",
+  "es_UY": "Torcacita Escamada",
+  "es_VE": "Palomita Maraquita",
+  "pt_BR": "rolinha-fogo-apagou",
+  "pt_PT": "Rolinha-fogo-apagou",
+  "fr": "Colombe écaillée",
+  "de": "Schuppentäubchen"
+ },
+ "familia": "Columbidae",
+ "imagen": "columbina-squammata.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Columbina",
+  "S. squammata",
+  "S. squamosa",
+  "C. squamosa",
+  "C. squammata"
+ ],
+ "cambios": [
+  {
+   "anio": "1810",
+   "tipo": "original",
+   "nombre": "Columba squamosa",
+   "carril": "C. squamosa",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Coenraad Jacob Temminck",
+   "decision": "1810",
+   "resumen": {
+    "es": "Temminck la describe con un ave de Bahía, en Brasil, por su plumaje que parece de escamas.",
+    "en": "Temminck describes it from a bird from Bahia, in Brazil, for its plumage that looks like scales.",
+    "pt": "Temminck a descreve com uma ave da Bahia, no Brasil, por sua plumagem que parece de escamas."
+   },
+   "detalle": {
+    "es": "El nombre ya estaba ocupado: Bonnaterre se lo había dado en 1792 a otra paloma, de las Antillas. Igual se siguió usando más de un siglo. El texto destaca las escamas negras que cubren el plumaje.",
+    "en": "The name was already taken: Bonnaterre had given it in 1792 to another pigeon, from the West Indies. Even so, it went on being used for more than a century. The text highlights the black scales covering the plumage.",
+    "pt": "O nome já estava ocupado: Bonnaterre o havia dado em 1792 a outra pomba, das Antilhas. Mesmo assim, continuou sendo usado por mais de um século. O texto destaca as escamas pretas que cobrem a plumagem."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 505",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 505",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 505"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 103-104",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Temminck & Knip, Les Pigeons, vol. 1, p. 127, lám. 59",
+     "v": true,
+     "u": "https://archive.org/details/pigeonsparmadam1knip/page/n206/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "1831",
+   "tipo": "sinonimo",
+   "nombre": "Columba squammata",
+   "carril": "C. squammata",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "René Primevère Lesson",
+   "decision": "1831",
+   "resumen": {
+    "es": "Lesson la escribe de otra manera, *squammata*. Es el nombre que vale hoy.",
+    "en": "Lesson writes it differently, *squammata*. That is the name that stands today.",
+    "pt": "Lesson a escreve de outra maneira, *squammata*. É o nome que vale hoje."
+   },
+   "detalle": {
+    "es": "Se basó en la lámina de Temminck. AviList lo toma como la descripción original de la especie, pero no encontramos que otros lo usaran en el siglo XIX.",
+    "en": "He relied on Temminck's plate. AviList takes it as the original description of the species, but we did not find others using it in the 19th century.",
+    "pt": "Baseou-se na prancha de Temminck. A AviList o toma como a descrição original da espécie, mas não encontramos que outros o usassem no século XIX."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Lesson 1831 remite a la lámina 59 de Temminck y no explica por qué escribe *squammata*.",
+    "en": "Lesson 1831 refers to Temminck's plate 59 and does not explain the spelling *squammata*.",
+    "pt": "Lesson 1831 remete à prancha 59 de Temminck e não explica por que escreve *squammata*."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 505",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 505",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 505"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Lesson 1831, Traité d'ornithologie, p. 474",
+     "v": true,
+     "u": "https://archive.org/details/traitdornitholog01less/page/n511/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "1855",
+   "tipo": "genero",
+   "nombre": "Scardafella squamosa",
+   "carril": "S. squamosa",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1855",
+   "resumen": {
+    "es": "Bonaparte le crea un género, *Scardafella*, con una palabra de Dante que alude a las escamas.",
+    "en": "Bonaparte creates a genus for it, *Scardafella*, from a word in Dante that alludes to scales.",
+    "pt": "Bonaparte lhe cria um gênero, *Scardafella*, com uma palavra de Dante que alude às escamas."
+   },
+   "detalle": {
+    "es": "Antes había pasado por otros géneros: George Robert Gray la llamó *Columbina squamosa* en 1844. Bonaparte puso con ella a *inca*, una tortolita de México. Burmeister la dejó con otras tortolitas, en *Columbula*, pero el género de Bonaparte se impuso por más de un siglo.",
+    "en": "It had earlier passed through other genera: George Robert Gray called it *Columbina squamosa* in 1844. Bonaparte placed with it *inca*, a small dove from Mexico. Burmeister left it with other ground doves, in *Columbula*, but Bonaparte's genus prevailed for more than a century.",
+    "pt": "Antes havia passado por outros gêneros: George Robert Gray a chamou de *Columbina squamosa* em 1844. Bonaparte pôs com ela *inca*, uma rolinha do México. Burmeister a deixou com outras rolinhas, em *Columbula*, mas o gênero de Bonaparte se impôs por mais de um século."
+   },
+   "motivo": {
+    "es": "Tiene las alas cortas, la cola muy larga y en forma de cuña, y el plumaje gris ondulado de negro.",
+    "en": "It has short wings, a very long wedge-shaped tail, and gray plumage with wavy black markings.",
+    "pt": "Tem as asas curtas, a cauda muito longa e em forma de cunha, e a plumagem cinza ondulada de preto."
+   },
+   "docs": [
+    {
+     "t": "Bonaparte 1855, Comptes rendus de l'Académie des sciences 40, p. 24",
+     "u": "https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1855-01-03_40_1",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 505",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 505",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 505"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 463-464",
+     "u": "https://archive.org/details/catalogueofbirds21brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1908",
+   "tipo": "sinonimo",
+   "nombre": "Scardafella squammata",
+   "carril": "S. squammata",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Hellmayr",
+   "decision": "1908",
+   "resumen": {
+    "es": "Hellmayr recupera el nombre que le había dado Lesson.",
+    "en": "Hellmayr brings back the name Lesson had given it.",
+    "pt": "Hellmayr recupera o nome que Lesson lhe havia dado."
+   },
+   "detalle": {
+    "es": "Es el uso más antiguo que registran Hellmayr y Conover, con aves de Goiás y Minas Gerais. Lo siguieron las listas posteriores que consultamos.",
+    "en": "It is the earliest use recorded by Hellmayr and Conover, from birds from Goiás and Minas Gerais. The later lists we consulted followed it.",
+    "pt": "É o uso mais antigo registrado por Hellmayr e Conover, com aves de Goiás e Minas Gerais. Foi seguido pelas listas posteriores que consultamos."
+   },
+   "motivo": {
+    "es": "El nombre de Temminck estaba ocupado: Bonnaterre había llamado *Columba squamosa* a otra paloma en 1792. Lo dicen Peters y Hellmayr y Conover.",
+    "en": "Temminck's name was taken: Bonnaterre had called another pigeon *Columba squamosa* in 1792. Peters, and Hellmayr and Conover, say so.",
+    "pt": "O nome de Temminck estava ocupado: Bonnaterre havia chamado outra pomba de *Columba squamosa* em 1792. É o que dizem Peters e Hellmayr e Conover."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 505-506",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 505-506",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 505-506"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 103",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": "Hellmayr 1908, Novitates Zoologicae 15, p. 92",
+     "v": true,
+     "u": "https://archive.org/details/novitateszoologi15lond/page/n107/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "1942",
+   "tipo": "lump",
+   "nombre": "Scardafella squammata",
+   "carril": "S. squammata",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "Charles Hellmayr y Boardman Conover",
+    "en": "Charles Hellmayr and Boardman Conover",
+    "pt": "Charles Hellmayr e Boardman Conover"
+   },
+   "decision": "1942",
+   "hermanas": [
+    "Scardafella inca"
+   ],
+   "hermanasHoy": {
+    "Scardafella inca": "Columbina inca"
+   },
+   "resumen": {
+    "es": "Hellmayr y Conover le unen la tortolita de México, *inca*. No se impuso.",
+    "en": "Hellmayr and Conover merge with it the Inca Dove of Mexico, *inca*. It did not take hold.",
+    "pt": "Hellmayr e Conover lhe unem a rolinha do México, *inca*. Não se impôs."
+   },
+   "detalle": {
+    "es": "Los estudios genéticos que cita el SACC confirman que son las parientes más cercanas, pero hoy se las trata como dos especies. En 1970, Ernst Mayr y Lester Short también las unieron. Peters las había mantenido separadas en 1937, y Johnston también en 1961.",
+    "en": "The genetic studies cited by the SACC confirm that they are each other's closest relatives, but today they are treated as two species. In 1970 Ernst Mayr and Lester Short also merged them. Peters had kept them separate in 1937, and so did Johnston in 1961.",
+    "pt": "Os estudos genéticos citados pelo SACC confirmam que são as parentes mais próximas, mas hoje são tratadas como duas espécies. Em 1970, Ernst Mayr e Lester Short também as uniram. Peters as havia mantido separadas em 1937, e Johnston também em 1961."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No encontramos que Hellmayr y Conover la expliquen.",
+    "en": "We did not find an explanation by Hellmayr and Conover.",
+    "pt": "Não encontramos que Hellmayr e Conover a expliquem."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 505-510",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 505-510",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 505-510"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Goodwin 1959, The Auk 76, p. 510-516",
+     "u": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=17759&context=auk",
+     "v": true
+    },
+    {
+     "t": "Johnston 1961, The Auk 78, p. 372-378",
+     "u": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=18034&context=auk",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre las palomas",
+      "en": "SACC, baseline list, part 2, notes on the pigeons and doves",
+      "pt": "SACC, lista base, parte 2, notas sobre as pombas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 103",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1961",
+   "tipo": "genero",
+   "nombre": "Columbina squammata",
+   "carril": "Columbina",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Richard F. Johnston",
+   "decision": {
+    "es": "Julio de 1961",
+    "en": "July 1961",
+    "pt": "Julho de 1961"
+   },
+   "resumen": {
+    "es": "Johnston la suma a las demás tortolitas americanas, en *Columbina*. Es el nombre que tiene hoy.",
+    "en": "Johnston adds it to the other American ground doves, in *Columbina*. It is the name used today.",
+    "pt": "Johnston a soma às demais rolinhas americanas, em *Columbina*. É o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "Tardó en imponerse: Goodwin mantuvo *Scardafella* en 1959, por la cola larga y la falta de manchas brillantes en el ala, y todavía la usaba en 1983. Los estudios de ADN de Johnson y Clayton (2000) y Johnson (2004), que cita el SACC, la ubican dentro de *Columbina*.",
+    "en": "It was slow to take hold: Goodwin kept *Scardafella* in 1959, because of the long tail and the lack of shiny wing spots, and still used it in 1983. The DNA studies of Johnson and Clayton (2000) and Johnson (2004), cited by the SACC, place it within *Columbina*.",
+    "pt": "Demorou a se impor: Goodwin manteve *Scardafella* em 1959, pela cauda longa e a falta de manchas brilhantes na asa, e ainda a usava em 1983. Os estudos de DNA de Johnson e Clayton (2000) e Johnson (2004), citados pelo SACC, a situam dentro de *Columbina*."
+   },
+   "motivo": {
+    "es": "No encontró un límite útil para separar a ninguna de estas especies. Cuatro de ellas, entre ellas *squammata*, comparten un mismo detalle en una pluma del ala. Y la cola larga, que usan para exhibirse, le parecía un dato poco confiable.",
+    "en": "He found no useful line to separate any of these species. Four of them, *squammata* included, share the same detail in one wing feather. And he considered the long tail, which they use in display, an unreliable clue.",
+    "pt": "Não encontrou um limite útil para separar nenhuma dessas espécies. Quatro delas, entre elas *squammata*, compartilham um mesmo detalhe em uma pena da asa. E a cauda longa, que usam para se exibir, lhe parecia um dado pouco confiável."
+   },
+   "docs": [
+    {
+     "t": "Johnston 1961, The Auk 78, p. 372-378",
+     "u": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=18034&context=auk",
+     "v": true
+    },
+    {
+     "t": "Goodwin 1959, The Auk 76, p. 510-516",
+     "u": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=17759&context=auk",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre las palomas",
+      "en": "SACC, baseline list, part 2, notes on the pigeons and doves",
+      "pt": "SACC, lista base, parte 2, notas sobre as pombas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    },
+    {
+     "t": "Johnson & Clayton 2000, Molecular Phylogenetics and Evolution 14: 141-151",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

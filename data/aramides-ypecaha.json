@@ -1,0 +1,102 @@
+{
+ "slug": "aramides-ypecaha",
+ "nombre": "Aramides ypecaha",
+ "comunes": {
+  "en": "Giant Wood Rail",
+  "es": "Cotara ipacaá",
+  "es_AR": "Ipacaá",
+  "es_BO": "Ipacaá",
+  "es_EC": "Ipacaá",
+  "es_ES": "Cotara ipacaá",
+  "es_MX": "Cotara ipacaá",
+  "es_PY": "Gallineta de agua",
+  "es_UY": "Gallineta Grande",
+  "pt_BR": "saracuruçu",
+  "pt_PT": "Saracuruçu",
+  "fr": "Râle ypécaha",
+  "de": "Galeriewaldralle"
+ },
+ "familia": "Rallidae",
+ "imagen": "aramides-ypecaha.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Aramides ypecaha"
+ ],
+ "cambios": [
+  {
+   "anio": "1819",
+   "tipo": "original",
+   "nombre": "Rallus ypecaha",
+   "carril": "Aramides ypecaha",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Louis Jean Pierre Vieillot",
+   "decision": "1819",
+   "resumen": {
+    "es": "Vieillot le pone nombre científico. El ave venía de Paraguay.",
+    "en": "Vieillot gives it its scientific name. The bird came from Paraguay.",
+    "pt": "Vieillot lhe dá nome científico. A ave vinha do Paraguai."
+   },
+   "detalle": {
+    "es": "Se publicó como *Rallus ypecaha*. El lugar de origen es el que da AviList. Vieillot dice que el grito se oye a una milla.",
+    "en": "It was published as *Rallus ypecaha*. The place of origin is the one given by AviList. Vieillot says its call can be heard a mile away.",
+    "pt": "Foi publicado como *Rallus ypecaha*. O lugar de origem é o dado pela AviList. Vieillot diz que o grito se ouve a uma milha."
+   },
+   "motivo": {
+    "es": "Según Vieillot, *ypecaha* es el nombre que le daban los nativos de Paraguay e imita su grito.",
+    "en": "According to Vieillot, *ypecaha* is the name the native people of Paraguay gave it and imitates its call.",
+    "pt": "Segundo Vieillot, *ypecaha* é o nome que lhe davam os nativos do Paraguai e imita seu grito."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Vieillot 1819, Nouveau dictionnaire d'histoire naturelle, t. 28, p. 568",
+     "u": "https://archive.org/details/b33488022_0028/page/n599/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1846",
+   "tipo": "genero",
+   "nombre": "Aramides ypecaha",
+   "carril": "Aramides ypecaha",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "George Robert Gray",
+   "decision": "1846",
+   "resumen": {
+    "es": "Gray la pone en *Aramides*, el género que tiene hoy.",
+    "en": "Gray places it in *Aramides*, the genus it has today.",
+    "pt": "Gray a coloca em *Aramides*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Sharpe (1894) registra este uso. Puede haber usos anteriores que no revisamos. Gray y Sharpe escriben *ypacaha*. Pucheran había creado *Aramides* en 1845.",
+    "en": "Sharpe (1894) lists this use. There may be earlier uses that we have not checked. Gray and Sharpe spell it *ypacaha*. Pucheran had created *Aramides* in 1845.",
+    "pt": "Sharpe (1894) registra este uso. Pode haver usos anteriores que não verificamos. Gray e Sharpe escrevem *ypacaha*. Pucheran havia criado *Aramides* em 1845."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entrada Aramides ypacaha",
+      "en": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entry Aramides ypacaha",
+      "pt": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, verbete Aramides ypacaha"
+     },
+     "u": "https://archive.org/details/catalogueofbirds23brit",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

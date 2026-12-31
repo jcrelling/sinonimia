@@ -17,7 +17,7 @@
  },
  "familia": "Anatidae",
  "imagen": "tachyeres-patachonicus.webp",
- "aprobada": true,
+ "aprobada": false,
  "vigencia": "v2026",
  "carriles": [
   "Tachyeres",
@@ -99,7 +99,7 @@
    "nombre": "Micropterus cinereus",
    "carril": "Micropterus",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Robert O. Cunningham",
    "decision": "1871",
    "hermanas": [
@@ -138,7 +138,8 @@
     },
     {
      "t": "Cunningham 1871, Transactions of the Zoological Society of London 7, p. 493-501",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/transactionsofzo07zool/page/n624/mode/1up"
     }
    ]
   },
@@ -148,7 +149,7 @@
    "nombre": "Tachyeres cinereus",
    "carril": "Tachyeres",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Richard Owen",
    "decision": "1875",
    "resumen": {
@@ -194,7 +195,8 @@
     },
     {
      "t": "Owen 1875, Transactions of the Zoological Society of London 9, p. 254",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/transactionsofzo09zool/page/n329/mode/1up"
     }
    ]
   },
@@ -204,7 +206,7 @@
    "nombre": "Tachyeres patachonicus",
    "carril": "Tachyeres",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Frans Ernst Blaauw",
    "decision": {
     "es": "1916. Lo había adelantado en 1912",
@@ -225,9 +227,9 @@
     "pt": "Livezey e Humphrey registram *Tachyeres patachonicus* já em Holmberg, em 1895, e em Dabbene, em 1910. A separação demorou a ser aceita: Phillips a deixou sem resolver em 1925 e Peters listou uma só espécie em 1931. Segundo Livezey e Humphrey, Lowe encerrou a discussão em 1934. Em 1936, Murphy reconheceu três: esta e duas que não voam."
    },
    "motivo": {
-    "es": "Según resumen Livezey y Humphrey, Blaauw mostró que los que no vuelan son más grandes y que sus jóvenes tampoco vuelan.",
-    "en": "As summarized by Livezey and Humphrey, Blaauw showed that the flightless ones are larger and that their young do not fly either.",
-    "pt": "Segundo o resumo de Livezey e Humphrey, Blaauw mostrou que os que não voam são maiores e que seus jovens também não voam."
+    "es": "Blaauw mostró que el que vuela es más chico, tiene el pico más corto y ancho, y la hembra es de otro color. Los jóvenes de la otra especie tampoco vuelan.",
+    "en": "Blaauw showed that the flying one is smaller, has a shorter and wider bill, and its female is a different colour. The young of the other species do not fly either.",
+    "pt": "Blaauw mostrou que a que voa é menor, tem o bico mais curto e largo, e a fêmea é de outra cor. Os jovens da outra espécie também não voam."
    },
    "docs": [
     {
@@ -261,7 +263,8 @@
     },
     {
      "t": "Blaauw 1916, Ibis, p. 488-492",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/ibis1041916brit/page/n585/mode/1up"
     }
    ]
   },
@@ -338,9 +341,9 @@
     "pt": "As listas não concordam sobre se a espécie vive nas Ilhas Malvinas. O nome é o mesmo nas duas."
    },
    "detalle": {
-    "es": "En las Malvinas hay otro quetro, *Tachyeres brachypterus*, y algunos ejemplares vuelan. La duda es a qué especie pertenecen. El comité de AviList lo discutió entre 2020 y 2021, con opiniones divididas.",
-    "en": "Another steamer-duck, *Tachyeres brachypterus*, lives in the Falklands, and some individuals fly. The question is which species they belong to. The AviList committee discussed it between 2020 and 2021, with divided opinions.",
-    "pt": "Nas Malvinas há outra espécie do grupo, *Tachyeres brachypterus*, e alguns exemplares voam. A dúvida é a que espécie pertencem. O comitê do AviList o discutiu entre 2020 e 2021, com opiniões divididas."
+    "es": "En las Malvinas hay otro quetro, *Tachyeres brachypterus*, y algunos ejemplares vuelan. La duda es a qué especie pertenecen. El comité de AviList lo discutió entre 2020 y 2021, con opiniones divididas. El estudio de 2012 encontró que las aves de las Malvinas que vuelan y las que no son iguales en su ADN y forman un linaje distinto del continental.",
+    "en": "Another steamer-duck, *Tachyeres brachypterus*, lives in the Falklands, and some individuals fly. The question is which species they belong to. The AviList committee discussed it between 2020 and 2021, with divided opinions. The 2012 study found that the flying and non-flying birds of the Falkland Islands are alike in their DNA and form a lineage distinct from the mainland one.",
+    "pt": "Nas Malvinas há outra espécie do grupo, *Tachyeres brachypterus*, e alguns exemplares voam. A dúvida é a que espécie pertencem. O comitê do AviList o discutiu entre 2020 e 2021, com opiniões divididas. O estudo de 2012 encontrou que as aves das Malvinas que voam e as que não voam são iguais no DNA e formam uma linhagem distinta da continental."
    },
    "motivo": {
     "es": "Dos estudios genéticos, de 2012 y 2019, se interpretan de manera distinta.",
@@ -402,14 +405,22 @@
      "v": true
     },
     {
-     "t": "Fulton, Letts & Shapiro 2012, Proceedings of the Royal Society B 279: 2339-2346",
+     "t": {
+      "es": "Fulton, Letts & Shapiro 2012, Proceedings of the Royal Society B 279: 2339-2346 (resumen)",
+      "en": "Fulton, Letts & Shapiro 2012, Proceedings of the Royal Society B 279: 2339-2346 (abstract)",
+      "pt": "Fulton, Letts & Shapiro 2012, Proceedings of the Royal Society B 279: 2339-2346 (resumo)"
+     },
      "u": "https://doi.org/10.1098/rspb.2011.2599",
-     "v": false
+     "v": true
     },
     {
-     "t": "Campagna, McCracken & Lovette 2019, Evolution 73: 1916-1926",
+     "t": {
+      "es": "Campagna, McCracken & Lovette 2019, Evolution 73: 1916-1926 (resumen)",
+      "en": "Campagna, McCracken & Lovette 2019, Evolution 73: 1916-1926 (abstract)",
+      "pt": "Campagna, McCracken & Lovette 2019, Evolution 73: 1916-1926 (resumo)"
+     },
      "u": "https://doi.org/10.1111/evo.13758",
-     "v": false
+     "v": true
     }
    ]
   }

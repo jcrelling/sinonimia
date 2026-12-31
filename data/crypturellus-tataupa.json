@@ -19,7 +19,7 @@
  },
  "familia": "Tinamidae",
  "imagen": "crypturellus-tataupa.webp",
- "aprobada": true,
+ "aprobada": false,
  "vigencia": "v2026",
  "carriles": [
   "Crypturellus",
@@ -34,7 +34,7 @@
    "nombre": "Tinamus tataupa",
    "carril": "Tinamus",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Coenraad Jacob Temminck",
    "decision": "1815",
    "resumen": {
@@ -43,15 +43,14 @@
     "pt": "Temminck toma o nome guarani que Azara havia publicado e o transforma em nome científico."
    },
    "detalle": {
-    "es": "Se basó en ejemplares de Brasil de los museos de Lisboa y París, y en el «Ynambú tataupá» de Azara, n.º 329, de Paraguay. La misma ave recibió otros dos nombres que no prosperaron: *Tinamus plumbeus*, de Lesson, en 1831, y *Crypturus cervinus*, de Bonaparte, en 1856.",
-    "en": "He relied on Brazilian specimens in the Lisbon and Paris museums, and on Azara's “Ynambú tataupá”, no. 329, from Paraguay. The same bird was given two other names that did not catch on: *Tinamus plumbeus*, by Lesson, in 1831, and *Crypturus cervinus*, by Bonaparte, in 1856.",
-    "pt": "Baseou-se em exemplares do Brasil dos museus de Lisboa e Paris, e no “Ynambú tataupá” de Azara, n.º 329, do Paraguai. A mesma ave recebeu outros dois nomes que não prosperaram: *Tinamus plumbeus*, de Lesson, em 1831, e *Crypturus cervinus*, de Bonaparte, em 1856."
+    "es": "Se basó en ejemplares de Brasil de los museos de Lisboa y París, y en el «Ynambú tataupá» de Azara, n.º 329, de Paraguay. La misma ave recibió otros dos nombres que no prosperaron: *Tinamus plumbeus*, de Lesson, en 1831, y *Crypturus cervinus*, de Bonaparte, en 1856. Según la traducción que recoge de Azara, significa «perdiz de chimenea», quizá porque se acerca a las casas de campo.",
+    "en": "He relied on Brazilian specimens in the Lisbon and Paris museums, and on Azara's “Ynambú tataupá”, no. 329, from Paraguay. The same bird was given two other names that did not catch on: *Tinamus plumbeus*, by Lesson, in 1831, and *Crypturus cervinus*, by Bonaparte, in 1856. According to the translation he takes from Azara, it means “chimney tinamou”, perhaps because it comes close to country houses.",
+    "pt": "Baseou-se em exemplares do Brasil dos museus de Lisboa e Paris, e no “Ynambú tataupá” de Azara, n.º 329, do Paraguai. A mesma ave recebeu outros dois nomes que não prosperaram: *Tinamus plumbeus*, de Lesson, em 1831, e *Crypturus cervinus*, de Bonaparte, em 1856. Segundo a tradução que ele toma de Azara, significa “inhambu de chaminé”, talvez porque se aproxima das casas de campo."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la descripción original, así que no sabemos si el autor explica su decisión.",
-    "en": "We have not opened the original description, so we do not know whether the author explains the decision.",
-    "pt": "Não abrimos a descrição original, por isso não sabemos se o autor explica sua decisão."
+   "motivo": {
+    "es": "Temminck tomó el nombre guaraní del ave, tataupá.",
+    "en": "Temminck took up the bird's Guaraní name, tataupá.",
+    "pt": "Temminck adotou o nome guarani da ave, tataupá."
    },
    "docs": [
     {
@@ -84,8 +83,8 @@
     },
     {
      "t": "Temminck 1815, Histoire naturelle générale des pigeons et des gallinacés, tomo 3, p. 590, 752",
-     "u": "https://www.biodiversitylibrary.org/item/148605#page/604/mode/1up",
-     "v": false
+     "u": "https://archive.org/details/bub_gb_TRAOAAAAQAAJ/page/n599/mode/1up",
+     "v": true
     }
    ]
   },
@@ -205,7 +204,7 @@
    "carril": "Crypturus",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Johann Büttikofer",
    "decision": "1896",
    "resumen": {
@@ -214,14 +213,14 @@
     "pt": "Uma ave de viveiro, supostamente da Argentina, é descrita como espécie nova. Era um inhambu-chintã."
    },
    "detalle": {
-    "es": "El ejemplar está en el museo de Leiden. Brabourne y Chubb todavía listaban a *kerberti* como especie en 1912. Hellmayr y Conover la descartaron en 1942.",
-    "en": "The specimen is in the Leiden museum. Brabourne and Chubb still listed *kerberti* as a species in 1912. Hellmayr and Conover discarded it in 1942.",
-    "pt": "O exemplar está no museu de Leiden. Brabourne e Chubb ainda listavam *kerberti* como espécie em 1912. Hellmayr e Conover a descartaram em 1942."
+    "es": "El ejemplar está en el museo de Leiden. Brabourne y Chubb todavía listaban a *kerberti* como especie en 1912. Hellmayr y Conover la descartaron en 1942. Para ellos, el ejemplar estaba en malas condiciones y era una variedad de cautiverio.",
+    "en": "The specimen is in the Leiden museum. Brabourne and Chubb still listed *kerberti* as a species in 1912. Hellmayr and Conover discarded it in 1942. For them, the specimen was in poor condition and was a captivity variety.",
+    "pt": "O exemplar está no museu de Leiden. Brabourne e Chubb ainda listavam *kerberti* como espécie em 1912. Hellmayr e Conover a descartaram em 1942. Para eles, o exemplar estava em más condições e era uma variedade de cativeiro."
    },
    "motivo": {
-    "es": "Según Hellmayr y Conover, a ese ejemplar le faltaba el blanco de la garganta y del vientre. Estaba en malas condiciones y para ellos era una variedad de cautiverio.",
-    "en": "According to Hellmayr and Conover, that specimen lacked the white on the throat and belly. It was in poor condition, and in their view it was a cage variety.",
-    "pt": "Segundo Hellmayr e Conover, faltava a esse exemplar o branco da garganta e do ventre. Estava em más condições e, para eles, era uma variedade de cativeiro."
+    "es": "Büttikofer la vio distinta del tataupá porque tenía gris pizarra la garganta y el vientre, en vez de blanquecinos, y la cabeza más oscura.",
+    "en": "Büttikofer found it different from the Tataupa Tinamou because its throat and belly were slate grey instead of whitish, and its head was darker.",
+    "pt": "Büttikofer a considerou diferente do inhambu-chintã porque tinha a garganta e o ventre cinza-ardósia, em vez de esbranquiçados, e a cabeça mais escura."
    },
    "docs": [
     {
@@ -240,7 +239,8 @@
     },
     {
      "t": "Büttikofer 1896, Notes from the Leyden Museum 18, p. 1",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/notesfromleydenm18rijk/page/n12/mode/1up"
     }
    ]
   },
@@ -250,7 +250,7 @@
    "nombre": "Crypturellus tataupa",
    "carril": "Crypturellus",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Lord Brabourne & Charles Chubb",
    "decision": "1914",
    "resumen": {
@@ -263,11 +263,10 @@
     "en": "It is the type species by original designation. At first the genus was small: the rest of these birds stayed in *Crypturus* for years. By 1931 Peters already gathered in *Crypturellus* all the birds that belong to it today.",
     "pt": "É a espécie-tipo por designação original. No início o gênero era pequeno: as demais aves continuaram em *Crypturus* durante anos. Em 1931, Peters já reunia em *Crypturellus* todas as que hoje o integram."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la descripción del género.",
-    "en": "We have not opened the description of the genus.",
-    "pt": "Não abrimos a descrição do gênero."
+   "motivo": {
+    "es": "Brabourne y Chubb separaron a *tataupa* y *parvirostris* porque tienen las narinas en la mitad posterior del pico; en los otros *Crypturus* de Sudamérica están en la anterior.",
+    "en": "Brabourne & Chubb separated *tataupa* and *parvirostris* because their nostrils lie in the rear half of the bill; in the other South American *Crypturus* they lie in the front half.",
+    "pt": "Brabourne & Chubb separaram *tataupa* e *parvirostris* porque têm as narinas na metade posterior do bico; nos demais *Crypturus* da América do Sul elas ficam na anterior."
    },
    "docs": [
     {
@@ -295,8 +294,8 @@
     },
     {
      "t": "Brabourne & Chubb 1914, Annals and Magazine of Natural History, serie 8, tomo 14, p. 319-322",
-     "u": "https://www.biodiversitylibrary.org/item/61720#page/334/mode/1up",
-     "v": false
+     "u": "https://archive.org/details/ser8annalsmagazi14londuoft/page/n333/mode/1up",
+     "v": true
     }
    ]
   },
@@ -307,7 +306,7 @@
    "carril": "Microcrypturus",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Charles Chubb",
    "decision": {
     "es": "29 de diciembre de 1917",
@@ -351,7 +350,8 @@
     },
     {
      "t": "Chubb 1917, Bulletin of the British Ornithologists' Club 38, p. 30",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/bulletinofb3840191720brit/page/n55/mode/1up"
     }
    ]
   },

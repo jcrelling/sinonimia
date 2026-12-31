@@ -1,0 +1,265 @@
+{
+ "slug": "eupetomena-macroura",
+ "nombre": "Eupetomena macroura",
+ "comunes": {
+  "en": "Swallow-tailed Hummingbird",
+  "es": "Colibrí golondrina",
+  "es_AR": "Picaflor Tijereta",
+  "es_BO": "Colibrí Tijereta",
+  "es_EC": "Colibrí de Cola Ahorquillada",
+  "es_ES": "Colibrí golondrina",
+  "es_MX": "Colibrí golondrina",
+  "es_PE": "Colibrí de Cola Ahorquillada",
+  "es_PY": "Picaflor tijereta",
+  "es_UY": "Picaflor Tijereta",
+  "pt_BR": "beija-flor-tesoura",
+  "pt_PT": "Beija-flor-tesoura",
+  "fr": "Colibri hirondelle",
+  "de": "Gabelschwanzkolibri"
+ },
+ "familia": "Trochilidae",
+ "imagen": "eupetomena-macroura.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Eupetomena macroura"
+ ],
+ "cambios": [
+  {
+   "anio": "1788",
+   "tipo": "original",
+   "nombre": "Trochilus macrourus",
+   "carril": "Eupetomena macroura",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Johann Friedrich Gmelin",
+   "decision": "1788",
+   "resumen": {
+    "es": "Gmelin le pone nombre científico. El ave venía de Cayena.",
+    "en": "Gmelin gives it its scientific name. The bird came from Cayenne.",
+    "pt": "Gmelin lhe dá nome científico. A ave vinha de Caiena."
+   },
+   "detalle": {
+    "es": "Se publicó como *Trochilus macrourus*. El lugar de origen es el que da AviList. Gmelin escribió «Jamaica», por error. Gmelin remite a descripciones anteriores, de Brisson, Buffon y Latham.",
+    "en": "It was published as *Trochilus macrourus*. The place of origin is the one given by AviList. Gmelin wrote \"Jamaica\", by mistake. Gmelin refers to earlier descriptions, by Brisson, Buffon and Latham.",
+    "pt": "Foi publicado como *Trochilus macrourus*. O lugar de origem é o dado pela AviList. Gmelin escreveu «Jamaica», por erro. Gmelin remete a descrições anteriores, de Brisson, Buffon e Latham."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Gmelin 1788, Systema Naturae, 13.ª ed., vol. 1, p. 487",
+     "u": "https://archive.org/details/carolilinnesyst1linn/page/n502/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1829",
+   "tipo": "sinonimo",
+   "nombre": "Ornismya hirundinacea",
+   "carril": "Eupetomena macroura",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "René Primevère Lesson",
+   "decision": "1829",
+   "resumen": {
+    "es": "Lesson usa otro nombre para esta ave: *Ornismya hirundinacea*.",
+    "en": "Lesson uses another name for this bird: *Ornismya hirundinacea*.",
+    "pt": "Lesson usa outro nome para esta ave: *Ornismya hirundinacea*."
+   },
+   "detalle": {
+    "es": "Salvin (1892) lo pone entre los nombres de esta especie.",
+    "en": "Salvin (1892) places it among the names of this species.",
+    "pt": "Salvin (1892) o põe entre os nomes desta espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Eupetomena macrura",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Eupetomena macrura",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Eupetomena macrura"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1854",
+   "tipo": "genero",
+   "nombre": "Eupetomena macroura",
+   "carril": "Eupetomena macroura",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1854",
+   "resumen": {
+    "es": "Bonaparte la pone en *Eupetomena*, el género que tiene hoy.",
+    "en": "Bonaparte places it in *Eupetomena*, the genus it has today.",
+    "pt": "Bonaparte a coloca em *Eupetomena*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos. Gould había creado *Eupetomena* en 1853, según Peters.",
+    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked. Gould had created *Eupetomena* in 1853, according to Peters.",
+    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos. Gould havia criado *Eupetomena* em 1853, segundo Peters."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Eupetomena macrura",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Eupetomena macrura",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Eupetomena macrura"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Peters 1945, Check-list of Birds of the World, vol. 5, entrada Eupetomena",
+      "en": "Peters 1945, Check-list of Birds of the World, vol. 5, entry Eupetomena",
+      "pt": "Peters 1945, Check-list of Birds of the World, vol. 5, verbete Eupetomena"
+     },
+     "u": "https://archive.org/details/checklistofbirds51945pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1999",
+   "tipo": "genero",
+   "nombre": "Campylopterus macrourus",
+   "carril": "Eupetomena macroura",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Karl-Ludwig Schuchmann",
+   "decision": "1999",
+   "resumen": {
+    "es": "Schuchmann la pone en *Campylopterus*.",
+    "en": "Schuchmann places it in *Campylopterus*.",
+    "pt": "Schuchmann a coloca em *Campylopterus*."
+   },
+   "detalle": {
+    "es": "Lo cuenta el SACC, que rechazó esa unión en la propuesta 89. Clements también la tuvo ahí hasta 2008.",
+    "en": "SACC reports this; it rejected the merger in proposal 89. Clements also had it there until 2008.",
+    "pt": "O SACC conta isso; rejeitou essa união na proposta 89. O Clements também a teve ali até 2008."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Según el SACC, dio poca justificación.",
+    "en": "According to SACC, he gave little justification.",
+    "pt": "Segundo o SACC, ele deu pouca justificativa."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, lista base, parte 3, notas sobre Trochilidae",
+      "en": "SACC, baseline list, part 3, notes on Trochilidae",
+      "pt": "SACC, lista base, parte 3, notas sobre Trochilidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline03.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista de propuestas con su resultado",
+      "en": "SACC, list of proposals with their outcome",
+      "pt": "SACC, lista de propostas com seu resultado"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de diciembre de 2008",
+      "en": "Clements, corrections of December 2008",
+      "pt": "Clements, correções de dezembro de 2008"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/dec08overview/dec08/",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2008",
+   "tipo": "genero",
+   "nombre": "Eupetomena macroura",
+   "carril": "Eupetomena macroura",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "Clements, de acuerdo con el SACC",
+    "en": "Clements, in accord with SACC",
+    "pt": "Clements, de acordo com o SACC"
+   },
+   "decision": {
+    "es": "Diciembre de 2008",
+    "en": "December 2008",
+    "pt": "Dezembro de 2008"
+   },
+   "entrada": {
+    "es": "Clements, diciembre de 2008",
+    "en": "Clements, December 2008",
+    "pt": "Clements, dezembro de 2008"
+   },
+   "resumen": {
+    "es": "Clements la devuelve a *Eupetomena*, el género que tiene hoy.",
+    "en": "Clements returns it to *Eupetomena*, its genus today.",
+    "pt": "O Clements a devolve a *Eupetomena*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Sigue al SACC, que había mantenido los dos géneros separados.",
+    "en": "It follows SACC, which had kept the two genera separate.",
+    "pt": "Segue o SACC, que havia mantido os dois gêneros separados."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Clements no da el motivo.",
+    "en": "Clements does not give the reason.",
+    "pt": "O Clements não dá o motivo."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Clements, correcciones de diciembre de 2008",
+      "en": "Clements, corrections of December 2008",
+      "pt": "Clements, correções de dezembro de 2008"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/dec08overview/dec08/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 3, notas sobre Trochilidae",
+      "en": "SACC, baseline list, part 3, notes on Trochilidae",
+      "pt": "SACC, lista base, parte 3, notas sobre Trochilidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline03.htm",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

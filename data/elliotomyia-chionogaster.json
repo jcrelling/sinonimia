@@ -1,0 +1,287 @@
+{
+ "slug": "elliotomyia-chionogaster",
+ "nombre": "Elliotomyia chionogaster",
+ "comunes": {
+  "en": "White-bellied Hummingbird",
+  "es": "Amazilia ventrinívea",
+  "es_AR": "Picaflor Vientre Blanco",
+  "es_BO": "Colibrí Vientre Blanco",
+  "es_EC": "Colibrí de Vientre Blanco",
+  "es_ES": "Amazilia ventrinívea",
+  "es_MX": "Amazilia ventrinívea",
+  "es_PE": "Colibrí de Vientre Blanco",
+  "es_PY": "Amazilia ventrinívea",
+  "es_UY": "Picaflor Vientre Blanco",
+  "pt_BR": "beija-flor-verde-e-branco",
+  "pt_PT": "Beija-flor-verde-e-branco",
+  "fr": "Ariane à ventre blanc",
+  "de": "Weißbauchamazilie"
+ },
+ "familia": "Trochilidae",
+ "imagen": "elliotomyia-chionogaster.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Elliotomyia chionogaster"
+ ],
+ "cambios": [
+  {
+   "anio": "1846",
+   "tipo": "original",
+   "nombre": "Trochilus chionogaster",
+   "carril": "Elliotomyia chionogaster",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Johann Jakob von Tschudi",
+   "decision": "1846",
+   "resumen": {
+    "es": "Tschudi le pone nombre científico. El ave venía de Perú.",
+    "en": "Tschudi gives it its scientific name. The bird came from Peru.",
+    "pt": "Tschudi lhe dá nome científico. A ave vinha do Peru."
+   },
+   "detalle": {
+    "es": "Se publicó como *Trochilus chionogaster*. El lugar de origen es el que da AviList. Según Peters, reemplaza a *Trochilus leucogaster*, un nombre de Tschudi que ya estaba ocupado. Tschudi la describe en latín y en alemán.",
+    "en": "It was published as *Trochilus chionogaster*. The place of origin is the one given by AviList. According to Peters, it replaces *Trochilus leucogaster*, a name of Tschudi's that was already taken. Tschudi describes it in Latin and German.",
+    "pt": "Foi publicado como *Trochilus chionogaster*. O lugar de origem é o dado pela AviList. Segundo Peters, substitui *Trochilus leucogaster*, um nome de Tschudi que já estava ocupado. Tschudi a descreve em latim e em alemão."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Peters 1945, Check-list of Birds of the World, vol. 5, entrada Leucippus chionogaster",
+      "en": "Peters 1945, Check-list of Birds of the World, vol. 5, entry Leucippus chionogaster",
+      "pt": "Peters 1945, Check-list of Birds of the World, vol. 5, verbete Leucippus chionogaster"
+     },
+     "u": "https://archive.org/details/checklistofbirds51945pete",
+     "v": true
+    },
+    {
+     "t": "Tschudi 1846, Untersuchungen über die Fauna Peruana, p. 244",
+     "u": "https://archive.org/details/Untersuchungenu00Tsch/page/n554/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1846",
+   "tipo": "sinonimo",
+   "nombre": "Trochilus hypoleucus",
+   "carril": "Elliotomyia chionogaster",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "John Gould",
+   "decision": "1846",
+   "resumen": {
+    "es": "Gould usa otro nombre para esta ave: *Trochilus hypoleucus*.",
+    "en": "Gould uses another name for this bird: *Trochilus hypoleucus*.",
+    "pt": "Gould usa outro nome para esta ave: *Trochilus hypoleucus*."
+   },
+   "detalle": {
+    "es": "Salvin (1892) lo pone entre los nombres de esta especie. Era un ave de Bolivia; hoy es una subespecie.",
+    "en": "Salvin (1892) places it among the names of this species. It was a bird from Bolivia; today it is a subspecies.",
+    "pt": "Salvin (1892) o põe entre os nomes desta espécie. Era uma ave da Bolívia; hoje é uma subespécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Leucippus chionogaster",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Leucippus chionogaster",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Leucippus chionogaster"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1855",
+   "tipo": "genero",
+   "nombre": "Leucippus chionogaster",
+   "carril": "Elliotomyia chionogaster",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Ludwig Reichenbach",
+   "decision": "1855",
+   "resumen": {
+    "es": "Reichenbach la pone en *Leucippus*.",
+    "en": "Reichenbach places it in *Leucippus*.",
+    "pt": "Reichenbach a coloca em *Leucippus*."
+   },
+   "detalle": {
+    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Leucippus chionogaster",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Leucippus chionogaster",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Leucippus chionogaster"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2008",
+   "tipo": "genero",
+   "nombre": "Amazilia chionogaster",
+   "carril": "Elliotomyia chionogaster",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Clements",
+   "decision": {
+    "es": "Diciembre de 2008",
+    "en": "December 2008",
+    "pt": "Dezembro de 2008"
+   },
+   "entrada": {
+    "es": "Clements, diciembre de 2008",
+    "en": "Clements, December 2008",
+    "pt": "Clements, dezembro de 2008"
+   },
+   "resumen": {
+    "es": "Clements la pasa de *Leucippus* a *Amazilia*.",
+    "en": "Clements moves it from *Leucippus* to *Amazilia*.",
+    "pt": "O Clements a passa de *Leucippus* a *Amazilia*."
+   },
+   "detalle": {
+    "es": "Zimmer ya la había puesto en *Amazilia* en 1950, según el SACC.",
+    "en": "Zimmer had already placed it in *Amazilia* in 1950, according to SACC.",
+    "pt": "Zimmer já a havia colocado em *Amazilia* em 1950, segundo o SACC."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Clements no da el motivo.",
+    "en": "Clements does not give the reason.",
+    "pt": "O Clements não dá o motivo."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Clements, correcciones de diciembre de 2008",
+      "en": "Clements, corrections of December 2008",
+      "pt": "Clements, correções de dezembro de 2008"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/dec08overview/dec08/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 3, notas sobre Trochilidae",
+      "en": "SACC, baseline list, part 3, notes on Trochilidae",
+      "pt": "SACC, lista base, parte 3, notas sobre Trochilidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline03.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2020",
+   "tipo": "genero",
+   "nombre": "Elliotomyia chionogaster",
+   "carril": "Elliotomyia chionogaster",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "SACC",
+   "decision": {
+    "es": "13 de diciembre de 2020",
+    "en": "13 December 2020",
+    "pt": "13 de dezembro de 2020"
+   },
+   "entrada": {
+    "es": "eBird/Clements v2021, 24 de agosto de 2021",
+    "en": "eBird/Clements v2021, 24 August 2021",
+    "pt": "eBird/Clements v2021, 24 de agosto de 2021"
+   },
+   "resumen": {
+    "es": "El gran género *Amazilia* se divide. Esta especie y otra pasan a un género nuevo, *Elliotomyia*.",
+    "en": "The large genus *Amazilia* is divided. This species and one more move to a new genus, *Elliotomyia*.",
+    "pt": "O grande gênero *Amazilia* é dividido. Esta espécie e outra passam a um gênero novo, *Elliotomyia*."
+   },
+   "detalle": {
+    "es": "Es la propuesta 877 del SACC. Stiles y Remsen habían publicado *Elliotomyia* en 2019. La otra especie es *viridicauda*.",
+    "en": "This is SACC proposal 877. Stiles and Remsen had published *Elliotomyia* in 2019. The other species is *viridicauda*.",
+    "pt": "É a proposta 877 do SACC. Stiles e Remsen haviam publicado *Elliotomyia* em 2019. A outra espécie é *viridicauda*."
+   },
+   "motivo": {
+    "es": "El ADN mostró que las especies de *Amazilia* no formaban un solo grupo.",
+    "en": "DNA showed that the species of *Amazilia* did not form a single group.",
+    "pt": "O DNA mostrou que as espécies de *Amazilia* não formavam um único grupo."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 877",
+      "en": "SACC, proposal 877",
+      "pt": "SACC, proposta 877"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop877.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 781",
+      "en": "SACC, proposal 781",
+      "pt": "SACC, proposta 781"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop781.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista de propuestas con su resultado",
+      "en": "SACC, list of proposals with their outcome",
+      "pt": "SACC, lista de propostas com seu resultado"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements v2021, cambio citado en iNaturalist",
+      "en": "Clements v2021, change quoted on iNaturalist",
+      "pt": "Clements v2021, mudança citada no iNaturalist"
+     },
+     "u": "https://inaturalist.ala.org.au/taxon_swaps/107764",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de agosto de 2021",
+      "en": "Clements, corrections of August 2021",
+      "pt": "Clements, correções de agosto de 2021"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/august-2021/",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

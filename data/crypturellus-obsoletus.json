@@ -25,7 +25,7 @@
  },
  "familia": "Tinamidae",
  "imagen": "crypturellus-obsoletus.webp",
- "aprobada": true,
+ "aprobada": false,
  "vigencia": "v2026",
  "carriles": [
   "Crypturellus",
@@ -40,7 +40,7 @@
    "nombre": "Tinamus obsoletus",
    "carril": "Tinamus",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Coenraad Jacob Temminck",
    "decision": "1815",
    "resumen": {
@@ -49,15 +49,15 @@
     "pt": "Temminck a descreve a partir de uma ave do Brasil e do “Ynambú azulado” de Azara."
    },
    "detalle": {
-    "es": "Las fuentes no coinciden en la localidad tipo. AviList da Villarrica, en Paraguay. La Check-list de 1979 dice Brasil y recoge la sugerencia de limitarla a la ciudad de San Pablo. Para Hellmayr y Conover, la descripción parece hecha con el ejemplar brasileño que Temminck tenía en su colección.",
-    "en": "The sources disagree on the type locality. AviList gives Villarrica, in Paraguay. The 1979 Check-list says Brazil and records the suggestion of restricting it to the city of São Paulo. In Hellmayr and Conover's view, the description seems to have been made from the Brazilian specimen in Temminck's own collection.",
-    "pt": "As fontes não coincidem quanto à localidade-tipo. O AviList dá Villarrica, no Paraguai. A Check-list de 1979 diz Brasil e registra a sugestão de restringi-la à cidade de São Paulo. Para Hellmayr e Conover, a descrição parece feita com o exemplar brasileiro que Temminck tinha em sua coleção."
+    "es": "Las fuentes no coinciden en la localidad tipo. AviList da Villarrica, en Paraguay. La Check-list de 1979 dice Brasil y recoge la sugerencia de limitarla a la ciudad de San Pablo. Para Hellmayr y Conover, la descripción parece hecha con el ejemplar brasileño que Temminck tenía en su colección. Temminck cuenta que el nombre guaraní, ynambu apequia, quiere decir «ynambu sin brillo», pero no dice que *obsoletus* venga de ahí. Da como lugar de origen Brasil.",
+    "en": "The sources disagree on the type locality. AviList gives Villarrica, in Paraguay. The 1979 Check-list says Brazil and records the suggestion of restricting it to the city of São Paulo. In Hellmayr and Conover's view, the description seems to have been made from the Brazilian specimen in Temminck's own collection. Temminck reports that the Guaraní name, ynambu apequia, means “dull tinamou”, but does not say that *obsoletus* comes from it. He gives Brazil as the place of origin.",
+    "pt": "As fontes não coincidem quanto à localidade-tipo. O AviList dá Villarrica, no Paraguai. A Check-list de 1979 diz Brasil e registra a sugestão de restringi-la à cidade de São Paulo. Para Hellmayr e Conover, a descrição parece feita com o exemplar brasileiro que Temminck tinha em sua coleção. Temminck conta que o nome guarani, ynambu apequia, quer dizer “inhambu sem brilho”, mas não diz que *obsoletus* venha daí. Dá como lugar de origem o Brasil."
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la descripción original, así que no sabemos si el autor explica su decisión.",
-    "en": "We have not opened the original description, so we do not know whether the author explains the decision.",
-    "pt": "Não abrimos a descrição original, por isso não sabemos se o autor explica sua decisão."
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
    },
    "docs": [
     {
@@ -90,8 +90,8 @@
     },
     {
      "t": "Temminck 1815, Histoire naturelle générale des pigeons et des gallinacés, tomo 3, p. 588, 751",
-     "u": "https://www.biodiversitylibrary.org/item/148605#page/602/mode/1up",
-     "v": false
+     "u": "https://archive.org/details/bub_gb_TRAOAAAAQAAJ/page/n598/mode/1up",
+     "v": true
     }
    ]
   },
@@ -102,7 +102,7 @@
    "carril": "Cryptura",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Louis Pierre Vieillot",
    "decision": "1819",
    "resumen": {
@@ -111,15 +111,15 @@
     "pt": "Vieillot dá outro nome à mesma ave, também a partir de Azara. Não prosperou."
    },
    "detalle": {
-    "es": "Se basó en el n.º 330 de Azara, el mismo que había citado Temminck. Tampoco prosperó *Tinamus rufus*, el nombre con que Lesson quiso reemplazar a *obsoletus* en 1831. En 1933, Neumann usó *caerulescens* para separar como subespecie a las aves de Paraguay y Misiones. Hellmayr y Conover no lo aceptaron: el color varía tanto como en las aves del sur de Brasil.",
-    "en": "He relied on Azara's no. 330, the same one Temminck had cited. Nor did *Tinamus rufus* catch on, the name Lesson used to replace *obsoletus* in 1831. In 1933 Neumann used *caerulescens* to separate the birds of Paraguay and Misiones as a subspecies. Hellmayr and Conover did not accept it: the color varies as much as in birds from southern Brazil.",
-    "pt": "Baseou-se no n.º 330 de Azara, o mesmo que Temminck havia citado. Também não prosperou *Tinamus rufus*, o nome com que Lesson quis substituir *obsoletus* em 1831. Em 1933, Neumann usou *caerulescens* para separar como subespécie as aves do Paraguai e de Misiones. Hellmayr e Conover não o aceitaram: a cor varia tanto quanto nas aves do sul do Brasil."
+    "es": "Se basó en el n.º 330 de Azara, el mismo que había citado Temminck. Tampoco prosperó *Tinamus rufus*, el nombre con que Lesson quiso reemplazar a *obsoletus* en 1831. En 1933, Neumann usó *caerulescens* para separar como subespecie a las aves de Paraguay y Misiones. Hellmayr y Conover no lo aceptaron: el color varía tanto como en las aves del sur de Brasil. Vieillot parte del «ynambu azulado» que había descripto Azara.",
+    "en": "He relied on Azara's no. 330, the same one Temminck had cited. Nor did *Tinamus rufus* catch on, the name Lesson used to replace *obsoletus* in 1831. In 1933 Neumann used *caerulescens* to separate the birds of Paraguay and Misiones as a subspecies. Hellmayr and Conover did not accept it: the color varies as much as in birds from southern Brazil. Vieillot starts from the “ynambu azulado” (bluish tinamou) described by Azara.",
+    "pt": "Baseou-se no n.º 330 de Azara, o mesmo que Temminck havia citado. Também não prosperou *Tinamus rufus*, o nome com que Lesson quis substituir *obsoletus* em 1831. Em 1933, Neumann usou *caerulescens* para separar como subespécie as aves do Paraguai e de Misiones. Hellmayr e Conover não o aceitaram: a cor varia tanto quanto nas aves do sul do Brasil. Vieillot parte do “ynambu azulado” descrito por Azara."
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos el texto de Vieillot.",
-    "en": "We have not opened Vieillot's text.",
-    "pt": "Não abrimos o texto de Vieillot."
+    "es": "Vieillot 1819 describe el ave con ese nombre y no explica por qué lo eligió.",
+    "en": "Vieillot 1819 describes the bird under that name and does not explain why it was chosen.",
+    "pt": "Vieillot 1819 descreve a ave com esse nome e não explica por que o escolheu."
    },
    "docs": [
     {
@@ -138,7 +138,8 @@
     },
     {
      "t": "Vieillot 1819, Nouveau dictionnaire d'histoire naturelle, nueva ed., tomo 34, p. 101",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/b33488022_0034/page/n110/mode/1up"
     }
    ]
   },
@@ -200,7 +201,7 @@
    "nombre": "Crypturus obsoletus",
    "carril": "Crypturus",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Lord Brabourne & Charles Chubb",
    "decision": "1914",
    "hermanas": [
@@ -218,9 +219,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos el trabajo de 1914.",
-    "en": "We have not opened the 1914 paper.",
-    "pt": "Não abrimos o trabalho de 1914."
+    "es": "Brabourne y Chubb 1914 la incluye como subespecie en una clave y no explica la unión.",
+    "en": "Brabourne & Chubb 1914 lists it as a subspecies in a key and does not explain the union.",
+    "pt": "Brabourne & Chubb 1914 a inclui como subespécie em uma chave e não explica a união."
    },
    "docs": [
     {
@@ -244,8 +245,8 @@
     },
     {
      "t": "Brabourne & Chubb 1914, Annals and Magazine of Natural History, serie 8, tomo 14, p. 319-322",
-     "u": "https://www.biodiversitylibrary.org/item/61720#page/334/mode/1up",
-     "v": false
+     "u": "https://archive.org/details/ser8annalsmagazi14londuoft/page/n330/mode/1up",
+     "v": true
     }
    ]
   },

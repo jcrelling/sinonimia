@@ -1,0 +1,220 @@
+{
+  "slug": "gallinula-galeata",
+  "nombre": "Gallinula galeata",
+  "comunes": {
+    "en": "Common Gallinule",
+    "es": "Gallineta americana",
+    "es_AR": "Pollona Negra",
+    "es_BO": "Polla de Agua Común",
+    "es_CL": "Tagüita del norte",
+    "es_CR": "Gallareta Frentirroja",
+    "es_CU": "Gallareta de Pico Rojo",
+    "es_DO": "Gallareta Pico Rojo",
+    "es_EC": "Gallareta Común",
+    "es_ES": "Gallineta americana",
+    "es_HN": "Gallineta Frente Roja",
+    "es_MX": "Gallineta Frente Roja",
+    "es_PA": "Gallareta Frentirroja",
+    "es_PE": "Polla de Agua Común",
+    "es_PR": "Gallareta Común",
+    "es_PY": "Polla negra",
+    "es_UY": "Polla de Agua",
+    "es_VE": "Gallineta de Agua",
+    "pt_BR": "galinha-d'água",
+    "pt_PT": "Galinha-d'água-americana",
+    "fr": "Gallinule d'Amérique",
+    "de": "Amerikateichhuhn"
+  },
+  "familia": "Rallidae",
+  "imagen": "gallinula-galeata.webp",
+  "aprobada": false,
+  "vigencia": "v2026",
+  "carriles": [
+    "Gallinula galeata"
+  ],
+  "cambios": [
+    {
+      "anio": "1818",
+      "tipo": "original",
+      "nombre": "Crex galeata",
+      "carril": "Gallinula galeata",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Hinrich Lichtenstein",
+      "decision": "1818",
+      "resumen": {
+        "es": "Lichtenstein le pone nombre científico.",
+        "en": "Lichtenstein gives it its scientific name.",
+        "pt": "Lichtenstein lhe dá nome científico."
+      },
+      "detalle": {
+        "es": "Se publicó como *Crex galeata*. AviList anota Brasil o Paraguay como origen, con dudas.",
+        "en": "It was published as *Crex galeata*. AviList notes Brazil or Paraguay as its origin, with doubts.",
+        "pt": "Foi publicado como *Crex galeata*. A AviList anota Brasil ou Paraguai como origem, com dúvidas."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la descripción original.",
+        "en": "We have not opened the original description.",
+        "pt": "Não abrimos a descrição original."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Lichtenstein 1818, Verzeichniss von ausgestopften Säugethieren und Vögeln: 36",
+          "v": false
+        }
+      ]
+    },
+    {
+      "anio": "1832",
+      "tipo": "genero",
+      "nombre": "Gallinula galeata",
+      "carril": "Gallinula galeata",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Charles Lucien Bonaparte",
+      "decision": "1832",
+      "resumen": {
+        "es": "Bonaparte la pone en *Gallinula*, el género que tiene hoy.",
+        "en": "Bonaparte places it in *Gallinula*, the genus it has today.",
+        "pt": "Bonaparte a coloca em *Gallinula*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Sharpe (1894) registra este uso. Puede haber usos anteriores que no revisamos. El príncipe de Wied también la llamó así en 1833.",
+        "en": "Sharpe (1894) lists this use. There may be earlier uses that we have not checked. The Prince of Wied also used this name in 1833.",
+        "pt": "Sharpe (1894) registra este uso. Pode haver usos anteriores que não verificamos. O príncipe de Wied também a chamou assim em 1833."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entrada Gallinula galeata",
+            "en": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entry Gallinula galeata",
+            "pt": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, verbete Gallinula galeata"
+          },
+          "u": "https://archive.org/details/catalogueofbirds23brit",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1915",
+      "tipo": "lump",
+      "nombre": "Gallinula chloropus",
+      "carril": "Gallinula galeata",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Outram Bangs",
+      "decision": "1915",
+      "hermanas": [
+        "Gallinula chloropus"
+      ],
+      "resumen": {
+        "es": "Bangs la une con la gallineta de Europa, Asia y África, *Gallinula chloropus*.",
+        "en": "Bangs merges it with the moorhen of Europe, Asia and Africa, *Gallinula chloropus*.",
+        "pt": "Bangs a une à galinha-d'água da Europa, Ásia e África, *Gallinula chloropus*."
+      },
+      "detalle": {
+        "es": "Queda como subespecie. Peters (1934) y Hellmayr y Conover (1942) hicieron lo mismo.",
+        "en": "It becomes a subspecies. Peters (1934) and Hellmayr and Conover (1942) did the same.",
+        "pt": "Fica como subespécie. Peters (1934) e Hellmayr e Conover (1942) fizeram o mesmo."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la obra.",
+        "en": "We have not opened the work.",
+        "pt": "Não abrimos a obra."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Gallinula chloropus galeata",
+            "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, entry Gallinula chloropus galeata",
+            "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, verbete Gallinula chloropus galeata"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1311fiel",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "2010",
+      "tipo": "split",
+      "nombre": "Gallinula galeata",
+      "carril": "Gallinula galeata",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "SACC",
+      "decision": {
+        "es": "16 de marzo de 2010",
+        "en": "16 March 2010",
+        "pt": "16 de março de 2010"
+      },
+      "entrada": {
+        "es": "Clements, agosto de 2011",
+        "en": "Clements, August 2011",
+        "pt": "Clements, agosto de 2011"
+      },
+      "hermanas": [
+        "Gallinula chloropus"
+      ],
+      "hermanasHoy": [
+        "Gallinula chloropus"
+      ],
+      "resumen": {
+        "es": "La pollona de América vuelve a ser una especie propia, distinta de la de Europa, Asia y África.",
+        "en": "The gallinule of the Americas is again a species of its own, different from that of Europe, Asia and Africa.",
+        "pt": "A galinha-d'água da América volta a ser uma espécie própria, distinta da da Europa, Ásia e África."
+      },
+      "detalle": {
+        "es": "Es la propuesta 416 del SACC. Clements cita también al NACC, el comité de América del Norte y Central.",
+        "en": "This is SACC proposal 416. Clements also cites NACC, the committee for North and Central America.",
+        "pt": "É a proposta 416 do SACC. O Clements cita também o NACC, o comitê da América do Norte e Central."
+      },
+      "motivo": {
+        "es": "Tienen voces muy distintas, y también cambia la forma del escudo de la frente. El ADN también las separa.",
+        "en": "Their voices are very different, and so is the shape of the forehead shield. DNA also separates them.",
+        "pt": "Têm vozes muito diferentes, e também muda a forma do escudo da testa. O DNA também as separa."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "SACC, propuesta 416",
+            "en": "SACC, proposal 416",
+            "pt": "SACC, proposta 416"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCprop416.htm",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista de propuestas con su resultado",
+            "en": "SACC, list of proposals with their outcome",
+            "pt": "SACC, lista de propostas com seu resultado"
+          },
+          "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Clements, correcciones de agosto de 2011",
+            "en": "Clements, corrections of August 2011",
+            "pt": "Clements, correções de agosto de 2011"
+          },
+          "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/23aug2011overview/aug2011/",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

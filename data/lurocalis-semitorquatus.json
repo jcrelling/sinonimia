@@ -1,0 +1,232 @@
+{
+ "slug": "lurocalis-semitorquatus",
+ "nombre": "Lurocalis semitorquatus",
+ "comunes": {
+  "en": "Short-tailed Nighthawk",
+  "es": "Añapero colicorto",
+  "es_AR": "Añapero Castaño",
+  "es_BO": "Atajacominos Cola Corta",
+  "es_CR": "Añapero Colicorto",
+  "es_EC": "Añapero Colicorto",
+  "es_ES": "Añapero colicorto",
+  "es_HN": "Chotacabras Cola Corta",
+  "es_MX": "Chotacabras Cola Corta",
+  "es_PA": "Añapero Colicorto",
+  "es_PE": "Chotacabras de Cola Corta",
+  "es_PY": "Añapero castaño",
+  "es_UY": "Añapero Castaño",
+  "es_VE": "Aguaitacamino Semiacollarado",
+  "pt_BR": "tuju",
+  "pt_PT": "Tuju",
+  "fr": "Engoulevent à queue courte",
+  "de": "Bändernachtschwalbe"
+ },
+ "familia": "Caprimulgidae",
+ "imagen": "lurocalis-semitorquatus.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Lurocalis semitorquatus"
+ ],
+ "cambios": [
+  {
+   "anio": "1789",
+   "tipo": "original",
+   "nombre": "Caprimulgus semitorquatus",
+   "carril": "Lurocalis semitorquatus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Johann Friedrich Gmelin",
+   "decision": "1789",
+   "resumen": {
+    "es": "Gmelin le pone nombre científico. El ave venía de Cayena.",
+    "en": "Gmelin gives it its scientific name. The bird came from Cayenne.",
+    "pt": "Gmelin lhe dá nome científico. A ave vinha de Caiena."
+   },
+   "detalle": {
+    "es": "Se publicó como *Caprimulgus semitorquatus*. El lugar de origen es el que da AviList. Gmelin remite a descripciones anteriores, de Buffon y Latham.",
+    "en": "It was published as *Caprimulgus semitorquatus*. The place of origin is the one given by AviList. Gmelin refers to earlier descriptions, by Buffon and Latham.",
+    "pt": "Foi publicado como *Caprimulgus semitorquatus*. O lugar de origem é o dado pela AviList. Gmelin remete a descrições anteriores, de Buffon e Latham."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Gmelin 1789, Systema Naturae, 13.ª ed., vol. 1, p. 1031",
+     "u": "https://archive.org/details/carolilinnesyst2linn/page/n536/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1849",
+   "tipo": "genero",
+   "nombre": "Chordeiles semitorquatus",
+   "carril": "Lurocalis semitorquatus",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Johann Jakob von Tschudi",
+   "decision": "1849",
+   "resumen": {
+    "es": "Tschudi la pone en *Chordeiles*.",
+    "en": "Tschudi places it in *Chordeiles*.",
+    "pt": "Tschudi a coloca em *Chordeiles*."
+   },
+   "detalle": {
+    "es": "Hartert (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Lurocalis semitorquatus",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Lurocalis semitorquatus",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Lurocalis semitorquatus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1851",
+   "tipo": "genero",
+   "nombre": "Lurocalis semitorquatus",
+   "carril": "Lurocalis semitorquatus",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "John Cassin",
+   "decision": "1851",
+   "resumen": {
+    "es": "Cassin la pone en *Lurocalis*, el género que tiene hoy.",
+    "en": "Cassin places it in *Lurocalis*, the genus it has today.",
+    "pt": "Cassin a coloca em *Lurocalis*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Hartert (1892) registra este uso. Puede haber usos anteriores que no revisamos. Cassin creó *Lurocalis* en ese trabajo.",
+    "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked. Cassin created *Lurocalis* in that paper.",
+    "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos. Cassin criou *Lurocalis* nesse trabalho."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Lurocalis semitorquatus",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Lurocalis semitorquatus",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Lurocalis semitorquatus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1940",
+   "tipo": "lump",
+   "nombre": "Lurocalis semitorquatus",
+   "carril": "Lurocalis semitorquatus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1940",
+   "hermanas": [
+    "Lurocalis rufiventris"
+   ],
+   "resumen": {
+    "es": "Peters le une el añapero de los Andes, *rufiventris*, como subespecie. Cory las tenía separadas.",
+    "en": "Peters merges the Andean form *rufiventris* into it as a subspecies. Cory had them as separate.",
+    "pt": "Peters une a ela a forma dos Andes, *rufiventris*, como subespécie. Cory as tinha separadas."
+   },
+   "detalle": {
+    "es": "Queda como *Lurocalis semitorquatus rufiventris*.",
+    "en": "It becomes *Lurocalis semitorquatus rufiventris*.",
+    "pt": "Fica como *Lurocalis semitorquatus rufiventris*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica la unión.",
+    "en": "The catalogue does not explain the merger.",
+    "pt": "O catálogo não explica a união."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1940, Check-list of Birds of the World, vol. 4, entrada Lurocalis semitorquatus rufiventris",
+      "en": "Peters 1940, Check-list of Birds of the World, vol. 4, entry Lurocalis semitorquatus rufiventris",
+      "pt": "Peters 1940, Check-list of Birds of the World, vol. 4, verbete Lurocalis semitorquatus rufiventris"
+     },
+     "u": "https://archive.org/details/checklistofbirds41940pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1998",
+   "tipo": "split",
+   "nombre": "Lurocalis semitorquatus",
+   "carril": "Lurocalis semitorquatus",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": {
+    "es": "American Ornithologists' Union y Nigel Cleere",
+    "en": "American Ornithologists' Union and Nigel Cleere",
+    "pt": "American Ornithologists' Union e Nigel Cleere"
+   },
+   "decision": "1998",
+   "hermanas": [
+    "Lurocalis rufiventris"
+   ],
+   "hermanasHoy": [
+    "Lurocalis rufiventris"
+   ],
+   "resumen": {
+    "es": "La forma de los Andes vuelve a contarse como otra especie, *Lurocalis rufiventris*.",
+    "en": "The Andean form is again counted as another species, *Lurocalis rufiventris*.",
+    "pt": "A forma dos Andes volta a ser contada como outra espécie, *Lurocalis rufiventris*."
+   },
+   "detalle": {
+    "es": "Según el SACC, ya la apoyaban Fjeldså y Krabbe (1990) y Parker y otros (1991). No revisamos cuándo entró en Clements.",
+    "en": "According to SACC, Fjeldså and Krabbe (1990) and Parker and others (1991) already supported it. We have not checked when it entered Clements.",
+    "pt": "Segundo o SACC, Fjeldså e Krabbe (1990) e Parker e outros (1991) já a apoiavam. Não verificamos quando entrou no Clements."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos esas obras.",
+    "en": "We have not opened those works.",
+    "pt": "Não abrimos essas obras."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre Caprimulgidae",
+      "en": "SACC, baseline list, part 2, notes on Caprimulgidae",
+      "pt": "SACC, lista base, parte 2, notas sobre Caprimulgidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

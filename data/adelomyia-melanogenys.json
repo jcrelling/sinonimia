@@ -1,0 +1,103 @@
+{
+ "slug": "adelomyia-melanogenys",
+ "nombre": "Adelomyia melanogenys",
+ "comunes": {
+  "en": "Speckled Hummingbird",
+  "es": "Colibrí jaspeado",
+  "es_AR": "Picaflor Yungueño",
+  "es_BO": "Colibrí Jaspeado",
+  "es_EC": "Colibrí Jaspeado",
+  "es_ES": "Colibrí jaspeado",
+  "es_MX": "Colibrí jaspeado",
+  "es_PE": "Colibrí Jaspeado",
+  "es_PY": "Colibrí jaspeado",
+  "es_UY": "Picaflor Yungueño",
+  "es_VE": "Colibrí Serrano Gargantipunteado",
+  "fr": "Colibri moucheté",
+  "de": "Schwarzohrkolibri"
+ },
+ "familia": "Trochilidae",
+ "imagen": "adelomyia-melanogenys.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Adelomyia melanogenys"
+ ],
+ "cambios": [
+  {
+   "anio": "1840",
+   "tipo": "original",
+   "nombre": "Trochilus melanogenys",
+   "carril": "Adelomyia melanogenys",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Louis Fraser",
+   "decision": "1840",
+   "resumen": {
+    "es": "Fraser le pone nombre científico. El ave venía de Bogotá, Colombia.",
+    "en": "Fraser gives it its scientific name. The bird came from Bogotá, Colombia.",
+    "pt": "Fraser lhe dá nome científico. A ave vinha de Bogotá, Colômbia."
+   },
+   "detalle": {
+    "es": "Se publicó como *Trochilus melanogenys*. El lugar de origen es el que da AviList. La descripción original es breve, en latín, y da las medidas.",
+    "en": "It was published as *Trochilus melanogenys*. The place of origin is the one given by AviList. The original description is short, in Latin, and gives measurements.",
+    "pt": "Foi publicado como *Trochilus melanogenys*. O lugar de origem é o dado pela AviList. A descrição original é breve, em latim, e dá as medidas."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Fraser 1840, Proceedings of the Zoological Society of London 8: 18",
+     "u": "https://archive.org/details/per_proceedings-of-the-zoological-society-of-londo_proceedings-of-the-zoological-society-o_1840/page/n22/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1859",
+   "tipo": "genero",
+   "nombre": "Adelomyia melanogenys",
+   "carril": "Adelomyia melanogenys",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Philip Lutley Sclater",
+   "decision": "1859",
+   "resumen": {
+    "es": "Sclater la pone en *Adelomyia*, el género que tiene hoy.",
+    "en": "Sclater places it in *Adelomyia*, the genus it has today.",
+    "pt": "Sclater a coloca em *Adelomyia*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos. Bonaparte había creado *Adelomyia* en 1854.",
+    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked. Bonaparte had created *Adelomyia* in 1854.",
+    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos. Bonaparte havia criado *Adelomyia* em 1854."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Adelomyia melanogenys",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Adelomyia melanogenys",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Adelomyia melanogenys"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

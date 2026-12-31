@@ -28,7 +28,7 @@
  },
  "familia": "Anatidae",
  "imagen": "dendrocygna-bicolor.webp",
- "aprobada": true,
+ "aprobada": false,
  "vigencia": "v2026",
  "carriles": [
   "Dendrocygna",
@@ -41,7 +41,7 @@
    "nombre": "Anas bicolor",
    "carril": "Anas",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Louis Pierre Vieillot",
    "decision": "1816",
    "resumen": {
@@ -56,9 +56,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la descripción original, así que no sabemos si el autor explica su decisión.",
-    "en": "We have not opened the original description, so we do not know whether the author explains the decision.",
-    "pt": "Não abrimos a descrição original, por isso não sabemos se o autor explica sua decisão."
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
    },
    "docs": [
     {
@@ -91,8 +91,8 @@
     },
     {
      "t": "Vieillot 1816, Nouveau dictionnaire d'histoire naturelle, nueva ed., tomo 5, p. 136",
-     "u": "https://www.biodiversitylibrary.org/item/60103#page/156/mode/1up",
-     "v": false
+     "u": "https://archive.org/details/b33488022_0005/page/n155/mode/1up",
+     "v": true
     }
    ]
   },
@@ -103,7 +103,7 @@
    "carril": "Anas",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Maximilian zu Wied-Neuwied",
    "decision": "1820",
    "resumen": {
@@ -118,9 +118,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos el libro de Wied.",
-    "en": "We have not opened Wied's book.",
-    "pt": "Não abrimos o livro de Wied."
+    "es": "Wied 1820 describe el ave con ese nombre y no explica por qué lo eligió.",
+    "en": "Wied 1820 describes the bird under that name and does not explain why it was chosen.",
+    "pt": "Wied 1820 descreve a ave com esse nome e não explica por que o escolheu."
    },
    "docs": [
     {
@@ -153,7 +153,8 @@
     },
     {
      "t": "Wied 1820, Reise nach Brasilien, vol. 1, p. 322",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/reisenachbrasili00wied/page/n337/mode/1up"
     }
    ]
   },
@@ -230,7 +231,7 @@
    "nombre": "Dendrocygna bicolor",
    "carril": "Dendrocygna",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Frank M. Chapman",
    "decision": "1917",
    "resumen": {
@@ -239,15 +240,15 @@
     "pt": "Volta o nome de Vieillot, *bicolor*, já dentro do gênero *Dendrocygna*. É o que leva hoje."
    },
    "detalle": {
-    "es": "Es el uso más antiguo que registran Hellmayr y Conover, para aves de Colombia. En 1922, Wetmore y Peters separaron a las de California como subespecie, *helva*. Phillips no la aceptó: no veía diferencias entre aves de California, la Argentina, África y la India. Hellmayr y Conover tampoco, y AviList no reconoce subespecies.",
-    "en": "It is the oldest use recorded by Hellmayr and Conover, for birds from Colombia. In 1922 Wetmore and Peters separated those of California as a subspecies, *helva*. Phillips did not accept it: he saw no differences among birds from California, Argentina, Africa and India. Neither did Hellmayr and Conover, and AviList recognizes no subspecies.",
-    "pt": "É o uso mais antigo registrado por Hellmayr e Conover, para aves da Colômbia. Em 1922, Wetmore e Peters separaram as da Califórnia como subespécie, *helva*. Phillips não a aceitou: não via diferenças entre aves da Califórnia, da Argentina, da África e da Índia. Hellmayr e Conover também não, e o AviList não reconhece subespécies."
+    "es": "Es el uso más antiguo que registran Hellmayr y Conover, para aves de Colombia. En 1922, Wetmore y Peters separaron a las de California como subespecie, *helva*. Phillips no la aceptó: no veía diferencias entre aves de California, la Argentina, África y la India. Hellmayr y Conover tampoco, y AviList no reconoce subespecies. Chapman pone como equivalente el nombre *D. fulva* que usaban otros autores.",
+    "en": "It is the oldest use recorded by Hellmayr and Conover, for birds from Colombia. In 1922 Wetmore and Peters separated those of California as a subspecies, *helva*. Phillips did not accept it: he saw no differences among birds from California, Argentina, Africa and India. Neither did Hellmayr and Conover, and AviList recognizes no subspecies. Chapman gives *D. fulva*, the name used by other authors, as equivalent.",
+    "pt": "É o uso mais antigo registrado por Hellmayr e Conover, para aves da Colômbia. Em 1922, Wetmore e Peters separaram as da Califórnia como subespécie, *helva*. Phillips não a aceitou: não via diferenças entre aves da Califórnia, da Argentina, da África e da Índia. Hellmayr e Conover também não, e o AviList não reconhece subespécies. Chapman dá como equivalente o nome *D. fulva*, usado por outros autores."
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos el trabajo de Chapman. El nombre de Gmelin no era válido, pero no sabemos si esa fue su razón.",
-    "en": "We have not opened Chapman's paper. Gmelin's name was not valid, but we do not know whether that was his reason.",
-    "pt": "Não abrimos o trabalho de Chapman. O nome de Gmelin não era válido, mas não sabemos se essa foi sua razão."
+    "es": "Chapman 1917 usa ese nombre sin explicar el cambio.",
+    "en": "Chapman 1917 uses that name without explaining the change.",
+    "pt": "Chapman 1917 usa esse nome sem explicar a mudança."
    },
    "docs": [
     {
@@ -280,7 +281,8 @@
     },
     {
      "t": "Chapman 1917, Bulletin of the American Museum of Natural History 36, p. 233",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/bulletinamerica36amer/page/n322/mode/1up"
     }
    ]
   }

@@ -1,0 +1,266 @@
+{
+ "slug": "columbina-minuta",
+ "nombre": "Columbina minuta",
+ "otrosNombres": [
+  "Columba grisea",
+  "Chamaepelia amazilia"
+ ],
+ "comunes": {
+  "en": "Plain-breasted Ground Dove",
+  "es": "Columbina menuda",
+  "es_AR": "Torcacita Enana",
+  "es_BO": "Tortolita Chica",
+  "es_CR": "Tortolita Menuda",
+  "es_EC": "Tortolita Menuda",
+  "es_ES": "Columbina menuda",
+  "es_HN": "Turquita Menuda",
+  "es_MX": "Tortolita Pecho Liso",
+  "es_PA": "Tortolita Menuda",
+  "es_PE": "Tortolita Menuda",
+  "es_PY": "Tortolita enana",
+  "es_UY": "Torcacita Enana",
+  "es_VE": "Tortolita Sabanera",
+  "pt_BR": "rolinha-de-asa-canela",
+  "pt_PT": "Rolinha-de-asa-acanelada",
+  "fr": "Colombe pygmée",
+  "de": "Zwergtäubchen"
+ },
+ "familia": "Columbidae",
+ "imagen": "columbina-minuta.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Columbina",
+  "Columbigallina",
+  "Chamaepelia",
+  "Columba"
+ ],
+ "cambios": [
+  {
+   "anio": "1766",
+   "tipo": "original",
+   "nombre": "Columba minuta",
+   "carril": "Columba",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "Carl von Linné (Linneo)",
+    "en": "Carl Linnaeus",
+    "pt": "Carl von Linné (Lineu)"
+   },
+   "decision": "1766",
+   "resumen": {
+    "es": "Linneo le pone nombre científico a una tortolita que Brisson ya había descrito. *Minuta* quiere decir pequeña.",
+    "en": "Linnaeus gives a scientific name to a small dove that Brisson had already described. *Minuta* means tiny.",
+    "pt": "Lineu dá nome científico a uma rolinha que Brisson já havia descrito. *Minuta* quer dizer pequena."
+   },
+   "detalle": {
+    "es": "Brisson decía que era de Santo Domingo, un error. En 1902, Berlepsch y Hartert fijaron Cayena como lugar de origen. Bonaparte creía en 1855 que era el juvenil de otra tortolita, *passerina*. Linneo anota que es la más pequeña de todas, sin dar esa razón para el nombre.",
+    "en": "Brisson said it came from Santo Domingo, an error. In 1902 Berlepsch and Hartert fixed Cayenne as its place of origin. Bonaparte believed in 1855 that it was the young of another ground dove, *passerina*. Linnaeus notes that it is the smallest of all, without giving that as the reason for the name.",
+    "pt": "Brisson dizia que era de Santo Domingo, um erro. Em 1902, Berlepsch e Hartert fixaram Caiena como lugar de origem. Bonaparte achava em 1855 que era o juvenil de outra rolinha, *passerina*. Lineu anota que é a menor de todas, sem dar essa razão para o nome."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 531-532",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 531-532",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 531-532"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 108",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": "Bonaparte 1855, Comptes rendus de l'Académie des sciences 40, p. 20-21",
+     "u": "https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1855-01-03_40_1",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Linnaeus 1766, Systema Naturae, 12.ª ed., p. 285",
+     "v": true,
+     "u": "https://archive.org/details/systemanaturaepe01linn/page/n288/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "1835",
+   "tipo": "genero",
+   "nombre": "Chamaepelia minuta",
+   "carril": "Chamaepelia",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Prideaux John Selby",
+   "decision": "1835",
+   "resumen": {
+    "es": "Pasa a *Chamaepelia*, el género que se usó en el siglo XIX para las tortolitas americanas.",
+    "en": "It moves to *Chamaepelia*, the genus used in the 19th century for the American ground doves.",
+    "pt": "Passa a *Chamaepelia*, o gênero usado no século XIX para as rolinhas americanas."
+   },
+   "detalle": {
+    "es": "Es el uso más antiguo que registra Salvadori, que mantuvo ese género en 1893. En esa época también se la confundió con *griseola*, un nombre que Spix había dado a otra tortolita.",
+    "en": "It is the earliest use recorded by Salvadori, who kept that genus in 1893. At that time it was also confused with *griseola*, a name Spix had given to another ground dove.",
+    "pt": "É o uso mais antigo registrado por Salvadori, que manteve esse gênero em 1893. Nessa época também foi confundida com *griseola*, um nome que Spix havia dado a outra rolinha."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la obra de Selby.",
+    "en": "We have not opened Selby's work.",
+    "pt": "Não abrimos a obra de Selby."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 481",
+      "en": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 481",
+      "pt": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 481"
+     },
+     "u": "https://archive.org/details/catalogueofbirds21brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 532",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 532",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 532"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Selby 1835, The Naturalist's Library, Pigeons, p. 202",
+      "en": "Selby 1835, The Naturalist's Library, Pigeons, p. 202",
+      "pt": "Selby 1835, The Naturalist's Library, Pigeons, p. 202"
+     },
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1902",
+   "tipo": "genero",
+   "nombre": "Columbigallina minuta",
+   "carril": "Columbigallina",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Hans von Berlepsch & Ernst Hartert",
+   "decision": "1902",
+   "resumen": {
+    "es": "Berlepsch y Hartert usan otro nombre para el género: *Columbigallina*.",
+    "en": "Berlepsch and Hartert use another name for the genus: *Columbigallina*.",
+    "pt": "Berlepsch e Hartert usam outro nome para o gênero: *Columbigallina*."
+   },
+   "detalle": {
+    "es": "Boie había creado *Columbigallina* en 1826, un año antes de que Swainson creara *Chamaepelia*. Salvadori lo rechazaba: decía que era un nombre largo, mal formado y publicado sin descripción. Peters, en 1937, y Hellmayr y Conover, en 1942, usaron *Columbigallina*.",
+    "en": "Boie had created *Columbigallina* in 1826, a year before Swainson created *Chamaepelia*. Salvadori rejected it: he said it was a long, badly formed name, published without a description. Peters, in 1937, and Hellmayr and Conover, in 1942, used *Columbigallina*.",
+    "pt": "Boie havia criado *Columbigallina* em 1826, um ano antes de Swainson criar *Chamaepelia*. Salvadori o rejeitava: dizia que era um nome longo, mal formado e publicado sem descrição. Peters, em 1937, e Hellmayr e Conover, em 1942, usaram *Columbigallina*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Berlepsch y Hartert 1902 usa ese nombre sin explicar el cambio.",
+    "en": "Berlepsch & Hartert 1902 uses that name without explaining the change.",
+    "pt": "Berlepsch & Hartert 1902 usa esse nome sem explicar a mudança."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 513, 532",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 513, 532",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 513, 532"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 472",
+     "u": "https://archive.org/details/catalogueofbirds21brit",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 105, 108",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": "Berlepsch & Hartert 1902, Novitates Zoologicae 9, p. 119",
+     "v": true,
+     "u": "https://archive.org/details/novitateszoologi09lond/page/n138/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "1959",
+   "tipo": "genero",
+   "nombre": "Columbina minuta",
+   "carril": "Columbina",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Derek Goodwin",
+   "decision": {
+    "es": "Octubre de 1959",
+    "en": "October 1959",
+    "pt": "Outubro de 1959"
+   },
+   "resumen": {
+    "es": "Goodwin junta las tortolitas americanas en *Columbina*. Es el nombre que tiene hoy.",
+    "en": "Goodwin brings the American ground doves together in *Columbina*. It is the name used today.",
+    "pt": "Goodwin reúne as rolinhas americanas em *Columbina*. É o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "Metió en *Columbina* a *Columbigallina*, *Eupelia* y *Oxypelia*. En 1961, Richard Johnston aceptó las dos primeras, sumó a *Scardafella* y dejó afuera a *Oxypelia*. La American Ornithologists' Union pasó *Columbigallina* a *Columbina* en 1973, citando a los dos. Ese suplemento no trata esta especie.",
+    "en": "He placed *Columbigallina*, *Eupelia* and *Oxypelia* in *Columbina*. In 1961 Richard Johnston accepted the first two, added *Scardafella*, and left out *Oxypelia*. The American Ornithologists' Union moved *Columbigallina* to *Columbina* in 1973, citing both. That supplement does not deal with this species.",
+    "pt": "Pôs em *Columbina* a *Columbigallina*, *Eupelia* e *Oxypelia*. Em 1961, Richard Johnston aceitou as duas primeiras, somou *Scardafella* e deixou de fora *Oxypelia*. A American Ornithologists' Union passou *Columbigallina* a *Columbina* em 1973, citando os dois. Esse suplemento não trata desta espécie."
+   },
+   "motivo": {
+    "es": "Según Goodwin, *Columbina* y *Columbigallina* están unidas por una forma intermedia: la tortolita de Perú, *cruziana*, tiene colores y dibujo a medio camino entre *picui* y las demás. Las otras diferencias le parecieron de especie, no de género.",
+    "en": "According to Goodwin, *Columbina* and *Columbigallina* are linked by an intermediate form: the ground dove of Peru, *cruziana*, has colors and pattern halfway between *picui* and the others. He considered the remaining differences to be of species, not of genus.",
+    "pt": "Segundo Goodwin, *Columbina* e *Columbigallina* estão ligadas por uma forma intermediária: a rolinha do Peru, *cruziana*, tem cores e desenho a meio caminho entre *picui* e as demais. As outras diferenças lhe pareceram de espécie, não de gênero."
+   },
+   "docs": [
+    {
+     "t": "Goodwin 1959, The Auk 76, p. 510-516",
+     "u": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=17759&context=auk",
+     "v": true
+    },
+    {
+     "t": "Johnston 1961, The Auk 78, p. 372-378",
+     "u": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=18034&context=auk",
+     "v": true
+    },
+    {
+     "t": "American Ornithologists' Union 1973, The Auk 90, p. 411-419",
+     "u": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=19460&context=auk",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre las palomas",
+      "en": "SACC, baseline list, part 2, notes on the pigeons and doves",
+      "pt": "SACC, lista base, parte 2, notas sobre as pombas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

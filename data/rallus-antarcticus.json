@@ -1,0 +1,157 @@
+{
+ "slug": "rallus-antarcticus",
+ "nombre": "Rallus antarcticus",
+ "comunes": {
+  "en": "Austral Rail",
+  "es": "Rascón pidén",
+  "es_AR": "Gallineta Chica",
+  "es_BO": "Gallineta Chica",
+  "es_CL": "Pidén austral",
+  "es_EC": "Pidén austral",
+  "es_ES": "Rascón pidén",
+  "es_MX": "Rascón pidén",
+  "es_PY": "Rascón pidén",
+  "es_UY": "Gallineta Chica",
+  "fr": "Râle austral",
+  "de": "Magellanralle"
+ },
+ "familia": "Rallidae",
+ "imagen": "rallus-antarcticus.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Rallus antarcticus"
+ ],
+ "cambios": [
+  {
+   "anio": "1828",
+   "tipo": "original",
+   "nombre": "Rallus antarcticus",
+   "carril": "Rallus antarcticus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Phillip Parker King",
+   "decision": "1828",
+   "resumen": {
+    "es": "King le pone nombre científico. El ave venía del estrecho de Magallanes.",
+    "en": "King gives it its scientific name. The bird came from the Strait of Magellan.",
+    "pt": "King lhe dá nome científico. A ave vinha do estreito de Magalhães."
+   },
+   "detalle": {
+    "es": "Se publicó como *Rallus antarcticus*. El lugar de origen es el que da AviList. King la describe en latín y en inglés, con las medidas.",
+    "en": "It was published as *Rallus antarcticus*. The place of origin is the one given by AviList. King describes it in Latin and English, with measurements.",
+    "pt": "Foi publicado como *Rallus antarcticus*. O lugar de origem é o dado pela AviList. King a descreve em latim e em inglês, com as medidas."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "King 1828, The Zoological Journal 4: 95",
+     "u": "https://archive.org/details/zoologicaljourna418281829sowe/page/n106/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1932",
+   "tipo": "lump",
+   "nombre": "Rallus limicola",
+   "carril": "Rallus antarcticus",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Charles Hellmayr",
+   "decision": "1932",
+   "hermanas": [
+    "Rallus limicola"
+   ],
+   "resumen": {
+    "es": "Hellmayr la une con el rascón de Virginia, *Rallus limicola*, de América del Norte.",
+    "en": "Hellmayr merges it with the Virginia Rail, *Rallus limicola*, of North America.",
+    "pt": "Hellmayr a une a *Rallus limicola*, da América do Norte."
+   },
+   "detalle": {
+    "es": "Queda como subespecie. Peters (1934) y Hellmayr y Conover (1942) hicieron lo mismo.",
+    "en": "It becomes a subspecies. Peters (1934) and Hellmayr and Conover (1942) did the same.",
+    "pt": "Fica como subespécie. Peters (1934) e Hellmayr e Conover (1942) fizeram o mesmo."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la obra de Hellmayr de 1932.",
+    "en": "We have not opened Hellmayr's 1932 work.",
+    "pt": "Não abrimos a obra de Hellmayr de 1932."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Rallus limicola antarcticus",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, entry Rallus limicola antarcticus",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, verbete Rallus limicola antarcticus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Peters 1934, Check-list of Birds of the World, vol. 2, entrada Rallus limicola antarcticus",
+      "en": "Peters 1934, Check-list of Birds of the World, vol. 2, entry Rallus limicola antarcticus",
+      "pt": "Peters 1934, Check-list of Birds of the World, vol. 2, verbete Rallus limicola antarcticus"
+     },
+     "u": "https://archive.org/details/checklistofbirds21934pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1990",
+   "tipo": "split",
+   "nombre": "Rallus antarcticus",
+   "carril": "Rallus antarcticus",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Jon Fjeldså & Niels Krabbe",
+   "decision": "1990",
+   "hermanas": [
+    "Rallus limicola"
+   ],
+   "hermanasHoy": [
+    "Rallus limicola"
+   ],
+   "resumen": {
+    "es": "Vuelve a contarse como una especie propia.",
+    "en": "It is again counted as a species of its own.",
+    "pt": "Volta a ser contada como uma espécie própria."
+   },
+   "detalle": {
+    "es": "El SACC los cita, junto con Taylor (1996), como apoyo. Blake y Ripley todavía la unían en 1977. No revisamos cuándo entró en Clements.",
+    "en": "SACC cites them, together with Taylor (1996), in support. Blake and Ripley still merged it in 1977. We have not checked when it entered Clements.",
+    "pt": "O SACC os cita, junto com Taylor (1996), como apoio. Blake e Ripley ainda a uniam em 1977. Não verificamos quando entrou no Clements."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos esas obras.",
+    "en": "We have not opened those works.",
+    "pt": "Não abrimos essas obras."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, lista base, parte 4, notas sobre Rallidae",
+      "en": "SACC, baseline list, part 4, notes on Rallidae",
+      "pt": "SACC, lista base, parte 4, notas sobre Rallidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

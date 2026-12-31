@@ -1,0 +1,66 @@
+{
+ "slug": "fulica-gigantea",
+ "nombre": "Fulica gigantea",
+ "comunes": {
+  "en": "Giant Coot",
+  "es": "Focha gigante",
+  "es_AR": "Gallareta Gigante",
+  "es_BO": "Gallareta Gigante",
+  "es_CL": "Tagua gigante",
+  "es_EC": "Gallareta Gigante",
+  "es_ES": "Focha gigante",
+  "es_MX": "Focha gigante",
+  "es_PE": "Gallareta Gigante",
+  "es_PY": "Focha gigante",
+  "es_UY": "Gallareta Gigante",
+  "fr": "Foulque géante",
+  "de": "Riesenblässhuhn"
+ },
+ "familia": "Rallidae",
+ "imagen": "fulica-gigantea.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Fulica gigantea"
+ ],
+ "cambios": [
+  {
+   "anio": "1841",
+   "tipo": "original",
+   "nombre": "Fulica gigantea",
+   "carril": "Fulica gigantea",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Fortuné Eydoux & Louis Souleyet",
+   "decision": "1841",
+   "resumen": {
+    "es": "Eydoux y Souleyet le ponen nombre científico. El ave venía de Perú.",
+    "en": "Eydoux and Souleyet give it its scientific name. The bird came from Peru.",
+    "pt": "Eydoux e Souleyet lhe dão nome científico. A ave vinha do Peru."
+   },
+   "detalle": {
+    "es": "Se publicó como *Fulica gigantea*. El lugar de origen es el que da AviList. La publicación trae la errata *Fulcia*. El nombre no cambió desde entonces. Los autores la comparan con la focha común de Europa, *Fulica atra*, por los colores. Dicen que es casi una mitad más grande que ella, sin dar esa razón para el nombre.",
+    "en": "It was published as *Fulica gigantea*. The place of origin is the one given by AviList. The publication has the misprint *Fulcia*. The name has not changed since. The authors compare its colors with those of the Eurasian Coot, *Fulica atra*. They say that it is almost half as large again, without giving that as the reason for the name.",
+    "pt": "Foi publicado como *Fulica gigantea*. O lugar de origem é o dado pela AviList. A publicação traz a errata *Fulcia*. O nome não mudou desde então. Os autores a comparam com o galeirão-comum da Europa, *Fulica atra*, pelas cores. Dizem que é quase metade maior que ela, sem dar essa razão para o nome."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Eydoux & Souleyet 1841, Voyage de la Bonite, Zoologie, p. 102, lám. 8",
+     "u": "https://archive.org/details/zoologie1111eydo/page/n155/mode/1up",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

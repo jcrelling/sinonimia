@@ -1,0 +1,79 @@
+{
+ "slug": "crotophaga-ani",
+ "nombre": "Crotophaga ani",
+ "comunes": {
+  "en": "Smooth-billed Ani",
+  "es": "Garrapatero aní",
+  "es_AR": "Anó Chico",
+  "es_BO": "Mauri Común",
+  "es_CL": "Matacaballos de pico liso",
+  "es_CR": "Garrapatero Piquiliso",
+  "es_CU": "Judío",
+  "es_DO": "Judío",
+  "es_EC": "Garrapatero Piquiliso",
+  "es_ES": "Garrapatero aní",
+  "es_HN": "Tijul Pico Liso",
+  "es_MX": "Garrapatero Pico Liso",
+  "es_PA": "Garrapatero Piquiliso",
+  "es_PE": "Garrapatero de Pico Liso",
+  "es_PR": "Garrapatero",
+  "es_PY": "Anó chico",
+  "es_UY": "Pirincho Negro Chico",
+  "es_VE": "Garrapatero Común",
+  "pt_BR": "anu-preto",
+  "pt_PT": "Anu-preto",
+  "fr": "Ani à bec lisse",
+  "de": "Glattschnabelani"
+ },
+ "familia": "Cuculidae",
+ "imagen": "crotophaga-ani.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Crotophaga ani"
+ ],
+ "cambios": [
+  {
+   "anio": "1758",
+   "tipo": "original",
+   "nombre": "Crotophaga ani",
+   "carril": "Crotophaga ani",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "Carl von Linné (Linneo)",
+    "en": "Carl Linnaeus",
+    "pt": "Carl von Linné (Lineu)"
+   },
+   "decision": "1758",
+   "resumen": {
+    "es": "Linneo le pone nombre científico. El ave venía de Jamaica.",
+    "en": "Linnaeus gives it its scientific name. The bird came from Jamaica.",
+    "pt": "Lineu lhe dá nome científico. A ave vinha da Jamaica."
+   },
+   "detalle": {
+    "es": "Se publicó como *Crotophaga ani*. El lugar de origen es el que da AviList. Linneo mencionó América y África; hoy se toma Jamaica. El nombre no cambió desde entonces. Linneo cita a Browne, Sloane, Catesby y Marcgrave, que ya la llamaba «Ani».",
+    "en": "It was published as *Crotophaga ani*. The place of origin is the one given by AviList. Linnaeus mentioned America and Africa; Jamaica is now used. The name has not changed since. Linnaeus cites Browne, Sloane, Catesby and Marcgrave, who already called it “Ani”.",
+    "pt": "Foi publicado como *Crotophaga ani*. O lugar de origem é o dado pela AviList. Lineu mencionou a América e a África; hoje se adota a Jamaica. O nome não mudou desde então. Lineu cita Browne, Sloane, Catesby e Marcgrave, que já a chamava de “Ani”."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Linnaeus 1758, Systema Naturae, 10.ª ed., p. 105",
+     "u": "https://archive.org/details/bub_gb_E20ZAAAAYAAJ/page/n116/mode/1up",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

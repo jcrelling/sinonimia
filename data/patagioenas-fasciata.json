@@ -27,8 +27,7 @@
  },
  "familia": "Columbidae",
  "imagen": "patagioenas-fasciata.webp",
- "aprobada": true,
- "revisada": "2026-12-30",
+ "aprobada": false,
  "vigencia": "v2026",
  "carriles": [
   "Patagioenas",
@@ -198,6 +197,11 @@
     {
      "t": "Ridgway 1916, The Birds of North and Middle America, vol. 7, p. 294",
      "u": "https://archive.org/details/bulletinunitedst5071916unit",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1895, Bollettino dei Musei di Zoologia ed Anatomia comparata di Torino 10 (208), p. 22",
+     "u": "https://archive.org/details/biostor-206989/page/n21/mode/1up",
      "v": true
     }
    ]

@@ -18,7 +18,7 @@
  },
  "familia": "Tinamidae",
  "imagen": "tinamus-solitarius.webp",
- "aprobada": true,
+ "aprobada": false,
  "vigencia": "v2026",
  "carriles": [
   "Tinamus",
@@ -32,7 +32,7 @@
    "nombre": "Cryptura solitaria",
    "carril": "Cryptura",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Louis Pierre Vieillot",
    "decision": "1819",
    "resumen": {
@@ -41,15 +41,15 @@
     "pt": "Vieillot dá nome ao “Mocoicogoé” que Azara havia descrito no Paraguai."
    },
    "detalle": {
-    "es": "Se basó en el texto de Azara, n.º 332, y no en un ejemplar propio. Según Salvadori, Temminck ya había incluido a esta ave en 1815, pero dentro de otra especie, *Tinamus tao*. Esa confusión siguió durante décadas: Lichtenstein en 1823 y Burmeister en 1856 todavía la llamaban *tao*.",
-    "en": "He relied on Azara's text, no. 332, not on a specimen of his own. According to Salvadori, Temminck had already included this bird in 1815, but within another species, *Tinamus tao*. That confusion lasted for decades: Lichtenstein in 1823 and Burmeister in 1856 still called it *tao*.",
-    "pt": "Baseou-se no texto de Azara, n.º 332, e não em um exemplar próprio. Segundo Salvadori, Temminck já havia incluído esta ave em 1815, mas dentro de outra espécie, *Tinamus tao*. Essa confusão durou décadas: Lichtenstein em 1823 e Burmeister em 1856 ainda a chamavam de *tao*."
+    "es": "Se basó en el texto de Azara, n.º 332, y no en un ejemplar propio. Según Salvadori, Temminck ya había incluido a esta ave en 1815, pero dentro de otra especie, *Tinamus tao*. Esa confusión siguió durante décadas: Lichtenstein en 1823 y Burmeister en 1856 todavía la llamaban *tao*. Vieillot cuenta, a partir de Azara, que el ave vive solitaria, pero no lo da como razón del nombre.",
+    "en": "He relied on Azara's text, no. 332, not on a specimen of his own. According to Salvadori, Temminck had already included this bird in 1815, but within another species, *Tinamus tao*. That confusion lasted for decades: Lichtenstein in 1823 and Burmeister in 1856 still called it *tao*. Following Azara, Vieillot says that the bird lives alone, but does not give this as the reason for the name.",
+    "pt": "Baseou-se no texto de Azara, n.º 332, e não em um exemplar próprio. Segundo Salvadori, Temminck já havia incluído esta ave em 1815, mas dentro de outra espécie, *Tinamus tao*. Essa confusão durou décadas: Lichtenstein em 1823 e Burmeister em 1856 ainda a chamavam de *tao*. Com base em Azara, Vieillot conta que a ave vive solitária, mas não dá isso como razão do nome."
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la descripción original, así que no sabemos si el autor explica su decisión.",
-    "en": "We have not opened the original description, so we do not know whether the author explains the decision.",
-    "pt": "Não abrimos a descrição original, por isso não sabemos se o autor explica sua decisão."
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
    },
    "docs": [
     {
@@ -77,8 +77,8 @@
     },
     {
      "t": "Vieillot 1819, Nouveau dictionnaire d'histoire naturelle, nueva ed., tomo 34, p. 105",
-     "u": "https://www.biodiversitylibrary.org/item/64021#page/115/mode/1up",
-     "v": false
+     "u": "https://archive.org/details/b33488022_0034/page/n114/mode/1up",
+     "v": true
     }
    ]
   },
@@ -135,7 +135,7 @@
    "carril": "Tinamus",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "George Robert Gray",
    "decision": "1867",
    "resumen": {
@@ -148,11 +148,10 @@
     "en": "The specimens are in the British Museum. Salvadori saw that they were immature birds and listed the name as a synonym in 1895.",
     "pt": "Os exemplares estão no Museu Britânico. Salvadori viu que eram aves imaturas e colocou o nome como sinônimo em 1895."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos la lista de Gray.",
-    "en": "We have not opened Gray's list.",
-    "pt": "Não abrimos a lista de Gray."
+   "motivo": {
+    "es": "Gray la vio parecida a la especie anterior de su lista, pero con otros colores en la cabeza y el cuello: pardo rojizo ondeado de negro arriba y blanco rojizo a los lados.",
+    "en": "Gray found it similar to the previous species on his list, but with different colours on the head and neck: rufous brown waved with black above and rufous white on the sides.",
+    "pt": "Gray a achou parecida com a espécie anterior de sua lista, mas com outras cores na cabeça e no pescoço: pardo-avermelhado ondulado de preto em cima e branco-avermelhado dos lados."
    },
    "docs": [
     {
@@ -171,7 +170,8 @@
     },
     {
      "t": "G. R. Gray 1867, List of the specimens of birds in the collection of the British Museum, parte 5, p. 97",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/listspeci02britrich/page/n104/mode/1up"
     }
    ]
   },

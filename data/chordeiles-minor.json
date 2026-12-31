@@ -1,0 +1,225 @@
+{
+ "slug": "chordeiles-minor",
+ "nombre": "Chordeiles minor",
+ "comunes": {
+  "en": "Common Nighthawk",
+  "es": "Añapero yanqui",
+  "es_AR": "Añapero Boreal",
+  "es_BO": "Chotacabras Común",
+  "es_CL": "Gallina ciega boreal",
+  "es_CR": "Añapero Zumbón",
+  "es_CU": "Querequeté Americano",
+  "es_DO": "Querebebé Migratorio",
+  "es_EC": "Añapero Común",
+  "es_ES": "Añapero yanqui",
+  "es_HN": "Chotacabras Mayor",
+  "es_MX": "Chotacabras Zumbón",
+  "es_PA": "Añapero Común",
+  "es_PE": "Chotacabras Migratorio",
+  "es_PR": "Querequequé Migratorio",
+  "es_PY": "Añapero boreal",
+  "es_UY": "Añapero",
+  "es_VE": "Aguaitacamino Migratorio",
+  "pt_BR": "bacurau-norte-americano",
+  "pt_PT": "Bacurau-norte-americano",
+  "fr": "Engoulevent d'Amérique",
+  "de": "Falkennachtschwalbe"
+ },
+ "familia": "Caprimulgidae",
+ "imagen": "chordeiles-minor.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Chordeiles minor"
+ ],
+ "cambios": [
+  {
+   "anio": "1771",
+   "tipo": "original",
+   "nombre": "Caprimulgus minor",
+   "carril": "Chordeiles minor",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Johann Reinhold Forster",
+   "decision": "1771",
+   "resumen": {
+    "es": "Forster le pone nombre científico. El ave venía de Carolina del Sur.",
+    "en": "Forster gives it its scientific name. The bird came from South Carolina.",
+    "pt": "Forster lhe dá nome científico. A ave vinha da Carolina do Sul."
+   },
+   "detalle": {
+    "es": "Se publicó como *Caprimulgus minor*. El lugar de origen es el que da AviList. Forster no indicó un lugar; Carolina del Sur se fijó después. Es solo un nombre en una lista, con la referencia a la lámina de Catesby.",
+    "en": "It was published as *Caprimulgus minor*. The place of origin is the one given by AviList. Forster gave no locality; South Carolina was fixed later. It is only a name in a list, with a reference to Catesby's plate.",
+    "pt": "Foi publicado como *Caprimulgus minor*. O lugar de origem é o dado pela AviList. Forster não indicou um lugar; a Carolina do Sul foi fixada depois. É apenas um nome em uma lista, com a referência à prancha de Catesby."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Forster 1771, A Catalogue of the Animals of North America: 13",
+     "u": "https://archive.org/details/catalogueofanima00fors/page/n20/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1789",
+   "tipo": "sinonimo",
+   "nombre": "Caprimulgus virginianus",
+   "carril": "Chordeiles minor",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Johann Friedrich Gmelin",
+   "decision": "1789",
+   "resumen": {
+    "es": "Gmelin usa otro nombre para esta ave: *Caprimulgus virginianus*.",
+    "en": "Gmelin uses another name for this bird: *Caprimulgus virginianus*.",
+    "pt": "Gmelin usa outro nome para esta ave: *Caprimulgus virginianus*."
+   },
+   "detalle": {
+    "es": "Hartert (1892) lo pone entre los nombres de esta especie.",
+    "en": "Hartert (1892) places it among the names of this species.",
+    "pt": "Hartert (1892) o põe entre os nomes desta espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Chordeiles virginianus",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Chordeiles virginianus",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Chordeiles virginianus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1807",
+   "tipo": "sinonimo",
+   "nombre": "Caprimulgus popetue",
+   "carril": "Chordeiles minor",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Louis Jean Pierre Vieillot",
+   "decision": "1807",
+   "resumen": {
+    "es": "Vieillot usa otro nombre para esta ave: *Caprimulgus popetue*.",
+    "en": "Vieillot uses another name for this bird: *Caprimulgus popetue*.",
+    "pt": "Vieillot usa outro nome para esta ave: *Caprimulgus popetue*."
+   },
+   "detalle": {
+    "es": "Hartert (1892) lo pone entre los nombres de esta especie.",
+    "en": "Hartert (1892) places it among the names of this species.",
+    "pt": "Hartert (1892) o põe entre os nomes desta espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Chordeiles virginianus",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Chordeiles virginianus",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Chordeiles virginianus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1831",
+   "tipo": "genero",
+   "nombre": "Chordeiles virginianus",
+   "carril": "Chordeiles minor",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "William Swainson",
+   "decision": "1831",
+   "resumen": {
+    "es": "Swainson la pone en *Chordeiles*.",
+    "en": "Swainson places it in *Chordeiles*.",
+    "pt": "Swainson a coloca em *Chordeiles*."
+   },
+   "detalle": {
+    "es": "Hartert (1892) registra este uso. Puede haber usos anteriores que no revisamos. En esa obra Swainson creó *Chordeiles*, con esta especie como tipo. Peters la fecha en 1832.",
+    "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked. In that work Swainson created *Chordeiles*, with this species as type. Peters dates it to 1832.",
+    "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos. Nessa obra Swainson criou *Chordeiles*, com esta espécie como tipo. Peters a data de 1832."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Chordeiles virginianus",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Chordeiles virginianus",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Chordeiles virginianus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1940",
+   "tipo": "sinonimo",
+   "nombre": "Chordeiles minor",
+   "carril": "Chordeiles minor",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1940",
+   "resumen": {
+    "es": "Peters vuelve a un nombre más antiguo: *Chordeiles minor*.",
+    "en": "Peters returns to an older name: *Chordeiles minor*.",
+    "pt": "Peters volta a um nome mais antigo: *Chordeiles minor*."
+   },
+   "detalle": {
+    "es": "Es el nombre que da en su catálogo. Otros autores pueden haberlo usado antes.",
+    "en": "It is the name given in his catalogue. Other authors may have used it earlier.",
+    "pt": "É o nome que dá em seu catálogo. Outros autores podem tê-lo usado antes."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1940, Check-list of Birds of the World, vol. 4, entrada Chordeiles minor minor",
+      "en": "Peters 1940, Check-list of Birds of the World, vol. 4, entry Chordeiles minor minor",
+      "pt": "Peters 1940, Check-list of Birds of the World, vol. 4, verbete Chordeiles minor minor"
+     },
+     "u": "https://archive.org/details/checklistofbirds41940pete",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

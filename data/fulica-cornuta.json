@@ -1,0 +1,65 @@
+{
+ "slug": "fulica-cornuta",
+ "nombre": "Fulica cornuta",
+ "comunes": {
+  "en": "Horned Coot",
+  "es": "Focha cornuda",
+  "es_AR": "Gallareta Cornuda",
+  "es_BO": "Gallareta Cornuda",
+  "es_CL": "Tagua cornuda",
+  "es_EC": "Gallareta Cornuda",
+  "es_ES": "Focha cornuda",
+  "es_MX": "Focha cornuda",
+  "es_PE": "Gallareta Cornuda",
+  "es_PY": "Focha cornuda",
+  "es_UY": "Gallareta Cornuda",
+  "fr": "Foulque cornue",
+  "de": "Rüsselblässhuhn"
+ },
+ "familia": "Rallidae",
+ "imagen": "fulica-cornuta.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Fulica cornuta"
+ ],
+ "cambios": [
+  {
+   "anio": "1853",
+   "tipo": "original",
+   "nombre": "Fulica cornuta",
+   "carril": "Fulica cornuta",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1853",
+   "resumen": {
+    "es": "Bonaparte le pone nombre científico. El ave venía de Potosí, Bolivia.",
+    "en": "Bonaparte gives it its scientific name. The bird came from Potosí, Bolivia.",
+    "pt": "Bonaparte lhe dá nome científico. A ave vinha de Potosí, Bolívia."
+   },
+   "detalle": {
+    "es": "Se publicó como *Fulica cornuta*. El lugar de origen es el que da AviList. El nombre no cambió desde entonces. Bonaparte la llama en francés «gallareta unicornio».",
+    "en": "It was published as *Fulica cornuta*. The place of origin is the one given by AviList. The name has not changed since. Bonaparte calls it in French “unicorn coot”.",
+    "pt": "Foi publicado como *Fulica cornuta*. O lugar de origem é o dado pela AviList. O nome não mudou desde então. Bonaparte a chama em francês de “carqueja unicórnio”."
+   },
+   "motivo": {
+    "es": "Bonaparte eligió el nombre por la carnosidad de la frente, que comparó con la del chajá añuma.",
+    "en": "Bonaparte chose the name because of the fleshy growth on the forehead, which he compared with that of the Horned Screamer.",
+    "pt": "Bonaparte escolheu o nome pela carnosidade da testa, que comparou com a da anhuma."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Bonaparte 1853, Comptes Rendus de l'Académie des Sciences 37: 925",
+     "u": "https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1853-12-19_37_25/page/n12/mode/1up",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

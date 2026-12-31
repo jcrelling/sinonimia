@@ -1,0 +1,245 @@
+{
+ "slug": "coccyzus-euleri",
+ "nombre": "Coccyzus euleri",
+ "comunes": {
+  "en": "Pearly-breasted Cuckoo",
+  "es": "Cuclillo ventriblanco",
+  "es_AR": "Cuclillo Ceniciento",
+  "es_BO": "Cuclillo Ceniza",
+  "es_CR": "Cuclillo Pechiperlado",
+  "es_EC": "Cuclillo Pechiperlado",
+  "es_ES": "Cuclillo ventriblanco",
+  "es_MX": "Cuclillo ventriblanco",
+  "es_PA": "Cuclillo Pechiperlado",
+  "es_PY": "Cuclillo ceniciento",
+  "es_UY": "Cuclillo Ceniciento",
+  "es_VE": "Cuclillo Ventriblanco",
+  "pt_BR": "papa-lagarta-de-euler",
+  "pt_PT": "Papa-lagarta-de-euler",
+  "fr": "Coulicou d'Euler",
+  "de": "Perlbrustkuckuck"
+ },
+ "familia": "Cuculidae",
+ "imagen": "coccyzus-euleri.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Coccyzus euleri"
+ ],
+ "cambios": [
+  {
+   "anio": "1873",
+   "tipo": "original",
+   "nombre": "Coccyzus euleri",
+   "carril": "Coccyzus euleri",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Jean Louis Cabanis",
+   "decision": "1873",
+   "resumen": {
+    "es": "Cabanis le pone nombre científico. El ave venía de Cantagalo, Río de Janeiro.",
+    "en": "Cabanis gives it its scientific name. The bird came from Cantagalo, Rio de Janeiro.",
+    "pt": "Cabanis lhe dá nome científico. A ave vinha de Cantagalo, Rio de Janeiro."
+   },
+   "detalle": {
+    "es": "Se publicó como *Coccyzus euleri*. El lugar de origen es el que da AviList. Cabanis escribió el género *Coccygus*. Lawrence ya la había descrito en 1864 como *Coccyzus julieni*. La presentó como la representante en Brasil de *Coccyzus americanus*, más chica y sin rojizo en las alas.",
+    "en": "It was published as *Coccyzus euleri*. The place of origin is the one given by AviList. Cabanis spelled the genus *Coccygus*. Lawrence had already described it in 1864 as *Coccyzus julieni*. He presented it as the Brazilian counterpart of *Coccyzus americanus*, smaller and with no rufous on the wings.",
+    "pt": "Foi publicado como *Coccyzus euleri*. O lugar de origem é o dado pela AviList. Cabanis escreveu o gênero *Coccygus*. Lawrence já a havia descrito em 1864 como *Coccyzus julieni*. Apresentou-a como a representante no Brasil de *Coccyzus americanus*, menor e sem ruivo nas asas."
+   },
+   "motivo": {
+    "es": "Cabanis se la dedicó a Carl Euler, de Río de Janeiro.",
+    "en": "Cabanis named it in honor of Carl Euler, of Rio de Janeiro.",
+    "pt": "Cabanis a dedicou a Carl Euler, do Rio de Janeiro."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Cabanis 1873, Journal für Ornithologie 21: 72",
+     "u": "https://archive.org/details/journalfrornit211873deut/page/n83/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1876",
+   "tipo": "sinonimo",
+   "nombre": "Coccyzus lindeni",
+   "carril": "Coccyzus euleri",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Joel Asaph Allen",
+   "decision": "1876",
+   "resumen": {
+    "es": "Allen usa otro nombre para esta ave: *Coccyzus lindeni*.",
+    "en": "Allen uses another name for this bird: *Coccyzus lindeni*.",
+    "pt": "Allen usa outro nome para esta ave: *Coccyzus lindeni*."
+   },
+   "detalle": {
+    "es": "Peters (1940) lo pone entre los nombres de esta especie. Allen escribió el género *Coccygus*.",
+    "en": "Peters (1940) places it among the names of this species. Allen spelled the genus *Coccygus*.",
+    "pt": "Peters (1940) o põe entre os nomes desta espécie. Allen escreveu o gênero *Coccygus*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1940, Check-list of Birds of the World, vol. 4, entrada Coccyzus euleri",
+      "en": "Peters 1940, Check-list of Birds of the World, vol. 4, entry Coccyzus euleri",
+      "pt": "Peters 1940, Check-list of Birds of the World, vol. 4, verbete Coccyzus euleri"
+     },
+     "u": "https://archive.org/details/checklistofbirds41940pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1891",
+   "tipo": "lump",
+   "nombre": "Coccyzus americanus",
+   "carril": "Coccyzus euleri",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "George Ernest Shelley",
+   "decision": "1891",
+   "hermanas": [
+    "Coccyzus americanus"
+   ],
+   "resumen": {
+    "es": "Shelley la une con el cuclillo de América del Norte, *Coccyzus americanus*.",
+    "en": "Shelley merges it with the Yellow-billed Cuckoo, *Coccyzus americanus*.",
+    "pt": "Shelley a une ao cuco da América do Norte, *Coccyzus americanus*."
+   },
+   "detalle": {
+    "es": "Pone *euleri* y *julieni* entre los sinónimos de esa especie.",
+    "en": "He places *euleri* and *julieni* among the synonyms of that species.",
+    "pt": "Ele põe *euleri* e *julieni* entre os sinônimos dessa espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica la unión.",
+    "en": "The catalogue does not explain the merger.",
+    "pt": "O catálogo não explica a união."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Shelley 1891, Catalogue of the Birds in the British Museum, vol. 19, entrada Coccyzus americanus",
+      "en": "Shelley 1891, Catalogue of the Birds in the British Museum, vol. 19, entry Coccyzus americanus",
+      "pt": "Shelley 1891, Catalogue of the Birds in the British Museum, vol. 19, verbete Coccyzus americanus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds19brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1919",
+   "tipo": "split",
+   "nombre": "Coccyzus euleri",
+   "carril": "Coccyzus euleri",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Barney Cory",
+   "decision": "1919",
+   "hermanas": [
+    "Coccyzus americanus"
+   ],
+   "resumen": {
+    "es": "Cory vuelve a contarla como una especie propia.",
+    "en": "Cory again counts it as a species of its own.",
+    "pt": "Cory volta a contá-la como uma espécie própria."
+   },
+   "detalle": {
+    "es": "Dejó a *julieni* como subespecie de *Coccyzus americanus*. Puede haber autores anteriores que no revisamos.",
+    "en": "He left *julieni* as a subspecies of *Coccyzus americanus*. There may be earlier authors that we have not checked.",
+    "pt": "Ele deixou *julieni* como subespécie de *Coccyzus americanus*. Pode haver autores anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no lo explica.",
+    "en": "The catalogue does not explain it.",
+    "pt": "O catálogo não o explica."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Cory 1919, Catalogue of Birds of the Americas, parte II, n.º 2, entrada Coccyzus euleri",
+      "en": "Cory 1919, Catalogue of Birds of the Americas, part II, no. 2, entry Coccyzus euleri",
+      "pt": "Cory 1919, Catalogue of Birds of the Americas, parte II, n.º 2, verbete Coccyzus euleri"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1322cory",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre Cuculidae",
+      "en": "SACC, baseline list, part 2, notes on Cuculidae",
+      "pt": "SACC, lista base, parte 2, notas sobre Cuculidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1992",
+   "tipo": "revision",
+   "nombre": "Coccyzus euleri",
+   "carril": "Coccyzus euleri",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": {
+    "es": "Comisión Internacional de Nomenclatura Zoológica (ICZN)",
+    "en": "International Commission on Zoological Nomenclature (ICZN)",
+    "pt": "Comissão Internacional de Nomenclatura Zoológica (ICZN)"
+   },
+   "decision": "1992",
+   "resumen": {
+    "es": "Había un nombre más antiguo, *Coccyzus julieni*. La comisión internacional lo descarta y *euleri* queda a salvo.",
+    "en": "There was an older name, *Coccyzus julieni*. The international commission sets it aside and *euleri* is safe.",
+    "pt": "Havia um nome mais antigo, *Coccyzus julieni*. A comissão internacional o descarta e *euleri* fica a salvo."
+   },
+   "detalle": {
+    "es": "Lo cuenta el SACC en sus notas. Lawrence había publicado *julieni* en 1864, nueve años antes. El caso se discutió desde 1988.",
+    "en": "SACC reports this in its notes. Lawrence had published *julieni* in 1864, nine years earlier. The case was discussed from 1988.",
+    "pt": "O SACC conta isso em suas notas. Lawrence havia publicado *julieni* em 1864, nove anos antes. O caso foi discutido desde 1988."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la decisión de la comisión.",
+    "en": "We have not opened the commission's ruling.",
+    "pt": "Não abrimos a decisão da comissão."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre Cuculidae",
+      "en": "SACC, baseline list, part 2, notes on Cuculidae",
+      "pt": "SACC, lista base, parte 2, notas sobre Cuculidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Peters 1940, Check-list of Birds of the World, vol. 4, entrada Coccyzus euleri",
+      "en": "Peters 1940, Check-list of Birds of the World, vol. 4, entry Coccyzus euleri",
+      "pt": "Peters 1940, Check-list of Birds of the World, vol. 4, verbete Coccyzus euleri"
+     },
+     "u": "https://archive.org/details/checklistofbirds41940pete",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

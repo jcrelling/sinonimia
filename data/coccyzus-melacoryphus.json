@@ -1,0 +1,71 @@
+{
+ "slug": "coccyzus-melacoryphus",
+ "nombre": "Coccyzus melacoryphus",
+ "comunes": {
+  "en": "Dark-billed Cuckoo",
+  "es": "Cuclillo canela",
+  "es_AR": "Cuclillo Canela",
+  "es_BO": "Cuclillo Pico Oscuro",
+  "es_CL": "Cuclillo de pico negro",
+  "es_CR": "Cuclillo Piquioscuro",
+  "es_EC": "Cuclillo Piquioscuro",
+  "es_ES": "Cuclillo canela",
+  "es_MX": "Cuclillo canela",
+  "es_PA": "Cuclillo Piquioscuro",
+  "es_PE": "Cuclillo de Pico Oscuro",
+  "es_PY": "Cuclillo canela",
+  "es_UY": "Cuclillo Común",
+  "es_VE": "Cuclillo Grisáceo",
+  "pt_BR": "papa-lagarta-acanelado",
+  "pt_PT": "Papa-lagarta-acanelado",
+  "fr": "Coulicou de Vieillot",
+  "de": "Dunkelschnabelkuckuck"
+ },
+ "familia": "Cuculidae",
+ "imagen": "coccyzus-melacoryphus.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Coccyzus melacoryphus"
+ ],
+ "cambios": [
+  {
+   "anio": "1817",
+   "tipo": "original",
+   "nombre": "Coccyzus melacoryphus",
+   "carril": "Coccyzus melacoryphus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Louis Jean Pierre Vieillot",
+   "decision": "1817",
+   "resumen": {
+    "es": "Vieillot le pone nombre científico. El ave venía de Paraguay.",
+    "en": "Vieillot gives it its scientific name. The bird came from Paraguay.",
+    "pt": "Vieillot lhe dá nome científico. A ave vinha do Paraguai."
+   },
+   "detalle": {
+    "es": "Se publicó como *Coccyzus melacoryphus*. El lugar de origen es el que da AviList. El nombre no cambió. Algunos autores, como Shelley en 1891, lo escribieron *melanocoryphus*. Vieillot la tomó de Azara, que en Paraguay la veía solo en verano.",
+    "en": "It was published as *Coccyzus melacoryphus*. The place of origin is the one given by AviList. The name has not changed. Some authors, such as Shelley in 1891, spelled it *melanocoryphus*. Vieillot took it from Azara, who saw it in Paraguay only in summer.",
+    "pt": "Foi publicado como *Coccyzus melacoryphus*. O lugar de origem é o dado pela AviList. O nome não mudou. Alguns autores, como Shelley em 1891, o escreveram *melanocoryphus*. Vieillot a tomou de Azara, que no Paraguai só a via no verão."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Vieillot 1817, Nouveau dictionnaire d'histoire naturelle, t. 8, p. 271-272",
+     "u": "https://archive.org/details/b33488022_0008/page/n292/mode/1up",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

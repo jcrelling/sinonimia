@@ -24,8 +24,7 @@
  },
  "familia": "Columbidae",
  "imagen": "patagioenas-maculosa.webp",
- "aprobada": true,
- "revisada": "2026-12-30",
+ "aprobada": false,
  "vigencia": "v2026",
  "carriles": [
   "Patagioenas",
@@ -145,7 +144,7 @@
    "carril": "Notioenas",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Carlos Marelli",
    "decision": "1918",
    "resumen": {
@@ -160,9 +159,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos el trabajo de Marelli ni la descripción de Ridgway.",
-    "en": "We have not opened Marelli's paper or Ridgway's description.",
-    "pt": "Não abrimos o trabalho de Marelli nem a descrição de Ridgway."
+    "es": "Marelli 1918 usa el nombre sin explicarlo. Ridgway había creado *Notioenas* en 1915 para esta especie por el tarso largo, la cola corta, el pico chico y el cuello sin brillo metálico.",
+    "en": "Marelli 1918 uses the name without explaining it. Ridgway had created *Notioenas* in 1915 for this species because of its long tarsus, short tail, small bill and neck without metallic sheen.",
+    "pt": "Marelli 1918 usa o nome sem explicar. Ridgway havia criado *Notioenas* em 1915 para esta espécie pelo tarso longo, pela cauda curta, pelo bico pequeno e pelo pescoço sem brilho metálico."
    },
    "docs": [
     {
@@ -186,7 +185,13 @@
     },
     {
      "t": "Marelli 1918, El Hornero 1, p. 75",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/elhornero1191719asoc/page/n106/mode/1up"
+    },
+    {
+     "t": "Ridgway 1915, Proceedings of the Biological Society of Washington 28, p. 106",
+     "u": "https://archive.org/details/proceedingsofbio28biol/page/n139/mode/1up",
+     "v": true
     }
    ]
   },

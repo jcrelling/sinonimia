@@ -1,0 +1,251 @@
+{
+ "slug": "hylocharis-chrysura",
+ "nombre": "Hylocharis chrysura",
+ "comunes": {
+  "en": "Gilded Sapphire",
+  "es": "Zafiro bronceado",
+  "es_AR": "Picaflor Bronceado",
+  "es_BO": "Colibrí Dorado",
+  "es_EC": "Picaflor Bronceado",
+  "es_ES": "Zafiro bronceado",
+  "es_MX": "Zafiro bronceado",
+  "es_PY": "Picaflor bronceado",
+  "es_UY": "Picaflor Bronceado",
+  "pt_BR": "beija-flor-dourado",
+  "pt_PT": "Beija-flor-dourado",
+  "fr": "Saphir à queue d'or",
+  "de": "Goldsaphirkolibri"
+ },
+ "familia": "Trochilidae",
+ "imagen": "hylocharis-chrysura.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Hylocharis chrysura"
+ ],
+ "cambios": [
+  {
+   "anio": "1812",
+   "tipo": "original",
+   "nombre": "Trochilus chrysurus",
+   "carril": "Hylocharis chrysura",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "George Shaw",
+   "decision": "1812",
+   "resumen": {
+    "es": "Shaw le pone nombre científico. El ave venía de Paraguay.",
+    "en": "Shaw gives it its scientific name. The bird came from Paraguay.",
+    "pt": "Shaw lhe dá nome científico. A ave vinha do Paraguai."
+   },
+   "detalle": {
+    "es": "Se publicó como *Trochilus chrysurus*. El lugar de origen es el que da AviList. Shaw se basó en la descripción de Azara. La describe en tres líneas.",
+    "en": "It was published as *Trochilus chrysurus*. The place of origin is the one given by AviList. Shaw based it on Azara's description. He describes it in three lines.",
+    "pt": "Foi publicado como *Trochilus chrysurus*. O lugar de origem é o dado pela AviList. Shaw se baseou na descrição de Azara. Descreve-a em três linhas."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Shaw 1812, General Zoology 8 (1): 335",
+     "u": "https://archive.org/details/p1generalzoology08shawuoft/page/n440/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1817",
+   "tipo": "sinonimo",
+   "nombre": "Trochilus ruficollis",
+   "carril": "Hylocharis chrysura",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Louis Jean Pierre Vieillot",
+   "decision": "1817",
+   "resumen": {
+    "es": "Vieillot usa otro nombre para esta ave: *Trochilus ruficollis*.",
+    "en": "Vieillot uses another name for this bird: *Trochilus ruficollis*.",
+    "pt": "Vieillot usa outro nome para esta ave: *Trochilus ruficollis*."
+   },
+   "detalle": {
+    "es": "Salvin (1892) lo pone entre los nombres de esta especie.",
+    "en": "Salvin (1892) places it among the names of this species.",
+    "pt": "Salvin (1892) o põe entre os nomes desta espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Chrysuronia ruficollis",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Chrysuronia ruficollis",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Chrysuronia ruficollis"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1850",
+   "tipo": "genero",
+   "nombre": "Chrysuronia chrysura",
+   "carril": "Hylocharis chrysura",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1850",
+   "resumen": {
+    "es": "Bonaparte la pone en *Chrysuronia*.",
+    "en": "Bonaparte places it in *Chrysuronia*.",
+    "pt": "Bonaparte a coloca em *Chrysuronia*."
+   },
+   "detalle": {
+    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Chrysuronia ruficollis",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Chrysuronia ruficollis",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Chrysuronia ruficollis"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1887",
+   "tipo": "sinonimo",
+   "nombre": "Chrysuronia ruficollis",
+   "carril": "Hylocharis chrysura",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Hans von Berlepsch",
+   "decision": "1887",
+   "resumen": {
+    "es": "Berlepsch usa otro nombre para esta ave: *Chrysuronia ruficollis*.",
+    "en": "Berlepsch uses another name for this bird: *Chrysuronia ruficollis*.",
+    "pt": "Berlepsch usa outro nome para esta ave: *Chrysuronia ruficollis*."
+   },
+   "detalle": {
+    "es": "Salvin (1892) lo pone entre los nombres de esta especie.",
+    "en": "Salvin (1892) places it among the names of this species.",
+    "pt": "Salvin (1892) o põe entre os nomes desta espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Chrysuronia ruficollis",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Chrysuronia ruficollis",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Chrysuronia ruficollis"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1898",
+   "tipo": "genero",
+   "nombre": "Hylocharis ruficollis",
+   "carril": "Hylocharis chrysura",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Ernst Hartert",
+   "decision": "1898",
+   "resumen": {
+    "es": "Hartert la pone en *Hylocharis*.",
+    "en": "Hartert places it in *Hylocharis*.",
+    "pt": "Hartert a coloca em *Hylocharis*."
+   },
+   "detalle": {
+    "es": "Cory (1918) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Cory (1918) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Cory (1918) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Hylocharis ruficollis",
+      "en": "Cory 1918, Catalogue of Birds of the Americas, part II, no. 1, entry Hylocharis ruficollis",
+      "pt": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, verbete Hylocharis ruficollis"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1321hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1945",
+   "tipo": "sinonimo",
+   "nombre": "Hylocharis chrysura",
+   "carril": "Hylocharis chrysura",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1945",
+   "resumen": {
+    "es": "Peters usa el nombre de Shaw, *chrysura*, el que tiene hoy.",
+    "en": "Peters uses Shaw's name, *chrysura*, the one used today.",
+    "pt": "Peters usa o nome de Shaw, *chrysura*, o que tem hoje."
+   },
+   "detalle": {
+    "es": "Pinto ya lo usaba en 1932.",
+    "en": "Pinto was already using it in 1932.",
+    "pt": "Pinto já o usava em 1932."
+   },
+   "motivo": {
+    "es": "*Chrysurus* y *ruficollis* se basan en la misma descripción, y el de Shaw es cinco años más antiguo.",
+    "en": "*Chrysurus* and *ruficollis* are based on the same description, and Shaw's is five years older.",
+    "pt": "*Chrysurus* e *ruficollis* se baseiam na mesma descrição, e o de Shaw é cinco anos mais antigo."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1945, Check-list of Birds of the World, vol. 5, entrada Hylocharis chrysura",
+      "en": "Peters 1945, Check-list of Birds of the World, vol. 5, entry Hylocharis chrysura",
+      "pt": "Peters 1945, Check-list of Birds of the World, vol. 5, verbete Hylocharis chrysura"
+     },
+     "u": "https://archive.org/details/checklistofbirds51945pete",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

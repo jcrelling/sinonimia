@@ -94,7 +94,7 @@
    "carril": "Penelope",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Johann Georg Wagler",
    "decision": "1830",
    "hermanas": [
@@ -112,9 +112,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos el trabajo de Wagler.",
-    "en": "We have not opened Wagler's paper.",
-    "pt": "Não abrimos o trabalho de Wagler."
+    "es": "Wagler 1830 cita el nombre de Spix entre los sinónimos de *Penelope pipile* y no explica la unión.",
+    "en": "Wagler 1830 lists Spix's name among the synonyms of *Penelope pipile* and does not explain the union.",
+    "pt": "Wagler 1830 cita o nome de Spix entre os sinônimos de *Penelope pipile* e não explica a união."
    },
    "docs": [
     {
@@ -138,7 +138,8 @@
     },
     {
      "t": "Wagler 1830, Isis von Oken, col. 1109",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/isisvonoken1830oken/page/n588/mode/1up"
     }
    ]
   },
@@ -219,7 +220,7 @@
    "carril": "Penelope",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "François Vuilleumier",
    "decision": "1965",
    "resumen": {
@@ -228,15 +229,14 @@
     "pt": "Vuilleumier propõe voltar a pôr todos esses jacus em *Penelope*. Ninguém o seguiu."
    },
    "detalle": {
-    "es": "Unía en *Penelope* a *Pipile* y a *Aburria*. El SACC dice que ningún autor posterior aceptó el cambio.",
-    "en": "He merged *Pipile* and *Aburria* into *Penelope*. SACC says no later author accepted the change.",
-    "pt": "Unia em *Penelope* os gêneros *Pipile* e *Aburria*. O SACC diz que nenhum autor posterior aceitou a mudança."
+    "es": "Unía *Pipile* a *Penelope* y mantenía *Aburria* como género aparte, aunque muy cercano. El SACC dice que ningún autor posterior aceptó el cambio.",
+    "en": "He merged *Pipile* into *Penelope* and kept *Aburria* as a separate, though very close, genus. The SACC says that no later author accepted the change.",
+    "pt": "Unia *Pipile* a *Penelope* e mantinha *Aburria* como gênero à parte, embora muito próximo. O SACC diz que nenhum autor posterior aceitou a mudança."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos el trabajo de Vuilleumier.",
-    "en": "We have not opened Vuilleumier's paper.",
-    "pt": "Não abrimos o trabalho de Vuilleumier."
+   "motivo": {
+    "es": "Vuilleumier sostuvo que las carúnculas y la piel desnuda de la garganta probablemente sirven para que cada especie se reconozca, y que no alcanzan para separar géneros.",
+    "en": "Vuilleumier argued that wattles and bare throat skin probably help each species recognise its own kind, and are not enough to separate genera.",
+    "pt": "Vuilleumier sustentou que as carúnculas e a pele nua da garganta provavelmente servem para que cada espécie se reconheça, e não bastam para separar gêneros."
    },
    "docs": [
     {
@@ -250,7 +250,8 @@
     },
     {
      "t": "Vuilleumier 1965, Bulletin of the Museum of Comparative Zoology 134: 1-27",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/bulletinofmuseum134harv/page/n35/mode/1up"
     }
    ]
   },

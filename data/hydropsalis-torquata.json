@@ -1,0 +1,325 @@
+{
+ "slug": "hydropsalis-torquata",
+ "nombre": "Hydropsalis torquata",
+ "comunes": {
+  "en": "Scissor-tailed Nightjar",
+  "es": "Chotacabras tijereta",
+  "es_AR": "Atajacaminos Tijera",
+  "es_BO": "Atajacaminos Cola Tijereta",
+  "es_CL": "Gallina ciega tijereta",
+  "es_EC": "Chotacabras de Cola Tijereta",
+  "es_ES": "Chotacabras tijereta",
+  "es_MX": "Chotacabras tijereta",
+  "es_PE": "Chotacabras de Cola Tijereta",
+  "es_PY": "Atajacaminos tijera",
+  "es_UY": "Dormilón Tijereta",
+  "pt_BR": "bacurau-tesoura",
+  "pt_PT": "Bacurau-tesoura",
+  "fr": "Engoulevent à queue en ciseaux",
+  "de": "Scherenschwanz-Nachtschwalbe"
+ },
+ "familia": "Caprimulgidae",
+ "imagen": "hydropsalis-torquata.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Hydropsalis torquata"
+ ],
+ "cambios": [
+  {
+   "anio": "1789",
+   "tipo": "original",
+   "nombre": "Caprimulgus torquatus",
+   "carril": "Hydropsalis torquata",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Johann Friedrich Gmelin",
+   "decision": "1789",
+   "resumen": {
+    "es": "Gmelin le pone nombre científico. El ave venía de Brasil.",
+    "en": "Gmelin gives it its scientific name. The bird came from Brazil.",
+    "pt": "Gmelin lhe dá nome científico. A ave vinha do Brasil."
+   },
+   "detalle": {
+    "es": "Se publicó como *Caprimulgus torquatus*. El lugar de origen es el que da AviList. Gmelin remite a descripciones anteriores, de Brisson, Willughby y Latham.",
+    "en": "It was published as *Caprimulgus torquatus*. The place of origin is the one given by AviList. Gmelin refers to earlier descriptions, by Brisson, Willughby and Latham.",
+    "pt": "Foi publicado como *Caprimulgus torquatus*. O lugar de origem é o dado pela AviList. Gmelin remete a descrições anteriores, de Brisson, Willughby e Latham."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Gmelin 1789, Systema Naturae, 13.ª ed., vol. 1, p. 1032",
+     "u": "https://archive.org/details/carolilinnesyst2linn/page/n537/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1789",
+   "tipo": "sinonimo",
+   "nombre": "Caprimulgus brasilianus",
+   "carril": "Hydropsalis torquata",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Johann Friedrich Gmelin",
+   "decision": "1789",
+   "resumen": {
+    "es": "Gmelin usa otro nombre para esta ave: *Caprimulgus brasilianus*.",
+    "en": "Gmelin uses another name for this bird: *Caprimulgus brasilianus*.",
+    "pt": "Gmelin usa outro nome para esta ave: *Caprimulgus brasilianus*."
+   },
+   "detalle": {
+    "es": "Peters (1940) lo pone entre los nombres de esta especie.",
+    "en": "Peters (1940) places it among the names of this species.",
+    "pt": "Peters (1940) o põe entre os nomes desta espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1940, Check-list of Birds of the World, vol. 4, entrada Hydropsalis brasiliana",
+      "en": "Peters 1940, Check-list of Birds of the World, vol. 4, entry Hydropsalis brasiliana",
+      "pt": "Peters 1940, Check-list of Birds of the World, vol. 4, verbete Hydropsalis brasiliana"
+     },
+     "u": "https://archive.org/details/checklistofbirds41940pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1823",
+   "tipo": "sinonimo",
+   "nombre": "Caprimulgus psalurus",
+   "carril": "Hydropsalis torquata",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Coenraad Jacob Temminck",
+   "decision": "1823",
+   "resumen": {
+    "es": "Temminck usa otro nombre para esta ave: *Caprimulgus psalurus*.",
+    "en": "Temminck uses another name for this bird: *Caprimulgus psalurus*.",
+    "pt": "Temminck usa outro nome para esta ave: *Caprimulgus psalurus*."
+   },
+   "detalle": {
+    "es": "Hartert (1892) lo pone entre los nombres de esta especie.",
+    "en": "Hartert (1892) places it among the names of this species.",
+    "pt": "Hartert (1892) o põe entre os nomes desta espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Hydropsalis torquata",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Hydropsalis torquata",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Hydropsalis torquata"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1850",
+   "tipo": "genero",
+   "nombre": "Hydropsalis psalurus",
+   "carril": "Hydropsalis torquata",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1850",
+   "resumen": {
+    "es": "Bonaparte la pone en *Hydropsalis*.",
+    "en": "Bonaparte places it in *Hydropsalis*.",
+    "pt": "Bonaparte a coloca em *Hydropsalis*."
+   },
+   "detalle": {
+    "es": "Hartert (1892) registra este uso. Puede haber usos anteriores que no revisamos. Wagler había creado *Hydropsalis* en 1832.",
+    "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked. Wagler had created *Hydropsalis* in 1832.",
+    "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos. Wagler havia criado *Hydropsalis* em 1832."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Hydropsalis torquata",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Hydropsalis torquata",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Hydropsalis torquata"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1852",
+   "tipo": "sinonimo",
+   "nombre": "Hydropsalis torquata",
+   "carril": "Hydropsalis torquata",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "John Cassin",
+   "decision": "1852",
+   "resumen": {
+    "es": "Cassin vuelve a un nombre más antiguo: *Hydropsalis torquata*.",
+    "en": "Cassin returns to an older name: *Hydropsalis torquata*.",
+    "pt": "Cassin volta a um nome mais antigo: *Hydropsalis torquata*."
+   },
+   "detalle": {
+    "es": "Hartert (1892) lo pone entre los nombres de esta especie.",
+    "en": "Hartert (1892) places it among the names of this species.",
+    "pt": "Hartert (1892) o põe entre os nomes desta espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Hydropsalis torquata",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Hydropsalis torquata",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Hydropsalis torquata"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1940",
+   "tipo": "lump",
+   "nombre": "Hydropsalis brasiliana",
+   "carril": "Hydropsalis torquata",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1940",
+   "hermanas": [
+    "Hydropsalis furcifera"
+   ],
+   "resumen": {
+    "es": "Peters le une la forma del sur, *furcifera*, y cambia el nombre a *brasiliana*, también de Gmelin.",
+    "en": "Peters merges the southern form, *furcifera*, into it and changes the name to *brasiliana*, also Gmelin's.",
+    "pt": "Peters une a ela a forma do sul, *furcifera*, e muda o nome para *brasiliana*, também de Gmelin."
+   },
+   "detalle": {
+    "es": "Cory las había tratado como dos especies en 1918.",
+    "en": "Cory had treated them as two species in 1918.",
+    "pt": "Cory as havia tratado como duas espécies em 1918."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Peters remite a Schneider (1938) por el nombre. No abrimos ese trabajo.",
+    "en": "Peters refers to Schneider (1938) for the name. We have not opened that paper.",
+    "pt": "Peters remete a Schneider (1938) pelo nome. Não abrimos esse trabalho."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1940, Check-list of Birds of the World, vol. 4, entrada Hydropsalis brasiliana",
+      "en": "Peters 1940, Check-list of Birds of the World, vol. 4, entry Hydropsalis brasiliana",
+      "pt": "Peters 1940, Check-list of Birds of the World, vol. 4, verbete Hydropsalis brasiliana"
+     },
+     "u": "https://archive.org/details/checklistofbirds41940pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Hydropsalis furcifera",
+      "en": "Cory 1918, Catalogue of Birds of the Americas, part II, no. 1, entry Hydropsalis furcifera",
+      "pt": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, verbete Hydropsalis furcifera"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1321hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre Caprimulgidae",
+      "en": "SACC, baseline list, part 2, notes on Caprimulgidae",
+      "pt": "SACC, lista base, parte 2, notas sobre Caprimulgidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    },
+    {
+     "t": "Schneider 1938, Journal für Ornithologie 86: 95-96",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1992",
+   "tipo": "sinonimo",
+   "nombre": "Hydropsalis torquata",
+   "carril": "Hydropsalis torquata",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Dante Teixeira",
+   "decision": "1992",
+   "resumen": {
+    "es": "Se recupera el nombre *torquata*, el que tiene hoy.",
+    "en": "The name *torquata* is restored; it is the one used today.",
+    "pt": "Recupera-se o nome *torquata*, o que tem hoje."
+   },
+   "detalle": {
+    "es": "El SACC cita también a Pacheco y Whitney (1998) y a Cleere (1999). No revisamos cuándo entró en Clements.",
+    "en": "SACC also cites Pacheco and Whitney (1998) and Cleere (1999). We have not checked when it entered Clements.",
+    "pt": "O SACC cita também Pacheco e Whitney (1998) e Cleere (1999). Não verificamos quando entrou no Clements."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos esas obras.",
+    "en": "We have not opened those works.",
+    "pt": "Não abrimos essas obras."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre Caprimulgidae",
+      "en": "SACC, baseline list, part 2, notes on Caprimulgidae",
+      "pt": "SACC, lista base, parte 2, notas sobre Caprimulgidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    },
+    {
+     "t": "Teixeira 1992",
+     "v": false
+    },
+    {
+     "t": "Pacheco & Whitney 1998, Bulletin of the British Ornithologists' Club 118",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

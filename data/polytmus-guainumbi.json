@@ -1,0 +1,184 @@
+{
+ "slug": "polytmus-guainumbi",
+ "nombre": "Polytmus guainumbi",
+ "comunes": {
+  "en": "White-tailed Goldenthroat",
+  "es": "Colibrí guainumbí",
+  "es_AR": "Picaflor de Antifaz",
+  "es_BO": "Garganta de Oro Cola Blanca",
+  "es_EC": "Garganta-de-Oro de Cola Blanca",
+  "es_ES": "Colibrí guainumbí",
+  "es_MX": "Colibrí guainumbí",
+  "es_PE": "Garganta-de-Oro de Cola Blanca",
+  "es_PY": "Picaflor de antifaz",
+  "es_UY": "Picaflor de Antifaz",
+  "es_VE": "Colibrí Gargantidorado",
+  "pt_BR": "beija-flor-de-bico-curvo",
+  "pt_PT": "Beija-flor-de-bico-curvo",
+  "fr": "Colibri guaïnumbi",
+  "de": "Bronzerücken-Glanzkehlchen"
+ },
+ "familia": "Trochilidae",
+ "imagen": "polytmus-guainumbi.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Polytmus guainumbi"
+ ],
+ "cambios": [
+  {
+   "anio": "1764",
+   "tipo": "original",
+   "nombre": "Trochilus guainumbi",
+   "carril": "Polytmus guainumbi",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Peter Simon Pallas",
+   "decision": "1764",
+   "resumen": {
+    "es": "Pallas le pone nombre científico. El ave venía de Surinam.",
+    "en": "Pallas gives it its scientific name. The bird came from Suriname.",
+    "pt": "Pallas lhe dá nome científico. A ave vinha do Suriname."
+   },
+   "detalle": {
+    "es": "Se publicó como *Trochilus guainumbi*. El lugar de origen es el que da AviList. Pallas dijo que venía del Cabo de Buena Esperanza, pero fue un error. Pallas la describe en dos líneas, en latín.",
+    "en": "It was published as *Trochilus guainumbi*. The place of origin is the one given by AviList. Pallas said it came from the Cape of Good Hope, but that was a mistake. Pallas describes it in two lines, in Latin.",
+    "pt": "Foi publicado como *Trochilus guainumbi*. O lugar de origem é o dado pela AviList. Pallas disse que vinha do Cabo da Boa Esperança, mas foi um erro. Pallas a descreve em duas linhas, em latim."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Pallas 1764, Adumbratiunculae, p. 2",
+     "u": "https://archive.org/details/beredeneerdecat00vroe/page/n77/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1766",
+   "tipo": "sinonimo",
+   "nombre": "Trochilus thaumantias",
+   "carril": "Polytmus guainumbi",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": {
+    "es": "Carl von Linné (Linneo)",
+    "en": "Carl Linnaeus",
+    "pt": "Carl von Linné (Lineu)"
+   },
+   "decision": "1766",
+   "resumen": {
+    "es": "Linneo usa otro nombre para esta ave: *Trochilus thaumantias*.",
+    "en": "Linnaeus uses another name for this bird: *Trochilus thaumantias*.",
+    "pt": "Lineu usa outro nome para esta ave: *Trochilus thaumantias*."
+   },
+   "detalle": {
+    "es": "Salvin (1892) lo pone entre los nombres de esta especie.",
+    "en": "Salvin (1892) places it among the names of this species.",
+    "pt": "Salvin (1892) o põe entre os nomes desta espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Polytmus thaumantias",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Polytmus thaumantias",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Polytmus thaumantias"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1860",
+   "tipo": "genero",
+   "nombre": "Polytmus thaumantias",
+   "carril": "Polytmus guainumbi",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Jean Louis Cabanis & Ferdinand Heine",
+   "decision": "1860",
+   "resumen": {
+    "es": "Cabanis y Heine la ponen en *Polytmus*, el género que tiene hoy.",
+    "en": "Cabanis and Heine place it in *Polytmus*, the genus it has today.",
+    "pt": "Cabanis e Heine a colocam em *Polytmus*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos. Usaron el nombre de Linneo.",
+    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked. They used Linnaeus's name.",
+    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos. Usaram o nome de Lineu."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Polytmus thaumantias",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Polytmus thaumantias",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Polytmus thaumantias"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1945",
+   "tipo": "sinonimo",
+   "nombre": "Polytmus guainumbi",
+   "carril": "Polytmus guainumbi",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1945",
+   "resumen": {
+    "es": "Peters vuelve a un nombre más antiguo: *Polytmus guainumbi*.",
+    "en": "Peters returns to an older name: *Polytmus guainumbi*.",
+    "pt": "Peters volta a um nome mais antigo: *Polytmus guainumbi*."
+   },
+   "detalle": {
+    "es": "Es el nombre que da en su catálogo. Pallas lo había publicado en 1764, dos años antes que Linneo. *Thaumantias* quedó como subespecie.",
+    "en": "It is the name given in his catalogue. Pallas had published it in 1764, two years before Linnaeus. *Thaumantias* became a subspecies.",
+    "pt": "É o nome que dá em seu catálogo. Pallas o havia publicado em 1764, dois anos antes de Lineu. *Thaumantias* ficou como subespécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1945, Check-list of Birds of the World, vol. 5, entrada Polytmus guainumbi guainumbi",
+      "en": "Peters 1945, Check-list of Birds of the World, vol. 5, entry Polytmus guainumbi guainumbi",
+      "pt": "Peters 1945, Check-list of Birds of the World, vol. 5, verbete Polytmus guainumbi guainumbi"
+     },
+     "u": "https://archive.org/details/checklistofbirds51945pete",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

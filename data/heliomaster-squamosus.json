@@ -1,0 +1,231 @@
+{
+ "slug": "heliomaster-squamosus",
+ "nombre": "Heliomaster squamosus",
+ "comunes": {
+  "en": "Stripe-breasted Starthroat",
+  "es": "Colibrí escamoso",
+  "es_AR": "Picaflor Escamado",
+  "es_ES": "Colibrí escamoso",
+  "es_MX": "Colibrí escamoso",
+  "es_PY": "Colibrí escamoso",
+  "es_UY": "Picaflor Escamado",
+  "pt_BR": "bico-reto-de-banda-branca",
+  "pt_PT": "Bico-direito-de-listas-branca",
+  "fr": "Colibri médiastin",
+  "de": "Violettkehlkolibri"
+ },
+ "familia": "Trochilidae",
+ "imagen": "heliomaster-squamosus.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Heliomaster squamosus"
+ ],
+ "cambios": [
+  {
+   "anio": "1823",
+   "tipo": "original",
+   "nombre": "Trochilus squamosus",
+   "carril": "Heliomaster squamosus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Coenraad Jacob Temminck",
+   "decision": "1823",
+   "resumen": {
+    "es": "Temminck le pone nombre científico. El ave venía de Bahía, Brasil.",
+    "en": "Temminck gives it its scientific name. The bird came from Bahia, Brazil.",
+    "pt": "Temminck lhe dá nome científico. A ave vinha da Bahia, Brasil."
+   },
+   "detalle": {
+    "es": "Se publicó como *Trochilus squamosus*. El lugar de origen es el que da AviList. La había descubierto Natterer, que la llamaba *longirostris*. Temminck descartó ese nombre porque ya lo tenía otro picaflor.",
+    "en": "It was published as *Trochilus squamosus*. The place of origin is the one given by AviList. It had been discovered by Natterer, who called it *longirostris*. Temminck rejected that name because another hummingbird already had it.",
+    "pt": "Foi publicado como *Trochilus squamosus*. O lugar de origem é o dado pela AviList. Havia sido descoberta por Natterer, que a chamava de *longirostris*. Temminck descartou esse nome porque outro beija-flor já o tinha."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Temminck 1823, Nouveau recueil de planches coloriées d'oiseaux, lám. 203",
+     "u": "https://archive.org/details/Nouveaurecueild4Temm/page/n190/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1824",
+   "tipo": "sinonimo",
+   "nombre": "Trochilus mesoleucus",
+   "carril": "Heliomaster squamosus",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Coenraad Jacob Temminck",
+   "decision": "1824",
+   "resumen": {
+    "es": "Temminck usa otro nombre para esta ave: *Trochilus mesoleucus*.",
+    "en": "Temminck uses another name for this bird: *Trochilus mesoleucus*.",
+    "pt": "Temminck usa outro nome para esta ave: *Trochilus mesoleucus*."
+   },
+   "detalle": {
+    "es": "Cory (1918) lo pone entre los nombres de esta especie.",
+    "en": "Cory (1918) places it among the names of this species.",
+    "pt": "Cory (1918) o põe entre os nomes desta espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Heliomaster squamosus",
+      "en": "Cory 1918, Catalogue of Birds of the Americas, part II, no. 1, entry Heliomaster squamosus",
+      "pt": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, verbete Heliomaster squamosus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1321hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1850",
+   "tipo": "genero",
+   "nombre": "Heliomaster mesoleucus",
+   "carril": "Heliomaster squamosus",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1850",
+   "resumen": {
+    "es": "Bonaparte la pone en *Heliomaster*.",
+    "en": "Bonaparte places it in *Heliomaster*.",
+    "pt": "Bonaparte a coloca em *Heliomaster*."
+   },
+   "detalle": {
+    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Lepidolarynx mesoleucus",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Lepidolarynx mesoleucus",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Lepidolarynx mesoleucus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1854",
+   "tipo": "genero",
+   "nombre": "Lepidolarynx mesoleucus",
+   "carril": "Heliomaster squamosus",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Ludwig Reichenbach",
+   "decision": "1854",
+   "resumen": {
+    "es": "Reichenbach la pone en *Lepidolarynx*.",
+    "en": "Reichenbach places it in *Lepidolarynx*.",
+    "pt": "Reichenbach a coloca em *Lepidolarynx*."
+   },
+   "detalle": {
+    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos. Salvin todavía la llamaba así en 1892.",
+    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked. Salvin still used this name in 1892.",
+    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos. Salvin ainda a chamava assim em 1892."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Lepidolarynx mesoleucus",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Lepidolarynx mesoleucus",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Lepidolarynx mesoleucus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1860",
+   "tipo": "sinonimo",
+   "nombre": "Heliomaster squamosus",
+   "carril": "Heliomaster squamosus",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Jean Louis Cabanis & Ferdinand Heine",
+   "decision": "1860",
+   "resumen": {
+    "es": "Cabanis y Heine vuelven a un nombre más antiguo: *Heliomaster squamosus*.",
+    "en": "Cabanis and Heine return to an older name: *Heliomaster squamosus*.",
+    "pt": "Cabanis e Heine voltam a um nome mais antigo: *Heliomaster squamosus*."
+   },
+   "detalle": {
+    "es": "Salvin (1892) lo pone entre los nombres de esta especie. Cory (1918) y Peters (1945) también usan este nombre.",
+    "en": "Salvin (1892) places it among the names of this species. Cory (1918) and Peters (1945) also use this name.",
+    "pt": "Salvin (1892) o põe entre os nomes desta espécie. Cory (1918) e Peters (1945) também usam este nome."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Lepidolarynx mesoleucus",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Lepidolarynx mesoleucus",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Lepidolarynx mesoleucus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Heliomaster squamosus",
+      "en": "Cory 1918, Catalogue of Birds of the Americas, part II, no. 1, entry Heliomaster squamosus",
+      "pt": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, verbete Heliomaster squamosus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1321hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Peters 1945, Check-list of Birds of the World, vol. 5, entrada Heliomaster squamosus",
+      "en": "Peters 1945, Check-list of Birds of the World, vol. 5, entry Heliomaster squamosus",
+      "pt": "Peters 1945, Check-list of Birds of the World, vol. 5, verbete Heliomaster squamosus"
+     },
+     "u": "https://archive.org/details/checklistofbirds51945pete",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

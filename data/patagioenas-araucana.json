@@ -1,0 +1,275 @@
+{
+ "slug": "patagioenas-araucana",
+ "nombre": "Patagioenas araucana",
+ "otrosNombres": [
+  "Columba fitzroyii",
+  "Chloroenas araucana"
+ ],
+ "comunes": {
+  "en": "Chilean Pigeon",
+  "es": "Paloma araucana",
+  "es_AR": "Paloma Araucana",
+  "es_BO": "Paloma Araucana",
+  "es_CL": "Torcaza",
+  "es_EC": "Torcaza",
+  "es_ES": "Paloma araucana",
+  "es_MX": "Paloma araucana",
+  "es_PY": "Paloma araucana",
+  "es_UY": "Paloma Araucana",
+  "fr": "Pigeon du Chili",
+  "de": "Araukanientaube"
+ },
+ "familia": "Columbidae",
+ "imagen": "patagioenas-araucana.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Patagioenas",
+  "C. araucana",
+  "C. denisea",
+  "Chloroenas"
+ ],
+ "cambios": [
+  {
+   "anio": "1827",
+   "tipo": "original",
+   "nombre": "Columba araucana",
+   "carril": "C. araucana",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "René Primevère Lesson",
+   "decision": "1827",
+   "resumen": {
+    "es": "Lesson la nombra con un ave de Talcahuano, en Chile, por la tierra de los araucanos.",
+    "en": "Lesson names it from a bird from Talcahuano, in Chile, after the land of the Araucanians.",
+    "pt": "Lesson a nomeia com uma ave de Talcahuano, no Chile, pela terra dos araucanos."
+   },
+   "detalle": {
+    "es": "La lámina salió en julio de 1827 y el texto, en mayo de 1830, en el relato del viaje de la corbeta *La Coquille*. AviList atribuye el nombre a Lesson y Prosper Garnot; Hellmayr y Conover, solo a Lesson.",
+    "en": "The plate appeared in July 1827 and the text in May 1830, in the account of the voyage of the corvette *La Coquille*. AviList credits the name to Lesson and Prosper Garnot; Hellmayr and Conover, to Lesson alone.",
+    "pt": "A prancha saiu em julho de 1827 e o texto, em maio de 1830, no relato da viagem da corveta *La Coquille*. A AviList atribui o nome a Lesson e Prosper Garnot; Hellmayr e Conover, só a Lesson."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la obra de Lesson.",
+    "en": "We have not opened Lesson's work.",
+    "pt": "Não abrimos a obra de Lesson."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 448",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 448",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 448"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 68",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Lesson 1827-1830, Voyage autour du monde sur la corvette La Coquille, Zoologie, lám. 40 y p. 706",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1830",
+   "tipo": "sinonimo",
+   "nombre": "Columba denisea",
+   "carril": "C. denisea",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Coenraad Jacob Temminck",
+   "decision": "1830",
+   "resumen": {
+    "es": "Temminck le pone otro nombre a la misma paloma de Chile.",
+    "en": "Temminck gives another name to the same pigeon from Chile.",
+    "pt": "Temminck dá outro nome à mesma pomba do Chile."
+   },
+   "detalle": {
+    "es": "No fue el único: Phillip Parker King la llamó *Columba fitzroyii* en 1831, por un ave de Chiloé. Charles Darwin usó ese nombre en 1841.",
+    "en": "He was not the only one: Phillip Parker King called it *Columba fitzroyii* in 1831, from a bird from Chiloé. Charles Darwin used that name in 1841.",
+    "pt": "Não foi o único: Phillip Parker King a chamou de *Columba fitzroyii* em 1831, por uma ave de Chiloé. Charles Darwin usou esse nome em 1841."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Temminck 1830 describe el ave con ese nombre y no explica por qué lo eligió.",
+    "en": "Temminck 1830 describes the bird under that name and does not explain why it was chosen.",
+    "pt": "Temminck 1830 descreve a ave com esse nome e não explica por que o escolheu."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 448-449",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 448-449",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 448-449"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Bonaparte 1854, Comptes rendus de l'Académie des sciences 39, p. 1108",
+     "u": "https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1854-12-11_39_24",
+     "v": true
+    },
+    {
+     "t": "Temminck 1830, Nouveau recueil de planches coloriées, lám. 502",
+     "v": true,
+     "u": "https://archive.org/details/nouveaurecueildv4temm/page/n474/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "1854",
+   "tipo": "genero",
+   "nombre": "Chloroenas denisea",
+   "carril": "Chloroenas",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1854",
+   "resumen": {
+    "es": "Bonaparte la pone en *Chloroenas*, con otras palomas americanas. No se impuso.",
+    "en": "Bonaparte places it in *Chloroenas*, with other American pigeons. It did not take hold.",
+    "pt": "Bonaparte a põe em *Chloroenas*, com outras pombas americanas. Não se impôs."
+   },
+   "detalle": {
+    "es": "Eligió el nombre de Temminck y dio los de Lesson y King como sinónimos. *Chloroenas araucana* se usó en Chile y la Argentina en los años veinte, por ejemplo en Alexander Wetmore. Salvadori, Peters y Hellmayr y Conover siguieron con *Columba araucana*.",
+    "en": "He chose Temminck's name and gave those of Lesson and King as synonyms. *Chloroenas araucana* was used in Chile and Argentina in the 1920s, for instance by Alexander Wetmore. Salvadori, Peters, and Hellmayr and Conover kept *Columba araucana*.",
+    "pt": "Escolheu o nome de Temminck e deu os de Lesson e King como sinônimos. *Chloroenas araucana* foi usado no Chile e na Argentina nos anos vinte, por exemplo em Alexander Wetmore. Salvadori, Peters e Hellmayr e Conover ficaram com *Columba araucana*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Bonaparte no explica por qué la pone en ese género.",
+    "en": "Bonaparte does not explain why he places it in that genus.",
+    "pt": "Bonaparte não explica por que a põe nesse gênero."
+   },
+   "docs": [
+    {
+     "t": "Bonaparte 1854, Comptes rendus de l'Académie des sciences 39, p. 1108",
+     "u": "https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1854-12-11_39_24",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 448-449",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 448-449",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 448-449"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 296",
+     "u": "https://archive.org/details/catalogueofbirds21brit",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 67-68",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2003",
+   "tipo": "genero",
+   "nombre": "Patagioenas araucana",
+   "carril": "Patagioenas",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "SACC",
+   "decision": "2003",
+   "entrada": {
+    "es": "*Patagioenas* ya figura en la 6.ª edición de Clements (2007); falta confirmar en qué edición entró",
+    "en": "*Patagioenas* already appears in the 6th edition of Clements (2007); the edition in which it entered remains to be confirmed",
+    "pt": "*Patagioenas* já figura na 6.ª edição de Clements (2007); falta confirmar em que edição entrou"
+   },
+   "resumen": {
+    "es": "Las palomas americanas salen de *Columba* y pasan a *Patagioenas*. Es el nombre que tiene hoy.",
+    "en": "The American pigeons leave *Columba* and move to *Patagioenas*. It is the name used today.",
+    "pt": "As pombas americanas saem de *Columba* e passam a *Patagioenas*. É o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "El SACC lo aprobó por 9 a 0, con una propuesta de Richard Banks de julio de 2003. El comité de América del Norte había hecho el mismo cambio para las palomas de su región, que no incluye a esta.",
+    "en": "The SACC approved it 9 to 0, with a proposal by Richard Banks from July 2003. The North American committee had made the same change for the pigeons of its region, which does not include this one.",
+    "pt": "O SACC o aprovou por 9 a 0, com uma proposta de Richard Banks de julho de 2003. O comitê da América do Norte havia feito a mesma mudança para as pombas de sua região, que não inclui esta."
+   },
+   "motivo": {
+    "es": "Los estudios de ADN mostraron que las palomas americanas y las del Viejo Mundo no forman un grupo propio: las del Viejo Mundo están más cerca de las tórtolas *Streptopelia*. *Columba* quedó para ellas.",
+    "en": "DNA studies showed that the American pigeons and those of the Old World do not form a group of their own: the Old World ones are closer to the *Streptopelia* doves. *Columba* was kept for those.",
+    "pt": "Os estudos de DNA mostraram que as pombas americanas e as do Velho Mundo não formam um grupo próprio: as do Velho Mundo estão mais próximas das rolas *Streptopelia*. *Columba* ficou para elas."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 47",
+      "en": "SACC, proposal 47",
+      "pt": "SACC, proposta 47"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop47.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, tabla de votos 1-99",
+      "en": "SACC, vote chart 1-99",
+      "pt": "SACC, tabela de votos 1-99"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccpropchart1-99.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre las palomas",
+      "en": "SACC, baseline list, part 2, notes on the pigeons and doves",
+      "pt": "SACC, lista base, parte 2, notas sobre as pombas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de octubre de 2007",
+      "en": "Clements, corrections of October 2007",
+      "pt": "Clements, correções de outubro de 2007"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/oct07overview/",
+     "v": true
+    },
+    {
+     "t": "Johnson & Clayton 2000, Molecular Phylogenetics and Evolution 14: 141-151",
+     "v": false
+    },
+    {
+     "t": "Johnson et al. 2001, The Auk 118: 874-887",
+     "v": false
+    },
+    {
+     "t": {
+      "es": "American Ornithologists' Union 2003, The Auk 120, p. 923-931",
+      "en": "American Ornithologists' Union 2003, The Auk 120, p. 923-931",
+      "pt": "American Ornithologists' Union 2003, The Auk 120, p. 923-931"
+     },
+     "u": "https://americanornithology.org/wp-content/uploads/2022/08/NACC_Supplements_2000_2022.pdf",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

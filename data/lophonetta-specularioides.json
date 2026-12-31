@@ -18,7 +18,7 @@
  },
  "familia": "Anatidae",
  "imagen": "lophonetta-specularioides.webp",
- "aprobada": true,
+ "aprobada": false,
  "vigencia": "v2026",
  "carriles": [
   "Lophonetta",
@@ -87,7 +87,7 @@
    "carril": "Anas",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Franz Meyen",
    "decision": "1834",
    "resumen": {
@@ -102,9 +102,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos el trabajo de Meyen.",
-    "en": "We have not opened Meyen's paper.",
-    "pt": "Não abrimos o trabalho de Meyen."
+    "es": "Meyen 1834 describe el ave con ese nombre y no explica por qué lo eligió.",
+    "en": "Meyen 1834 describes the bird under that name and does not explain why it was chosen.",
+    "pt": "Meyen 1834 descreve a ave com esse nome e não explica por que o escolheu."
    },
    "docs": [
     {
@@ -123,7 +123,8 @@
     },
     {
      "t": "Meyen 1834, Nova Acta Academiae Caesareae Leopoldino-Carolinae 16, supl., p. 119",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/darwin-online_1832-35_Meyen_A923/page/n308/mode/1up"
     }
    ]
   },
@@ -201,7 +202,7 @@
    "carril": "Lophonetta",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Joseph Harvey Riley",
    "decision": "1914",
    "resumen": {
@@ -214,11 +215,10 @@
     "en": "Phillips in 1923, Wetmore in 1926, Peters in 1931 and Hellmayr in 1932 left it in *Anas*. Boetticher did accept it, in 1929.",
     "pt": "Phillips em 1923, Wetmore em 1926, Peters em 1931 e Hellmayr em 1932 a deixaram em *Anas*. Boetticher o aceitou, em 1929."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "La copia que consultamos no deja leer la nota de Riley.",
-    "en": "The note by Riley is not readable in the copy we consulted.",
-    "pt": "A cópia que consultamos não permite ler a nota de Riley."
+   "motivo": {
+    "es": "Riley creó el género porque no encajaba bien en *Anas*: tiene una cresta de plumas finas en la nuca, las plumas centrales de la cola largas y puntiagudas, y solo catorce plumas en la cola.",
+    "en": "Riley created the genus because the bird did not fit well in *Anas*: it has a crest of fine feathers on the nape, long and pointed central tail feathers, and only fourteen tail feathers.",
+    "pt": "Riley criou o gênero porque a ave não se encaixava bem em *Anas*: tem uma crista de penas finas na nuca, as penas centrais da cauda longas e pontudas, e apenas catorze penas na cauda."
    },
    "docs": [
     {
@@ -247,7 +247,8 @@
     },
     {
      "t": "Riley 1914, Proceedings of the Biological Society of Washington 27, p. 100",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/proceedingsofbio2719biol/page/n121/mode/1up"
     }
    ]
   },

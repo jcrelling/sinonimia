@@ -1,0 +1,224 @@
+{
+ "slug": "mustelirallus-erythrops",
+ "nombre": "Mustelirallus erythrops",
+ "comunes": {
+  "en": "Paint-billed Crake",
+  "es": "Polluela picopinta",
+  "es_AR": "Burrito Pico Rojo",
+  "es_BO": "Gallineta Pico Rojo",
+  "es_CR": "Polluela Piquirroja",
+  "es_EC": "Polluela Piquipinta",
+  "es_ES": "Polluela picopinta",
+  "es_MX": "Polluela picopinta",
+  "es_PA": "Polluela Piquirroja",
+  "es_PE": "Gallineta de Pico Rojo",
+  "es_PY": "Burrito pico rojo",
+  "es_UY": "Burrito Pico Rojo",
+  "es_VE": "Polla Pico Rojo",
+  "pt_BR": "turu-turu",
+  "pt_PT": "Turu-turu",
+  "fr": "Râle à bec peint",
+  "de": "Goldschnabel-Sumpfhuhn"
+ },
+ "familia": "Rallidae",
+ "imagen": "mustelirallus-erythrops.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Mustelirallus erythrops"
+ ],
+ "cambios": [
+  {
+   "anio": "1867",
+   "tipo": "original",
+   "nombre": "Porzana erythrops",
+   "carril": "Mustelirallus erythrops",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Philip Lutley Sclater",
+   "decision": "1867",
+   "resumen": {
+    "es": "Sclater le pone nombre científico. El ave venía de Lima, Perú.",
+    "en": "Sclater gives it its scientific name. The bird came from Lima, Peru.",
+    "pt": "Sclater lhe dá nome científico. A ave vinha de Lima, Peru."
+   },
+   "detalle": {
+    "es": "Se publicó como *Porzana erythrops*. El lugar de origen es el que da AviList. Sclater dice que el ejemplar apareció en zanjas con mucha vegetación, en Perú.",
+    "en": "It was published as *Porzana erythrops*. The place of origin is the one given by AviList. Sclater says the specimen was found in heavily vegetated ditches in Peru.",
+    "pt": "Foi publicado como *Porzana erythrops*. O lugar de origem é o dado pela AviList. Sclater diz que o exemplar apareceu em valas com muita vegetação, no Peru."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Sclater 1867, Proceedings of the Zoological Society of London 1867: 343",
+     "u": "https://archive.org/details/proceedingsofzoo1867zool/page/n364/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1868",
+   "tipo": "genero",
+   "nombre": "Neocrex erythrops",
+   "carril": "Mustelirallus erythrops",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Philip Lutley Sclater & Osbert Salvin",
+   "decision": "1868",
+   "resumen": {
+    "es": "Sclater y Salvin la ponen en *Neocrex*.",
+    "en": "Sclater and Salvin place it in *Neocrex*.",
+    "pt": "Sclater e Salvin a colocam em *Neocrex*."
+   },
+   "detalle": {
+    "es": "Hellmayr y Conover (1942) registran este uso. Puede haber usos anteriores que no revisamos. Crearon *Neocrex* para esta especie.",
+    "en": "Hellmayr and Conover (1942) list this use. There may be earlier uses that we have not checked. They created *Neocrex* for this species.",
+    "pt": "Hellmayr e Conover (1942) registram este uso. Pode haver usos anteriores que não verificamos. Criaram *Neocrex* para esta espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Neocrex erythrops erythrops",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, entry Neocrex erythrops erythrops",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, verbete Neocrex erythrops erythrops"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1934",
+   "tipo": "lump",
+   "nombre": "Neocrex erythrops",
+   "carril": "Mustelirallus erythrops",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1934",
+   "hermanas": [
+    "Neocrex colombiana"
+   ],
+   "resumen": {
+    "es": "Peters le une la gallineta de Colombia, *colombiana*, como subespecie.",
+    "en": "Peters merges the Colombian Crake, *colombiana*, into it as a subspecies.",
+    "pt": "Peters une a ela a sanã da Colômbia, *colombiana*, como subespécie."
+   },
+   "detalle": {
+    "es": "Hoy vuelve a ser otra especie, *Mustelirallus colombianus*. Según el SACC, las dos conviven en Panamá.",
+    "en": "Today it is again another species, *Mustelirallus colombianus*. According to SACC, the two live side by side in Panama.",
+    "pt": "Hoje volta a ser outra espécie, *Mustelirallus colombianus*. Segundo o SACC, as duas convivem no Panamá."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica la unión.",
+    "en": "The catalogue does not explain the merger.",
+    "pt": "O catálogo não explica a união."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1934, Check-list of Birds of the World, vol. 2, entrada Neocrex erythrops",
+      "en": "Peters 1934, Check-list of Birds of the World, vol. 2, entry Neocrex erythrops",
+      "pt": "Peters 1934, Check-list of Birds of the World, vol. 2, verbete Neocrex erythrops"
+     },
+     "u": "https://archive.org/details/checklistofbirds21934pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 4, notas sobre Rallidae",
+      "en": "SACC, baseline list, part 4, notes on Rallidae",
+      "pt": "SACC, lista base, parte 4, notas sobre Rallidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2015",
+   "tipo": "genero",
+   "nombre": "Mustelirallus erythrops",
+   "carril": "Mustelirallus erythrops",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "SACC",
+   "decision": {
+    "es": "20 de enero de 2015",
+    "en": "20 January 2015",
+    "pt": "20 de janeiro de 2015"
+   },
+   "entrada": {
+    "es": "eBird/Clements v2015, agosto de 2015",
+    "en": "eBird/Clements v2015, August 2015",
+    "pt": "eBird/Clements v2015, agosto de 2015"
+   },
+   "resumen": {
+    "es": "El comité sudamericano une *Neocrex* con *Mustelirallus*, el género que tiene hoy.",
+    "en": "The South American committee merges *Neocrex* into *Mustelirallus*, its genus today.",
+    "pt": "O comitê sul-americano une *Neocrex* a *Mustelirallus*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Es la propuesta 650 del SACC, en su segunda parte.",
+    "en": "This is the second part of SACC proposal 650.",
+    "pt": "É a segunda parte da proposta 650 do SACC."
+   },
+   "motivo": {
+    "es": "El ADN la muestra cerca del burrito grande (*Mustelirallus albicollis*). Las dos se parecen en el tamaño y la forma del pico.",
+    "en": "DNA shows it to be close to the Ash-throated Crake (*Mustelirallus albicollis*). The two are similar in size and bill shape.",
+    "pt": "O DNA a mostra próxima da sanã-carijó (*Mustelirallus albicollis*). As duas se parecem no tamanho e na forma do bico."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 650",
+      "en": "SACC, proposal 650",
+      "pt": "SACC, proposta 650"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop650.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista de propuestas con su resultado",
+      "en": "SACC, list of proposals with their outcome",
+      "pt": "SACC, lista de propostas com seu resultado"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de agosto de 2015",
+      "en": "Clements, corrections of August 2015",
+      "pt": "Clements, correções de agosto de 2015"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/overview-august-2015/2015-updates-corrections/",
+     "v": true
+    },
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

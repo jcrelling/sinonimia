@@ -26,8 +26,7 @@
  },
  "familia": "Columbidae",
  "imagen": "patagioenas-cayennensis.webp",
- "aprobada": true,
- "revisada": "2026-12-30",
+ "aprobada": false,
  "vigencia": "v2026",
  "carriles": [
   "Patagioenas",
@@ -93,7 +92,7 @@
    "nombre": "Columba rufina",
    "carril": "C. rufina",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Coenraad Jacob Temminck",
    "decision": "1810",
    "resumen": {
@@ -108,9 +107,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la obra de Temminck y Knip.",
-    "en": "We have not opened Temminck and Knip's work.",
-    "pt": "Não abrimos a obra de Temminck e Knip."
+    "es": "Temminck y Knip 1810 describe el ave con ese nombre y no explica por qué lo eligió.",
+    "en": "Temminck & Knip 1810 describes the bird under that name and does not explain why it was chosen.",
+    "pt": "Temminck & Knip 1810 descreve a ave com esse nome e não explica por que o escolheu."
    },
    "docs": [
     {
@@ -139,7 +138,8 @@
     },
     {
      "t": "Temminck & Knip 1810, Les Pigeons, vol. 1, p. 59, lám. 24",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/pigeonsparmadam1knip/page/n138/mode/1up"
     }
    ]
   },

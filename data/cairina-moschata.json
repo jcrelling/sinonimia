@@ -27,7 +27,7 @@
  },
  "familia": "Anatidae",
  "imagen": "cairina-moschata.webp",
- "aprobada": true,
+ "aprobada": false,
  "vigencia": "v2026",
  "carriles": [
   "Cairina",
@@ -96,7 +96,7 @@
    "carril": "Anas",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Juan Ignacio Molina",
    "decision": "1782",
    "resumen": {
@@ -111,9 +111,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No leímos esa parte del libro de Molina.",
-    "en": "We have not read that part of Molina's book.",
-    "pt": "Não lemos essa parte do livro de Molina."
+    "es": "Molina 1782 dice que en Chile la llamaban pato «Real», sin aclarar si eligió *regia* por eso.",
+    "en": "Molina 1782 says that in Chile it was called the “Royal” duck, without stating whether *regia* was chosen for that reason.",
+    "pt": "Molina 1782 diz que no Chile a chamavam pato “Real”, sem esclarecer se escolheu *regia* por isso."
    },
    "docs": [
     {
@@ -132,8 +132,8 @@
     },
     {
      "t": "Molina 1782, Saggio sulla storia naturale del Chili, p. 234, 344",
-     "u": "https://archive.org/details/saggiosullastori01moli",
-     "v": false
+     "u": "https://archive.org/details/saggiosullastori01moli/page/n239/mode/1up",
+     "v": true
     }
    ]
   },
@@ -218,7 +218,7 @@
    "carril": "Cairina",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "James Francis Stephens",
    "decision": "1824",
    "resumen": {
@@ -233,9 +233,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos el libro de Stephens.",
-    "en": "We have not opened Stephens's book.",
-    "pt": "Não abrimos o livro de Stephens."
+    "es": "Stephens 1824 usa ese nombre sin explicar el cambio.",
+    "en": "Stephens 1824 uses that name without explaining the change.",
+    "pt": "Stephens 1824 usa esse nome sem explicar a mudança."
    },
    "docs": [
     {
@@ -254,7 +254,8 @@
     },
     {
      "t": "Stephens 1824, General Zoology, vol. 12, parte 2, p. 79",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/p1generalzoology10shawuoft/page/n112/mode/1up"
     }
    ]
   },
@@ -264,7 +265,7 @@
    "nombre": "Cairina moschata",
    "carril": "Cairina",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Hans von Berlepsch & Ernst Hartert",
    "decision": "1902",
    "resumen": {
@@ -279,9 +280,9 @@
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos el trabajo de Berlepsch y Hartert.",
-    "en": "We have not opened Berlepsch and Hartert's paper.",
-    "pt": "Não abrimos o trabalho de Berlepsch e Hartert."
+    "es": "Berlepsch y Hartert 1902 anota solo «India» como procedencia dada por Linneo y no explica el cambio.",
+    "en": "Berlepsch & Hartert 1902 only gives “India” as the origin stated by Linnaeus and does not explain the change.",
+    "pt": "Berlepsch & Hartert 1902 registra apenas “Índia” como procedência dada por Lineu e não explica a mudança."
    },
    "docs": [
     {
@@ -304,7 +305,8 @@
     },
     {
      "t": "Berlepsch & Hartert 1902, Novitates Zoologicae 9, p. 131",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/novitateszoologi09lond/page/n150/mode/1up"
     }
    ]
   }

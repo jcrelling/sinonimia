@@ -1,0 +1,147 @@
+{
+ "slug": "chordeiles-acutipennis",
+ "nombre": "Chordeiles acutipennis",
+ "comunes": {
+  "en": "Lesser Nighthawk",
+  "es": "Añapero garrapena",
+  "es_AR": "Añapero Alas Cortas",
+  "es_BO": "Chotacabras Chico",
+  "es_CL": "Gallina ciega peruana",
+  "es_CR": "Añapero Menor",
+  "es_EC": "Añapero Menor",
+  "es_ES": "Añapero garrapena",
+  "es_HN": "Chotacabras Menor",
+  "es_MX": "Chotacabras Menor",
+  "es_PA": "Añapero Menor",
+  "es_PE": "Chotacabras Menor",
+  "es_PY": "Añapero ala fina",
+  "es_UY": "Añapero Alas Cortas",
+  "es_VE": "Aguaitacamino Chiquito",
+  "pt_BR": "bacurau-de-asa-fina",
+  "pt_PT": "Bacurau-d'asa-fina",
+  "fr": "Engoulevent minime",
+  "de": "Texasnachtschwalbe"
+ },
+ "familia": "Caprimulgidae",
+ "imagen": "chordeiles-acutipennis.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Chordeiles acutipennis"
+ ],
+ "cambios": [
+  {
+   "anio": "1783",
+   "tipo": "original",
+   "nombre": "Caprimulgus acutipennis",
+   "carril": "Chordeiles acutipennis",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Johann Hermann",
+   "decision": "1783",
+   "resumen": {
+    "es": "Hermann le pone nombre científico. El ave venía de Cayena.",
+    "en": "Hermann gives it its scientific name. The bird came from Cayenne.",
+    "pt": "Hermann lhe dá nome científico. A ave vinha de Caiena."
+   },
+   "detalle": {
+    "es": "Se publicó como *Caprimulgus acutipennis*. El lugar de origen es el que da AviList. Hermann la nombra al pasar, en una comparación de los atajacaminos con las golondrinas, y remite a Buffon.",
+    "en": "It was published as *Caprimulgus acutipennis*. The place of origin is the one given by AviList. Hermann names it in passing, in a comparison of nightjars with swallows, and refers to Buffon.",
+    "pt": "Foi publicado como *Caprimulgus acutipennis*. O lugar de origem é o dado pela AviList. Hermann a nomeia de passagem, em uma comparação dos bacuraus com as andorinhas, e remete a Buffon."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Hermann 1783, Tabula affinitatum animalium: 230",
+     "u": "https://archive.org/details/tabulaaffinitatu00herm/page/n249/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1789",
+   "tipo": "sinonimo",
+   "nombre": "Caprimulgus acutus",
+   "carril": "Chordeiles acutipennis",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Johann Friedrich Gmelin",
+   "decision": "1789",
+   "resumen": {
+    "es": "Gmelin usa otro nombre para esta ave: *Caprimulgus acutus*.",
+    "en": "Gmelin uses another name for this bird: *Caprimulgus acutus*.",
+    "pt": "Gmelin usa outro nome para esta ave: *Caprimulgus acutus*."
+   },
+   "detalle": {
+    "es": "Hartert (1892) lo pone entre los nombres de esta especie.",
+    "en": "Hartert (1892) places it among the names of this species.",
+    "pt": "Hartert (1892) o põe entre os nomes desta espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Chordeiles acutipennis",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Chordeiles acutipennis",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Chordeiles acutipennis"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1851",
+   "tipo": "genero",
+   "nombre": "Chordeiles acutipennis",
+   "carril": "Chordeiles acutipennis",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "John Cassin",
+   "decision": "1851",
+   "resumen": {
+    "es": "Cassin la pone en *Chordeiles*, el género que tiene hoy.",
+    "en": "Cassin places it in *Chordeiles*, the genus it has today.",
+    "pt": "Cassin a coloca em *Chordeiles*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Hartert (1892) registra este uso. Puede haber usos anteriores que no revisamos. Hartert fecha esa página en 1850, pero el mismo tomo figura como de 1851 en otras entradas. El género *Chordeiles* lo creó Swainson hacia 1832.",
+    "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked. Hartert dates that page to 1850, but the same volume appears as 1851 in other entries. The genus *Chordeiles* was created by Swainson around 1832.",
+    "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos. Hartert data essa página de 1850, mas o mesmo volume figura como de 1851 em outras entradas. O gênero *Chordeiles* foi criado por Swainson por volta de 1832."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Chordeiles acutipennis",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Chordeiles acutipennis",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Chordeiles acutipennis"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

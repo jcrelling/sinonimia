@@ -27,7 +27,7 @@
  },
  "familia": "Anatidae",
  "imagen": "dendrocygna-viduata.webp",
- "aprobada": true,
+ "aprobada": false,
  "vigencia": "v2026",
  "carriles": [
   "Dendrocygna",
@@ -95,7 +95,7 @@
    "carril": "Anas",
    "paralelo": true,
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Louis Pierre Vieillot",
    "decision": "1816",
    "resumen": {
@@ -108,11 +108,10 @@
     "en": "Salvadori listed it as a synonym of *viduata* in 1895. He notes that Bechstein had already used *Anas leucopsis* for another bird.",
     "pt": "Salvadori o colocou como sinônimo de *viduata* em 1895. Esclarece que Bechstein já havia usado *Anas leucopsis* para outra ave."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No abrimos el texto de Vieillot.",
-    "en": "We have not opened Vieillot's text.",
-    "pt": "Não abrimos o texto de Vieillot."
+   "motivo": {
+    "es": "Vieillot consideró que Latham se equivocaba al tratarla como una variedad de *Anas viduata*.",
+    "en": "Vieillot held that Latham was wrong to treat it as a variety of *Anas viduata*.",
+    "pt": "Vieillot considerou que Latham errava ao tratá-la como uma variedade de *Anas viduata*."
    },
    "docs": [
     {
@@ -122,7 +121,8 @@
     },
     {
      "t": "Vieillot 1816, Nouveau dictionnaire d'histoire naturelle, nueva ed., tomo 5, p. 116",
-     "v": false
+     "v": true,
+     "u": "https://archive.org/details/b33488022_0005/page/n135/mode/1up"
     }
    ]
   },

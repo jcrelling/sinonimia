@@ -1,0 +1,282 @@
+{
+ "slug": "antrostomus-sericocaudatus",
+ "nombre": "Antrostomus sericocaudatus",
+ "comunes": {
+  "en": "Silky-tailed Nightjar",
+  "es": "Chotacabras coladeseda",
+  "es_AR": "Atajacaminos Oscuro",
+  "es_BO": "Atajacaminos Cola de Seda",
+  "es_EC": "Chotacabras Cola de Seda",
+  "es_ES": "Chotacabras coladeseda",
+  "es_MX": "Chotacabras coladeseda",
+  "es_PE": "Chotacabras Cola de Seda",
+  "es_PY": "Atajacaminos oscuro",
+  "es_UY": "Atajacaminos Oscuro",
+  "pt_BR": "bacurau-rabo-de-seda",
+  "pt_PT": "Bacurau-rabo-de-seda",
+  "fr": "Engoulevent à queue de soie",
+  "de": "Seidennachtschwalbe"
+ },
+ "familia": "Caprimulgidae",
+ "imagen": "antrostomus-sericocaudatus.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Antrostomus sericocaudatus"
+ ],
+ "cambios": [
+  {
+   "anio": "1849",
+   "tipo": "original",
+   "nombre": "Antrostomus sericocaudatus",
+   "carril": "Antrostomus sericocaudatus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "John Cassin",
+   "decision": "1849",
+   "resumen": {
+    "es": "Cassin le pone nombre científico. El ave venía de América del Sur.",
+    "en": "Cassin gives it its scientific name. The bird came from South America.",
+    "pt": "Cassin lhe dá nome científico. A ave vinha da América do Sul."
+   },
+   "detalle": {
+    "es": "Se publicó como *Antrostomus sericocaudatus*. El lugar de origen es el que da AviList.",
+    "en": "It was published as *Antrostomus sericocaudatus*. The place of origin is the one given by AviList.",
+    "pt": "Foi publicado como *Antrostomus sericocaudatus*. O lugar de origem é o dado pela AviList."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Cassin 1849, Proceedings of the Academy of Natural Sciences of Philadelphia 4: 238",
+     "v": true,
+     "u": "https://archive.org/details/proceedingsofaca04acaduoft/page/n255/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "1892",
+   "tipo": "genero",
+   "nombre": "Caprimulgus sericocaudatus",
+   "carril": "Antrostomus sericocaudatus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Ernst Hartert",
+   "decision": "1892",
+   "resumen": {
+    "es": "Hartert la pone en *Caprimulgus*.",
+    "en": "Hartert places it in *Caprimulgus*.",
+    "pt": "Hartert a coloca em *Caprimulgus*."
+   },
+   "detalle": {
+    "es": "En su catálogo figura como *Caprimulgus sericeocaudatus*. Puede haber usos anteriores que no revisamos.",
+    "en": "In his catalogue it appears as *Caprimulgus sericeocaudatus*. There may be earlier uses that we have not checked.",
+    "pt": "Em seu catálogo figura como *Caprimulgus sericeocaudatus*. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica el cambio.",
+    "en": "The catalogue does not explain the change.",
+    "pt": "O catálogo não explica a mudança."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Caprimulgus sericeocaudatus",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Caprimulgus sericeocaudatus",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Caprimulgus sericeocaudatus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1918",
+   "tipo": "genero",
+   "nombre": "Antrostomus sericocaudatus",
+   "carril": "Antrostomus sericocaudatus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Barney Cory",
+   "decision": "1918",
+   "resumen": {
+    "es": "Cory la devuelve a *Antrostomus*.",
+    "en": "Cory returns it to *Antrostomus*.",
+    "pt": "Cory a devolve a *Antrostomus*."
+   },
+   "detalle": {
+    "es": "En su catálogo figura como *Antrostomus sericocaudatus*. Puede haber usos anteriores que no revisamos.",
+    "en": "In his catalogue it appears as *Antrostomus sericocaudatus*. There may be earlier uses that we have not checked.",
+    "pt": "Em seu catálogo figura como *Antrostomus sericocaudatus*. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica el cambio.",
+    "en": "The catalogue does not explain the change.",
+    "pt": "O catálogo não explica a mudança."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Antrostomus sericocaudatus",
+      "en": "Cory 1918, Catalogue of Birds of the Americas, part II, no. 1, entry Antrostomus sericocaudatus",
+      "pt": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, verbete Antrostomus sericocaudatus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1321hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1940",
+   "tipo": "genero",
+   "nombre": "Caprimulgus sericocaudatus",
+   "carril": "Antrostomus sericocaudatus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1940",
+   "resumen": {
+    "es": "Peters la devuelve a *Caprimulgus*.",
+    "en": "Peters returns it to *Caprimulgus*.",
+    "pt": "Peters a devolve a *Caprimulgus*."
+   },
+   "detalle": {
+    "es": "En su catálogo figura como *Caprimulgus serico-caudatus*. Puede haber usos anteriores que no revisamos.",
+    "en": "In his catalogue it appears as *Caprimulgus serico-caudatus*. There may be earlier uses that we have not checked.",
+    "pt": "Em seu catálogo figura como *Caprimulgus serico-caudatus*. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica el cambio.",
+    "en": "The catalogue does not explain the change.",
+    "pt": "O catálogo não explica a mudança."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1940, Check-list of Birds of the World, vol. 4, entrada Caprimulgus serico-caudatus",
+      "en": "Peters 1940, Check-list of Birds of the World, vol. 4, entry Caprimulgus serico-caudatus",
+      "pt": "Peters 1940, Check-list of Birds of the World, vol. 4, verbete Caprimulgus serico-caudatus"
+     },
+     "u": "https://archive.org/details/checklistofbirds41940pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1940",
+   "tipo": "lump",
+   "nombre": "Caprimulgus sericocaudatus",
+   "carril": "Antrostomus sericocaudatus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1940",
+   "hermanas": [
+    "Antrostomus salvini",
+    "Antrostomus badius"
+   ],
+   "resumen": {
+    "es": "Peters le une una especie de México, *salvini*, y con dudas otra, *badius*.",
+    "en": "Peters merges into it a species from Mexico, *salvini*, and with doubts another, *badius*.",
+    "pt": "Peters une a ela uma espécie do México, *salvini*, e com dúvidas outra, *badius*."
+   },
+   "detalle": {
+    "es": "Hoy las tres son especies aparte. No encontramos quién las separó; Clements ya las tenía así en 2012.",
+    "en": "Today all three are separate species. We did not find who separated them; Clements already had them so in 2012.",
+    "pt": "Hoje as três são espécies à parte. Não encontramos quem as separou; o Clements já as tinha assim em 2012."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica la unión.",
+    "en": "The catalogue does not explain the merger.",
+    "pt": "O catálogo não explica a união."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1940, Check-list of Birds of the World, vol. 4, entrada Caprimulgus serico-caudatus salvini",
+      "en": "Peters 1940, Check-list of Birds of the World, vol. 4, entry Caprimulgus serico-caudatus salvini",
+      "pt": "Peters 1940, Check-list of Birds of the World, vol. 4, verbete Caprimulgus serico-caudatus salvini"
+     },
+     "u": "https://archive.org/details/checklistofbirds41940pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2011",
+   "tipo": "genero",
+   "nombre": "Antrostomus sericocaudatus",
+   "carril": "Antrostomus sericocaudatus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "SACC",
+   "decision": {
+    "es": "3 de marzo de 2011",
+    "en": "3 March 2011",
+    "pt": "3 de março de 2011"
+   },
+   "entrada": {
+    "es": "Clements, septiembre de 2012",
+    "en": "Clements, September 2012",
+    "pt": "Clements, setembro de 2012"
+   },
+   "resumen": {
+    "es": "El gran género *Caprimulgus* se divide y esta especie vuelve a *Antrostomus*, el que tiene hoy.",
+    "en": "The large genus *Caprimulgus* is divided and this species returns to *Antrostomus*, its genus today.",
+    "pt": "O grande gênero *Caprimulgus* é dividido e esta espécie volta a *Antrostomus*, o que tem hoje."
+   },
+   "detalle": {
+    "es": "Es la propuesta 466 del SACC. Clements la cita, junto con una del NACC. El estudio de ADN no incluyó a esta especie; el SACC la ubicó por su grupo de parientes.",
+    "en": "This is SACC proposal 466. Clements cites it, together with one from NACC. The DNA study did not include this species; SACC placed it by its group of relatives.",
+    "pt": "É a proposta 466 do SACC. O Clements a cita, junto com uma do NACC. O estudo de DNA não incluiu esta espécie; o SACC a situou por seu grupo de parentes."
+   },
+   "motivo": {
+    "es": "El ADN mostró que las especies reunidas en *Caprimulgus* no formaban un solo grupo.",
+    "en": "DNA showed that the species gathered in *Caprimulgus* did not form a single group.",
+    "pt": "O DNA mostrou que as espécies reunidas em *Caprimulgus* não formavam um único grupo."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 466",
+      "en": "SACC, proposal 466",
+      "pt": "SACC, proposta 466"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop466.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista de propuestas con su resultado",
+      "en": "SACC, list of proposals with their outcome",
+      "pt": "SACC, lista de propostas com seu resultado"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de septiembre de 2012",
+      "en": "Clements, corrections of September 2012",
+      "pt": "Clements, correções de setembro de 2012"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/sep12overview/sept12/",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

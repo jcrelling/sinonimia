@@ -1,0 +1,192 @@
+{
+ "slug": "chordeiles-gundlachii",
+ "nombre": "Chordeiles gundlachii",
+ "comunes": {
+  "en": "Antillean Nighthawk",
+  "es": "Añapero querequeté",
+  "es_AR": "Añapero Caribeño",
+  "es_BO": "Añapero Caribeño",
+  "es_CU": "Querequeté Antillano",
+  "es_DO": "Querebebé",
+  "es_EC": "Añapero Caribeño",
+  "es_ES": "Añapero querequeté",
+  "es_HN": "Chotacabras Caribeño",
+  "es_MX": "Añapero querequeté",
+  "es_PR": "Querequequé Antillano",
+  "es_PY": "Añapero querequeté",
+  "es_UY": "Añapero Caribeño",
+  "es_VE": "Aguaitacamino Caribeño",
+  "pt_BR": "bacurau-das-antilhas",
+  "pt_PT": "Bacurau-das-antilhas",
+  "fr": "Engoulevent piramidig",
+  "de": "Antillennachtschwalbe"
+ },
+ "familia": "Caprimulgidae",
+ "imagen": "chordeiles-gundlachii.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Chordeiles gundlachii"
+ ],
+ "cambios": [
+  {
+   "anio": "1856",
+   "tipo": "original",
+   "nombre": "Chordeiles gundlachii",
+   "carril": "Chordeiles gundlachii",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "George Newbold Lawrence",
+   "decision": "1856",
+   "resumen": {
+    "es": "Lawrence le pone nombre científico. El ave venía de Cuba.",
+    "en": "Lawrence gives it its scientific name. The bird came from Cuba.",
+    "pt": "Lawrence lhe dá nome científico. A ave vinha de Cuba."
+   },
+   "detalle": {
+    "es": "Se publicó como *Chordeiles gundlachii*. El lugar de origen es el que da AviList. Lawrence describió un macho y una hembra que le mandó Gundlach desde Cárdenas. Aclara que venían rotulados como *Chordeiles virginianus*, pero que era más chica y de colores más vivos.",
+    "en": "It was published as *Chordeiles gundlachii*. The place of origin is the one given by AviList. Lawrence described a male and a female sent to him by Gundlach from Cárdenas. He notes that they were labeled *Chordeiles virginianus*, but that the bird was smaller and more brightly colored.",
+    "pt": "Foi publicado como *Chordeiles gundlachii*. O lugar de origem é o dado pela AviList. Lawrence descreveu um macho e uma fêmea enviados por Gundlach de Cárdenas. Esclarece que vinham rotulados como *Chordeiles virginianus*, mas que era menor e de cores mais vivas."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Lawrence 1856, Annals of the Lyceum of Natural History of New York 6: 165",
+     "u": "https://archive.org/details/annalsoflyceumof61858lyce/page/n188/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1892",
+   "tipo": "lump",
+   "nombre": "Chordeiles virginianus",
+   "carril": "Chordeiles gundlachii",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Ernst Hartert",
+   "decision": "1892",
+   "hermanas": [
+    "Chordeiles minor"
+   ],
+   "resumen": {
+    "es": "Hartert la une con el añapero boreal, como una subespecie.",
+    "en": "Hartert merges it with the Common Nighthawk, as a subspecies.",
+    "pt": "Hartert a une ao bacurau-norte-americano, como uma subespécie."
+   },
+   "detalle": {
+    "es": "La llama *Chordeiles virginianus minor*, como Stejneger en 1885.",
+    "en": "He calls it *Chordeiles virginianus minor*, as Stejneger did in 1885.",
+    "pt": "Ele a chama de *Chordeiles virginianus minor*, como Stejneger em 1885."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica la unión.",
+    "en": "The catalogue does not explain the merger.",
+    "pt": "O catálogo não explica a união."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Chordeiles virginianus",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Chordeiles virginianus",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Chordeiles virginianus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1940",
+   "tipo": "sinonimo",
+   "nombre": "Chordeiles minor",
+   "carril": "Chordeiles gundlachii",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1940",
+   "resumen": {
+    "es": "Peters también la cuenta como subespecie, pero cambia el nombre de la especie a *Chordeiles minor*.",
+    "en": "Peters also counts it as a subspecies, but changes the species name to *Chordeiles minor*.",
+    "pt": "Peters também a conta como subespécie, mas muda o nome da espécie para *Chordeiles minor*."
+   },
+   "detalle": {
+    "es": "Figura como *Chordeiles minor gundlachii*.",
+    "en": "It appears as *Chordeiles minor gundlachii*.",
+    "pt": "Figura como *Chordeiles minor gundlachii*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La lista no explica el cambio.",
+    "en": "The list does not explain the change.",
+    "pt": "A lista não explica a mudança."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1940, Check-list of Birds of the World, vol. 4, entrada Chordeiles minor gundlachii",
+      "en": "Peters 1940, Check-list of Birds of the World, vol. 4, entry Chordeiles minor gundlachii",
+      "pt": "Peters 1940, Check-list of Birds of the World, vol. 4, verbete Chordeiles minor gundlachii"
+     },
+     "u": "https://archive.org/details/checklistofbirds41940pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1962",
+   "tipo": "split",
+   "nombre": "Chordeiles gundlachii",
+   "carril": "Chordeiles gundlachii",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Eugene Eisenmann",
+   "decision": "1962",
+   "hermanas": [
+    "Chordeiles minor"
+   ],
+   "resumen": {
+    "es": "Vuelve a contarse como otra especie, distinta del añapero boreal.",
+    "en": "It is again counted as a separate species, different from the Common Nighthawk.",
+    "pt": "Volta a ser contada como outra espécie, distinta do bacurau-norte-americano."
+   },
+   "detalle": {
+    "es": "El SACC cita los trabajos de Eisenmann (1962) y Stevenson (1983) como la base para tratarlas por separado. No revisamos cuándo entró en Clements.",
+    "en": "SACC cites the work of Eisenmann (1962) and Stevenson (1983) as the basis for treating them separately. We have not checked when it entered Clements.",
+    "pt": "O SACC cita os trabalhos de Eisenmann (1962) e Stevenson (1983) como a base para tratá-las separadamente. Não verificamos quando entrou no Clements."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos esos trabajos.",
+    "en": "We have not opened those works.",
+    "pt": "Não abrimos esses trabalhos."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre Caprimulgidae",
+      "en": "SACC, baseline list, part 2, notes on Caprimulgidae",
+      "pt": "SACC, lista base, parte 2, notas sobre Caprimulgidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    },
+    {
+     "t": "Eisenmann 1962; Stevenson et al. 1983",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

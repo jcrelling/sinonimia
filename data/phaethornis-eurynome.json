@@ -1,0 +1,102 @@
+{
+ "slug": "phaethornis-eurynome",
+ "nombre": "Phaethornis eurynome",
+ "comunes": {
+  "en": "Scale-throated Hermit",
+  "es": "Ermitaño escamoso",
+  "es_AR": "Ermitaño Escamado",
+  "es_BO": "Ermitaño Escamado",
+  "es_EC": "Ermitaño Escamado",
+  "es_ES": "Ermitaño escamoso",
+  "es_MX": "Ermitaño escamoso",
+  "es_PY": "Ermitaño escamado",
+  "es_UY": "Ermitaño Escamado",
+  "pt_BR": "rabo-branco-de-garganta-rajada",
+  "pt_PT": "Rabo-branco-de-garganta-raiada",
+  "fr": "Ermite eurynome",
+  "de": "Schuppenkehl-Schattenkolibri"
+ },
+ "familia": "Trochilidae",
+ "imagen": "phaethornis-eurynome.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Phaethornis eurynome"
+ ],
+ "cambios": [
+  {
+   "anio": "1832",
+   "tipo": "original",
+   "nombre": "Trochilus eurynome",
+   "carril": "Phaethornis eurynome",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "René Primevère Lesson",
+   "decision": "1832",
+   "resumen": {
+    "es": "Lesson le pone nombre científico. El ave venía de Brasil.",
+    "en": "Lesson gives it its scientific name. The bird came from Brazil.",
+    "pt": "Lesson lhe dá nome científico. A ave vinha do Brasil."
+   },
+   "detalle": {
+    "es": "Se publicó como *Trochilus eurynome*. El lugar de origen es el que da AviList. Lesson vio solo dos ejemplares.",
+    "en": "It was published as *Trochilus eurynome*. The place of origin is the one given by AviList. Lesson saw only two specimens.",
+    "pt": "Foi publicado como *Trochilus eurynome*. O lugar de origem é o dado pela AviList. Lesson viu apenas dois exemplares."
+   },
+   "motivo": {
+    "es": "Lesson tomó el nombre de la mitología griega: Eurínome, madre de las Gracias.",
+    "en": "Lesson took the name from Greek mythology: Eurynome, mother of the Graces.",
+    "pt": "Lesson tomou o nome da mitologia grega: Eurínome, mãe das Graças."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Lesson 1832, Les Trochilidées, p. 91, lám. 31",
+     "u": "https://archive.org/details/lestrochilides00less/page/n102/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1849",
+   "tipo": "genero",
+   "nombre": "Phaethornis eurynome",
+   "carril": "Phaethornis eurynome",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "John Gould",
+   "decision": "1849",
+   "resumen": {
+    "es": "Gould la pone en *Phaethornis*, el género que tiene hoy.",
+    "en": "Gould places it in *Phaethornis*, the genus it has today.",
+    "pt": "Gould a coloca em *Phaethornis*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Phaethornis eurynome",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Phaethornis eurynome",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Phaethornis eurynome"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

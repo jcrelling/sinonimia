@@ -1,0 +1,277 @@
+{
+ "slug": "laterallus-flaviventer",
+ "nombre": "Laterallus flaviventer",
+ "comunes": {
+  "en": "Yellow-breasted Crake",
+  "es": "Polluela pálida",
+  "es_AR": "Burrito Amarillo",
+  "es_BO": "Gallineta Pecho Amarillo",
+  "es_CR": "Polluela Pechiamarilla",
+  "es_CU": "Gallinuelita Amarilla",
+  "es_DO": "Gallito Amarillo",
+  "es_EC": "Polluela Pechiamarilla",
+  "es_ES": "Polluela pálida",
+  "es_HN": "Rascón Pecho Amarillo",
+  "es_MX": "Polluela Pecho Amarillo",
+  "es_PA": "Polluela Pechiamarilla",
+  "es_PR": "Gallito Amarillo",
+  "es_PY": "Burrito amarillo",
+  "es_UY": "Burrito Amarillo",
+  "es_VE": "Polla Enana",
+  "pt_BR": "sanã-amarela",
+  "pt_PT": "Sanã-amarela",
+  "fr": "Râle à sourcils blancs",
+  "de": "Gelbbrust-Sumpfhuhn"
+ },
+ "familia": "Rallidae",
+ "imagen": "laterallus-flaviventer.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Laterallus flaviventer"
+ ],
+ "cambios": [
+  {
+   "anio": "1783",
+   "tipo": "original",
+   "nombre": "Rallus flaviventer",
+   "carril": "Laterallus flaviventer",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Pieter Boddaert",
+   "decision": "1783",
+   "resumen": {
+    "es": "Boddaert le pone nombre científico. El ave venía de Cayena.",
+    "en": "Boddaert gives it its scientific name. The bird came from Cayenne.",
+    "pt": "Boddaert lhe dá nome científico. A ave vinha de Caiena."
+   },
+   "detalle": {
+    "es": "Se publicó como *Rallus flaviventer*. El lugar de origen es el que da AviList. Boddaert no la describe: le pone nombre al ave de la lámina 847 de Buffon y Daubenton.",
+    "en": "It was published as *Rallus flaviventer*. The place of origin is the one given by AviList. Boddaert does not describe it: he names the bird in plate 847 of Buffon and Daubenton.",
+    "pt": "Foi publicado como *Rallus flaviventer*. O lugar de origem é o dado pela AviList. Boddaert não a descreve: dá nome à ave da prancha 847 de Buffon e Daubenton."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Boddaert 1783, Table des planches enluminéez, lám. 847",
+     "u": "https://archive.org/details/tabledesplanches00bodd/page/n73/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1846",
+   "tipo": "genero",
+   "nombre": "Ortygometra flaviventris",
+   "carril": "Laterallus flaviventer",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "George Robert Gray",
+   "decision": "1846",
+   "resumen": {
+    "es": "Gray la pone en *Ortygometra*.",
+    "en": "Gray places it in *Ortygometra*.",
+    "pt": "Gray a coloca em *Ortygometra*."
+   },
+   "detalle": {
+    "es": "Sharpe (1894) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Sharpe (1894) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Sharpe (1894) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entrada Porzana flaviventris",
+      "en": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entry Porzana flaviventris",
+      "pt": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, verbete Porzana flaviventris"
+     },
+     "u": "https://archive.org/details/catalogueofbirds23brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1865",
+   "tipo": "genero",
+   "nombre": "Porzana flaviventer",
+   "carril": "Laterallus flaviventer",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Hermann Schlegel",
+   "decision": "1865",
+   "resumen": {
+    "es": "Schlegel la pone en *Porzana*.",
+    "en": "Schlegel places it in *Porzana*.",
+    "pt": "Schlegel a coloca em *Porzana*."
+   },
+   "detalle": {
+    "es": "Hellmayr y Conover (1942) registran este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Hellmayr and Conover (1942) list this use. There may be earlier uses that we have not checked.",
+    "pt": "Hellmayr e Conover (1942) registram este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Porzana flaviventer flaviventer",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, entry Porzana flaviventer flaviventer",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, verbete Porzana flaviventer flaviventer"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2013",
+   "tipo": "genero",
+   "nombre": "Hapalocrex flaviventer",
+   "carril": "Laterallus flaviventer",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Edward Dickinson & J. V. Remsen",
+   "decision": {
+    "es": "2013. El NACC lo adoptó en 2016",
+    "en": "2013. NACC adopted it in 2016",
+    "pt": "2013. O NACC o adotou em 2016"
+   },
+   "entrada": {
+    "es": "eBird/Clements v2016, agosto de 2016",
+    "en": "eBird/Clements v2016, August 2016",
+    "pt": "eBird/Clements v2016, agosto de 2016"
+   },
+   "resumen": {
+    "es": "Pasa a *Hapalocrex*, un género solo para ella.",
+    "en": "It moves to *Hapalocrex*, a genus of its own.",
+    "pt": "Passa a *Hapalocrex*, um gênero só para ela."
+   },
+   "detalle": {
+    "es": "Lo cuenta el SACC. Clements siguió al NACC. Ridgway había creado *Hapalocrex* en 1920.",
+    "en": "SACC reports this. Clements followed NACC. Ridgway had created *Hapalocrex* in 1920.",
+    "pt": "O SACC conta isso. O Clements seguiu o NACC. Ridgway havia criado *Hapalocrex* em 1920."
+   },
+   "motivo": {
+    "es": "Según el SACC, un estudio de ADN mostró que no era pariente cercana de la especie de Asia con la que se la agrupaba.",
+    "en": "According to SACC, a DNA study showed that it was not a close relative of the Asian species it had been grouped with.",
+    "pt": "Segundo o SACC, um estudo de DNA mostrou que não era parente próxima da espécie da Ásia com a qual era agrupada."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, lista base, parte 4, notas sobre Rallidae",
+      "en": "SACC, baseline list, part 4, notes on Rallidae",
+      "pt": "SACC, lista base, parte 4, notas sobre Rallidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de agosto de 2016",
+      "en": "Clements, corrections of August 2016",
+      "pt": "Clements, correções de agosto de 2016"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/overview-august-2016/updates-corrections-august-2016/",
+     "v": true
+    },
+    {
+     "t": "Chesser et al. 2016, The Auk 133: 544-560",
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "2024",
+   "tipo": "genero",
+   "nombre": "Laterallus flaviventer",
+   "carril": "Laterallus flaviventer",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "eBird/Clements y AviList",
+    "en": "eBird/Clements and AviList",
+    "pt": "eBird/Clements e AviList"
+   },
+   "decision": {
+    "es": "Octubre de 2024",
+    "en": "October 2024",
+    "pt": "Outubro de 2024"
+   },
+   "entrada": {
+    "es": "eBird/Clements v2024, octubre de 2024. AviList v2025, junio de 2025",
+    "en": "eBird/Clements v2024, October 2024. AviList v2025, June 2025",
+    "pt": "eBird/Clements v2024, outubro de 2024. AviList v2025, junho de 2025"
+   },
+   "resumen": {
+    "es": "Pasa de *Hapalocrex* a *Laterallus*, el género que tiene hoy.",
+    "en": "It moves from *Hapalocrex* to *Laterallus*, its genus today.",
+    "pt": "Passa de *Hapalocrex* a *Laterallus*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "AviList lo explica en el caso 2025-1159. Clements lo adoptó antes, con las decisiones ya tomadas para AviList. No todos coinciden: según Clements, el NACC sigue con *Hapalocrex* y el SACC, con *Porzana*.",
+    "en": "AviList explains it in case 2025-1159. Clements adopted it earlier, with the decisions already made for AviList. Not everyone agrees: according to Clements, NACC keeps *Hapalocrex* and SACC keeps *Porzana*.",
+    "pt": "A AviList o explica no caso 2025-1159. O Clements o adotou antes, com as decisões já tomadas para a AviList. Nem todos concordam: segundo o Clements, o NACC segue com *Hapalocrex* e o SACC, com *Porzana*."
+   },
+   "motivo": {
+    "es": "Según Clements, los estudios publicados no resuelven si merece un género propio. Se eligió un *Laterallus* más amplio.",
+    "en": "According to Clements, the published studies do not settle whether it deserves its own genus. A broader *Laterallus* was chosen.",
+    "pt": "Segundo o Clements, os estudos publicados não resolvem se merece um gênero próprio. Escolheu-se um *Laterallus* mais amplo."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Clements, correcciones de octubre de 2024",
+      "en": "Clements, corrections of October 2024",
+      "pt": "Clements, correções de outubro de 2024"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/updates-and-corrections-october-2024/",
+     "v": true
+    },
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 652",
+      "en": "SACC, proposal 652",
+      "pt": "SACC, proposta 652"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop652.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista de propuestas con su resultado",
+      "en": "SACC, list of proposals with their outcome",
+      "pt": "SACC, lista de propostas com seu resultado"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

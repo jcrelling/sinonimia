@@ -1,0 +1,191 @@
+{
+ "slug": "nyctidromus-albicollis",
+ "nombre": "Nyctidromus albicollis",
+ "comunes": {
+  "en": "Pauraque",
+  "es": "Chotacabras pauraque",
+  "es_AR": "Curiango",
+  "es_BO": "Atajacaminos Común (Cuyabo)",
+  "es_CR": "Tapacaminos Común",
+  "es_ES": "Chotacabras pauraque",
+  "es_HN": "Pucuyo Común",
+  "es_MX": "Chotacabras Pauraque",
+  "es_PA": "Tapacamino Común",
+  "es_PE": "Chotacabras Común",
+  "es_PY": "Curiango",
+  "es_UY": "Curiango",
+  "es_VE": "Aguaitacamino Común",
+  "pt_BR": "bacurau",
+  "pt_PT": "Bacurau",
+  "fr": "Engoulevent pauraqué",
+  "de": "Pauraquenachtschwalbe"
+ },
+ "familia": "Caprimulgidae",
+ "imagen": "nyctidromus-albicollis.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Nyctidromus albicollis"
+ ],
+ "cambios": [
+  {
+   "anio": "1789",
+   "tipo": "original",
+   "nombre": "Caprimulgus albicollis",
+   "carril": "Nyctidromus albicollis",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Johann Friedrich Gmelin",
+   "decision": "1789",
+   "resumen": {
+    "es": "Gmelin le pone nombre científico. El ave venía de Cayena.",
+    "en": "Gmelin gives it its scientific name. The bird came from Cayenne.",
+    "pt": "Gmelin lhe dá nome científico. A ave vinha de Caiena."
+   },
+   "detalle": {
+    "es": "Se publicó como *Caprimulgus albicollis*. El lugar de origen es el que da AviList. Gmelin remite a descripciones anteriores, de Latham.",
+    "en": "It was published as *Caprimulgus albicollis*. The place of origin is the one given by AviList. Gmelin refers to earlier descriptions, by Latham.",
+    "pt": "Foi publicado como *Caprimulgus albicollis*. O lugar de origem é o dado pela AviList. Gmelin remete a descrições anteriores, de Latham."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Gmelin 1789, Systema Naturae, 13.ª ed., vol. 1, p. 1030",
+     "u": "https://archive.org/details/carolilinnesyst2linn/page/n535/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1789",
+   "tipo": "sinonimo",
+   "nombre": "Caprimulgus guianensis",
+   "carril": "Nyctidromus albicollis",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Johann Friedrich Gmelin",
+   "decision": "1789",
+   "resumen": {
+    "es": "Gmelin usa otro nombre para esta ave: *Caprimulgus guianensis*.",
+    "en": "Gmelin uses another name for this bird: *Caprimulgus guianensis*.",
+    "pt": "Gmelin usa outro nome para esta ave: *Caprimulgus guianensis*."
+   },
+   "detalle": {
+    "es": "Hartert (1892) lo pone entre los nombres de esta especie.",
+    "en": "Hartert (1892) places it among the names of this species.",
+    "pt": "Hartert (1892) o põe entre os nomes desta espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Nyctidromus albicollis",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Nyctidromus albicollis",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Nyctidromus albicollis"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1838",
+   "tipo": "sinonimo",
+   "nombre": "Nyctidromus derbyanus",
+   "carril": "Nyctidromus albicollis",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "John Gould",
+   "decision": "1838",
+   "resumen": {
+    "es": "Gould usa otro nombre para esta ave: *Nyctidromus derbyanus*.",
+    "en": "Gould uses another name for this bird: *Nyctidromus derbyanus*.",
+    "pt": "Gould usa outro nome para esta ave: *Nyctidromus derbyanus*."
+   },
+   "detalle": {
+    "es": "Hartert (1892) lo pone entre los nombres de esta especie. Con este nombre Gould creó el género *Nyctidromus*.",
+    "en": "Hartert (1892) places it among the names of this species. With this name Gould created the genus *Nyctidromus*.",
+    "pt": "Hartert (1892) o põe entre os nomes desta espécie. Com este nome Gould criou o gênero *Nyctidromus*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Nyctidromus albicollis",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Nyctidromus albicollis",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Nyctidromus albicollis"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "antes de 1892",
+   "tipo": "genero",
+   "nombre": "Nyctidromus albicollis",
+   "carril": "Nyctidromus albicollis",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": {
+    "es": "Sin identificar",
+    "en": "Not identified",
+    "pt": "Não identificada"
+   },
+   "decision": {
+    "es": "Antes de 1892",
+    "en": "Before 1892",
+    "pt": "Antes de 1892"
+   },
+   "resumen": {
+    "es": "Pasa a *Nyctidromus*, el género que tiene hoy.",
+    "en": "It moves to *Nyctidromus*, the genus it has today.",
+    "pt": "Passa a *Nyctidromus*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Hartert (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Nyctidromus albicollis",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Nyctidromus albicollis",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Nyctidromus albicollis"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

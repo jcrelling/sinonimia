@@ -1,0 +1,153 @@
+{
+ "slug": "nyctibius-aethereus",
+ "nombre": "Nyctibius aethereus",
+ "comunes": {
+  "en": "Long-tailed Potoo",
+  "es": "Nictibio colilargo",
+  "es_AR": "Urutaú Coludo",
+  "es_BO": "Guajojó Cola Larga",
+  "es_EC": "Nictibio (Puntepalo) Colilargo",
+  "es_ES": "Nictibio colilargo",
+  "es_MX": "Nictibio colilargo",
+  "es_PE": "Nictibio de Cola Larga",
+  "es_PY": "Urutaú coludo",
+  "es_UY": "Urutaú Coludo",
+  "es_VE": "Nictibio Colilargo",
+  "pt_BR": "urutau-pardo",
+  "pt_PT": "Mãe-da-lua-parda",
+  "fr": "Ibijau à longue queue",
+  "de": "Langschwanz-Tagschläfer"
+ },
+ "familia": "Nyctibiidae",
+ "imagen": "nyctibius-aethereus.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Nyctibius aethereus"
+ ],
+ "cambios": [
+  {
+   "anio": "1820",
+   "tipo": "original",
+   "nombre": "Caprimulgus aethereus",
+   "carril": "Nyctibius aethereus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Maximilian zu Wied-Neuwied",
+   "decision": "1820",
+   "resumen": {
+    "es": "Wied-Neuwied le pone nombre científico. El ave venía del río Mucuri, Bahía.",
+    "en": "Wied-Neuwied gives it its scientific name. The bird came from the Mucuri River, Bahia.",
+    "pt": "Wied-Neuwied lhe dá nome científico. A ave vinha do rio Mucuri, Bahia."
+   },
+   "detalle": {
+    "es": "Se publicó como *Caprimulgus aethereus*. El lugar de origen es el que da AviList. El príncipe Wied la describe en una nota al pie de su viaje.",
+    "en": "It was published as *Caprimulgus aethereus*. The place of origin is the one given by AviList. Prince Wied describes it in a footnote to his travel account.",
+    "pt": "Foi publicado como *Caprimulgus aethereus*. O lugar de origem é o dado pela AviList. O príncipe Wied a descreve em uma nota de rodapé de sua viagem."
+   },
+   "motivo": {
+    "es": "Wied la llamó *aethereus* porque sube muy alto y se queda suspendida en el aire como un halcón.",
+    "en": "Wied called it *aethereus* because it climbs very high and hangs in the air like a falcon.",
+    "pt": "Wied a chamou de *aethereus* porque sobe muito alto e fica suspensa no ar como um falcão."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Wied-Neuwied 1820, Reise nach Brasilien 1, p. 234",
+     "u": "https://archive.org/details/reisenachbrasili00wied/page/n251/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1850",
+   "tipo": "genero",
+   "nombre": "Nyctibius aethereus",
+   "carril": "Nyctibius aethereus",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1850",
+   "resumen": {
+    "es": "Bonaparte la pone en *Nyctibius*, el género que tiene hoy.",
+    "en": "Bonaparte places it in *Nyctibius*, the genus it has today.",
+    "pt": "Bonaparte a coloca em *Nyctibius*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Hartert (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Nyctibius aethereus",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Nyctibius aethereus",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Nyctibius aethereus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1940",
+   "tipo": "lump",
+   "nombre": "Nyctibius aethereus",
+   "carril": "Nyctibius aethereus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1940",
+   "hermanas": [
+    "Nyctibius longicaudatus"
+   ],
+   "resumen": {
+    "es": "Peters le une el urutaú del norte de América del Sur, *longicaudatus*, como subespecie.",
+    "en": "Peters merges the potoo of northern South America, *longicaudatus*, into it as a subspecies.",
+    "pt": "Peters une a ela o urutau do norte da América do Sul, *longicaudatus*, como subespécie."
+   },
+   "detalle": {
+    "es": "Hartert y Cory lo tenían como otra especie. Según el SACC, se unieron con poca evidencia y podrían volver a separarse.",
+    "en": "Hartert and Cory had it as another species. According to SACC, they were merged on little evidence and might be separated again.",
+    "pt": "Hartert e Cory o tinham como outra espécie. Segundo o SACC, foram unidos com pouca evidência e poderiam voltar a ser separados."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica la unión.",
+    "en": "The catalogue does not explain the merger.",
+    "pt": "O catálogo não explica a união."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1940, Check-list of Birds of the World, vol. 4, entrada Nyctibius aethereus longicaudatus",
+      "en": "Peters 1940, Check-list of Birds of the World, vol. 4, entry Nyctibius aethereus longicaudatus",
+      "pt": "Peters 1940, Check-list of Birds of the World, vol. 4, verbete Nyctibius aethereus longicaudatus"
+     },
+     "u": "https://archive.org/details/checklistofbirds41940pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre Nyctibiidae",
+      "en": "SACC, baseline list, part 2, notes on Nyctibiidae",
+      "pt": "SACC, lista base, parte 2, notas sobre Nyctibiidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

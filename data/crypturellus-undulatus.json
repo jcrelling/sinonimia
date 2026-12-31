@@ -24,7 +24,7 @@
  },
  "familia": "Tinamidae",
  "imagen": "crypturellus-undulatus.webp",
- "aprobada": true,
+ "aprobada": false,
  "vigencia": "v2026",
  "carriles": [
   "Crypturellus",
@@ -40,7 +40,7 @@
    "nombre": "Tinamus undulatus",
    "carril": "Tinamus",
    "estado": "respaldo",
-   "evidencia": "posteriores",
+   "evidencia": "original",
    "autoridad": "Coenraad Jacob Temminck",
    "decision": "1815",
    "resumen": {
@@ -49,15 +49,15 @@
     "pt": "Temminck dá nome ao “Ynambú listado” que Azara havia descrito no Paraguai."
    },
    "detalle": {
-    "es": "Se basó en el texto de Azara, n.º 331. En el mismo libro describió como especie aparte a un ave del norte de Brasil, *Tinamus adspersus*, que hoy es una subespecie de esta.",
-    "en": "He relied on Azara's text, no. 331. In the same book he described a bird from northern Brazil as a separate species, *Tinamus adspersus*, which is now a subspecies of this one.",
-    "pt": "Baseou-se no texto de Azara, n.º 331. No mesmo livro descreveu como espécie à parte uma ave do norte do Brasil, *Tinamus adspersus*, que hoje é uma subespécie desta."
+    "es": "Se basó en el texto de Azara, n.º 331. En el mismo libro describió como especie aparte a un ave del norte de Brasil, *Tinamus adspersus*, que hoy es una subespecie de esta. Temminck aclara que nunca había visto un ejemplar: se basó en Azara, que describe el lomo rayado de negruzco y rojizo.",
+    "en": "He relied on Azara's text, no. 331. In the same book he described a bird from northern Brazil as a separate species, *Tinamus adspersus*, which is now a subspecies of this one. Temminck states that he had never seen a specimen: he relied on Azara, who describes the back as barred with blackish and reddish.",
+    "pt": "Baseou-se no texto de Azara, n.º 331. No mesmo livro descreveu como espécie à parte uma ave do norte do Brasil, *Tinamus adspersus*, que hoje é uma subespécie desta. Temminck esclarece que nunca havia visto um exemplar: baseou-se em Azara, que descreve o dorso listrado de enegrecido e avermelhado."
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "No abrimos la descripción original, así que no sabemos si el autor explica su decisión.",
-    "en": "We have not opened the original description, so we do not know whether the author explains the decision.",
-    "pt": "Não abrimos a descrição original, por isso não sabemos se o autor explica sua decisão."
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
    },
    "docs": [
     {
@@ -85,8 +85,8 @@
     },
     {
      "t": "Temminck 1815, Histoire naturelle générale des pigeons et des gallinacés, tomo 3, p. 582, 751",
-     "u": "https://www.biodiversitylibrary.org/item/148605#page/596/mode/1up",
-     "v": false
+     "u": "https://archive.org/details/bub_gb_TRAOAAAAQAAJ/page/n591/mode/1up",
+     "v": true
     }
    ]
   },

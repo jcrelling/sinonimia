@@ -1,0 +1,105 @@
+{
+ "slug": "calliphlox-amethystina",
+ "nombre": "Calliphlox amethystina",
+ "comunes": {
+  "en": "Amethyst Woodstar",
+  "es": "Colibrí amatista",
+  "es_AR": "Picaflor Amatista",
+  "es_BO": "Estrellita Amatista",
+  "es_EC": "Estrellita Amatista",
+  "es_ES": "Colibrí amatista",
+  "es_MX": "Colibrí amatista",
+  "es_PE": "Estrellita Amatista",
+  "es_PY": "Picaflor amatista",
+  "es_UY": "Picaflor Amatista",
+  "es_VE": "Tucusito Amatista",
+  "pt_BR": "estrelinha-ametista",
+  "pt_PT": "Beija-flor-estrelinha-ametista",
+  "fr": "Colibri améthyste",
+  "de": "Amethyststernkolibri"
+ },
+ "familia": "Trochilidae",
+ "imagen": "calliphlox-amethystina.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Calliphlox amethystina"
+ ],
+ "cambios": [
+  {
+   "anio": "1783",
+   "tipo": "original",
+   "nombre": "Trochilus amethystinus",
+   "carril": "Calliphlox amethystina",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Pieter Boddaert",
+   "decision": "1783",
+   "resumen": {
+    "es": "Boddaert le pone nombre científico. El ave venía de Cayena.",
+    "en": "Boddaert gives it its scientific name. The bird came from Cayenne.",
+    "pt": "Boddaert lhe dá nome científico. A ave vinha de Caiena."
+   },
+   "detalle": {
+    "es": "Se publicó como *Trochilus amethystinus*. El lugar de origen es el que da AviList. Boddaert no la describe: le pone nombre al ave de la lámina 672 de Buffon y Daubenton.",
+    "en": "It was published as *Trochilus amethystinus*. The place of origin is the one given by AviList. Boddaert does not describe it: he names the bird in plate 672 of Buffon and Daubenton.",
+    "pt": "Foi publicado como *Trochilus amethystinus*. O lugar de origem é o dado pela AviList. Boddaert não a descreve: dá nome à ave da prancha 672 de Buffon e Daubenton."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Boddaert 1783, Table des planches enluminéez, lám. 672",
+     "u": "https://archive.org/details/tabledesplanches00bodd/page/n62/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1854",
+   "tipo": "genero",
+   "nombre": "Calliphlox amethystina",
+   "carril": "Calliphlox amethystina",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Ludwig Reichenbach",
+   "decision": "1854",
+   "resumen": {
+    "es": "Reichenbach la pone en *Calliphlox*, el género que tiene hoy.",
+    "en": "Reichenbach places it in *Calliphlox*, the genus it has today.",
+    "pt": "Reichenbach a coloca em *Calliphlox*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos. Boie había creado *Calliphlox* en 1831. Esta es su especie tipo.",
+    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked. Boie had created *Calliphlox* in 1831. This is its type species.",
+    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos. Boie havia criado *Calliphlox* em 1831. Esta é sua espécie-tipo."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Calliphlox amethystina",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Calliphlox amethystina",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Calliphlox amethystina"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

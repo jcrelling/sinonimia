@@ -1,0 +1,294 @@
+{
+ "slug": "chlorostilbon-lucidus",
+ "nombre": "Chlorostilbon lucidus",
+ "comunes": {
+  "en": "Glittering-bellied Emerald",
+  "es": "Esmeralda ventridorada",
+  "es_AR": "Picaflor Verde",
+  "es_BO": "Esmeralda Vientre Brillante",
+  "es_CL": "Picaflor de pico rojo",
+  "es_EC": "Esmeralda de Vientre Dorado",
+  "es_ES": "Esmeralda ventridorada",
+  "es_MX": "Esmeralda ventridorada",
+  "es_PE": "Esmeralda de Vientre Dorado",
+  "es_PY": "Picaflor verde",
+  "es_UY": "Picaflor Verde",
+  "pt_BR": "besourinho-de-bico-vermelho",
+  "pt_PT": "Besourinho-de-bico-vermelho",
+  "fr": "Émeraude splendide",
+  "de": "Goldbauch-Smaragdkolibri"
+ },
+ "familia": "Trochilidae",
+ "imagen": "chlorostilbon-lucidus.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Chlorostilbon lucidus"
+ ],
+ "cambios": [
+  {
+   "anio": "1812",
+   "tipo": "original",
+   "nombre": "Trochilus lucidus",
+   "carril": "Chlorostilbon lucidus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "George Shaw",
+   "decision": "1812",
+   "resumen": {
+    "es": "Shaw le pone nombre científico. El ave venía de Paraguay.",
+    "en": "Shaw gives it its scientific name. The bird came from Paraguay.",
+    "pt": "Shaw lhe dá nome científico. A ave vinha do Paraguai."
+   },
+   "detalle": {
+    "es": "Se publicó como *Trochilus lucidus*. El lugar de origen es el que da AviList. Shaw cita como fuente a Azara, que la había descrito en Paraguay.",
+    "en": "It was published as *Trochilus lucidus*. The place of origin is the one given by AviList. Shaw cites as his source Azara, who had described it from Paraguay.",
+    "pt": "Foi publicado como *Trochilus lucidus*. O lugar de origem é o dado pela AviList. Shaw cita como fonte Azara, que a havia descrito no Paraguai."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Shaw 1812, General Zoology 8 (1): 327",
+     "u": "https://archive.org/details/generalzoology8121812shaw/page/n428/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1817",
+   "tipo": "sinonimo",
+   "nombre": "Trochilus splendidus",
+   "carril": "Chlorostilbon lucidus",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Louis Jean Pierre Vieillot",
+   "decision": "1817",
+   "resumen": {
+    "es": "Vieillot usa otro nombre para esta ave: *Trochilus splendidus*.",
+    "en": "Vieillot uses another name for this bird: *Trochilus splendidus*.",
+    "pt": "Vieillot usa outro nome para esta ave: *Trochilus splendidus*."
+   },
+   "detalle": {
+    "es": "Salvin (1892) lo pone entre los nombres de esta especie.",
+    "en": "Salvin (1892) places it among the names of this species.",
+    "pt": "Salvin (1892) o põe entre os nomes desta espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Chlorostilbon splendidus",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Chlorostilbon splendidus",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Chlorostilbon splendidus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1838",
+   "tipo": "sinonimo",
+   "nombre": "Ornismya aureoventris",
+   "carril": "Chlorostilbon lucidus",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Alcide d'Orbigny & Frédéric de Lafresnaye",
+   "decision": "1838",
+   "resumen": {
+    "es": "D'Orbigny y Lafresnaye usan otro nombre para esta ave: *Ornismya aureoventris*.",
+    "en": "D'Orbigny and Lafresnaye use another name for this bird: *Ornismya aureoventris*.",
+    "pt": "D'Orbigny e Lafresnaye usam outro nome para esta ave: *Ornismya aureoventris*."
+   },
+   "detalle": {
+    "es": "Salvin (1892) lo pone entre los nombres de esta especie.",
+    "en": "Salvin (1892) places it among the names of this species.",
+    "pt": "Salvin (1892) o põe entre os nomes desta espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Chlorostilbon splendidus",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Chlorostilbon splendidus",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Chlorostilbon splendidus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1875",
+   "tipo": "genero",
+   "nombre": "Chlorostilbon splendidus",
+   "carril": "Chlorostilbon lucidus",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Daniel Giraud Elliot",
+   "decision": "1875",
+   "resumen": {
+    "es": "Elliot la pone en *Chlorostilbon*, el género que tiene hoy.",
+    "en": "Elliot places it in *Chlorostilbon*, the genus it has today.",
+    "pt": "Elliot a coloca em *Chlorostilbon*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos. Usó el nombre de Vieillot.",
+    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked. He used Vieillot's name.",
+    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos. Usou o nome de Vieillot."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Chlorostilbon splendidus",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Chlorostilbon splendidus",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Chlorostilbon splendidus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1918",
+   "tipo": "sinonimo",
+   "nombre": "Chlorostilbon aureoventris",
+   "carril": "Chlorostilbon lucidus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Barney Cory",
+   "decision": "1918",
+   "resumen": {
+    "es": "Cory usa otro nombre para esta ave: *Chlorostilbon aureoventris*.",
+    "en": "Cory uses another name for this bird: *Chlorostilbon aureoventris*.",
+    "pt": "Cory usa outro nome para esta ave: *Chlorostilbon aureoventris*."
+   },
+   "detalle": {
+    "es": "Es el nombre que da en su catálogo.",
+    "en": "It is the name given in his catalogue.",
+    "pt": "É o nome que dá em seu catálogo."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Chlorostilbon aureoventris",
+      "en": "Cory 1918, Catalogue of Birds of the Americas, part II, no. 1, entry Chlorostilbon aureoventris",
+      "pt": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, verbete Chlorostilbon aureoventris"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1321hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2006",
+   "tipo": "sinonimo",
+   "nombre": "Chlorostilbon lucidus",
+   "carril": "Chlorostilbon lucidus",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "José Fernando Pacheco & Bret Whitney",
+   "decision": {
+    "es": "2006. El SACC lo aprobó el 28 de octubre de 2011",
+    "en": "2006. SACC approved it on 28 October 2011",
+    "pt": "2006. O SACC o aprovou em 28 de outubro de 2011"
+   },
+   "entrada": {
+    "es": "Clements, septiembre de 2012",
+    "en": "Clements, September 2012",
+    "pt": "Clements, setembro de 2012"
+   },
+   "resumen": {
+    "es": "Se recupera el nombre de Shaw, *lucidus*, el más antiguo. Es el que tiene hoy.",
+    "en": "Shaw's name, *lucidus*, the oldest one, is restored. It is the one used today.",
+    "pt": "Recupera-se o nome de Shaw, *lucidus*, o mais antigo. É o que tem hoje."
+   },
+   "detalle": {
+    "es": "Es la propuesta 490 del SACC, que Clements cita. Algunos autores ya usaban *lucidus* antes, como Olrog en 1963.",
+    "en": "This is SACC proposal 490, which Clements cites. Some authors already used *lucidus* before, such as Olrog in 1963.",
+    "pt": "É a proposta 490 do SACC, que o Clements cita. Alguns autores já usavam *lucidus* antes, como Olrog em 1963."
+   },
+   "motivo": {
+    "es": "Pacheco y Whitney mostraron que *lucidus* es el nombre válido para esta ave.",
+    "en": "Pacheco and Whitney showed that *lucidus* is the valid name for this bird.",
+    "pt": "Pacheco e Whitney mostraram que *lucidus* é o nome válido para esta ave."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 490",
+      "en": "SACC, proposal 490",
+      "pt": "SACC, proposta 490"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop490.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista de propuestas con su resultado",
+      "en": "SACC, list of proposals with their outcome",
+      "pt": "SACC, lista de propostas com seu resultado"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de septiembre de 2012",
+      "en": "Clements, corrections of September 2012",
+      "pt": "Clements, correções de setembro de 2012"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/sep12overview/sept12/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 3, notas sobre Trochilidae",
+      "en": "SACC, baseline list, part 3, notes on Trochilidae",
+      "pt": "SACC, lista base, parte 3, notas sobre Trochilidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline03.htm",
+     "v": true
+    },
+    {
+     "t": "Pacheco & Whitney 2006",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

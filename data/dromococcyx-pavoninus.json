@@ -1,0 +1,68 @@
+{
+ "slug": "dromococcyx-pavoninus",
+ "nombre": "Dromococcyx pavoninus",
+ "comunes": {
+  "en": "Pavonine Cuckoo",
+  "es": "Cuclillo pavonino",
+  "es_AR": "Yasiyateré Chico",
+  "es_BO": "Cuco Pavonino",
+  "es_EC": "Cuco Pavonino",
+  "es_ES": "Cuclillo pavonino",
+  "es_MX": "Cuclillo pavonino",
+  "es_PE": "Cuco Pavonino",
+  "es_PY": "Yasiyateré chico",
+  "es_UY": "Yasiyateré Chico",
+  "es_VE": "Cuco Pavón",
+  "pt_BR": "peixe-frito-pavonino",
+  "pt_PT": "Peixe-frito-pavonino",
+  "fr": "Géocoucou pavonin",
+  "de": "Pfauenkuckuck"
+ },
+ "familia": "Cuculidae",
+ "imagen": "dromococcyx-pavoninus.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Dromococcyx pavoninus"
+ ],
+ "cambios": [
+  {
+   "anio": "1870",
+   "tipo": "original",
+   "nombre": "Dromococcyx pavoninus",
+   "carril": "Dromococcyx pavoninus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "August von Pelzeln",
+   "decision": "1870",
+   "resumen": {
+    "es": "Pelzeln le pone nombre científico. El ave venía de Brasil.",
+    "en": "Pelzeln gives it its scientific name. The bird came from Brazil.",
+    "pt": "Pelzeln lhe dá nome científico. A ave vinha do Brasil."
+   },
+   "detalle": {
+    "es": "Se publicó como *Dromococcyx pavoninus*. El lugar de origen es el que da AviList. El nombre no cambió desde entonces. Pelzeln publicó el nombre que Natterer había dejado en un catálogo manuscrito. La separa de *Dromococcyx phasianellus* por ser mucho más chica y no tener manchas en el cuello ni en el pecho.",
+    "en": "It was published as *Dromococcyx pavoninus*. The place of origin is the one given by AviList. The name has not changed since. Pelzeln published the name Natterer had left in a manuscript catalog. He separates it from *Dromococcyx phasianellus* because it is much smaller and has no spots on the neck or breast.",
+    "pt": "Foi publicado como *Dromococcyx pavoninus*. O lugar de origem é o dado pela AviList. O nome não mudou desde então. Pelzeln publicou o nome que Natterer havia deixado em um catálogo manuscrito. Separa-a de *Dromococcyx phasianellus* por ser muito menor e não ter manchas no pescoço nem no peito."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Pelzeln 1870, Zur Ornithologie Brasiliens, p. 270",
+     "u": "https://archive.org/details/zurornithologieb00pelz/page/n279/mode/1up",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

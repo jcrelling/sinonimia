@@ -1,0 +1,237 @@
+{
+ "slug": "pardirallus-sanguinolentus",
+ "nombre": "Pardirallus sanguinolentus",
+ "comunes": {
+  "en": "Plumbeous Rail",
+  "es": "Rascón gallineta",
+  "es_AR": "Gallineta Pico Pintado",
+  "es_BO": "Rascón Plomizo",
+  "es_CL": "Pidén común",
+  "es_EC": "Rascón Plomizo",
+  "es_ES": "Rascón gallineta",
+  "es_MX": "Rascón gallineta",
+  "es_PE": "Rascón Plomizo",
+  "es_PY": "Gallineta oscura",
+  "es_UY": "Gallineta Común",
+  "pt_BR": "saracura-do-banhado",
+  "pt_PT": "Saracura-dos-charcos",
+  "fr": "Râle à bec ensanglanté",
+  "de": "Grauralle"
+ },
+ "familia": "Rallidae",
+ "imagen": "pardirallus-sanguinolentus.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Pardirallus sanguinolentus"
+ ],
+ "cambios": [
+  {
+   "anio": "1838",
+   "tipo": "original",
+   "nombre": "Rallus sanguinolentus",
+   "carril": "Pardirallus sanguinolentus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "William Swainson",
+   "decision": "1838",
+   "resumen": {
+    "es": "Swainson le pone nombre científico. El ave venía de Brasil y Chile.",
+    "en": "Swainson gives it its scientific name. The bird came from Brazil and Chile.",
+    "pt": "Swainson lhe dá nome científico. A ave vinha do Brasil e Chile."
+   },
+   "detalle": {
+    "es": "Se publicó como *Rallus sanguinolentus*. El lugar de origen es el que da AviList. Es la fecha de AviList; la obra pudo salir a fines de 1837. Swainson la describe a partir del pico, verde con una mancha roja en la base, y dice que vive en Brasil y Chile.",
+    "en": "It was published as *Rallus sanguinolentus*. The place of origin is the one given by AviList. This is AviList's date; the work may have come out at the end of 1837. Swainson describes it starting with the bill, green with a red spot at the base, and says it lives in Brazil and Chile.",
+    "pt": "Foi publicado como *Rallus sanguinolentus*. O lugar de origem é o dado pela AviList. É a data da AviList; a obra pode ter saído no fim de 1837. Swainson a descreve a partir do bico, verde com uma mancha vermelha na base, e diz que vive no Brasil e no Chile."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Swainson 1838, Animals in Menageries: 335",
+     "u": "https://archive.org/details/animalsinmenager00swai/page/n346/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1894",
+   "tipo": "sinonimo",
+   "nombre": "Limnopardalus rytirhynchus",
+   "carril": "Pardirallus sanguinolentus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Richard Bowdler Sharpe",
+   "decision": "1894",
+   "resumen": {
+    "es": "Sharpe la llama *Limnopardalus rytirhynchus*. Usa un nombre de Vieillot, de 1819.",
+    "en": "Sharpe calls it *Limnopardalus rytirhynchus*. He uses a name of Vieillot's, from 1819.",
+    "pt": "Sharpe a chama de *Limnopardalus rytirhynchus*. Usa um nome de Vieillot, de 1819."
+   },
+   "detalle": {
+    "es": "Puede haber usos anteriores que no revisamos.",
+    "en": "There may be earlier uses that we have not checked.",
+    "pt": "Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no lo explica.",
+    "en": "The catalogue does not explain it.",
+    "pt": "O catálogo não o explica."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entrada Limnopardalus rytirhynchus",
+      "en": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entry Limnopardalus rytirhynchus",
+      "pt": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, verbete Limnopardalus rytirhynchus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds23brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1934",
+   "tipo": "genero",
+   "nombre": "Ortygonax rytirhynchos",
+   "carril": "Pardirallus sanguinolentus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1934",
+   "resumen": {
+    "es": "Peters la tiene en *Ortygonax*, con el nombre de Vieillot.",
+    "en": "Peters has it in *Ortygonax*, under Vieillot's name.",
+    "pt": "Peters a tem em *Ortygonax*, com o nome de Vieillot."
+   },
+   "detalle": {
+    "es": "Peters creía que la descripción de Vieillot alcanzaba para reconocer a esta especie. Lowe ya usaba *Ortygonax* en 1925.",
+    "en": "Peters thought that Vieillot's description was enough to recognise this species. Lowe already used *Ortygonax* in 1925.",
+    "pt": "Peters acreditava que a descrição de Vieillot bastava para reconhecer esta espécie. Lowe já usava *Ortygonax* em 1925."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No explica el género.",
+    "en": "He does not explain the genus.",
+    "pt": "Não explica o gênero."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1934, Check-list of Birds of the World, vol. 2, entrada Ortygonax rytirhynchos",
+      "en": "Peters 1934, Check-list of Birds of the World, vol. 2, entry Ortygonax rytirhynchos",
+      "pt": "Peters 1934, Check-list of Birds of the World, vol. 2, verbete Ortygonax rytirhynchos"
+     },
+     "u": "https://archive.org/details/checklistofbirds21934pete",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Rallus sanguinolentus sanguinolentus",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, entry Rallus sanguinolentus sanguinolentus",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, verbete Rallus sanguinolentus sanguinolentus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1942",
+   "tipo": "genero",
+   "nombre": "Rallus sanguinolentus",
+   "carril": "Pardirallus sanguinolentus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Hellmayr & Boardman Conover",
+   "decision": "1942",
+   "resumen": {
+    "es": "Hellmayr y Conover vuelven a *Rallus* y al nombre de Swainson.",
+    "en": "Hellmayr and Conover return to *Rallus* and to Swainson's name.",
+    "pt": "Hellmayr e Conover voltam a *Rallus* e ao nome de Swainson."
+   },
+   "detalle": {
+    "es": "Hellmayr ya la llamaba así en 1932.",
+    "en": "Hellmayr already used this name in 1932.",
+    "pt": "Hellmayr já a chamava assim em 1932."
+   },
+   "motivo": {
+    "es": "La descripción en que se basó Vieillot les parecía dudosa. El ejemplar de Swainson, en cambio, se conserva.",
+    "en": "They found the description Vieillot relied on doubtful. Swainson's specimen, by contrast, still exists.",
+    "pt": "A descrição em que Vieillot se baseou lhes parecia duvidosa. Já o exemplar de Swainson se conserva."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Rallus sanguinolentus sanguinolentus",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, entry Rallus sanguinolentus sanguinolentus",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, verbete Rallus sanguinolentus sanguinolentus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1973",
+   "tipo": "genero",
+   "nombre": "Pardirallus sanguinolentus",
+   "carril": "Pardirallus sanguinolentus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Storrs Olson",
+   "decision": "1973",
+   "resumen": {
+    "es": "Olson la devuelve a *Pardirallus*, el género que tiene hoy.",
+    "en": "Olson returns it to *Pardirallus*, its genus today.",
+    "pt": "Olson a devolve a *Pardirallus*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Lo cuenta el SACC. Zimmer ya la llamaba así en 1930. No revisamos cuándo entró en Clements.",
+    "en": "SACC reports this. Zimmer already used this name in 1930. We have not checked when it entered Clements.",
+    "pt": "O SACC conta isso. Zimmer já a chamava assim em 1930. Não verificamos quando entrou no Clements."
+   },
+   "motivo": {
+    "es": "Olson no encontró diferencias importantes de estructura con *maculatus*, la especie de *Pardirallus* de plumaje manchado.",
+    "en": "Olson found no important structural differences from *maculatus*, the *Pardirallus* species with variegated plumage.",
+    "pt": "Olson não encontrou diferenças importantes de estrutura em relação a *maculatus*, a espécie de *Pardirallus* de plumagem manchada."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, lista base, parte 4, notas sobre Rallidae",
+      "en": "SACC, baseline list, part 4, notes on Rallidae",
+      "pt": "SACC, lista base, parte 4, notas sobre Rallidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, entrada Rallus sanguinolentus",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, entry Rallus sanguinolentus",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, verbete Rallus sanguinolentus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Olson 1973, The Wilson Bulletin 85: 381-416",
+     "v": true,
+     "u": "https://archive.org/details/wilsonbulletin8519wils/page/n434/mode/1up"
+    }
+   ]
+  }
+ ]
+}

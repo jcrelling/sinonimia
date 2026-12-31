@@ -1,0 +1,219 @@
+{
+ "slug": "tachornis-squamata",
+ "nombre": "Tachornis squamata",
+ "comunes": {
+  "en": "Fork-tailed Palm Swift",
+  "es": "Vencejillo tijereta",
+  "es_AR": "Vencejo Tijereta",
+  "es_BO": "Vencejo Tijereta de Palmeras",
+  "es_EC": "Vencejo de Morete",
+  "es_ES": "Vencejillo tijereta",
+  "es_MX": "Vencejillo tijereta",
+  "es_PE": "Vencejo Tijereta de Palmeras",
+  "es_PY": "Vencejillo tijereta",
+  "es_UY": "Vencejo Tijereta",
+  "es_VE": "Vencejo Tijereta",
+  "pt_BR": "andorinhão-do-buriti",
+  "pt_PT": "Andorinhão-tesourinha",
+  "fr": "Martinet claudia",
+  "de": "Gabelschwanzsegler"
+ },
+ "familia": "Apodidae",
+ "imagen": "tachornis-squamata.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Tachornis squamata"
+ ],
+ "cambios": [
+  {
+   "anio": "1853",
+   "tipo": "original",
+   "nombre": "Cypselus squamatus",
+   "carril": "Tachornis squamata",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "John Cassin",
+   "decision": "1853",
+   "resumen": {
+    "es": "Cassin le pone nombre científico. El ave venía de la Guayana Británica.",
+    "en": "Cassin gives it its scientific name. The bird came from British Guiana.",
+    "pt": "Cassin lhe dá nome científico. A ave vinha da Guiana Britânica."
+   },
+   "detalle": {
+    "es": "Se publicó como *Cypselus squamatus*. El lugar de origen es el que da AviList. Cassin da las medidas y describe los colores.",
+    "en": "It was published as *Cypselus squamatus*. The place of origin is the one given by AviList. Cassin gives measurements and describes the colors.",
+    "pt": "Foi publicado como *Cypselus squamatus*. O lugar de origem é o dado pela AviList. Cassin dá as medidas e descreve as cores."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Cassin 1853, Proceedings of the Academy of Natural Sciences of Philadelphia 6: 369",
+     "u": "https://archive.org/details/proceedingsofaca06acaduoft/page/n460/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1869",
+   "tipo": "genero",
+   "nombre": "Tachornis squamatus",
+   "carril": "Tachornis squamata",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "George Robert Gray",
+   "decision": "1869",
+   "resumen": {
+    "es": "Gray la pone en *Tachornis*.",
+    "en": "Gray places it in *Tachornis*.",
+    "pt": "Gray a coloca em *Tachornis*."
+   },
+   "detalle": {
+    "es": "Hartert (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Claudia squamata",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Claudia squamata",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Claudia squamata"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1892",
+   "tipo": "genero",
+   "nombre": "Claudia squamata",
+   "carril": "Tachornis squamata",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Ernst Hartert",
+   "decision": "1892",
+   "resumen": {
+    "es": "Hartert la pone en *Claudia*.",
+    "en": "Hartert places it in *Claudia*.",
+    "pt": "Hartert a coloca em *Claudia*."
+   },
+   "detalle": {
+    "es": "En su catálogo figura como *Claudia squamata*. Puede haber usos anteriores que no revisamos.",
+    "en": "In his catalogue it appears as *Claudia squamata*. There may be earlier uses that we have not checked.",
+    "pt": "Em seu catálogo figura como *Claudia squamata*. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica el cambio.",
+    "en": "The catalogue does not explain the change.",
+    "pt": "O catálogo não explica a mudança."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Claudia squamata",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Claudia squamata",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Claudia squamata"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1918",
+   "tipo": "genero",
+   "nombre": "Reinarda squamata",
+   "carril": "Tachornis squamata",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Barney Cory",
+   "decision": "1918",
+   "resumen": {
+    "es": "Cory la pone en *Reinarda*.",
+    "en": "Cory places it in *Reinarda*.",
+    "pt": "Cory a coloca em *Reinarda*."
+   },
+   "detalle": {
+    "es": "En su catálogo figura como *Reinarda squamata*. Hartert había creado *Reinarda* en 1915.",
+    "en": "In his catalogue it appears as *Reinarda squamata*. Hartert had created *Reinarda* in 1915.",
+    "pt": "Em seu catálogo figura como *Reinarda squamata*. Hartert havia criado *Reinarda* em 1915."
+   },
+   "motivo": {
+    "es": "*Reinarda* reemplaza a *Claudia*, un nombre que ya estaba ocupado.",
+    "en": "*Reinarda* replaces *Claudia*, a name that was already taken.",
+    "pt": "*Reinarda* substitui *Claudia*, um nome que já estava ocupado."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Reinarda squamata",
+      "en": "Cory 1918, Catalogue of Birds of the Americas, part II, no. 1, entry Reinarda squamata",
+      "pt": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, verbete Reinarda squamata"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1321hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1956",
+   "tipo": "genero",
+   "nombre": "Tachornis squamata",
+   "carril": "Tachornis squamata",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "David Lack",
+   "decision": "1956",
+   "resumen": {
+    "es": "Lack une *Reinarda* con *Tachornis* y la especie vuelve a ese género, el que tiene hoy.",
+    "en": "Lack merges *Reinarda* into *Tachornis* and the species returns to that genus, its genus today.",
+    "pt": "Lack une *Reinarda* a *Tachornis* e a espécie volta a esse gênero, o que tem hoje."
+   },
+   "detalle": {
+    "es": "Lo cuenta el SACC, que cita también a Brooke (1970). No revisamos cuándo entró en Clements.",
+    "en": "SACC reports this and also cites Brooke (1970). We have not checked when it entered Clements.",
+    "pt": "O SACC conta isso e também cita Brooke (1970). Não verificamos quando entrou no Clements."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos esas obras.",
+    "en": "We have not opened those works.",
+    "pt": "Não abrimos essas obras."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, lista base, parte 3, notas sobre Apodidae",
+      "en": "SACC, baseline list, part 3, notes on Apodidae",
+      "pt": "SACC, lista base, parte 3, notas sobre Apodidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline03.htm",
+     "v": true
+    },
+    {
+     "t": "Lack 1956; Brooke 1970",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

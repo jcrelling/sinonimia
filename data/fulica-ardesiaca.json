@@ -1,0 +1,148 @@
+{
+ "slug": "fulica-ardesiaca",
+ "nombre": "Fulica ardesiaca",
+ "comunes": {
+  "en": "Andean Coot",
+  "es": "Focha andina",
+  "es_AR": "Gallareta Andina",
+  "es_BO": "Gallareta Andina (Choca)",
+  "es_CL": "Tagua andina",
+  "es_EC": "Focha Andina (Pizarrosa)",
+  "es_ES": "Focha andina",
+  "es_MX": "Focha andina",
+  "es_PE": "Gallareta Andina",
+  "es_PY": "Focha andina",
+  "es_UY": "Gallareta Andina",
+  "fr": "Foulque ardoisée",
+  "de": "Andenblässhuhn"
+ },
+ "familia": "Rallidae",
+ "imagen": "fulica-ardesiaca.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Fulica ardesiaca"
+ ],
+ "cambios": [
+  {
+   "anio": "1843",
+   "tipo": "original",
+   "nombre": "Fulica ardesiaca",
+   "carril": "Fulica ardesiaca",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Johann Jakob von Tschudi",
+   "decision": "1843",
+   "resumen": {
+    "es": "Tschudi le pone nombre científico. El ave venía de Perú.",
+    "en": "Tschudi gives it its scientific name. The bird came from Peru.",
+    "pt": "Tschudi lhe dá nome científico. A ave vinha do Peru."
+   },
+   "detalle": {
+    "es": "Se publicó como *Fulica ardesiaca*. El lugar de origen es el que da AviList. La descripción original es breve, en latín, y da las medidas.",
+    "en": "It was published as *Fulica ardesiaca*. The place of origin is the one given by AviList. The original description is short, in Latin, and gives measurements.",
+    "pt": "Foi publicado como *Fulica ardesiaca*. O lugar de origem é o dado pela AviList. A descrição original é breve, em latim, e dá as medidas."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Tschudi 1843, Archiv für Naturgeschichte 9: 389",
+     "u": "https://archive.org/details/archivfrnaturg43berl/page/n398/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1977",
+   "tipo": "lump",
+   "nombre": "Fulica americana",
+   "carril": "Fulica ardesiaca",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "S. Dillon Ripley",
+   "decision": "1977",
+   "hermanas": [
+    "Fulica americana"
+   ],
+   "resumen": {
+    "es": "Ripley la une con la focha americana, *Fulica americana*, como subespecie.",
+    "en": "Ripley merges it with the American Coot, *Fulica americana*, as a subspecies.",
+    "pt": "Ripley a une à carqueja *Fulica americana*, como subespécie."
+   },
+   "detalle": {
+    "es": "Lo cuenta el SACC. En 1964, Gill la había considerado solo una forma de color de esa especie.",
+    "en": "SACC reports this. In 1964, Gill had considered it only a colour form of that species.",
+    "pt": "O SACC conta isso. Em 1964, Gill a havia considerado apenas uma forma de cor dessa espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la obra de Ripley.",
+    "en": "We have not opened Ripley's work.",
+    "pt": "Não abrimos a obra de Ripley."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, lista base, parte 4, notas sobre Rallidae",
+      "en": "SACC, baseline list, part 4, notes on Rallidae",
+      "pt": "SACC, lista base, parte 4, notas sobre Rallidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1983",
+   "tipo": "revision",
+   "nombre": "Fulica ardesiaca",
+   "carril": "Fulica ardesiaca",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Jon Fjeldså",
+   "decision": "1983",
+   "resumen": {
+    "es": "Fjeldså apoya que se la siga contando como una especie propia, y así sigue hoy.",
+    "en": "Fjeldså supports keeping it as a species of its own, as it still is today.",
+    "pt": "Fjeldså apoia que se continue a contá-la como uma espécie própria, e assim segue hoje."
+   },
+   "detalle": {
+    "es": "El SACC cita sus trabajos de 1982 y 1983, y un estudio de ADN de 2014. No revisamos cuándo entró en Clements.",
+    "en": "SACC cites his papers of 1982 and 1983, and a DNA study of 2014. We have not checked when it entered Clements.",
+    "pt": "O SACC cita seus trabalhos de 1982 e 1983, e um estudo de DNA de 2014. Não verificamos quando entrou no Clements."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos esos trabajos.",
+    "en": "We have not opened those works.",
+    "pt": "Não abrimos esses trabalhos."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, lista base, parte 4, notas sobre Rallidae",
+      "en": "SACC, baseline list, part 4, notes on Rallidae",
+      "pt": "SACC, lista base, parte 4, notas sobre Rallidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+     "v": true
+    },
+    {
+     "t": "Fjeldså 1982, 1983",
+     "v": false
+    }
+   ]
+  }
+ ]
+}

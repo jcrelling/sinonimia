@@ -1,0 +1,256 @@
+{
+ "slug": "chionomesa-lactea",
+ "nombre": "Chionomesa lactea",
+ "comunes": {
+  "en": "Sapphire-spangled Emerald",
+  "es": "Amazilia zafirina",
+  "es_AR": "Picaflor Pecho Azul",
+  "es_BO": "Colibrí Pecho Zafiro",
+  "es_EC": "Amazilia Pechizafiro",
+  "es_ES": "Amazilia zafirina",
+  "es_MX": "Amazilia zafirina",
+  "es_PE": "Colibrí de Pecho Zafiro",
+  "es_PY": "Picaflor pecho azul",
+  "es_UY": "Picaflor Pecho Azul",
+  "es_VE": "Diamante Pechizafiro",
+  "pt_BR": "beija-flor-de-peito-azul",
+  "pt_PT": "Beija-flor-de-peito-azul",
+  "fr": "Ariane saphirine",
+  "de": "Saphiramazilie"
+ },
+ "familia": "Trochilidae",
+ "imagen": "chionomesa-lactea.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Chionomesa lactea"
+ ],
+ "cambios": [
+  {
+   "anio": "1832",
+   "tipo": "original",
+   "nombre": "Ornismya lactea",
+   "carril": "Chionomesa lactea",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "René Primevère Lesson",
+   "decision": "1832",
+   "resumen": {
+    "es": "Lesson le pone nombre científico.",
+    "en": "Lesson gives it its scientific name.",
+    "pt": "Lesson lhe dá nome científico."
+   },
+   "detalle": {
+    "es": "Se publicó como *Ornismya lactea*. AviList no da un lugar de origen seguro. Según Peters, reemplaza a *Ornismya sapphirina*, un nombre que Lesson había usado en 1829. Lesson la había tomado antes por la hembra de otro picaflor, «el zafiro»; acá la reconoce como especie distinta.",
+    "en": "It was published as *Ornismya lactea*. AviList gives no certain place of origin. According to Peters, it replaces *Ornismya sapphirina*, a name Lesson had used in 1829. Lesson had earlier taken it for the female of another hummingbird, “the sapphire”; here he recognizes it as a separate species.",
+    "pt": "Foi publicado como *Ornismya lactea*. A AviList não dá um lugar de origem seguro. Segundo Peters, substitui *Ornismya sapphirina*, um nome que Lesson havia usado em 1829. Lesson a havia tomado antes pela fêmea de outro beija-flor, “a safira”; aqui a reconhece como espécie distinta."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Peters 1945, Check-list of Birds of the World, vol. 5, entrada Amazilia lactea lactea",
+      "en": "Peters 1945, Check-list of Birds of the World, vol. 5, entry Amazilia lactea lactea",
+      "pt": "Peters 1945, Check-list of Birds of the World, vol. 5, verbete Amazilia lactea lactea"
+     },
+     "u": "https://archive.org/details/checklistofbirds51945pete",
+     "v": true
+    },
+    {
+     "t": "Lesson 1832, Histoire naturelle des colibris, p. 98",
+     "u": "https://archive.org/details/histoirenaturell00le/page/n167/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1850",
+   "tipo": "genero",
+   "nombre": "Hylocharis lactea",
+   "carril": "Chionomesa lactea",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1850",
+   "resumen": {
+    "es": "Bonaparte la pone en *Hylocharis*.",
+    "en": "Bonaparte places it in *Hylocharis*.",
+    "pt": "Bonaparte a coloca em *Hylocharis*."
+   },
+   "detalle": {
+    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Hylocharis lactea",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Hylocharis lactea",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Hylocharis lactea"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1918",
+   "tipo": "genero",
+   "nombre": "Agyrtrina lactea",
+   "carril": "Chionomesa lactea",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Barney Cory",
+   "decision": "1918",
+   "resumen": {
+    "es": "Cory la pone en *Agyrtrina*.",
+    "en": "Cory places it in *Agyrtrina*.",
+    "pt": "Cory a coloca em *Agyrtrina*."
+   },
+   "detalle": {
+    "es": "En su catálogo figura como *Agyrtrina lactea*. Puede haber usos anteriores que no revisamos.",
+    "en": "In his catalogue it appears as *Agyrtrina lactea*. There may be earlier uses that we have not checked.",
+    "pt": "Em seu catálogo figura como *Agyrtrina lactea*. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica el cambio.",
+    "en": "The catalogue does not explain the change.",
+    "pt": "O catálogo não explica a mudança."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Agyrtrina lactea",
+      "en": "Cory 1918, Catalogue of Birds of the Americas, part II, no. 1, entry Agyrtrina lactea",
+      "pt": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, verbete Agyrtrina lactea"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1321hell",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1945",
+   "tipo": "genero",
+   "nombre": "Amazilia lactea",
+   "carril": "Chionomesa lactea",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1945",
+   "resumen": {
+    "es": "Peters la pone en *Amazilia*.",
+    "en": "Peters places it in *Amazilia*.",
+    "pt": "Peters a coloca em *Amazilia*."
+   },
+   "detalle": {
+    "es": "En su catálogo figura como *Amazilia lactea*. Puede haber usos anteriores que no revisamos.",
+    "en": "In his catalogue it appears as *Amazilia lactea*. There may be earlier uses that we have not checked.",
+    "pt": "Em seu catálogo figura como *Amazilia lactea*. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no explica el cambio.",
+    "en": "The catalogue does not explain the change.",
+    "pt": "O catálogo não explica a mudança."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1945, Check-list of Birds of the World, vol. 5, entrada Amazilia lactea lactea",
+      "en": "Peters 1945, Check-list of Birds of the World, vol. 5, entry Amazilia lactea lactea",
+      "pt": "Peters 1945, Check-list of Birds of the World, vol. 5, verbete Amazilia lactea lactea"
+     },
+     "u": "https://archive.org/details/checklistofbirds51945pete",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2018",
+   "tipo": "genero",
+   "nombre": "Chionomesa lactea",
+   "carril": "Chionomesa lactea",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "SACC",
+   "decision": {
+    "es": "Propuesta de marzo de 2018. No encontramos la fecha de aprobación",
+    "en": "Proposal of March 2018. We did not find the approval date",
+    "pt": "Proposta de março de 2018. Não encontramos a data de aprovação"
+   },
+   "entrada": {
+    "es": "eBird/Clements v2021, agosto de 2021",
+    "en": "eBird/Clements v2021, August 2021",
+    "pt": "eBird/Clements v2021, agosto de 2021"
+   },
+   "resumen": {
+    "es": "El comité sudamericano la saca de *Amazilia* y la pasa a *Chionomesa*, el género que tiene hoy.",
+    "en": "The South American committee takes it out of *Amazilia* and moves it to *Chionomesa*, its genus today.",
+    "pt": "O comitê sul-americano a tira de *Amazilia* e a passa a *Chionomesa*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Es la propuesta 781 del SACC, sobre los géneros de este grupo de picaflores. Queda junto a *Chionomesa fimbriata*.",
+    "en": "This is SACC proposal 781, on the genera of this group of hummingbirds. It is placed with *Chionomesa fimbriata*.",
+    "pt": "É a proposta 781 do SACC, sobre os gêneros deste grupo de beija-flores. Fica junto a *Chionomesa fimbriata*."
+   },
+   "motivo": {
+    "es": "Según el ADN, esta especie y *fimbriata* no pueden quedar en *Amazilia*.",
+    "en": "According to DNA, this species and *fimbriata* cannot stay in *Amazilia*.",
+    "pt": "Segundo o DNA, esta espécie e *fimbriata* não podem ficar em *Amazilia*."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 781",
+      "en": "SACC, proposal 781",
+      "pt": "SACC, proposta 781"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop781.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista de propuestas con su resultado",
+      "en": "SACC, list of proposals with their outcome",
+      "pt": "SACC, lista de propostas com seu resultado"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+     "v": true
+    },
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, planilla de cambios de agosto de 2021",
+      "en": "Clements, spreadsheet of changes, August 2021",
+      "pt": "Clements, planilha de mudanças de agosto de 2021"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/august-2021/2021-citation-checklist-download/",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

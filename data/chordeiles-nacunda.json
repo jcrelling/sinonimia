@@ -1,0 +1,248 @@
+{
+ "slug": "chordeiles-nacunda",
+ "nombre": "Chordeiles nacunda",
+ "comunes": {
+  "en": "Nacunda Nighthawk",
+  "es": "Añapero ñacundá",
+  "es_AR": "Ñacundá",
+  "es_BO": "Atajacaminos Vientre Blanco",
+  "es_CL": "Ñacundá",
+  "es_EC": "Añapero Nacundá",
+  "es_ES": "Añapero ñacundá",
+  "es_MX": "Añapero ñacundá",
+  "es_PE": "Chotacabras de Vientre Blanco",
+  "es_PY": "Ñacundá",
+  "es_UY": "Ñacundá",
+  "es_VE": "Aguaitacamino Barriga Blanca",
+  "pt_BR": "corucão",
+  "pt_PT": "Corucão",
+  "fr": "Engoulevent nacunda",
+  "de": "Weißbauch-Nachtschwalbe"
+ },
+ "familia": "Caprimulgidae",
+ "imagen": "chordeiles-nacunda.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Chordeiles nacunda"
+ ],
+ "cambios": [
+  {
+   "anio": "1817",
+   "tipo": "original",
+   "nombre": "Caprimulgus nacunda",
+   "carril": "Chordeiles nacunda",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Louis Jean Pierre Vieillot",
+   "decision": "1817",
+   "resumen": {
+    "es": "Vieillot le pone nombre científico. El ave venía de Paraguay.",
+    "en": "Vieillot gives it its scientific name. The bird came from Paraguay.",
+    "pt": "Vieillot lhe dá nome científico. A ave vinha do Paraguai."
+   },
+   "detalle": {
+    "es": "Se publicó como *Caprimulgus nacunda*. El lugar de origen es el que da AviList. Vieillot cuenta que vive en campos abiertos, sobre todo húmedos, y que se la ve de a pares o en bandadas de más de cien.",
+    "en": "It was published as *Caprimulgus nacunda*. The place of origin is the one given by AviList. Vieillot reports that it lives in open country, especially where wet, and is seen in pairs or in flocks of more than a hundred.",
+    "pt": "Foi publicado como *Caprimulgus nacunda*. O lugar de origem é o dado pela AviList. Vieillot conta que vive em campos abertos, sobretudo úmidos, e que é vista em pares ou em bandos de mais de cem."
+   },
+   "motivo": {
+    "es": "Según Vieillot, *nacunda* es el nombre que le daban los nativos de Paraguay y quiere decir «boca muy grande».",
+    "en": "According to Vieillot, *nacunda* is the name the native people of Paraguay gave it and means “very large mouth”.",
+    "pt": "Segundo Vieillot, *nacunda* é o nome que lhe davam os nativos do Paraguai e quer dizer “boca muito grande”."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Vieillot 1817, Nouveau dictionnaire d'histoire naturelle, t. 10, p. 240",
+     "u": "https://archive.org/details/b33488022_0010/page/n257/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1823",
+   "tipo": "sinonimo",
+   "nombre": "Caprimulgus campestris",
+   "carril": "Chordeiles nacunda",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Hinrich Lichtenstein",
+   "decision": "1823",
+   "resumen": {
+    "es": "Lichtenstein usa otro nombre para esta ave: *Caprimulgus campestris*.",
+    "en": "Lichtenstein uses another name for this bird: *Caprimulgus campestris*.",
+    "pt": "Lichtenstein usa outro nome para esta ave: *Caprimulgus campestris*."
+   },
+   "detalle": {
+    "es": "Hartert (1892) lo pone entre los nombres de esta especie.",
+    "en": "Hartert (1892) places it among the names of this species.",
+    "pt": "Hartert (1892) o põe entre os nomes desta espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Podager nacunda",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Podager nacunda",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Podager nacunda"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1823",
+   "tipo": "sinonimo",
+   "nombre": "Caprimulgus diurnus",
+   "carril": "Chordeiles nacunda",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Coenraad Jacob Temminck",
+   "decision": "1823",
+   "resumen": {
+    "es": "Temminck usa otro nombre para esta ave: *Caprimulgus diurnus*.",
+    "en": "Temminck uses another name for this bird: *Caprimulgus diurnus*.",
+    "pt": "Temminck usa outro nome para esta ave: *Caprimulgus diurnus*."
+   },
+   "detalle": {
+    "es": "Hartert (1892) lo pone entre los nombres de esta especie.",
+    "en": "Hartert (1892) places it among the names of this species.",
+    "pt": "Hartert (1892) o põe entre os nomes desta espécie."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Podager nacunda",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Podager nacunda",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Podager nacunda"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1848",
+   "tipo": "genero",
+   "nombre": "Podager nacunda",
+   "carril": "Chordeiles nacunda",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Jean Louis Cabanis",
+   "decision": "1848",
+   "resumen": {
+    "es": "Cabanis la pone en *Podager*.",
+    "en": "Cabanis places it in *Podager*.",
+    "pt": "Cabanis a coloca em *Podager*."
+   },
+   "detalle": {
+    "es": "Hartert (1892) registra este uso. Puede haber usos anteriores que no revisamos. Wagler había creado *Podager* en 1832 para esta ave.",
+    "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked. Wagler had created *Podager* in 1832 for this bird.",
+    "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos. Wagler havia criado *Podager* em 1832 para esta ave."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Podager nacunda",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Podager nacunda",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Podager nacunda"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2011",
+   "tipo": "genero",
+   "nombre": "Chordeiles nacunda",
+   "carril": "Chordeiles nacunda",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "SACC",
+   "decision": {
+    "es": "3 de marzo de 2011",
+    "en": "3 March 2011",
+    "pt": "3 de março de 2011"
+   },
+   "resumen": {
+    "es": "El comité sudamericano la pasa a *Chordeiles*, con los demás añaperos. Es el género que tiene hoy.",
+    "en": "The South American committee moves it to *Chordeiles*, with the other nighthawks. It is the genus it has today.",
+    "pt": "O comitê sul-americano a passa a *Chordeiles*, com os demais bacuraus do grupo. É o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Es la propuesta 467. Años después, la 674 pidió recuperar *Podager* y no fue aprobada. Clements ya usaba este nombre en septiembre de 2012.",
+    "en": "This is proposal 467. Years later, proposal 674 asked to restore *Podager* and did not pass. Clements was already using this name in September 2012.",
+    "pt": "É a proposta 467. Anos depois, a 674 pediu recuperar *Podager* e não foi aprovada. O Clements já usava este nome em setembro de 2012."
+   },
+   "motivo": {
+    "es": "El ADN la ubica dentro de *Chordeiles*, como la pariente más cercana del añapero chico (*Chordeiles pusillus*).",
+    "en": "DNA places it inside *Chordeiles*, as the closest relative of the Least Nighthawk (*Chordeiles pusillus*).",
+    "pt": "O DNA a situa dentro de *Chordeiles*, como a parente mais próxima do bacurauzinho (*Chordeiles pusillus*)."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 467",
+      "en": "SACC, proposal 467",
+      "pt": "SACC, proposta 467"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop467.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista de propuestas con su resultado",
+      "en": "SACC, list of proposals with their outcome",
+      "pt": "SACC, lista de propostas com seu resultado"
+     },
+     "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre Caprimulgidae",
+      "en": "SACC, baseline list, part 2, notes on Caprimulgidae",
+      "pt": "SACC, lista base, parte 2, notas sobre Caprimulgidae"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements, correcciones de septiembre de 2012",
+      "en": "Clements, corrections of September 2012",
+      "pt": "Clements, correções de setembro de 2012"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/sep12overview/sept12/",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

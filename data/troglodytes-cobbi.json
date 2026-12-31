@@ -1,196 +1,423 @@
 {
-"slug":"troglodytes-cobbi",
-"nombre":"Troglodytes cobbi",
-"comunes":{
- "en":"Cobb's Wren",
- "es":"Chochín malvinero",
- "es_AR":"Ratona Malvinera",
- "es_BO":"Ratona Malvinera",
- "es_EC":"Ratona Malvinera",
- "es_ES":"Chochín malvinero",
- "es_MX":"Chochín malvinero",
- "es_PY":"Chochín malvinero",
- "es_UY":"Ratona Malvinera",
- "fr":"Troglodyte de Cobb",
- "de":"Falklandzaunkönig"},
-"familia":"Troglodytidae",
-"imagen":"troglodytes-cobbi.webp",
-"aprobada":true,
-"vigencia":"v2026",
-"carriles":["T. cobbi", "T. musculus", "T. aedon"],
-"cambios":[
-{"anio":"1909",
-"tipo":"original",
-"nombre":"Troglodytes cobbi",
-"carril":"T. cobbi",
-"estado": "respaldo",
-"evidencia": "original",
-"autoridad":"Charles Chubb",
-"decision":"1909",
-"resumen":{
- "es":"Chubb la describe con material de las islas Malvinas. Es el mismo nombre que usa hoy.",
- "en":"Chubb describes it from material from the Falkland Islands (Malvinas). It is the same name used today.",
- "pt":"Chubb a descreve com material das ilhas Malvinas. É o mesmo nome usado hoje."},
-"detalle":{
- "es":"Lleva el nombre de Arthur F. Cobb, que la había encontrado en las islas. La descripción se publicó en el boletín del Club de Ornitólogos Británicos.",
- "en":"It is named after Arthur F. Cobb, who had found it on the islands. The description was published in the bulletin of the British Ornithologists' Club.",
- "pt":"Leva o nome de Arthur F. Cobb, que a havia encontrado nas ilhas. A descrição foi publicada no boletim do Clube de Ornitólogos Britânicos."},
-"motivo":{
- "es":"La comparó con *Troglodytes hornensis*: se parece, pero es mucho más grande y tiene el pico más largo.",
- "en":"He compared it with *Troglodytes hornensis*: similar, but much larger and with a longer bill.",
- "pt":"Comparou-a com *Troglodytes hornensis*: parecida, mas muito maior e com o bico mais longo."},
-"docs":[{"t": "Chubb 1909, Bull. Brit. Orn. Club 25: 15–16", "u": "https://www.biodiversitylibrary.org/page/38916129", "v": true}, {"t": {"es": "AviList v2026: datos de la descripción original", "en": "AviList v2026: original description data", "pt": "AviList v2026: dados da descrição original"}, "u": "https://doi.org/10.2173/avilist.v2026", "v": true}]},
-{"anio":"1921",
-"tipo":"lump",
-"nombre":"Troglodytes musculus",
-"carril":"T. musculus",
-"estado": "respaldo",
-"evidencia": "posteriores",
-"autoridad":"Charles E. Hellmayr",
-"decision":"1921",
-"hermanas":["Troglodytes cobbi"],
-"resumen":{
- "es":"Hellmayr la trata como una forma de la ratona del sur.",
- "en":"Hellmayr treats it as a form of the southern wren.",
- "pt":"Hellmayr a trata como uma forma da corruíra do sul."},
-"detalle":{
- "es":"Pasó a ser la subespecie *Troglodytes musculus cobbi*. Ese mismo año figuró igual en la lista de aves de las islas publicada en *El Hornero*, la revista argentina de ornitología.",
- "en":"It became the subspecies *Troglodytes musculus cobbi*. That same year it appeared the same way in the list of birds of the islands published in *El Hornero*, the Argentine ornithology journal.",
- "pt":"Passou a ser a subespécie *Troglodytes musculus cobbi*. No mesmo ano apareceu assim na lista de aves das ilhas publicada em *El Hornero*, a revista argentina de ornitologia."},
-"motivo":{
- "es":"Según la propuesta 526 del SACC, al parecer la consideró una variante geográfica a partir de la descripción de Chubb. No había examinado ejemplares de las islas.",
- "en":"According to SACC proposal 526, he apparently considered it a geographic variant based on Chubb's description. He had not examined specimens from the islands.",
- "pt":"Segundo a proposta 526 do SACC, ao que parece considerou-a uma variante geográfica a partir da descrição de Chubb. Não havia examinado exemplares das ilhas."},
-"docs":[{"t": {"es": "SACC, propuesta 526, con la historia de esta ave", "en": "SACC, proposal 526, with the history of this bird", "pt": "SACC, proposta 526, com a história desta ave"}, "u": "https://www.museum.lsu.edu/~Remsen/SACCprop526.htm", "v": true}, {"t": {"es": "Hellmayr 1934, Catalogue of Birds of the Americas, parte 7, pp. 242–243", "en": "Hellmayr 1934, Catalogue of Birds of the Americas, part 7, pp. 242–243", "pt": "Hellmayr 1934, Catalogue of Birds of the Americas, parte 7, pp. 242–243"}, "u": "https://archive.org/stream/catalogueofbirds137hell/catalogueofbirds137hell_djvu.txt", "v": true}, {"t": "Hellmayr 1921, Novitates Zoologicae 28: 276", "v": false}]},
-{"anio":"1924",
-"tipo":"split",
-"nombre":"Troglodytes cobbi",
-"carril":"T. cobbi",
-"estado": "respaldo",
-"evidencia": "original",
-"autoridad":{
- "es":"Frank Chapman y Ludlow Griscom",
- "en":"Frank Chapman and Ludlow Griscom",
- "pt":"Frank Chapman e Ludlow Griscom"},
-"decision":"1924",
-"hermanas":["Troglodytes musculus"],
-"resumen":{
- "es":"Una revisión de las ratonas americanas vuelve a tratarla como especie.",
- "en":"A revision of the American house wrens treats it as a species again.",
- "pt":"Uma revisão das corruíras americanas volta a tratá-la como espécie."},
-"detalle":{
- "es":"Examinaron nueve ejemplares de dos islas del archipiélago, Sea Lion y Kidney.",
- "en":"They examined nine specimens from two islands of the archipelago, Sea Lion and Kidney.",
- "pt":"Examinaram nove exemplares de duas ilhas do arquipélago, Sea Lion e Kidney."},
-"motivo":{
- "es":"Se basaron en su gran tamaño, su aislamiento en las islas y su color: es casi tan oscura por debajo como por arriba, a diferencia de las demás ratonas.",
- "en":"They relied on its large size, its isolation on the islands and its color: unlike other house wrens, its upperparts and underparts are nearly the same dark tone.",
- "pt":"Basearam-se em seu grande tamanho, seu isolamento nas ilhas e sua cor: é quase tão escura por baixo quanto por cima, ao contrário das demais corruíras."},
-"docs":[{"t": {"es": "Chapman y Griscom 1924, Bull. Amer. Mus. Nat. Hist. 50: 279–304", "en": "Chapman and Griscom 1924, Bull. Amer. Mus. Nat. Hist. 50: 279–304", "pt": "Chapman e Griscom 1924, Bull. Amer. Mus. Nat. Hist. 50: 279–304"}, "u": "https://archive.org/details/bulletin-american-museum-natural-history-50-279-304", "v": true}]},
-{"anio":"1934",
-"tipo":"lump",
-"nombre":"Troglodytes musculus",
-"carril":"T. musculus",
-"estado": "respaldo",
-"evidencia": "original",
-"autoridad":"Charles E. Hellmayr",
-"decision":"1934",
-"hermanas":["Troglodytes cobbi"],
-"resumen":{
- "es":"Hellmayr la devuelve a la ratona del sur en su catálogo de las aves de América.",
- "en":"Hellmayr returns it to the southern wren in his catalogue of the birds of the Americas.",
- "pt":"Hellmayr a devolve à corruíra do sul em seu catálogo das aves da América."},
-"detalle":{
- "es":"Esta vez había examinado diez ejemplares. Según la propuesta 526 del SACC, no comentó las conclusiones de Chapman y Griscom, y ese mismo año Chapman insistió en que era una especie distinta.",
- "en":"This time he had examined ten specimens. According to SACC proposal 526, he did not discuss Chapman and Griscom's conclusions, and that same year Chapman insisted that it was a distinct species.",
- "pt":"Desta vez havia examinado dez exemplares. Segundo a proposta 526 do SACC, não comentou as conclusões de Chapman e Griscom, e no mesmo ano Chapman insistiu que era uma espécie distinta."},
-"motivo":{
- "es":"La vio más cercana en color a *bonariae*, la subespecie rioplatense, aunque reconoció que era mucho más grande y de pico más fuerte. No explicó por qué la mantuvo como subespecie.",
- "en":"He saw it as closest in color to *bonariae*, the Río de la Plata subspecies, although he acknowledged that it was much larger and had a stronger bill. He did not explain why he kept it as a subspecies.",
- "pt":"Considerou-a mais próxima em cor de *bonariae*, a subespécie do Rio da Prata, embora reconhecesse que era muito maior e de bico mais forte. Não explicou por que a manteve como subespécie."},
-"docs":[{"t": {"es": "Hellmayr 1934, Catalogue of Birds of the Americas, parte 7, pp. 242–243", "en": "Hellmayr 1934, Catalogue of Birds of the Americas, part 7, pp. 242–243", "pt": "Hellmayr 1934, Catalogue of Birds of the Americas, parte 7, pp. 242–243"}, "u": "https://archive.org/stream/catalogueofbirds137hell/catalogueofbirds137hell_djvu.txt", "v": true}, {"t": {"es": "SACC, propuesta 526, con la historia de esta ave", "en": "SACC, proposal 526, with the history of this bird", "pt": "SACC, proposta 526, com a história desta ave"}, "u": "https://www.museum.lsu.edu/~Remsen/SACCprop526.htm", "v": true}]},
-{"anio":"1957",
-"tipo":"lump",
-"nombre":"Troglodytes aedon",
-"carril":"T. aedon",
-"estado": "respaldo",
-"evidencia": "original",
-"autoridad":"Raymond A. Paynter Jr.",
-"decision":{
- "es":"29 de marzo de 1957",
- "en":"March 29, 1957",
- "pt":"29 de março de 1957"},
-"hermanas":["Troglodytes musculus", "Troglodytes brunneicollis"],
-"resumen":{
- "es":"Las ratonas del sur, las de las islas y las del norte pasan a ser una sola especie.",
- "en":"The southern, island and northern wrens become a single species.",
- "pt":"As corruíras do sul, as das ilhas e as do norte passam a ser uma só espécie."},
-"detalle":{
- "es":"Paynter pasó a *Troglodytes aedon* todo el grupo de *musculus*, sin nombrar a esta ratona. En 1960 la incluyó como subespecie en la *Check-list of Birds of the World*. En eBird figuró así hasta la actualización de 2013.",
- "en":"Paynter moved the whole *musculus* group into *Troglodytes aedon*, without naming this wren. In 1960 he listed it as a subspecies in the *Check-list of Birds of the World*. eBird listed it this way until the 2013 update.",
- "pt":"Paynter passou para *Troglodytes aedon* todo o grupo de *musculus*, sem citar esta corruíra. Em 1960, incluiu-a como subespécie na *Check-list of Birds of the World*. No eBird constou assim até a atualização de 2013."},
-"motivo":{
- "es":"Paynter no encontró ningún rasgo, solo ni combinado con otros, que separara siempre a *aedon* de *musculus*. También razonó que, si *brunneicollis*, en general más distinta, se cruzaba con *aedon*, había buenos motivos para incluir a *musculus*. Admitió que el caso no estaba demostrado y no analizó por separado a esta ratona.",
- "en":"Paynter found no trait, alone or combined with others, that always separated *aedon* from *musculus*. He also reasoned that, if *brunneicollis*, generally more distinct, interbred with *aedon*, there were good grounds to include *musculus*. He admitted that the case was not proven, and he did not analyze this wren separately.",
- "pt":"Paynter não encontrou nenhum traço, sozinho ou combinado com outros, que sempre separasse *aedon* de *musculus*. Também raciocinou que, se *brunneicollis*, em geral mais distinta, cruzava com *aedon*, havia bons motivos para incluir *musculus*. Admitiu que o caso não estava demonstrado e não analisou esta corruíra separadamente."},
-"docs":[{"t": "Paynter 1957, Breviora 71: 1–15", "u": "https://archive.org/stream/biostor-4439/biostor-4439_djvu.txt", "v": true}, {"t": "Check-list of Birds of the World, vol. 9 (1960), p. 427", "u": "https://www.biodiversitylibrary.org/page/14481102", "v": true}]},
-{"anio":"2001",
-"tipo":"split",
-"nombre":"Troglodytes cobbi",
-"carril":"T. cobbi",
-"paralelo":true,
-"estado": "respaldo",
-"evidencia": "posteriores",
-"autoridad":{
- "es":"David Brewer; Juan Mazar Barnett y Mark Pearman",
- "en":"David Brewer; Juan Mazar Barnett and Mark Pearman",
- "pt":"David Brewer; Juan Mazar Barnett e Mark Pearman"},
-"decision":"2001",
-"entrada":{
- "es":"No entró: eBird/Clements la mantuvo en *T. aedon* hasta 2013",
- "en":"Not adopted: eBird/Clements kept it in *T. aedon* until 2013",
- "pt":"Não entrou: o eBird/Clements a manteve em *T. aedon* até 2013"},
-"resumen":{
- "es":"Un libro sobre las ratonas del mundo y una lista de las aves argentinas la tratan como especie.",
- "en":"A book on the wrens of the world and a checklist of Argentine birds treat it as a species.",
- "pt":"Um livro sobre as corruíras do mundo e uma lista das aves argentinas a tratam como espécie."},
-"detalle":{
- "es":"Después hicieron lo mismo Jaramillo (2003) y Kroodsma y Brewer (2005). Los dos nombres convivieron hasta 2013.",
- "en":"Jaramillo (2003) and Kroodsma and Brewer (2005) later did the same. The two names coexisted until 2013.",
- "pt":"Depois fizeram o mesmo Jaramillo (2003) e Kroodsma e Brewer (2005). Os dois nomes conviveram até 2013."},
-"motivo":{
- "es":"Según la propuesta 526 del SACC, lo que llevó a tratarla así fue la síntesis de Woods (1993) sobre su aspecto, distribución y ecología. Woods es también uno de los autores de esa propuesta.",
- "en":"According to SACC proposal 526, what led to this treatment was the synthesis by Woods (1993) of its appearance, distribution and ecology. Woods is also one of the authors of that proposal.",
- "pt":"Segundo a proposta 526 do SACC, o que levou a tratá-la assim foi a síntese de Woods (1993) sobre sua aparência, distribuição e ecologia. Woods é também um dos autores dessa proposta."},
-"docs":[{"t": {"es": "SACC, propuesta 526, con la historia de esta ave", "en": "SACC, proposal 526, with the history of this bird", "pt": "SACC, proposta 526, com a história desta ave"}, "u": "https://www.museum.lsu.edu/~Remsen/SACCprop526.htm", "v": true}, {"t": {"es": "SACC, lista base, parte 9: nota sobre Troglodytes aedon", "en": "SACC, baseline list, part 9: note on Troglodytes aedon", "pt": "SACC, lista base, parte 9: nota sobre Troglodytes aedon"}, "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline09.htm", "v": true}, {"t": {"es": "Woods 1993, sobre Troglodytes (aedon) cobbi", "en": "Woods 1993, on Troglodytes (aedon) cobbi", "pt": "Woods 1993, sobre Troglodytes (aedon) cobbi"}, "v": false}]},
-{"anio":"2012",
-"tipo":"split",
-"nombre":"Troglodytes cobbi",
-"carril":"T. cobbi",
-"estado": "respaldo",
-"evidencia": "original",
-"autoridad":"SACC",
-"decision":{
- "es":"19 de noviembre de 2012",
- "en":"November 19, 2012",
- "pt":"19 de novembro de 2012"},
-"entrada":{
- "es":"Clements, agosto de 2013. eBird, 15 de octubre de 2013",
- "en":"Clements, August 2013. eBird, October 15, 2013",
- "pt":"Clements, agosto de 2013. eBird, 15 de outubro de 2013"},
-"hermanas":["Troglodytes aedon"],
-"resumen":{
- "es":"Se separa de *Troglodytes aedon* y recupera su nombre de 1909.",
- "en":"It is split from *Troglodytes aedon* and regains its name from 1909.",
- "pt":"Separa-se de *Troglodytes aedon* e recupera seu nome de 1909."},
-"detalle":{
- "es":"El SACC había rechazado la misma separación en agosto de 2009: varios miembros pidieron esperar a que se publicaran datos de ADN y de canto. Clements la separó en agosto de 2013 y citó la decisión del SACC. AviList la reconoce como especie.",
- "en":"The SACC had declined the same split in August 2009: several members asked to wait until DNA and song data were published. Clements split it in August 2013, citing the SACC decision. AviList recognizes it as a species.",
- "pt":"O SACC havia rejeitado a mesma separação em agosto de 2009: vários membros pediram esperar a publicação de dados de DNA e de canto. A Clements a separou em agosto de 2013 e citou a decisão do SACC. A AviList a reconhece como espécie."},
-"motivo":{
- "es":"La propuesta aprobada reunió diferencias genéticas, según Campagna et al. (2012), y de canto, tamaño, plumaje y ambiente: vive entre pastos altos y costas de piedras, y evita las casas.",
- "en":"The approved proposal gathered genetic differences, according to Campagna et al. (2012), and differences in song, size, plumage and habitat: it lives among tall grasses and boulder beaches, and avoids houses.",
- "pt":"A proposta aprovada reuniu diferenças genéticas, segundo Campagna et al. (2012), e de canto, tamanho, plumagem e ambiente: vive entre capins altos e praias de pedras, e evita as casas."},
-"docs":[{"t": {"es": "SACC, propuesta 526, con la historia de esta ave", "en": "SACC, proposal 526, with the history of this bird", "pt": "SACC, proposta 526, com a história desta ave"}, "u": "https://www.museum.lsu.edu/~Remsen/SACCprop526.htm", "v": true}, {"t": {"es": "SACC, propuesta 391", "en": "SACC, proposal 391", "pt": "SACC, proposta 391"}, "u": "https://www.museum.lsu.edu/~Remsen/SACCprop391.htm", "v": true}, {"t": {"es": "SACC: cambios recientes, con las fechas de las propuestas 526 y 391", "en": "SACC: recent changes, with the dates of proposals 526 and 391", "pt": "SACC: mudanças recentes, com as datas das propostas 526 e 391"}, "u": "https://www.museum.lsu.edu/~Remsen/SACCRecentChanges.htm", "v": true}, {"t": {"es": "Clements: correcciones de agosto de 2013", "en": "Clements: corrections of August 2013", "pt": "Clements: correções de agosto de 2013"}, "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/overview-august-2013/updates-and-corrections-august-2013/", "v": true}, {"t": {"es": "eBird: actualización taxonómica 2013", "en": "eBird: 2013 taxonomy update", "pt": "eBird: atualização taxonômica 2013"}, "u": "https://ebird.org/news/taxonomy-update-for-2013", "v": true}, {"t": {"es": "Campagna et al. 2012, Biol. J. Linn. Soc. 106: 865–879 (resumen)", "en": "Campagna et al. 2012, Biol. J. Linn. Soc. 106: 865–879 (abstract)", "pt": "Campagna et al. 2012, Biol. J. Linn. Soc. 106: 865–879 (resumo)"}, "u": "https://research-portal.st-andrews.ac.uk/en/publications/divergence-between-passerine-populations-from-the-malvinas-falkla/", "v": true}, {"t": {"es": "AviList v2026: ficha de la especie", "en": "AviList v2026: species entry", "pt": "AviList v2026: ficha da espécie"}, "u": "https://doi.org/10.2173/avilist.v2026", "v": true}]}
-]
+ "slug": "troglodytes-cobbi",
+ "nombre": "Troglodytes cobbi",
+ "comunes": {
+  "en": "Cobb's Wren",
+  "es": "Chochín malvinero",
+  "es_AR": "Ratona Malvinera",
+  "es_BO": "Ratona Malvinera",
+  "es_EC": "Ratona Malvinera",
+  "es_ES": "Chochín malvinero",
+  "es_MX": "Chochín malvinero",
+  "es_PY": "Chochín malvinero",
+  "es_UY": "Ratona Malvinera",
+  "fr": "Troglodyte de Cobb",
+  "de": "Falklandzaunkönig"
+ },
+ "familia": "Troglodytidae",
+ "imagen": "troglodytes-cobbi.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "T. cobbi",
+  "T. musculus",
+  "T. aedon"
+ ],
+ "cambios": [
+  {
+   "anio": "1909",
+   "tipo": "original",
+   "nombre": "Troglodytes cobbi",
+   "carril": "T. cobbi",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Chubb",
+   "decision": "1909",
+   "resumen": {
+    "es": "Chubb la describe con material de las islas Malvinas. Es el mismo nombre que usa hoy.",
+    "en": "Chubb describes it from material from the Falkland Islands (Malvinas). It is the same name used today.",
+    "pt": "Chubb a descreve com material das ilhas Malvinas. É o mesmo nome usado hoje."
+   },
+   "detalle": {
+    "es": "Lleva el nombre de Arthur F. Cobb, que la había encontrado en las islas. La descripción se publicó en el boletín del Club de Ornitólogos Británicos.",
+    "en": "It is named after Arthur F. Cobb, who had found it on the islands. The description was published in the bulletin of the British Ornithologists' Club.",
+    "pt": "Leva o nome de Arthur F. Cobb, que a havia encontrado nas ilhas. A descrição foi publicada no boletim do Clube de Ornitólogos Britânicos."
+   },
+   "motivo": {
+    "es": "La comparó con *Troglodytes hornensis*: se parece, pero es mucho más grande y tiene el pico más largo.",
+    "en": "He compared it with *Troglodytes hornensis*: similar, but much larger and with a longer bill.",
+    "pt": "Comparou-a com *Troglodytes hornensis*: parecida, mas muito maior e com o bico mais longo."
+   },
+   "docs": [
+    {
+     "t": "Chubb 1909, Bull. Brit. Orn. Club 25: 15–16",
+     "u": "https://www.biodiversitylibrary.org/page/38916129",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026: datos de la descripción original",
+      "en": "AviList v2026: original description data",
+      "pt": "AviList v2026: dados da descrição original"
+     },
+     "u": "https://doi.org/10.2173/avilist.v2026",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1921",
+   "tipo": "lump",
+   "nombre": "Troglodytes musculus",
+   "carril": "T. musculus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles E. Hellmayr",
+   "decision": "1921",
+   "hermanas": [
+    "Troglodytes cobbi"
+   ],
+   "resumen": {
+    "es": "Hellmayr la trata como una forma de la ratona del sur.",
+    "en": "Hellmayr treats it as a form of the southern wren.",
+    "pt": "Hellmayr a trata como uma forma da corruíra do sul."
+   },
+   "detalle": {
+    "es": "Pasó a ser la subespecie *Troglodytes musculus cobbi*. Ese mismo año figuró igual en la lista de aves de las islas publicada en *El Hornero*, la revista argentina de ornitología.",
+    "en": "It became the subspecies *Troglodytes musculus cobbi*. That same year it appeared the same way in the list of birds of the islands published in *El Hornero*, the Argentine ornithology journal.",
+    "pt": "Passou a ser a subespécie *Troglodytes musculus cobbi*. No mesmo ano apareceu assim na lista de aves das ilhas publicada em *El Hornero*, a revista argentina de ornitologia."
+   },
+   "motivo": {
+    "es": "Según la propuesta 526 del SACC, al parecer la consideró una variante geográfica a partir de la descripción de Chubb. No había examinado ejemplares de las islas.",
+    "en": "According to SACC proposal 526, he apparently considered it a geographic variant based on Chubb's description. He had not examined specimens from the islands.",
+    "pt": "Segundo a proposta 526 do SACC, ao que parece considerou-a uma variante geográfica a partir da descrição de Chubb. Não havia examinado exemplares das ilhas."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 526, con la historia de esta ave",
+      "en": "SACC, proposal 526, with the history of this bird",
+      "pt": "SACC, proposta 526, com a história desta ave"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop526.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr 1934, Catalogue of Birds of the Americas, parte 7, pp. 242–243",
+      "en": "Hellmayr 1934, Catalogue of Birds of the Americas, part 7, pp. 242–243",
+      "pt": "Hellmayr 1934, Catalogue of Birds of the Americas, parte 7, pp. 242–243"
+     },
+     "u": "https://archive.org/stream/catalogueofbirds137hell/catalogueofbirds137hell_djvu.txt",
+     "v": true
+    },
+    {
+     "t": "Hellmayr 1921, Novitates Zoologicae 28: 276",
+     "v": true,
+     "u": "https://archive.org/details/novitateszoologi28lond/page/n313/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "1924",
+   "tipo": "split",
+   "nombre": "Troglodytes cobbi",
+   "carril": "T. cobbi",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "Frank Chapman y Ludlow Griscom",
+    "en": "Frank Chapman and Ludlow Griscom",
+    "pt": "Frank Chapman e Ludlow Griscom"
+   },
+   "decision": "1924",
+   "hermanas": [
+    "Troglodytes musculus"
+   ],
+   "resumen": {
+    "es": "Una revisión de las ratonas americanas vuelve a tratarla como especie.",
+    "en": "A revision of the American house wrens treats it as a species again.",
+    "pt": "Uma revisão das corruíras americanas volta a tratá-la como espécie."
+   },
+   "detalle": {
+    "es": "Examinaron nueve ejemplares de dos islas del archipiélago, Sea Lion y Kidney.",
+    "en": "They examined nine specimens from two islands of the archipelago, Sea Lion and Kidney.",
+    "pt": "Examinaram nove exemplares de duas ilhas do arquipélago, Sea Lion e Kidney."
+   },
+   "motivo": {
+    "es": "Se basaron en su gran tamaño, su aislamiento en las islas y su color: es casi tan oscura por debajo como por arriba, a diferencia de las demás ratonas.",
+    "en": "They relied on its large size, its isolation on the islands and its color: unlike other house wrens, its upperparts and underparts are nearly the same dark tone.",
+    "pt": "Basearam-se em seu grande tamanho, seu isolamento nas ilhas e sua cor: é quase tão escura por baixo quanto por cima, ao contrário das demais corruíras."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Chapman y Griscom 1924, Bull. Amer. Mus. Nat. Hist. 50: 279–304",
+      "en": "Chapman and Griscom 1924, Bull. Amer. Mus. Nat. Hist. 50: 279–304",
+      "pt": "Chapman e Griscom 1924, Bull. Amer. Mus. Nat. Hist. 50: 279–304"
+     },
+     "u": "https://archive.org/details/bulletin-american-museum-natural-history-50-279-304",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1934",
+   "tipo": "lump",
+   "nombre": "Troglodytes musculus",
+   "carril": "T. musculus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles E. Hellmayr",
+   "decision": "1934",
+   "hermanas": [
+    "Troglodytes cobbi"
+   ],
+   "resumen": {
+    "es": "Hellmayr la devuelve a la ratona del sur en su catálogo de las aves de América.",
+    "en": "Hellmayr returns it to the southern wren in his catalogue of the birds of the Americas.",
+    "pt": "Hellmayr a devolve à corruíra do sul em seu catálogo das aves da América."
+   },
+   "detalle": {
+    "es": "Esta vez había examinado diez ejemplares. Según la propuesta 526 del SACC, no comentó las conclusiones de Chapman y Griscom, y ese mismo año Chapman insistió en que era una especie distinta.",
+    "en": "This time he had examined ten specimens. According to SACC proposal 526, he did not discuss Chapman and Griscom's conclusions, and that same year Chapman insisted that it was a distinct species.",
+    "pt": "Desta vez havia examinado dez exemplares. Segundo a proposta 526 do SACC, não comentou as conclusões de Chapman e Griscom, e no mesmo ano Chapman insistiu que era uma espécie distinta."
+   },
+   "motivo": {
+    "es": "La vio más cercana en color a *bonariae*, la subespecie rioplatense, aunque reconoció que era mucho más grande y de pico más fuerte. No explicó por qué la mantuvo como subespecie.",
+    "en": "He saw it as closest in color to *bonariae*, the Río de la Plata subspecies, although he acknowledged that it was much larger and had a stronger bill. He did not explain why he kept it as a subspecies.",
+    "pt": "Considerou-a mais próxima em cor de *bonariae*, a subespécie do Rio da Prata, embora reconhecesse que era muito maior e de bico mais forte. Não explicou por que a manteve como subespécie."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr 1934, Catalogue of Birds of the Americas, parte 7, pp. 242–243",
+      "en": "Hellmayr 1934, Catalogue of Birds of the Americas, part 7, pp. 242–243",
+      "pt": "Hellmayr 1934, Catalogue of Birds of the Americas, parte 7, pp. 242–243"
+     },
+     "u": "https://archive.org/stream/catalogueofbirds137hell/catalogueofbirds137hell_djvu.txt",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 526, con la historia de esta ave",
+      "en": "SACC, proposal 526, with the history of this bird",
+      "pt": "SACC, proposta 526, com a história desta ave"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop526.htm",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1957",
+   "tipo": "lump",
+   "nombre": "Troglodytes aedon",
+   "carril": "T. aedon",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Raymond A. Paynter Jr.",
+   "decision": {
+    "es": "29 de marzo de 1957",
+    "en": "March 29, 1957",
+    "pt": "29 de março de 1957"
+   },
+   "hermanas": [
+    "Troglodytes musculus",
+    "Troglodytes brunneicollis"
+   ],
+   "resumen": {
+    "es": "Las ratonas del sur, las de las islas y las del norte pasan a ser una sola especie.",
+    "en": "The southern, island and northern wrens become a single species.",
+    "pt": "As corruíras do sul, as das ilhas e as do norte passam a ser uma só espécie."
+   },
+   "detalle": {
+    "es": "Paynter pasó a *Troglodytes aedon* todo el grupo de *musculus*, sin nombrar a esta ratona. En 1960 la incluyó como subespecie en la *Check-list of Birds of the World*. En eBird figuró así hasta la actualización de 2013.",
+    "en": "Paynter moved the whole *musculus* group into *Troglodytes aedon*, without naming this wren. In 1960 he listed it as a subspecies in the *Check-list of Birds of the World*. eBird listed it this way until the 2013 update.",
+    "pt": "Paynter passou para *Troglodytes aedon* todo o grupo de *musculus*, sem citar esta corruíra. Em 1960, incluiu-a como subespécie na *Check-list of Birds of the World*. No eBird constou assim até a atualização de 2013."
+   },
+   "motivo": {
+    "es": "Paynter no encontró ningún rasgo, solo ni combinado con otros, que separara siempre a *aedon* de *musculus*. También razonó que, si *brunneicollis*, en general más distinta, se cruzaba con *aedon*, había buenos motivos para incluir a *musculus*. Admitió que el caso no estaba demostrado y no analizó por separado a esta ratona.",
+    "en": "Paynter found no trait, alone or combined with others, that always separated *aedon* from *musculus*. He also reasoned that, if *brunneicollis*, generally more distinct, interbred with *aedon*, there were good grounds to include *musculus*. He admitted that the case was not proven, and he did not analyze this wren separately.",
+    "pt": "Paynter não encontrou nenhum traço, sozinho ou combinado com outros, que sempre separasse *aedon* de *musculus*. Também raciocinou que, se *brunneicollis*, em geral mais distinta, cruzava com *aedon*, havia bons motivos para incluir *musculus*. Admitiu que o caso não estava demonstrado e não analisou esta corruíra separadamente."
+   },
+   "docs": [
+    {
+     "t": "Paynter 1957, Breviora 71: 1–15",
+     "u": "https://archive.org/stream/biostor-4439/biostor-4439_djvu.txt",
+     "v": true
+    },
+    {
+     "t": "Check-list of Birds of the World, vol. 9 (1960), p. 427",
+     "u": "https://www.biodiversitylibrary.org/page/14481102",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "2001",
+   "tipo": "split",
+   "nombre": "Troglodytes cobbi",
+   "carril": "T. cobbi",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": {
+    "es": "David Brewer; Juan Mazar Barnett y Mark Pearman",
+    "en": "David Brewer; Juan Mazar Barnett and Mark Pearman",
+    "pt": "David Brewer; Juan Mazar Barnett e Mark Pearman"
+   },
+   "decision": "2001",
+   "entrada": {
+    "es": "No entró: eBird/Clements la mantuvo en *T. aedon* hasta 2013",
+    "en": "Not adopted: eBird/Clements kept it in *T. aedon* until 2013",
+    "pt": "Não entrou: o eBird/Clements a manteve em *T. aedon* até 2013"
+   },
+   "resumen": {
+    "es": "Un libro sobre las ratonas del mundo y una lista de las aves argentinas la tratan como especie.",
+    "en": "A book on the wrens of the world and a checklist of Argentine birds treat it as a species.",
+    "pt": "Um livro sobre as corruíras do mundo e uma lista das aves argentinas a tratam como espécie."
+   },
+   "detalle": {
+    "es": "Después hicieron lo mismo Jaramillo (2003) y Kroodsma y Brewer (2005). Los dos nombres convivieron hasta 2013.",
+    "en": "Jaramillo (2003) and Kroodsma and Brewer (2005) later did the same. The two names coexisted until 2013.",
+    "pt": "Depois fizeram o mesmo Jaramillo (2003) e Kroodsma e Brewer (2005). Os dois nomes conviveram até 2013."
+   },
+   "motivo": {
+    "es": "Según la propuesta 526 del SACC, lo que llevó a tratarla así fue la síntesis de Woods (1993) sobre su aspecto, distribución y ecología. Woods es también uno de los autores de esa propuesta.",
+    "en": "According to SACC proposal 526, what led to this treatment was the synthesis by Woods (1993) of its appearance, distribution and ecology. Woods is also one of the authors of that proposal.",
+    "pt": "Segundo a proposta 526 do SACC, o que levou a tratá-la assim foi a síntese de Woods (1993) sobre sua aparência, distribuição e ecologia. Woods é também um dos autores dessa proposta."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 526, con la historia de esta ave",
+      "en": "SACC, proposal 526, with the history of this bird",
+      "pt": "SACC, proposta 526, com a história desta ave"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop526.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 9: nota sobre Troglodytes aedon",
+      "en": "SACC, baseline list, part 9: note on Troglodytes aedon",
+      "pt": "SACC, lista base, parte 9: nota sobre Troglodytes aedon"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline09.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Woods 1993, sobre Troglodytes (aedon) cobbi",
+      "en": "Woods 1993, on Troglodytes (aedon) cobbi",
+      "pt": "Woods 1993, sobre Troglodytes (aedon) cobbi"
+     },
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "2012",
+   "tipo": "split",
+   "nombre": "Troglodytes cobbi",
+   "carril": "T. cobbi",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "SACC",
+   "decision": {
+    "es": "19 de noviembre de 2012",
+    "en": "November 19, 2012",
+    "pt": "19 de novembro de 2012"
+   },
+   "entrada": {
+    "es": "Clements, agosto de 2013. eBird, 15 de octubre de 2013",
+    "en": "Clements, August 2013. eBird, October 15, 2013",
+    "pt": "Clements, agosto de 2013. eBird, 15 de outubro de 2013"
+   },
+   "hermanas": [
+    "Troglodytes aedon"
+   ],
+   "resumen": {
+    "es": "Se separa de *Troglodytes aedon* y recupera su nombre de 1909.",
+    "en": "It is split from *Troglodytes aedon* and regains its name from 1909.",
+    "pt": "Separa-se de *Troglodytes aedon* e recupera seu nome de 1909."
+   },
+   "detalle": {
+    "es": "El SACC había rechazado la misma separación en agosto de 2009: varios miembros pidieron esperar a que se publicaran datos de ADN y de canto. Clements la separó en agosto de 2013 y citó la decisión del SACC. AviList la reconoce como especie.",
+    "en": "The SACC had declined the same split in August 2009: several members asked to wait until DNA and song data were published. Clements split it in August 2013, citing the SACC decision. AviList recognizes it as a species.",
+    "pt": "O SACC havia rejeitado a mesma separação em agosto de 2009: vários membros pediram esperar a publicação de dados de DNA e de canto. A Clements a separou em agosto de 2013 e citou a decisão do SACC. A AviList a reconhece como espécie."
+   },
+   "motivo": {
+    "es": "La propuesta aprobada reunió diferencias genéticas, según Campagna et al. (2012), y de canto, tamaño, plumaje y ambiente: vive entre pastos altos y costas de piedras, y evita las casas.",
+    "en": "The approved proposal gathered genetic differences, according to Campagna et al. (2012), and differences in song, size, plumage and habitat: it lives among tall grasses and boulder beaches, and avoids houses.",
+    "pt": "A proposta aprovada reuniu diferenças genéticas, segundo Campagna et al. (2012), e de canto, tamanho, plumagem e ambiente: vive entre capins altos e praias de pedras, e evita as casas."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "SACC, propuesta 526, con la historia de esta ave",
+      "en": "SACC, proposal 526, with the history of this bird",
+      "pt": "SACC, proposta 526, com a história desta ave"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop526.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, propuesta 391",
+      "en": "SACC, proposal 391",
+      "pt": "SACC, proposta 391"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCprop391.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC: cambios recientes, con las fechas de las propuestas 526 y 391",
+      "en": "SACC: recent changes, with the dates of proposals 526 and 391",
+      "pt": "SACC: mudanças recentes, com as datas das propostas 526 e 391"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCRecentChanges.htm",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Clements: correcciones de agosto de 2013",
+      "en": "Clements: corrections of August 2013",
+      "pt": "Clements: correções de agosto de 2013"
+     },
+     "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/overview-august-2013/updates-and-corrections-august-2013/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "eBird: actualización taxonómica 2013",
+      "en": "eBird: 2013 taxonomy update",
+      "pt": "eBird: atualização taxonômica 2013"
+     },
+     "u": "https://ebird.org/news/taxonomy-update-for-2013",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Campagna et al. 2012, Biol. J. Linn. Soc. 106: 865–879 (resumen)",
+      "en": "Campagna et al. 2012, Biol. J. Linn. Soc. 106: 865–879 (abstract)",
+      "pt": "Campagna et al. 2012, Biol. J. Linn. Soc. 106: 865–879 (resumo)"
+     },
+     "u": "https://research-portal.st-andrews.ac.uk/en/publications/divergence-between-passerine-populations-from-the-malvinas-falkla/",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026: ficha de la especie",
+      "en": "AviList v2026: species entry",
+      "pt": "AviList v2026: ficha da espécie"
+     },
+     "u": "https://doi.org/10.2173/avilist.v2026",
+     "v": true
+    }
+   ]
+  }
+ ]
 }

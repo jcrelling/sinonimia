@@ -1,0 +1,305 @@
+{
+ "slug": "columbina-talpacoti",
+ "nombre": "Columbina talpacoti",
+ "otrosNombres": [
+  "Columbina cabocolo"
+ ],
+ "comunes": {
+  "en": "Ruddy Ground Dove",
+  "es": "Columbina colorada",
+  "es_AR": "Torcacita Colorada",
+  "es_BO": "Tortolita Rojiza",
+  "es_CL": "Tortolita rojiza",
+  "es_CR": "Tortolita Rojiza",
+  "es_EC": "Tortolita Colorada",
+  "es_ES": "Columbina colorada",
+  "es_HN": "Turquita Rojiza",
+  "es_MX": "Tortolita Canela",
+  "es_PA": "Tortolita Rojiza",
+  "es_PE": "Tortolita Rojiza",
+  "es_PY": "Tortolita colorada",
+  "es_UY": "Torcacita Colorada",
+  "es_VE": "Tortolita Rojiza",
+  "pt_BR": "rolinha-roxa",
+  "pt_PT": "Rolinha-púrpura",
+  "fr": "Colombe rousse",
+  "de": "Rosttäubchen"
+ },
+ "familia": "Columbidae",
+ "imagen": "columbina-talpacoti.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Columbina",
+  "Columbigallina",
+  "Chamaepelia",
+  "Talpacotia",
+  "Columba"
+ ],
+ "cambios": [
+  {
+   "anio": "1810",
+   "tipo": "original",
+   "nombre": "Columba talpacoti",
+   "carril": "Columba",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Coenraad Jacob Temminck",
+   "decision": "1810",
+   "resumen": {
+    "es": "Temminck la nombra con aves de América del Sur, en el libro de láminas de Pauline Knip.",
+    "en": "Temminck names it from birds from South America, in Pauline Knip's book of plates.",
+    "pt": "Temminck a nomeia com aves da América do Sul, no livro de pranchas de Pauline Knip."
+   },
+   "detalle": {
+    "es": "AviList fecha esa entrega en 1810; Peters y Hellmayr y Conover, en 1811. En 1825, Spix la llamó *Columbina cabocolo*, con aves de Brasil.",
+    "en": "AviList dates that instalment to 1810; Peters, and Hellmayr and Conover, to 1811. In 1825 Spix called it *Columbina cabocolo*, from birds from Brazil.",
+    "pt": "A AviList data essa entrega de 1810; Peters e Hellmayr e Conover, de 1811. Em 1825, Spix a chamou de *Columbina cabocolo*, com aves do Brasil."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 536",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 536",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 536"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 108",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": "Spix 1825, Avium species novae, vol. 2, p. 58, lám. 75a",
+     "u": "https://archive.org/details/AviumspeciesnovIISpix",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "AviList v2026, explorador: datos de la descripción original",
+      "en": "AviList v2026, explorer: original description data",
+      "pt": "AviList v2026, explorador: dados da descrição original"
+     },
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Temminck & Knip, Les Pigeons, vol. 1, p. 22",
+     "v": true,
+     "u": "https://archive.org/details/pigeonsparmadam1knip/page/n71/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "1835",
+   "tipo": "genero",
+   "nombre": "Chamaepelia talpacoti",
+   "carril": "Chamaepelia",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Prideaux John Selby",
+   "decision": "1835",
+   "resumen": {
+    "es": "Pasa a *Chamaepelia*, el género que se usó en el siglo XIX para las tortolitas americanas.",
+    "en": "It moves to *Chamaepelia*, the genus used in the 19th century for the American ground doves.",
+    "pt": "Passa a *Chamaepelia*, o gênero usado no século XIX para as rolinhas americanas."
+   },
+   "detalle": {
+    "es": "Selby lo escribió *talpicoti*; Hartlaub lo corrigió en 1844. Darwin la citó en 1841 como *Columbina talpacoti*, el mismo nombre que tiene hoy. Salvadori siguió con *Chamaepelia* en 1893.",
+    "en": "Selby spelled it *talpicoti*; Hartlaub corrected it in 1844. Darwin cited it in 1841 as *Columbina talpacoti*, the same name as today. Salvadori kept *Chamaepelia* in 1893.",
+    "pt": "Selby o escreveu *talpicoti*; Hartlaub o corrigiu em 1844. Darwin a citou em 1841 como *Columbina talpacoti*, o mesmo nome que tem hoje. Salvadori continuou com *Chamaepelia* em 1893."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la obra de Selby.",
+    "en": "We have not opened Selby's work.",
+    "pt": "Não abrimos a obra de Selby."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 485",
+      "en": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 485",
+      "pt": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 485"
+     },
+     "u": "https://archive.org/details/catalogueofbirds21brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 536-537",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 536-537",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 536-537"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Selby 1835, The Naturalist's Library, Pigeons, p. 200",
+      "en": "Selby 1835, The Naturalist's Library, Pigeons, p. 200",
+      "pt": "Selby 1835, The Naturalist's Library, Pigeons, p. 200"
+     },
+     "v": false
+    }
+   ]
+  },
+  {
+   "anio": "1855",
+   "tipo": "genero",
+   "nombre": "Talpacotia cinnamomea",
+   "carril": "Talpacotia",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1855",
+   "resumen": {
+    "es": "Bonaparte le hace un género propio con su nombre, *Talpacotia*. No prosperó.",
+    "en": "Bonaparte makes a genus of its own from its name, *Talpacotia*. It did not catch on.",
+    "pt": "Bonaparte lhe faz um gênero próprio com seu nome, *Talpacotia*. Não prosperou."
+   },
+   "detalle": {
+    "es": "Para la especie de Brasil usó *cinnamomea*, porque la consideraba la misma que Swainson había llamado así. Salvadori dejó a *Talpacotia* como un grupo dentro de *Chamaepelia*.",
+    "en": "For the species of Brazil he used *cinnamomea*, because he considered it the same one Swainson had given that name. Salvadori left *Talpacotia* as a group within *Chamaepelia*.",
+    "pt": "Para a espécie do Brasil usou *cinnamomea*, porque a considerava a mesma que Swainson havia chamado assim. Salvadori deixou *Talpacotia* como um grupo dentro de *Chamaepelia*."
+   },
+   "motivo": {
+    "es": "Tiene una hilera de pelitos duros en la parte de atrás de las patas, que las otras no tienen. Además, las plumas de abajo del ala son negras, no rojizas.",
+    "en": "It has a row of stiff little hairs on the back of the legs, which the others lack. In addition, the feathers under the wing are black, not rufous.",
+    "pt": "Tem uma fileira de pelinhos duros na parte de trás das patas, que as outras não têm. Além disso, as penas de baixo da asa são pretas, não avermelhadas."
+   },
+   "docs": [
+    {
+     "t": "Bonaparte 1855, Comptes rendus de l'Académie des sciences 40, p. 22",
+     "u": "https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1855-01-03_40_1",
+     "v": true
+    },
+    {
+     "t": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 472",
+     "u": "https://archive.org/details/catalogueofbirds21brit",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 513, 536",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 513, 536",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 513, 536"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1889",
+   "tipo": "genero",
+   "nombre": "Columbigallina talpacoti",
+   "carril": "Columbigallina",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Joel Asaph Allen",
+   "decision": "1889",
+   "resumen": {
+    "es": "Allen usa otro nombre para el género: *Columbigallina*.",
+    "en": "Allen uses another name for the genus: *Columbigallina*.",
+    "pt": "Allen usa outro nome para o gênero: *Columbigallina*."
+   },
+   "detalle": {
+    "es": "Es el uso más antiguo que registran Hellmayr y Conover, con aves del río Beni, en Bolivia. Boie había creado *Columbigallina* en 1826, un año antes que *Chamaepelia*. Peters lo usó en su lista mundial de 1937.",
+    "en": "It is the earliest use recorded by Hellmayr and Conover, from birds from the Beni River, in Bolivia. Boie had created *Columbigallina* in 1826, a year before *Chamaepelia*. Peters used it in his 1937 world list.",
+    "pt": "É o uso mais antigo registrado por Hellmayr e Conover, com aves do rio Beni, na Bolívia. Boie havia criado *Columbigallina* em 1826, um ano antes de *Chamaepelia*. Peters o usou em sua lista mundial de 1937."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "Allen 1889 usa ese nombre sin explicar el cambio.",
+    "en": "Allen 1889 uses that name without explaining the change.",
+    "pt": "Allen 1889 usa esse nome sem explicar a mudança."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 513, 537",
+      "en": "Hellmayr and Conover 1942, Catalogue of Birds of the Americas, part I, no. 1, p. 513, 537",
+      "pt": "Hellmayr e Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 513, 537"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1311fiel",
+     "v": true
+    },
+    {
+     "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 105, 108",
+     "u": "https://archive.org/details/checklistofbirds31937pete",
+     "v": true
+    },
+    {
+     "t": "Allen 1889, Bulletin of the American Museum of Natural History 2, p. 105",
+     "v": true,
+     "u": "https://archive.org/details/11620782bsb/page/n120/mode/1up"
+    }
+   ]
+  },
+  {
+   "anio": "1959",
+   "tipo": "genero",
+   "nombre": "Columbina talpacoti",
+   "carril": "Columbina",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Derek Goodwin",
+   "decision": {
+    "es": "Octubre de 1959",
+    "en": "October 1959",
+    "pt": "Outubro de 1959"
+   },
+   "resumen": {
+    "es": "Goodwin junta las tortolitas americanas en *Columbina*. Es el nombre que tiene hoy.",
+    "en": "Goodwin brings the American ground doves together in *Columbina*. It is the name used today.",
+    "pt": "Goodwin reúne as rolinhas americanas em *Columbina*. É o nome que tem hoje."
+   },
+   "detalle": {
+    "es": "Metió en *Columbina* a *Columbigallina*, *Eupelia* y *Oxypelia*. En 1961, Richard Johnston aceptó las dos primeras, sumó a *Scardafella* y dejó afuera a *Oxypelia*. La American Ornithologists' Union pasó *Columbigallina* a *Columbina* en 1973, citando a los dos.",
+    "en": "He placed *Columbigallina*, *Eupelia* and *Oxypelia* in *Columbina*. In 1961 Richard Johnston accepted the first two, added *Scardafella*, and left out *Oxypelia*. The American Ornithologists' Union moved *Columbigallina* to *Columbina* in 1973, citing both.",
+    "pt": "Pôs em *Columbina* a *Columbigallina*, *Eupelia* e *Oxypelia*. Em 1961, Richard Johnston aceitou as duas primeiras, somou *Scardafella* e deixou de fora *Oxypelia*. A American Ornithologists' Union passou *Columbigallina* a *Columbina* em 1973, citando os dois."
+   },
+   "motivo": {
+    "es": "Según Goodwin, *Columbina* y *Columbigallina* están unidas por una forma intermedia: la tortolita de Perú, *cruziana*, tiene colores y dibujo a medio camino entre *picui* y las demás. Las otras diferencias le parecieron de especie, no de género.",
+    "en": "According to Goodwin, *Columbina* and *Columbigallina* are linked by an intermediate form: the ground dove of Peru, *cruziana*, has colors and pattern halfway between *picui* and the others. He considered the remaining differences to be of species, not of genus.",
+    "pt": "Segundo Goodwin, *Columbina* e *Columbigallina* estão ligadas por uma forma intermediária: a rolinha do Peru, *cruziana*, tem cores e desenho a meio caminho entre *picui* e as demais. As outras diferenças lhe pareceram de espécie, não de gênero."
+   },
+   "docs": [
+    {
+     "t": "Goodwin 1959, The Auk 76, p. 510-516",
+     "u": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=17759&context=auk",
+     "v": true
+    },
+    {
+     "t": "Johnston 1961, The Auk 78, p. 372-378",
+     "u": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=18034&context=auk",
+     "v": true
+    },
+    {
+     "t": "American Ornithologists' Union 1973, The Auk 90, p. 411-419",
+     "u": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=19460&context=auk",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "SACC, lista base, parte 2, notas sobre las palomas",
+      "en": "SACC, baseline list, part 2, notes on the pigeons and doves",
+      "pt": "SACC, lista base, parte 2, notas sobre as pombas"
+     },
+     "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline02.htm",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

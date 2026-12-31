@@ -1,0 +1,149 @@
+{
+ "slug": "tapera-naevia",
+ "nombre": "Tapera naevia",
+ "comunes": {
+  "en": "Striped Cuckoo",
+  "es": "Cuclillo crespín",
+  "es_AR": "Crespín",
+  "es_BO": "Cuclillo Listado",
+  "es_CR": "Cuclillo Listado",
+  "es_EC": "Cuclillo Crespín",
+  "es_ES": "Cuclillo crespín",
+  "es_HN": "Cuclillo Crestudo",
+  "es_MX": "Cuclillo Rayado",
+  "es_PA": "Cuclillo Listado",
+  "es_PE": "Cuclillo Listado",
+  "es_PY": "Chochí",
+  "es_UY": "Crespín",
+  "es_VE": "Saucé",
+  "pt_BR": "saci",
+  "pt_PT": "Saci",
+  "fr": "Géocoucou tacheté",
+  "de": "Streifenkuckuck"
+ },
+ "familia": "Cuculidae",
+ "imagen": "tapera-naevia.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Tapera naevia"
+ ],
+ "cambios": [
+  {
+   "anio": "1766",
+   "tipo": "original",
+   "nombre": "Cuculus naevius",
+   "carril": "Tapera naevia",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": {
+    "es": "Carl von Linné (Linneo)",
+    "en": "Carl Linnaeus",
+    "pt": "Carl von Linné (Lineu)"
+   },
+   "decision": "1766",
+   "resumen": {
+    "es": "Linneo le pone nombre científico. El ave venía de Cayena.",
+    "en": "Linnaeus gives it its scientific name. The bird came from Cayenne.",
+    "pt": "Lineu lhe dá nome científico. A ave vinha de Caiena."
+   },
+   "detalle": {
+    "es": "Se publicó como *Cuculus naevius*. El lugar de origen es el que da AviList. Linneo se basó en Brisson y dio Cayena como lugar de origen.",
+    "en": "It was published as *Cuculus naevius*. The place of origin is the one given by AviList. Linnaeus based it on Brisson and gave Cayenne as its place of origin.",
+    "pt": "Foi publicado como *Cuculus naevius*. O lugar de origem é o dado pela AviList. Lineu se baseou em Brisson e deu Caiena como lugar de origem."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Linnaeus 1766, Systema Naturae, 12.ª ed., p. 170",
+     "u": "https://archive.org/details/mobot31753000809027/page/n170/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1826",
+   "tipo": "genero",
+   "nombre": "Diplopterus naevius",
+   "carril": "Tapera naevia",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Heinrich Boie",
+   "decision": "1826",
+   "resumen": {
+    "es": "Boie la pone en *Diplopterus*.",
+    "en": "Boie places it in *Diplopterus*.",
+    "pt": "Boie a coloca em *Diplopterus*."
+   },
+   "detalle": {
+    "es": "Shelley (1891) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Shelley (1891) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Shelley (1891) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Shelley 1891, Catalogue of the Birds in the British Museum, vol. 19, entrada Diplopterus naevius",
+      "en": "Shelley 1891, Catalogue of the Birds in the British Museum, vol. 19, entry Diplopterus naevius",
+      "pt": "Shelley 1891, Catalogue of the Birds in the British Museum, vol. 19, verbete Diplopterus naevius"
+     },
+     "u": "https://archive.org/details/catalogueofbirds19brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1908",
+   "tipo": "genero",
+   "nombre": "Tapera naevia",
+   "carril": "Tapera naevia",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "Hans von Berlepsch",
+   "decision": "1908",
+   "resumen": {
+    "es": "Berlepsch la pone en *Tapera*, el género que tiene hoy.",
+    "en": "Berlepsch places it in *Tapera*, the genus it has today.",
+    "pt": "Berlepsch a coloca em *Tapera*, o gênero que tem hoje."
+   },
+   "detalle": {
+    "es": "Cory (1919) registra este uso. Puede haber usos anteriores que no revisamos. *Tapera* existía desde 1819: Thunberg lo creó para esta misma ave, a la que llamó *Tapera brasiliensis*.",
+    "en": "Cory (1919) lists this use. There may be earlier uses that we have not checked. *Tapera* had existed since 1819: Thunberg created it for this same bird, which he called *Tapera brasiliensis*.",
+    "pt": "Cory (1919) registra este uso. Pode haver usos anteriores que não verificamos. *Tapera* existia desde 1819: Thunberg o criou para esta mesma ave, que chamou de *Tapera brasiliensis*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Cory 1919, Catalogue of Birds of the Americas, parte II, n.º 2, entrada Tapera naevia naevia",
+      "en": "Cory 1919, Catalogue of Birds of the Americas, part II, no. 2, entry Tapera naevia naevia",
+      "pt": "Cory 1919, Catalogue of Birds of the Americas, parte II, n.º 2, verbete Tapera naevia naevia"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1322cory",
+     "v": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,227 @@
+{
+ "slug": "colibri-coruscans",
+ "nombre": "Colibri coruscans",
+ "comunes": {
+  "en": "Sparkling Violetear",
+  "es": "Colibrí rutilante",
+  "es_AR": "Colibrí Grande",
+  "es_BO": "Oreja Violeta Vientre Azul",
+  "es_CL": "Picaflor azul",
+  "es_EC": "Orejivioleta Ventriazul",
+  "es_ES": "Colibrí rutilante",
+  "es_MX": "Colibrí rutilante",
+  "es_PE": "Oreja-Violeta de Vientre Azul",
+  "es_PY": "Colibrí rutilante",
+  "es_UY": "Colibrí Grande",
+  "es_VE": "Colibrí Orejivioleta Grande",
+  "pt_BR": "beija-flor-violeta",
+  "pt_PT": "Beija-flor-violeta",
+  "fr": "Colibri d'Anaïs",
+  "de": "Glanz-Veilchenohrkolibri"
+ },
+ "familia": "Trochilidae",
+ "imagen": "colibri-coruscans.webp",
+ "aprobada": false,
+ "vigencia": "v2026",
+ "carriles": [
+  "Colibri coruscans"
+ ],
+ "cambios": [
+  {
+   "anio": "1846",
+   "tipo": "original",
+   "nombre": "Trochilus coruscans",
+   "carril": "Colibri coruscans",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "John Gould",
+   "decision": "1846",
+   "resumen": {
+    "es": "Gould le pone nombre científico. El ave venía de América del Sur.",
+    "en": "Gould gives it its scientific name. The bird came from South America.",
+    "pt": "Gould lhe dá nome científico. A ave vinha da América do Sul."
+   },
+   "detalle": {
+    "es": "Se publicó como *Trochilus coruscans*. El lugar de origen es el que da AviList. Más adelante, en el mismo tomo, Gould aclara que no sabía de dónde venía.",
+    "en": "It was published as *Trochilus coruscans*. The place of origin is the one given by AviList. Later in the same volume, Gould notes that he did not know where it came from.",
+    "pt": "Foi publicado como *Trochilus coruscans*. O lugar de origem é o dado pela AviList. Mais adiante, no mesmo volume, Gould esclarece que não sabia de onde vinha."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La descripción original no explica el nombre.",
+    "en": "The original description does not explain the name.",
+    "pt": "A descrição original não explica o nome."
+   },
+   "docs": [
+    {
+     "t": "AviList Core Team 2026, AviList v2026",
+     "u": "https://explore.avilist.org/",
+     "v": true
+    },
+    {
+     "t": "Gould 1846, Proceedings of the Zoological Society of London 14: 44",
+     "u": "https://archive.org/details/per_proceedings-of-the-zoological-society-of-londo_proceedings-of-the-zoological-society-o_1846/page/n47/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1847",
+   "tipo": "genero",
+   "nombre": "Petasophora coruscans",
+   "carril": "Colibri coruscans",
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "John Gould",
+   "decision": "1847",
+   "resumen": {
+    "es": "Gould la pone en *Petasophora*.",
+    "en": "Gould places it in *Petasophora*.",
+    "pt": "Gould a coloca em *Petasophora*."
+   },
+   "detalle": {
+    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
+    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked.",
+    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "No abrimos la publicación original.",
+    "en": "We have not opened the original publication.",
+    "pt": "Não abrimos a publicação original."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Petasophora coruscans",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Petasophora coruscans",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Petasophora coruscans"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1847",
+   "tipo": "sinonimo",
+   "nombre": "Petasophora iolata",
+   "carril": "Colibri coruscans",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "posteriores",
+   "autoridad": "John Gould",
+   "decision": "1847",
+   "resumen": {
+    "es": "Gould usa otro nombre para esta ave: *Petasophora iolata*.",
+    "en": "Gould uses another name for this bird: *Petasophora iolata*.",
+    "pt": "Gould usa outro nome para esta ave: *Petasophora iolata*."
+   },
+   "detalle": {
+    "es": "Salvin (1892) lo pone entre los nombres de esta especie. Salvin las contaba como dos especies, con dudas.",
+    "en": "Salvin (1892) places it among the names of this species. Salvin counted them as two species, with doubts.",
+    "pt": "Salvin (1892) o põe entre os nomes desta espécie. Salvin as contava como duas espécies, com dúvidas."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Petasophora iolata",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Petasophora iolata",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Petasophora iolata"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1918",
+   "tipo": "sinonimo",
+   "nombre": "Colibri iolatus",
+   "carril": "Colibri coruscans",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Charles Barney Cory",
+   "decision": "1918",
+   "resumen": {
+    "es": "Cory usa otro nombre de Gould: *Colibri iolatus*.",
+    "en": "Cory uses another of Gould's names: *Colibri iolatus*.",
+    "pt": "Cory usa outro nome de Gould: *Colibri iolatus*."
+   },
+   "detalle": {
+    "es": "Bonaparte ya había puesto *iolata* en *Colibri* en 1850.",
+    "en": "Bonaparte had already placed *iolata* in *Colibri* in 1850.",
+    "pt": "Bonaparte já havia colocado *iolata* em *Colibri* em 1850."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "El catálogo no lo explica.",
+    "en": "The catalogue does not explain it.",
+    "pt": "O catálogo não o explica."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, entrada Colibri iolatus",
+      "en": "Cory 1918, Catalogue of Birds of the Americas, part II, no. 1, entry Colibri iolatus",
+      "pt": "Cory 1918, Catalogue of Birds of the Americas, parte II, n.º 1, verbete Colibri iolatus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds1321hell",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Petasophora iolata",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Petasophora iolata",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Petasophora iolata"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1945",
+   "tipo": "sinonimo",
+   "nombre": "Colibri coruscans",
+   "carril": "Colibri coruscans",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "James Lee Peters",
+   "decision": "1945",
+   "resumen": {
+    "es": "Peters vuelve a un nombre más antiguo: *Colibri coruscans*.",
+    "en": "Peters returns to an older name: *Colibri coruscans*.",
+    "pt": "Peters volta a um nome mais antigo: *Colibri coruscans*."
+   },
+   "detalle": {
+    "es": "Es el nombre que da en su catálogo. Otros autores pueden haberlo hecho antes.",
+    "en": "It is the name given in his catalogue. Other authors may have done so earlier.",
+    "pt": "É o nome que dá em seu catálogo. Outros autores podem tê-lo feito antes."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Peters 1945, Check-list of Birds of the World, vol. 5, entrada Colibri coruscans coruscans",
+      "en": "Peters 1945, Check-list of Birds of the World, vol. 5, entry Colibri coruscans coruscans",
+      "pt": "Peters 1945, Check-list of Birds of the World, vol. 5, verbete Colibri coruscans coruscans"
+     },
+     "u": "https://archive.org/details/checklistofbirds51945pete",
+     "v": true
+    }
+   ]
+  }
+ ]
+}
