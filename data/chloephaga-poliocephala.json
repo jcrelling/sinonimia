@@ -18,8 +18,8 @@
  },
  "familia": "Anatidae",
  "imagen": "chloephaga-poliocephala.webp",
- "aprobada": false,
- "falta": "ninguno",
+ "aprobada": true,
+ "revisada": "2027-01-01",
  "vigencia": "v2026",
  "carriles": [
   "Chloephaga",

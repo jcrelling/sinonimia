@@ -16,8 +16,8 @@
  },
  "familia": "Cracidae",
  "imagen": "penelope-bridgesi.webp",
- "aprobada": false,
- "falta": "ninguno",
+ "aprobada": true,
+ "revisada": "2027-01-01",
  "vigencia": "v2026",
  "carriles": [
   "P. bridgesi",

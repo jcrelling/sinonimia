@@ -22,8 +22,8 @@
  },
  "familia": "Columbidae",
  "imagen": "metriopelia-melanoptera.webp",
- "aprobada": false,
- "falta": "ninguno",
+ "aprobada": true,
+ "revisada": "2027-01-01",
  "vigencia": "v2026",
  "carriles": [
   "Metriopelia",
