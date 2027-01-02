@@ -1,0 +1,206 @@
+{
+  "slug": "calidris-alpina",
+  "nombre": "Calidris alpina",
+  "comunes": {
+    "en": "Dunlin",
+    "es": "Correlimos común",
+    "es_AR": "Playero Dorso Rojo",
+    "es_BO": "Playero de Vientre Negro",
+    "es_CR": "Correlimos Pechinegro",
+    "es_CU": "Zarapico Gris",
+    "es_EC": "Playero Ventrinegro",
+    "es_ES": "Correlimos común",
+    "es_MX": "Playero Dorso Rojo",
+    "es_PA": "Playero Pechinegro",
+    "es_PE": "Playero de Vientre Negro",
+    "es_PR": "Playero Espaldicolorado",
+    "es_PY": "Playerito vientre negro",
+    "es_UY": "Playero Dorso Rojo",
+    "es_VE": "Correlimos",
+    "pt_BR": "pilrito-de-peito-preto",
+    "pt_PT": "Pilrito-de-peito-preto",
+    "fr": "Bécasseau variable",
+    "de": "Alpenstrandläufer",
+    "it": "Piovanello pancianera"
+  },
+  "familia": "Scolopacidae",
+  "imagen": "calidris-alpina.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Calidris alpina"
+  ],
+  "cambios": [
+    {
+      "anio": "1758",
+      "tipo": "original",
+      "nombre": "Tringa alpina",
+      "carril": "Calidris alpina",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": {
+        "es": "Carl von Linné (Linneo)",
+        "en": "Carl Linnaeus",
+        "pt": "Carl von Linné (Lineu)"
+      },
+      "decision": "1758",
+      "resumen": {
+        "es": "Linneo le pone nombre científico. El ave venía de Laponia.",
+        "en": "Linnaeus gives it its scientific name. The bird came from Lapland.",
+        "pt": "Lineu lhe dá nome científico. A ave vinha da Lapônia."
+      },
+      "detalle": {
+        "es": "Se publicó como *Tringa alpina*. El lugar de origen es el que da AviList.",
+        "en": "It was published as *Tringa alpina*. The place of origin is the one given by AviList.",
+        "pt": "Foi publicado como *Tringa alpina*. O lugar de origem é o dado pela AviList."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Linnaeus 1758, Systema Naturae, 10.ª ed., p. 149",
+            "en": "Linnaeus 1758, Systema Naturae, 10th ed., p. 149",
+            "pt": "Linnaeus 1758, Systema Naturae, 10.ª ed., p. 149"
+          },
+          "u": "https://archive.org/details/bub_gb_E20ZAAAAYAAJ/page/n160/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1831",
+      "tipo": "genero",
+      "nombre": "Pelidna alpina",
+      "carril": "Calidris alpina",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Christian Ludwig Brehm",
+      "decision": "1831",
+      "resumen": {
+        "es": "Brehm la pone en *Pelidna*.",
+        "en": "Brehm places it in *Pelidna*.",
+        "pt": "Brehm a coloca em *Pelidna*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Ridgway (1919).",
+        "en": "It is the earliest use of this name we have found. Ridgway (1919) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Ridgway (1919) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Pelidna alpina",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Pelidna alpina",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Pelidna alpina"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n283/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1920",
+      "tipo": "genero",
+      "nombre": "Erolia alpina",
+      "carril": "Calidris alpina",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Ernst Hartert",
+      "decision": "1920",
+      "resumen": {
+        "es": "Hartert la pone en *Erolia*.",
+        "en": "Hartert places it in *Erolia*.",
+        "pt": "Hartert a coloca em *Erolia*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registran Hellmayr y Conover (1948).",
+        "en": "It is the earliest use of this name we have found. Hellmayr and Conover (1948) list it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Erolia alpina sakhalina",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Erolia alpina sakhalina",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Erolia alpina sakhalina"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n214/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1965",
+      "tipo": "genero",
+      "nombre": "Calidris alpina",
+      "carril": "Calidris alpina",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Charles Vaurie",
+      "decision": "1965",
+      "resumen": {
+        "es": "*Erolia* se une a *Calidris*, el género que tiene hoy.",
+        "en": "*Erolia* is merged into *Calidris*, the genus it has today.",
+        "pt": "*Erolia* se une a *Calidris*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "El SACC cita a Vaurie (1965) y a Jehl (1968) como base de la unión. La AOU ya la tenía en *Calidris* en su lista de 1983. No sabemos cuándo entró en Clements.",
+        "en": "SACC cites Vaurie (1965) and Jehl (1968) as the basis for the merger. AOU already had it in *Calidris* in its 1983 list. We do not know when it entered Clements.",
+        "pt": "O SACC cita Vaurie (1965) e Jehl (1968) como base da união. A AOU já a tinha em *Calidris* em sua lista de 1983. Não sabemos quando entrou no Clements."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos el libro de Vaurie.",
+        "en": "We have not opened Vaurie's book.",
+        "pt": "Não abrimos o livro de Vaurie."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Scolopacidae",
+            "en": "SACC, baseline list, part 4, notes on Scolopacidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Scolopacidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 199",
+            "en": "AOU 1983, Check-list of North American Birds, 6th ed., p. 199",
+            "pt": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 199"
+          },
+          "u": "https://archive.org/details/checklistofnorth1983amer/page/n232/mode/1up",
+          "v": true
+        },
+        {
+          "t": "Vaurie 1965, The Birds of the Palearctic Fauna: Non-Passeriformes",
+          "v": false
+        }
+      ]
+    }
+  ]
+}

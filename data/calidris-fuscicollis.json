@@ -1,0 +1,280 @@
+{
+  "slug": "calidris-fuscicollis",
+  "nombre": "Calidris fuscicollis",
+  "comunes": {
+    "en": "White-rumped Sandpiper",
+    "es": "Correlimos culiblanco",
+    "es_AR": "Playerito Rabadilla Blanca",
+    "es_BO": "Playerito Lomo Blanco",
+    "es_CL": "Playero de lomo blanco",
+    "es_CR": "Correlimos Lomiblanco",
+    "es_CU": "Zarapico de Rabadilla Blanca",
+    "es_DO": "Playero de Rabadilla Blanca",
+    "es_EC": "Playero Lomiblanco",
+    "es_ES": "Correlimos culiblanco",
+    "es_HN": "Playerito Rabadilla Blanca",
+    "es_MX": "Playero Rabadilla Blanca",
+    "es_PA": "Playero Lomiblanco",
+    "es_PE": "Playerito de Lomo Blanco",
+    "es_PR": "Playero de Rabadilla Blanca",
+    "es_PY": "Playerito rabadilla blanca",
+    "es_UY": "Playerito Rabadilla Blanca",
+    "es_VE": "Playero Rabadilla Blanca",
+    "pt_BR": "maçarico-de-sobre-branco",
+    "pt_PT": "Pilrito-de-sobre-branco",
+    "fr": "Bécasseau à croupion blanc",
+    "de": "Weißbürzel-Strandläufer",
+    "it": "Gambecchio di Bonaparte"
+  },
+  "familia": "Scolopacidae",
+  "imagen": "calidris-fuscicollis.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Calidris fuscicollis"
+  ],
+  "cambios": [
+    {
+      "anio": "1819",
+      "tipo": "original",
+      "nombre": "Tringa fuscicollis",
+      "carril": "Calidris fuscicollis",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Louis Jean Pierre Vieillot",
+      "decision": "1819",
+      "resumen": {
+        "es": "Vieillot le pone nombre científico. El ave venía de Paraguay.",
+        "en": "Vieillot gives it its scientific name. The bird came from Paraguay.",
+        "pt": "Vieillot lhe dá nome científico. A ave vinha do Paraguai."
+      },
+      "detalle": {
+        "es": "Se publicó como *Tringa fuscicollis*. El lugar de origen es el que da AviList. Vieillot dice que es muy común en Paraguay y que anda en grupos de unas veinte. *Fuscicollis* quiere decir «de cuello pardo» en latín. Vieillot también la llama *tringa à cou brun*.",
+        "en": "It was published as *Tringa fuscicollis*. The place of origin is the one given by AviList. Vieillot says it is very common in Paraguay and goes about in groups of some twenty. *Fuscicollis* means \"brown-necked\" in Latin. Vieillot also calls it *tringa à cou brun*.",
+        "pt": "Foi publicado como *Tringa fuscicollis*. O lugar de origem é o dado pela AviList. Vieillot diz que é muito comum no Paraguai e que anda em grupos de umas vinte. *Fuscicollis* quer dizer «de pescoço pardo» em latim. Vieillot também a chama de *tringa à cou brun*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Vieillot 1819, Nouveau dictionnaire d'histoire naturelle, tomo 34, p. 461",
+            "en": "Vieillot 1819, Nouveau dictionnaire d'histoire naturelle, vol. 34, p. 461",
+            "pt": "Vieillot 1819, Nouveau dictionnaire d'histoire naturelle, tomo 34, p. 461"
+          },
+          "u": "https://archive.org/details/b33488022_0034/page/n484/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1856",
+      "tipo": "genero",
+      "nombre": "Actodromus fuscicollis",
+      "carril": "Calidris fuscicollis",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Charles Lucien Bonaparte",
+      "decision": "1856",
+      "resumen": {
+        "es": "Bonaparte la pone en *Actodromus*.",
+        "en": "Bonaparte places it in *Actodromus*.",
+        "pt": "Bonaparte a coloca em *Actodromus*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Ridgway (1919). Ridgway escribió *Actodromas* en 1880.",
+        "en": "It is the earliest use of this name we have found. Ridgway (1919) lists it. Ridgway spelled it *Actodromas* in 1880.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Ridgway (1919) o registra. Ridgway escreveu *Actodromas* em 1880."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Actodromus fuscicollis",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Actodromus fuscicollis",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Actodromus fuscicollis"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n309/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1896",
+      "tipo": "genero",
+      "nombre": "Heteropygia fuscicollis",
+      "carril": "Calidris fuscicollis",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Richard Bowdler Sharpe",
+      "decision": "1896",
+      "resumen": {
+        "es": "Sharpe la pone en *Heteropygia*.",
+        "en": "Sharpe places it in *Heteropygia*.",
+        "pt": "Sharpe a coloca em *Heteropygia*."
+      },
+      "detalle": {
+        "es": "En su catálogo figura como *Heteropygia fuscicollis*.",
+        "en": "In his catalogue it appears as *Heteropygia fuscicollis*.",
+        "pt": "Em seu catálogo figura como *Heteropygia fuscicollis*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "El catálogo no explica el cambio.",
+        "en": "The catalogue does not explain the change.",
+        "pt": "O catálogo não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entrada Heteropygia fuscicollis",
+            "en": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entry Heteropygia fuscicollis",
+            "pt": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, verbete Heteropygia fuscicollis"
+          },
+          "u": "https://archive.org/details/catalogueofbirds24brit/page/n589/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1908",
+      "tipo": "genero",
+      "nombre": "Pisobia fuscicollis",
+      "carril": "Calidris fuscicollis",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "American Ornithologists' Union",
+      "decision": "1908",
+      "resumen": {
+        "es": "La AOU la pone en *Pisobia*.",
+        "en": "AOU places it in *Pisobia*.",
+        "pt": "A AOU a coloca em *Pisobia*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Ridgway (1919).",
+        "en": "It is the earliest use of this name we have found. Ridgway (1919) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Ridgway (1919) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Pisobia fuscicollis",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Pisobia fuscicollis",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Pisobia fuscicollis"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n310/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1921",
+      "tipo": "genero",
+      "nombre": "Erolia fuscicollis",
+      "carril": "Calidris fuscicollis",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Richard Wace",
+      "decision": "1921",
+      "resumen": {
+        "es": "Wace la pone en *Erolia*.",
+        "en": "Wace places it in *Erolia*.",
+        "pt": "Wace a coloca em *Erolia*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registran Hellmayr y Conover (1948).",
+        "en": "It is the earliest use of this name we have found. Hellmayr and Conover (1948) list it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Erolia fuscicollis",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Erolia fuscicollis",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Erolia fuscicollis"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n200/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1965",
+      "tipo": "genero",
+      "nombre": "Calidris fuscicollis",
+      "carril": "Calidris fuscicollis",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Charles Vaurie",
+      "decision": "1965",
+      "resumen": {
+        "es": "*Erolia* se une a *Calidris*, el género que tiene hoy.",
+        "en": "*Erolia* is merged into *Calidris*, the genus it has today.",
+        "pt": "*Erolia* se une a *Calidris*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "El SACC cita a Vaurie (1965) y a Jehl (1968) como base de la unión. La AOU ya la tenía en *Calidris* en su lista de 1983. Bennett ya la llamaba *Calidris fuscicollis* en 1926. No sabemos cuándo entró en Clements.",
+        "en": "SACC cites Vaurie (1965) and Jehl (1968) as the basis for the merger. AOU already had it in *Calidris* in its 1983 list. Bennett already called it *Calidris fuscicollis* in 1926. We do not know when it entered Clements.",
+        "pt": "O SACC cita Vaurie (1965) e Jehl (1968) como base da união. A AOU já a tinha em *Calidris* em sua lista de 1983. Bennett já a chamava de *Calidris fuscicollis* em 1926. Não sabemos quando entrou no Clements."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos el libro de Vaurie.",
+        "en": "We have not opened Vaurie's book.",
+        "pt": "Não abrimos o livro de Vaurie."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Scolopacidae",
+            "en": "SACC, baseline list, part 4, notes on Scolopacidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Scolopacidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 196",
+            "en": "AOU 1983, Check-list of North American Birds, 6th ed., p. 196",
+            "pt": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 196"
+          },
+          "u": "https://archive.org/details/checklistofnorth1983amer/page/n229/mode/1up",
+          "v": true
+        },
+        {
+          "t": "Vaurie 1965, The Birds of the Palearctic Fauna: Non-Passeriformes",
+          "v": false
+        }
+      ]
+    }
+  ]
+}

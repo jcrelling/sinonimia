@@ -1,0 +1,171 @@
+{
+  "slug": "sternula-superciliaris",
+  "nombre": "Sternula superciliaris",
+  "comunes": {
+    "en": "Yellow-billed Tern",
+    "es": "Charrancito amazónico",
+    "es_AR": "Gaviotín de Río",
+    "es_BO": "Gaviotín Pico Amarillo",
+    "es_CR": "Charrán Piquiamarillo",
+    "es_EC": "Gaviotín Amazónico",
+    "es_ES": "Charrancito amazónico",
+    "es_MX": "Charrancito amazónico",
+    "es_PA": "Gaviotín Piquiamarillo",
+    "es_PE": "Gaviotín de Pico Amarillo",
+    "es_PY": "Gaviotín chico",
+    "es_UY": "Gaviotín Chico",
+    "es_VE": "Gaviota Pico Amarillo",
+    "pt_BR": "trinta-réis-pequeno",
+    "pt_PT": "Trinta-reis-anão",
+    "fr": "Sterne argentée",
+    "de": "Amazonasseeschwalbe"
+  },
+  "familia": "Laridae",
+  "imagen": "sternula-superciliaris.webp",
+  "aprobada": true,
+  "revisada": "2027-01-01",
+  "vigencia": "v2026",
+  "carriles": [
+    "Sternula superciliaris"
+  ],
+  "cambios": [
+    {
+      "anio": "1819",
+      "tipo": "original",
+      "nombre": "Sterna superciliaris",
+      "carril": "Sternula superciliaris",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Louis Jean Pierre Vieillot",
+      "decision": "1819",
+      "resumen": {
+        "es": "Vieillot le pone nombre científico. El ave venía de Paraguay.",
+        "en": "Vieillot gives it its scientific name. The bird came from Paraguay.",
+        "pt": "Vieillot lhe dá nome científico. A ave vinha do Paraguai."
+      },
+      "detalle": {
+        "es": "Se publicó como *Sterna superciliaris*. El lugar de origen es el que da AviList. Vieillot la llama en francés golondrina de mar de ceja blanca. Azara ya la llamaba *hatí ceja blanca*.",
+        "en": "It was published as *Sterna superciliaris*. The place of origin is the one given by AviList. Vieillot calls it in French the white-browed tern. Azara already called it *hatí ceja blanca*.",
+        "pt": "Foi publicado como *Sterna superciliaris*. O lugar de origem é o dado pela AviList. Vieillot a chama em francês de andorinha-do-mar de sobrancelha branca. Azara já a chamava de *hatí ceja blanca*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Vieillot 1819, Nouveau dictionnaire d'histoire naturelle, tomo 32, p. 176",
+            "en": "Vieillot 1819, Nouveau dictionnaire d'histoire naturelle, vol. 32, p. 176",
+            "pt": "Vieillot 1819, Nouveau dictionnaire d'histoire naturelle, tomo 32, p. 176"
+          },
+          "u": "https://archive.org/details/b33488022_0032/page/n191/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1844",
+      "tipo": "genero",
+      "nombre": "Sternula superciliaris",
+      "carril": "Sternula superciliaris",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Friedrich Boie",
+      "decision": "1844",
+      "resumen": {
+        "es": "Boie la pone en *Sternula*.",
+        "en": "Boie places it in *Sternula*.",
+        "pt": "Boie a coloca em *Sternula*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Ridgway (1919).",
+        "en": "It is the earliest use of this name we have found. Ridgway (1919) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Ridgway (1919) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "En esa página no explica el cambio.",
+        "en": "He does not explain the change on that page.",
+        "pt": "Nessa página não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Boie 1844, Isis von Oken, columna 183",
+            "en": "Boie 1844, Isis von Oken, column 183",
+            "pt": "Boie 1844, Isis von Oken, coluna 183"
+          },
+          "u": "https://archive.org/details/isisvonoken1844oken/page/n103/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Sternula superciliaris",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Sternula superciliaris",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Sternula superciliaris"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n544/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "2006",
+      "tipo": "genero",
+      "nombre": "Sternula superciliaris",
+      "carril": "Sternula superciliaris",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": {
+        "es": "NACC (comité norteamericano)",
+        "en": "NACC (North American committee)",
+        "pt": "NACC (comitê norte-americano)"
+      },
+      "decision": "2006",
+      "resumen": {
+        "es": "El comité norteamericano la devuelve a *Sternula*, el género que tiene hoy.",
+        "en": "The North American committee returns it to *Sternula*, the genus it has today.",
+        "pt": "O comitê norte-americano a devolve a *Sternula*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Es el 47.º suplemento de su lista. El SACC también lo aprobó. No sabemos cuándo entró en Clements.",
+        "en": "It is the 47th supplement to its list. SACC also approved it. We do not know when it entered Clements.",
+        "pt": "É o 47.º suplemento de sua lista. O SACC também o aprovou. Não sabemos quando entrou no Clements."
+      },
+      "motivo": {
+        "es": "El ADN mostró que *Sterna*, tal como se usaba, no formaba un grupo natural. Los grupos del ADN coinciden con el dibujo de la corona.",
+        "en": "DNA showed that *Sterna*, as it was used, did not form a natural group. The DNA groups match the crown patterns.",
+        "pt": "O DNA mostrou que *Sterna*, tal como era usado, não formava um grupo natural. Os grupos do DNA coincidem com o desenho da coroa."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Banks et al. 2006, NACC, 47.º suplemento",
+            "en": "Banks et al. 2006, NACC, supplement 47",
+            "pt": "Banks et al. 2006, NACC, 47.º suplemento"
+          },
+          "u": "https://americanornithology.org/wp-content/uploads/2022/08/NACC_Supplements_2000_2022.pdf",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Laridae",
+            "en": "SACC, baseline list, part 4, notes on Laridae",
+            "pt": "SACC, lista base, parte 4, notas sobre Laridae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

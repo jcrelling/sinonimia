@@ -1,0 +1,226 @@
+{
+  "slug": "gallinago-stricklandii",
+  "nombre": "Gallinago stricklandii",
+  "comunes": {
+    "en": "Fuegian Snipe",
+    "es": "Agachadiza fueguina",
+    "es_AR": "Becasina Grande",
+    "es_BO": "Becasina Grande",
+    "es_CL": "Becacina grande",
+    "es_EC": "Becacina grande",
+    "es_ES": "Agachadiza fueguina",
+    "es_MX": "Agachadiza fueguina",
+    "es_PY": "Agachadiza fueguina",
+    "es_UY": "Becasina Grande",
+    "fr": "Bécassine de Strickland",
+    "de": "Kordillerenbekassine"
+  },
+  "familia": "Scolopacidae",
+  "imagen": "gallinago-stricklandii.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Gallinago stricklandii"
+  ],
+  "cambios": [
+    {
+      "anio": "1845",
+      "tipo": "original",
+      "nombre": "Scolopax stricklandii",
+      "carril": "Gallinago stricklandii",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "George Robert Gray",
+      "decision": "1845",
+      "resumen": {
+        "es": "Gray le pone nombre científico. El ave venía de la isla Hermite, en el extremo sur de Chile.",
+        "en": "Gray gives it its scientific name. The bird came from Hermite Island, in the far south of Chile.",
+        "pt": "Gray lhe dá nome científico. A ave vinha da ilha Hermite, no extremo sul do Chile."
+      },
+      "detalle": {
+        "es": "Se publicó como *Scolopax stricklandii*. El lugar de origen es el que da AviList.",
+        "en": "It was published as *Scolopax stricklandii*. The place of origin is the one given by AviList.",
+        "pt": "Foi publicado como *Scolopax stricklandii*. O lugar de origem é o dado pela AviList."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la descripción original.",
+        "en": "We have not opened the original description.",
+        "pt": "Não abrimos a descrição original."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Gray 1845, The Zoology of the Voyage of H.M.S. Erebus & Terror, Birds, lámina 23",
+            "en": "Gray 1845, The Zoology of the Voyage of H.M.S. Erebus & Terror, Birds, plate 23",
+            "pt": "Gray 1845, The Zoology of the Voyage of H.M.S. Erebus & Terror, Birds, prancha 23"
+          },
+          "v": false
+        }
+      ]
+    },
+    {
+      "anio": "1847",
+      "tipo": "genero",
+      "nombre": "Gallinago stricklandii",
+      "carril": "Gallinago stricklandii",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Marc Athanase Parfait Œillet Des Murs",
+      "decision": "1847",
+      "resumen": {
+        "es": "Des Murs la pone en *Gallinago*.",
+        "en": "Des Murs places it in *Gallinago*.",
+        "pt": "Des Murs a coloca em *Gallinago*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registran Hellmayr y Conover (1948).",
+        "en": "It is the earliest use of this name we have found. Hellmayr and Conover (1948) list it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Gallinago stricklandii",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Gallinago stricklandii",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Gallinago stricklandii"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n175/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1926",
+      "tipo": "genero",
+      "nombre": "Chubbia stricklandii",
+      "carril": "Gallinago stricklandii",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Annie Meinertzhagen",
+      "decision": "1926",
+      "resumen": {
+        "es": "Meinertzhagen la pone en *Chubbia*.",
+        "en": "Meinertzhagen places it in *Chubbia*.",
+        "pt": "Meinertzhagen a coloca em *Chubbia*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registran Hellmayr y Conover (1948). Peters, en 1934, también usó *Chubbia*.",
+        "en": "It is the earliest use of this name we have found. Hellmayr and Conover (1948) list it. Peters also used *Chubbia* in 1934.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Hellmayr e Conover (1948) o registram. Peters também usou *Chubbia* em 1934."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Chubbia stricklandii",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Chubbia stricklandii",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Chubbia stricklandii"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n176/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1966",
+      "tipo": "genero",
+      "nombre": "Gallinago stricklandii",
+      "carril": "Gallinago stricklandii",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Rodolphe Meyer de Schauensee",
+      "decision": "1966",
+      "resumen": {
+        "es": "Meyer de Schauensee une *Chubbia* con *Gallinago*, y la especie vuelve a este género.",
+        "en": "Meyer de Schauensee merges *Chubbia* into *Gallinago*, and the species returns to this genus.",
+        "pt": "Meyer de Schauensee une *Chubbia* a *Gallinago*, e a espécie volta a este gênero."
+      },
+      "detalle": {
+        "es": "Lo cuenta el SACC. Una propuesta para recuperar *Chubbia* no se aprobó, pero según el SACC un trabajo de 2026 da motivos para volver a tratarlo. No sabemos cuándo entró en Clements.",
+        "en": "SACC reports this. A proposal to revive *Chubbia* was not approved, but according to SACC a 2026 study gives grounds to revisit it. We do not know when it entered Clements.",
+        "pt": "O SACC conta isso. Uma proposta para recuperar *Chubbia* não foi aprovada, mas segundo o SACC um trabalho de 2026 dá motivos para voltar a tratar disso. Não sabemos quando entrou no Clements."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "El SACC no cuenta el motivo.",
+        "en": "SACC does not give the reason.",
+        "pt": "O SACC não conta o motivo."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Scolopacidae",
+            "en": "SACC, baseline list, part 4, notes on Scolopacidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Scolopacidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1970",
+      "tipo": "lump",
+      "nombre": "Gallinago stricklandii",
+      "carril": "Gallinago stricklandii",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Rodolphe Meyer de Schauensee",
+      "decision": "1970",
+      "hermanas": [
+        "Gallinago jamesoni"
+      ],
+      "resumen": {
+        "es": "Meyer de Schauensee le une la becasina de los Andes del norte, *Gallinago jamesoni*.",
+        "en": "Meyer de Schauensee merges the snipe of the northern Andes, *Gallinago jamesoni*, into it.",
+        "pt": "Meyer de Schauensee une a ela a narceja dos Andes do norte, *Gallinago jamesoni*."
+      },
+      "detalle": {
+        "es": "Lo cuenta el SACC. La mayoría de los autores recientes las separan, como ya hacían Hellmayr y Conover en 1948. AviList también.",
+        "en": "SACC reports this. Most recent authors separate them, as Hellmayr and Conover already did in 1948. So does AviList.",
+        "pt": "O SACC conta isso. A maioria dos autores recentes as separa, como já faziam Hellmayr e Conover em 1948. A AviList também."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "Según el SACC, no se publicaron argumentos ni para unirlas ni para separarlas.",
+        "en": "According to SACC, no arguments were published for either merging or separating them.",
+        "pt": "Segundo o SACC, não se publicaram argumentos nem para uni-las nem para separá-las."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Scolopacidae",
+            "en": "SACC, baseline list, part 4, notes on Scolopacidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Scolopacidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        },
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

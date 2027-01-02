@@ -1,0 +1,231 @@
+{
+  "slug": "numenius-hudsonicus",
+  "nombre": "Numenius hudsonicus",
+  "comunes": {
+    "en": "Hudsonian Whimbrel",
+    "es": "Zarapito trinador americano",
+    "es_AR": "Playero Trinador",
+    "es_BO": "Zarapito Trinador",
+    "es_CL": "Zarapito común",
+    "es_CR": "Zarapito Trinador Occidental",
+    "es_CU": "Zarapico Pico Cimitarra Chico Americano",
+    "es_DO": "Playero Picocorvo Americano",
+    "es_EC": "Zarapito Trinador Americano",
+    "es_ES": "Zarapito trinador americano",
+    "es_HN": "Zarapito Trinador",
+    "es_MX": "Zarapito Trinador Americano",
+    "es_PA": "Zarapito Trinador Americano",
+    "es_PE": "Zarapito Trinador",
+    "es_PR": "Playero Picocorvo Americano",
+    "es_PY": "Zarapito trinador americano",
+    "es_UY": "Playero Trinador",
+    "es_VE": "Chorlo Real Americano",
+    "pt_BR": "maçarico-de-bico-torto",
+    "pt_PT": "Maçarico-galego-americano",
+    "fr": "Courlis hudsonien",
+    "de": "Hudsonbrachvogel",
+    "it": "Chiurlo piccolo americano"
+  },
+  "familia": "Scolopacidae",
+  "imagen": "numenius-hudsonicus.webp",
+  "aprobada": true,
+  "revisada": "2027-01-01",
+  "vigencia": "v2026",
+  "carriles": [
+    "Numenius hudsonicus"
+  ],
+  "cambios": [
+    {
+      "anio": "1790",
+      "tipo": "original",
+      "nombre": "Numenius hudsonicus",
+      "carril": "Numenius hudsonicus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "John Latham",
+      "decision": "1790",
+      "resumen": {
+        "es": "Latham le pone nombre científico. El ave venía de la bahía de Hudson.",
+        "en": "Latham gives it its scientific name. The bird came from Hudson Bay.",
+        "pt": "Latham lhe dá nome científico. A ave vinha da baía de Hudson."
+      },
+      "detalle": {
+        "es": "Se publicó como *Numenius hudsonicus*. El lugar de origen es el que da AviList. Latham la compara con el zarapito europeo: tiene la rabadilla del color del lomo, sin blanco, y una línea y cejas blancas en la cabeza.",
+        "en": "It was published as *Numenius hudsonicus*. The place of origin is the one given by AviList. Latham compares it with the European whimbrel: its rump is the colour of its back, without white, and it has a white crown stripe and eyebrows.",
+        "pt": "Foi publicado como *Numenius hudsonicus*. O lugar de origem é o dado pela AviList. Latham a compara com o maçarico europeu: tem o uropígio da cor do dorso, sem branco, e uma listra e sobrancelhas brancas na cabeça."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Latham 1790, Index ornithologicus, vol. 2, p. 712",
+          "u": "https://archive.org/details/indexornithologi21790lath/page/n251/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1919",
+      "tipo": "genero",
+      "nombre": "Phaeopus hudsonicus",
+      "carril": "Numenius hudsonicus",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Robert Ridgway",
+      "decision": "1919",
+      "resumen": {
+        "es": "Ridgway la pone en *Phaeopus*.",
+        "en": "Ridgway places it in *Phaeopus*.",
+        "pt": "Ridgway a coloca em *Phaeopus*."
+      },
+      "detalle": {
+        "es": "En su catálogo figura como *Phaeopus hudsonicus*.",
+        "en": "In his catalogue it appears as *Phaeopus hudsonicus*.",
+        "pt": "Em seu catálogo figura como *Phaeopus hudsonicus*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "El catálogo no explica el cambio.",
+        "en": "The catalogue does not explain the change.",
+        "pt": "O catálogo não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Phaeopus hudsonicus",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Phaeopus hudsonicus",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Phaeopus hudsonicus"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n416/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1934",
+      "tipo": "lump",
+      "nombre": "Numenius phaeopus",
+      "carril": "Numenius hudsonicus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "James Lee Peters",
+      "decision": "1934",
+      "hermanas": [
+        "Numenius phaeopus"
+      ],
+      "resumen": {
+        "es": "Peters la une a *Numenius phaeopus*, del Viejo Mundo.",
+        "en": "Peters merges it into *Numenius phaeopus*, of the Old World.",
+        "pt": "Peters a une a *Numenius phaeopus*, do Velho Mundo."
+      },
+      "detalle": {
+        "es": "Clements ubica ahí el origen de la unión y dice que la AOU la siguió en 1944.",
+        "en": "Clements places the origin of the merger there and says that AOU followed it in 1944.",
+        "pt": "O Clements situa aí a origem da união e diz que a AOU a seguiu em 1944."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "El catálogo no explica la unión.",
+        "en": "The catalogue does not explain the merger.",
+        "pt": "O catálogo não explica a união."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Peters 1934, Check-list of Birds of the World, vol. 2, entrada Numenius phaeopus hudsonicus",
+            "en": "Peters 1934, Check-list of Birds of the World, vol. 2, entry Numenius phaeopus hudsonicus",
+            "pt": "Peters 1934, Check-list of Birds of the World, vol. 2, verbete Numenius phaeopus hudsonicus"
+          },
+          "u": "https://archive.org/details/checklistofbirds21934pete/page/n282/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Clements, correcciones de octubre de 2025",
+            "en": "Clements, corrections of October 2025",
+            "pt": "Clements, correções de outubro de 2025"
+          },
+          "u": "https://www.birds.cornell.edu/clementschecklist/updates-and-corrections-october-2025/",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "2025",
+      "tipo": "split",
+      "nombre": "Numenius hudsonicus",
+      "carril": "Numenius hudsonicus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "AviList",
+      "decision": "2025",
+      "entrada": {
+        "es": "AviList v2025, junio de 2025. eBird/Clements v2025, octubre de 2025",
+        "en": "AviList v2025, June 2025. eBird/Clements v2025, October 2025",
+        "pt": "AviList v2025, junho de 2025. eBird/Clements v2025, outubro de 2025"
+      },
+      "hermanas": [
+        "Numenius phaeopus"
+      ],
+      "resumen": {
+        "es": "AviList la vuelve a separar de *Numenius phaeopus*.",
+        "en": "AviList separates it again from *Numenius phaeopus*.",
+        "pt": "A AviList volta a separá-la de *Numenius phaeopus*."
+      },
+      "detalle": {
+        "es": "Es el caso 912. Clements la separó el mismo año. El SACC la mantiene unida.",
+        "en": "It is case 912. Clements separated it the same year. SACC keeps it merged.",
+        "pt": "É o caso 912. O Clements a separou no mesmo ano. O SACC a mantém unida."
+      },
+      "motivo": {
+        "es": "Se basa en diferencias de aspecto y en una separación profunda en el ADN. Las voces, en cambio, se parecen.",
+        "en": "It is based on differences in appearance and a deep split in the DNA. The voices, by contrast, are similar.",
+        "pt": "Baseia-se em diferenças de aspecto e em uma separação profunda no DNA. Já as vozes se parecem."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "AviList, caso 912 (2025)",
+            "en": "AviList, case 912 (2025)",
+            "pt": "AviList, caso 912 (2025)"
+          },
+          "u": "https://github.com/aviantaxonomy/Proposals-Public/blob/main/v2025/taxonomic/issues/912.md",
+          "v": true
+        },
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Clements, correcciones de octubre de 2025",
+            "en": "Clements, corrections of October 2025",
+            "pt": "Clements, correções de outubro de 2025"
+          },
+          "u": "https://www.birds.cornell.edu/clementschecklist/updates-and-corrections-october-2025/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Scolopacidae",
+            "en": "SACC, baseline list, part 4, notes on Scolopacidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Scolopacidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "slug": "haematopus-ater",
+  "nombre": "Haematopus ater",
+  "comunes": {
+    "en": "Blackish Oystercatcher",
+    "es": "Ostrero negro americano",
+    "es_AR": "Ostrero Negro",
+    "es_BO": "Ostrero Negruzco",
+    "es_CL": "Pilpilén negro",
+    "es_EC": "Ostrero Negruzco",
+    "es_ES": "Ostrero negro americano",
+    "es_MX": "Ostrero negro americano",
+    "es_PE": "Ostrero Negruzco",
+    "es_PY": "Ostrero negro americano",
+    "es_UY": "Ostrero Negro",
+    "fr": "Huîtrier noir",
+    "de": "Chileausternfischer"
+  },
+  "familia": "Haematopodidae",
+  "imagen": "haematopus-ater.webp",
+  "aprobada": true,
+  "revisada": "2027-01-01",
+  "vigencia": "v2026",
+  "carriles": [
+    "Haematopus ater"
+  ],
+  "cambios": [
+    {
+      "anio": "1825",
+      "tipo": "original",
+      "nombre": "Haematopus ater",
+      "carril": "Haematopus ater",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Louis Jean Pierre Vieillot & Paul Louis Oudart",
+      "decision": "1825",
+      "resumen": {
+        "es": "Vieillot y Oudart le ponen nombre científico. El ave venía del estrecho de Magallanes.",
+        "en": "Vieillot and Oudart give it its scientific name. The bird came from the Strait of Magellan.",
+        "pt": "Vieillot e Oudart lhe dão nome científico. A ave vinha do estreito de Magalhães."
+      },
+      "detalle": {
+        "es": "Se publicó como *Haematopus ater*. El lugar de origen es el que da AviList. En latín, *ater* quiere decir negro. Vieillot la describe como toda negra.",
+        "en": "It was published as *Haematopus ater*. The place of origin is the one given by AviList. In Latin, *ater* means black. Vieillot describes it as entirely black.",
+        "pt": "Foi publicado como *Haematopus ater*. O lugar de origem é o dado pela AviList. Em latim, *ater* quer dizer preto. Vieillot a descreve como toda preta."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Vieillot & Oudart 1825, La galerie des oiseaux, tomo 2, p. 88",
+            "en": "Vieillot & Oudart 1825, La galerie des oiseaux, vol. 2, p. 88",
+            "pt": "Vieillot & Oudart 1825, La galerie des oiseaux, tomo 2, p. 88"
+          },
+          "u": "https://archive.org/details/galeriedesoisea2viei/page/n158/mode/1up",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

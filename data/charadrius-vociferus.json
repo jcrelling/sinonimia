@@ -1,0 +1,195 @@
+{
+  "slug": "charadrius-vociferus",
+  "nombre": "Charadrius vociferus",
+  "comunes": {
+    "en": "Killdeer",
+    "es": "Chorlitejo culirrojo",
+    "es_AR": "Chorlo Gritón",
+    "es_BO": "Chorlon Gritón",
+    "es_CL": "Chorlo gritón",
+    "es_CR": "Chorlitejo de Dos Collares",
+    "es_CU": "Títere Sabanero",
+    "es_DO": "Tiíto",
+    "es_EC": "Chorlo Tildío",
+    "es_ES": "Chorlitejo culirrojo",
+    "es_HN": "Chorlo Campestre",
+    "es_MX": "Chorlo Tildío",
+    "es_PA": "Chorlo Tildío",
+    "es_PE": "Chorlo Gritón",
+    "es_PR": "Chorlito Sabanero",
+    "es_PY": "Chorlitejo culirrojo",
+    "es_UY": "Chorlo Gritón",
+    "es_VE": "Playero Gritón",
+    "pt_BR": "batuíra-de-cauda-ruiva",
+    "pt_PT": "Borrelho-de-coleira-dupla",
+    "fr": "Pluvier kildir",
+    "de": "Keilschwanz-Regenpfeifer"
+  },
+  "familia": "Charadriidae",
+  "imagen": "charadrius-vociferus.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Charadrius vociferus"
+  ],
+  "cambios": [
+    {
+      "anio": "1758",
+      "tipo": "original",
+      "nombre": "Charadrius vociferus",
+      "carril": "Charadrius vociferus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": {
+        "es": "Carl von Linné (Linneo)",
+        "en": "Carl Linnaeus",
+        "pt": "Carl von Linné (Lineu)"
+      },
+      "decision": "1758",
+      "resumen": {
+        "es": "Linneo le pone nombre científico. El ave venía de Carolina del Sur, en Estados Unidos.",
+        "en": "Linnaeus gives it its scientific name. The bird came from South Carolina, in the United States.",
+        "pt": "Lineu lhe dá nome científico. A ave vinha da Carolina do Sul, nos Estados Unidos."
+      },
+      "detalle": {
+        "es": "Se publicó como *Charadrius vociferus*. El lugar de origen es el que da AviList. Linneo cita el *Pluvialis vociferus* de Catesby, de 1731.",
+        "en": "It was published as *Charadrius vociferus*. The place of origin is the one given by AviList. Linnaeus cites Catesby's *Pluvialis vociferus*, of 1731.",
+        "pt": "Foi publicado como *Charadrius vociferus*. O lugar de origem é o dado pela AviList. Lineu cita o *Pluvialis vociferus* de Catesby, de 1731."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Linnaeus 1758, Systema Naturae, 10.ª ed., p. 150",
+            "en": "Linnaeus 1758, Systema Naturae, 10th ed., p. 150",
+            "pt": "Linnaeus 1758, Systema Naturae, 10.ª ed., p. 150"
+          },
+          "u": "https://archive.org/details/bub_gb_E20ZAAAAYAAJ/page/n161/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1838",
+      "tipo": "genero",
+      "nombre": "Aegialites vociferus",
+      "carril": "Charadrius vociferus",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Charles Lucien Bonaparte",
+      "decision": "1838",
+      "resumen": {
+        "es": "Bonaparte la pone en *Aegialites*.",
+        "en": "Bonaparte places it in *Aegialites*.",
+        "pt": "Bonaparte a coloca em *Aegialites*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Ridgway (1919).",
+        "en": "It is the earliest use of this name we have found. Ridgway (1919) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Ridgway (1919) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Aegialites vociferus",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Aegialites vociferus",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Aegialites vociferus"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n124/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1852",
+      "tipo": "genero",
+      "nombre": "Oxyechus vociferus",
+      "carril": "Charadrius vociferus",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Ludwig Reichenbach",
+      "decision": "1852",
+      "resumen": {
+        "es": "Reichenbach la pone en *Oxyechus*.",
+        "en": "Reichenbach places it in *Oxyechus*.",
+        "pt": "Reichenbach a coloca em *Oxyechus*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Ridgway (1919).",
+        "en": "It is the earliest use of this name we have found. Ridgway (1919) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Ridgway (1919) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Oxyechus vociferus",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Oxyechus vociferus",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Oxyechus vociferus"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n125/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1934",
+      "tipo": "genero",
+      "nombre": "Charadrius vociferus",
+      "carril": "Charadrius vociferus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "James Lee Peters",
+      "decision": "1934",
+      "resumen": {
+        "es": "Peters la devuelve a *Charadrius*, el género que tiene hoy.",
+        "en": "Peters returns it to *Charadrius*, the genus it has today.",
+        "pt": "Peters a devolve a *Charadrius*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "En su catálogo figura como *Charadrius vociferus*. Según el SACC, desde Peters se la mantiene en *Charadrius*.",
+        "en": "In his catalogue it appears as *Charadrius vociferus*. According to SACC, it has been kept in *Charadrius* since Peters.",
+        "pt": "Em seu catálogo figura como *Charadrius vociferus*. Segundo o SACC, desde Peters ela é mantida em *Charadrius*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "El catálogo no explica el cambio.",
+        "en": "The catalogue does not explain the change.",
+        "pt": "O catálogo não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Peters 1934, Check-list of Birds of the World, vol. 2, entrada Charadrius vociferus",
+            "en": "Peters 1934, Check-list of Birds of the World, vol. 2, entry Charadrius vociferus",
+            "pt": "Peters 1934, Check-list of Birds of the World, vol. 2, verbete Charadrius vociferus"
+          },
+          "u": "https://archive.org/details/checklistofbirds21934pete/page/n273/mode/1up",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

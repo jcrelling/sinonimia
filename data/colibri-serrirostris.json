@@ -102,30 +102,81 @@
    ]
   },
   {
-   "anio": "1847",
+   "anio": "1831",
+   "tipo": "genero",
+   "nombre": "Heliothryx petasophorus",
+   "carril": "Colibri serrirostris",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Friedrich Boie",
+   "decision": "1831",
+   "resumen": {
+    "es": "Boie la pone en *Heliothryx*.",
+    "en": "Boie places it in *Heliothryx*.",
+    "pt": "Boie a coloca em *Heliothryx*."
+   },
+   "detalle": {
+    "es": "En la página figura como *Tr. petasophorus*, el nombre que le había dado Wied, dentro de *Heliothryx*. Salvin (1892) da *petasophorus* como sinónimo de esta especie. No fue el género que quedó.",
+    "en": "On the page it appears as *Tr. petasophorus*, the name Wied had given it, within *Heliothryx*. Salvin (1892) lists *petasophorus* as a synonym of this species. It was not the genus that remained.",
+    "pt": "Na página figura como *Tr. petasophorus*, o nome que Wied lhe havia dado, dentro de *Heliothryx*. Salvin (1892) dá *petasophorus* como sinônimo desta espécie. Não foi o gênero que ficou."
+   },
+   "motivo": {
+    "es": "Boie propone reunir en el género a los picaflores que tienen plumas brillantes y de forma particular detrás del oído.",
+    "en": "Boie suggests grouping in the genus the hummingbirds with glittering, peculiarly shaped feathers behind the ear.",
+    "pt": "Boie propõe reunir no gênero os beija-flores que têm penas brilhantes e de forma particular atrás do ouvido."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Boie 1831, Isis von Oken, columna 547",
+      "en": "Boie 1831, Isis von Oken, column 547",
+      "pt": "Boie 1831, Isis von Oken, coluna 547"
+     },
+     "u": "https://archive.org/details/isisvonoken1831oken/page/n299/mode/1up",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Salvin y Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entrada Petasophora serrirostris",
+      "en": "Salvin & Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, entry Petasophora serrirostris",
+      "pt": "Salvin e Hartert 1892, Catalogue of the Birds in the British Museum, vol. 16, verbete Petasophora serrirostris"
+     },
+     "u": "https://archive.org/details/catalogueofbirds16brit",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1840",
    "tipo": "genero",
    "nombre": "Petasophora serrirostris",
    "carril": "Colibri serrirostris",
    "estado": "respaldo",
    "evidencia": "original",
-   "autoridad": "John Gould",
-   "decision": "1847",
+   "autoridad": "George Robert Gray",
+   "decision": "1840",
    "resumen": {
-    "es": "Gould la pone en *Petasophora*.",
-    "en": "Gould places it in *Petasophora*.",
-    "pt": "Gould a coloca em *Petasophora*."
+    "es": "Gray la pone en *Petasophora*.",
+    "en": "Gray places it in *Petasophora*.",
+    "pt": "Gray a coloca em *Petasophora*."
    },
    "detalle": {
-    "es": "Salvin (1892) registra este uso. Gould cita ese mismo nombre en la lista de géneros de Gray, que es anterior.",
-    "en": "Salvin (1892) lists this use. Gould cites the same name from Gray's earlier list of genera.",
-    "pt": "Salvin (1892) registra este uso. Gould cita esse mesmo nome na lista de gêneros de Gray, que é anterior."
+    "es": "Es el uso más antiguo de este nombre que encontramos. Gray creó *Petasophora* en ese trabajo, con esta especie como tipo. Gould lo siguió en 1847 y lo cita.",
+    "en": "It is the earliest use of this name we have found. Gray created *Petasophora* in that work, with this species as its type. Gould followed him in 1847 and cites him.",
+    "pt": "É o uso mais antigo deste nome que encontramos. Gray criou *Petasophora* nesse trabalho, com esta espécie como tipo. Gould o seguiu em 1847 e o cita."
    },
    "motivo": {
-    "es": "Gould lo consideraba uno de los grupos mejor definidos de los picaflores: tienen las plumas de los oídos muy desarrolladas y azules, y el macho y la hembra son de color parecido.",
-    "en": "Gould considered it one of the best-defined groups of hummingbirds: the feathers over the ears are very developed and blue, and male and female are similar in colour.",
-    "pt": "Gould o considerava um dos grupos mais bem definidos de beija-flores: as penas dos ouvidos são muito desenvolvidas e azuis, e o macho e a fêmea têm cor parecida."
+    "es": "Gray no lo explica. Gould, en 1847, lo consideraba uno de los grupos mejor definidos de los picaflores: tienen las plumas de los oídos muy desarrolladas y azules, y el macho y la hembra son de color parecido.",
+    "en": "Gray does not explain it. In 1847 Gould considered it one of the best-defined groups of hummingbirds: the feathers over the ears are very developed and blue, and male and female are similar in colour.",
+    "pt": "Gray não o explica. Em 1847, Gould o considerava um dos grupos mais bem definidos de beija-flores: as penas dos ouvidos são muito desenvolvidas e azuis, e o macho e a fêmea têm cor parecida."
    },
    "docs": [
+    {
+     "t": "Gray 1840, A List of the Genera of Birds, p. 13",
+     "u": "https://archive.org/details/listofgeneraofbi00gray/page/13/mode/1up",
+     "v": true
+    },
     {
      "t": "Gould 1847, Proceedings of the Zoological Society of London 1847, p. 7-8",
      "u": "https://archive.org/details/per_proceedings-of-the-zoological-society-of-londo_proceedings-of-the-zoological-society-o_1847/page/n13/mode/1up",
@@ -157,9 +208,9 @@
     "pt": "Hellmayr a coloca em *Colibri*, o gênero que tem hoje."
    },
    "detalle": {
-    "es": "Cory (1918) registra este uso. Puede haber usos anteriores que no revisamos. Cory imprime 1898 por error.",
-    "en": "Cory (1918) lists this use. There may be earlier uses that we have not checked. Cory prints 1898 by mistake.",
-    "pt": "Cory (1918) registra este uso. Pode haver usos anteriores que não verificamos. Cory imprime 1898 por erro."
+    "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Cory (1918). Cory imprime 1898 por error.",
+    "en": "It is the earliest use of this name we have found. It is listed by Cory (1918). Cory prints 1898 by mistake.",
+    "pt": "É o uso mais antigo deste nome que encontramos. Cory (1918) registra este uso. Cory imprime 1898 por erro."
    },
    "motivo": null,
    "sinMotivo": {

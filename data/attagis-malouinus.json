@@ -1,0 +1,112 @@
+{
+  "slug": "attagis-malouinus",
+  "nombre": "Attagis malouinus",
+  "comunes": {
+    "en": "White-bellied Seedsnipe",
+    "es": "Agachona patagona",
+    "es_AR": "Agachona Patagónica",
+    "es_BO": "Agachona Patagónica",
+    "es_CL": "Perdicita austral",
+    "es_EC": "Perdicita austral",
+    "es_ES": "Agachona patagona",
+    "es_MX": "Agachona patagona",
+    "es_PY": "Agachona patagona",
+    "es_UY": "Agachona Patagónica",
+    "fr": "Attagis de Magellan",
+    "de": "Weißbauch-Höhenläufer"
+  },
+  "familia": "Thinocoridae",
+  "imagen": "attagis-malouinus.webp",
+  "aprobada": true,
+  "revisada": "2027-01-01",
+  "vigencia": "v2026",
+  "carriles": [
+    "Attagis malouinus"
+  ],
+  "cambios": [
+    {
+      "anio": "1783",
+      "tipo": "original",
+      "nombre": "Tetrao malouinus",
+      "carril": "Attagis malouinus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Pieter Boddaert",
+      "decision": "1783",
+      "resumen": {
+        "es": "Boddaert le pone nombre científico. El ave venía de las islas Malvinas.",
+        "en": "Boddaert gives it its scientific name. The bird came from the Falkland Islands.",
+        "pt": "Boddaert lhe dá nome científico. A ave vinha das ilhas Malvinas."
+      },
+      "detalle": {
+        "es": "Se publicó como *Tetrao malouinus*. El lugar de origen es el que da AviList. Boddaert le pone nombre a un ave de Buffon, la codorniz de las Malvinas.",
+        "en": "It was published as *Tetrao malouinus*. The place of origin is the one given by AviList. Boddaert gives a name to a bird of Buffon's, the quail of the Malouine (Falkland) Islands.",
+        "pt": "Foi publicado como *Tetrao malouinus*. O lugar de origem é o dado pela AviList. Boddaert dá nome a uma ave de Buffon, a codorna das Malvinas."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Boddaert 1783, Table des planches enluminéez, p. 13",
+          "u": "https://archive.org/details/tabledesplanches00bodd/page/n34/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1844",
+      "tipo": "genero",
+      "nombre": "Attagis malouinus",
+      "carril": "Attagis malouinus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "George Robert Gray",
+      "decision": "1844",
+      "resumen": {
+        "es": "Gray la pone en *Attagis*, el género que tiene hoy.",
+        "en": "Gray places it in *Attagis*, the genus it has today.",
+        "pt": "Gray a coloca em *Attagis*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registran Hellmayr y Conover (1948). Gray escribe *Malouina*.",
+        "en": "It is the earliest use of this name we have found. Hellmayr and Conover (1948) list it. Gray spells it *Malouina*.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Hellmayr e Conover (1948) o registram. Gray escreve *Malouina*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "En esa página no explica el cambio.",
+        "en": "He does not explain the change on that page.",
+        "pt": "Nessa página não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Gray 1844, List of the Specimens of Birds in the Collection of the British Museum, parte 3, p. 51",
+            "en": "Gray 1844, List of the Specimens of Birds in the Collection of the British Museum, part 3, p. 51",
+            "pt": "Gray 1844, List of the Specimens of Birds in the Collection of the British Museum, parte 3, p. 51"
+          },
+          "u": "https://archive.org/details/listspeci00britrich/page/n122/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Attagis malouinus",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Attagis malouinus",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Attagis malouinus"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n244/mode/1up",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

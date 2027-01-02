@@ -1,0 +1,155 @@
+{
+  "slug": "limnodromus-griseus",
+  "nombre": "Limnodromus griseus",
+  "comunes": {
+    "en": "Short-billed Dowitcher",
+    "es": "Agujeta gris",
+    "es_AR": "Becasa Gris",
+    "es_BO": "Agujeta de Pico Corto",
+    "es_CL": "Becacina chica",
+    "es_CR": "Agujeta Común",
+    "es_CU": "Zarapico Becasina de Pico Corto",
+    "es_DO": "Agujeta Piquicorta",
+    "es_EC": "Agujeta Piquicorta",
+    "es_ES": "Agujeta gris",
+    "es_HN": "Costurero Pico Corto",
+    "es_MX": "Costurero Pico Corto",
+    "es_PA": "Agujeta Piquicorta",
+    "es_PE": "Agujeta de Pico Corto",
+    "es_PR": "Agujeta Piquicorta",
+    "es_PY": "Agujeta gris",
+    "es_UY": "Becasa Gris",
+    "es_VE": "Becasina Migratoria",
+    "pt_BR": "maçarico-de-costas-brancas",
+    "pt_PT": "Maçarico-de-bico-curto",
+    "fr": "Bécassin roux",
+    "de": "Moorschlammläufer",
+    "it": "Limnodromo grigio"
+  },
+  "familia": "Scolopacidae",
+  "imagen": "limnodromus-griseus.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Limnodromus griseus"
+  ],
+  "cambios": [
+    {
+      "anio": "1789",
+      "tipo": "original",
+      "nombre": "Scolopax grisea",
+      "carril": "Limnodromus griseus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Johann Friedrich Gmelin",
+      "decision": "1789",
+      "resumen": {
+        "es": "Gmelin le pone nombre científico. El ave venía de Nueva York, en Estados Unidos.",
+        "en": "Gmelin gives it its scientific name. The bird came from New York, in the United States.",
+        "pt": "Gmelin lhe dá nome científico. A ave vinha de Nova York, nos Estados Unidos."
+      },
+      "detalle": {
+        "es": "Se publicó como *Scolopax grisea*. El lugar de origen es el que da AviList. *Grisea* quiere decir gris en latín. Gmelin describe de ese color la cabeza y el cuello.",
+        "en": "It was published as *Scolopax grisea*. The place of origin is the one given by AviList. *Grisea* means grey in Latin. Gmelin describes the head and neck as being of that colour.",
+        "pt": "Foi publicado como *Scolopax grisea*. O lugar de origem é o dado pela AviList. *Grisea* quer dizer cinza em latim. Gmelin descreve dessa cor a cabeça e o pescoço."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Gmelin 1789, Systema Naturae, 13.ª ed., vol. 1, parte 2, p. 658",
+            "en": "Gmelin 1789, Systema Naturae, 13th ed., vol. 1, part 2, p. 658",
+            "pt": "Gmelin 1789, Systema Naturae, 13.ª ed., vol. 1, parte 2, p. 658"
+          },
+          "u": "https://archive.org/details/carolilinnesyst2linn/page/n163/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1816",
+      "tipo": "genero",
+      "nombre": "Macrorhamphus griseus",
+      "carril": "Limnodromus griseus",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "William Elford Leach",
+      "decision": "1816",
+      "resumen": {
+        "es": "Leach la pone en *Macrorhamphus*.",
+        "en": "Leach places it in *Macrorhamphus*.",
+        "pt": "Leach a coloca em *Macrorhamphus*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Sharpe (1896).",
+        "en": "It is the earliest use of this name we have found. Sharpe (1896) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Sharpe (1896) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entrada Macrorhamphus griseus",
+            "en": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entry Macrorhamphus griseus",
+            "pt": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, verbete Macrorhamphus griseus"
+          },
+          "u": "https://archive.org/details/catalogueofbirds24brit/page/n409/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1850",
+      "tipo": "genero",
+      "nombre": "Limnodromus griseus",
+      "carril": "Limnodromus griseus",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Juan Lembeye",
+      "decision": "1850",
+      "resumen": {
+        "es": "Lembeye la pone en *Limnodromus*, el género que tiene hoy.",
+        "en": "Lembeye places it in *Limnodromus*, the genus it has today.",
+        "pt": "Lembeye a coloca em *Limnodromus*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Sharpe (1896). Ridgway, que también usa *Limnodromus* en 1919, fecha ese libro en 1840.",
+        "en": "It is the earliest use of this name we have found. Sharpe (1896) lists it. Ridgway, who also uses *Limnodromus* in 1919, dates that book to 1840.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Sharpe (1896) o registra. Ridgway, que também usa *Limnodromus* em 1919, data esse livro de 1840."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entrada Limnodromus griseus",
+            "en": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entry Limnodromus griseus",
+            "pt": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, verbete Limnodromus griseus"
+          },
+          "u": "https://archive.org/details/catalogueofbirds24brit/page/n411/mode/1up",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

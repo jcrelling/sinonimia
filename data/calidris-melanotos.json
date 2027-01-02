@@ -1,0 +1,322 @@
+{
+  "slug": "calidris-melanotos",
+  "nombre": "Calidris melanotos",
+  "comunes": {
+    "en": "Pectoral Sandpiper",
+    "es": "Correlimos pectoral",
+    "es_AR": "Playerito Pectoral",
+    "es_BO": "Playero Pectoral",
+    "es_CL": "Playero pectoral",
+    "es_CR": "Correlimos Pechirrayado",
+    "es_CU": "Zarapico Moteado",
+    "es_DO": "Playero Pectoral",
+    "es_EC": "Playero Pectoral",
+    "es_ES": "Correlimos pectoral",
+    "es_HN": "Playero Pectoral",
+    "es_MX": "Playero Pectoral",
+    "es_PA": "Playero Pechirrayado",
+    "es_PE": "Playero Pectoral",
+    "es_PR": "Playero Manchado",
+    "es_PY": "Playerito pectoral",
+    "es_UY": "Playerito Pecho Gris",
+    "es_VE": "Tin-güín",
+    "pt_BR": "maçarico-de-colete",
+    "pt_PT": "Pilrito-de-colete",
+    "fr": "Bécasseau à poitrine cendrée",
+    "de": "Graubrust-Strandläufer",
+    "it": "Piovanello pettorale"
+  },
+  "familia": "Scolopacidae",
+  "imagen": "calidris-melanotos.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Calidris melanotos"
+  ],
+  "cambios": [
+    {
+      "anio": "1819",
+      "tipo": "original",
+      "nombre": "Tringa melanotos",
+      "carril": "Calidris melanotos",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Louis Jean Pierre Vieillot",
+      "decision": "1819",
+      "resumen": {
+        "es": "Vieillot le pone nombre científico. El ave venía de Paraguay.",
+        "en": "Vieillot gives it its scientific name. The bird came from Paraguay.",
+        "pt": "Vieillot lhe dá nome científico. A ave vinha do Paraguai."
+      },
+      "detalle": {
+        "es": "Se publicó como *Tringa melanotos*. El lugar de origen es el que da AviList. *Melanotos* quiere decir «de dorso negro» en griego. Azara ya la llamaba *chorlito lomo negro*.",
+        "en": "It was published as *Tringa melanotos*. The place of origin is the one given by AviList. *Melanotos* means \"black-backed\" in Greek. Azara already called it *chorlito lomo negro*.",
+        "pt": "Foi publicado como *Tringa melanotos*. O lugar de origem é o dado pela AviList. *Melanotos* quer dizer «de dorso preto» em grego. Azara já a chamava de *chorlito lomo negro*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Vieillot 1819, Nouveau dictionnaire d'histoire naturelle, tomo 34, p. 462",
+            "en": "Vieillot 1819, Nouveau dictionnaire d'histoire naturelle, vol. 34, p. 462",
+            "pt": "Vieillot 1819, Nouveau dictionnaire d'histoire naturelle, tomo 34, p. 462"
+          },
+          "u": "https://archive.org/details/b33488022_0034/page/n485/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1861",
+      "tipo": "sinonimo",
+      "nombre": "Actodromas maculata",
+      "carril": "Calidris melanotos",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Elliott Coues",
+      "decision": "1861",
+      "resumen": {
+        "es": "Coues usa otro nombre para esta ave: *Actodromas maculata*.",
+        "en": "Coues uses another name for this bird: *Actodromas maculata*.",
+        "pt": "Coues usa outro nome para esta ave: *Actodromas maculata*."
+      },
+      "detalle": {
+        "es": "Lo registra Sharpe (1896). Sigue un nombre de Vieillot, *Tringa maculata*.",
+        "en": "Sharpe (1896) lists it. It follows a name of Vieillot's, *Tringa maculata*.",
+        "pt": "Sharpe (1896) o registra. Segue um nome de Vieillot, *Tringa maculata*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entrada Actodromas maculata",
+            "en": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entry Actodromas maculata",
+            "pt": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, verbete Actodromas maculata"
+          },
+          "u": "https://archive.org/details/catalogueofbirds24brit/page/n579/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1896",
+      "tipo": "sinonimo",
+      "nombre": "Heteropygia maculata",
+      "carril": "Calidris melanotos",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Richard Bowdler Sharpe",
+      "decision": "1896",
+      "resumen": {
+        "es": "Sharpe usa otro nombre para esta ave: *Heteropygia maculata*.",
+        "en": "Sharpe uses another name for this bird: *Heteropygia maculata*.",
+        "pt": "Sharpe usa outro nome para esta ave: *Heteropygia maculata*."
+      },
+      "detalle": {
+        "es": "En su catálogo figura como *Heteropygia maculata*.",
+        "en": "In his catalogue it appears as *Heteropygia maculata*.",
+        "pt": "Em seu catálogo figura como *Heteropygia maculata*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "El catálogo no explica el cambio.",
+        "en": "The catalogue does not explain the change.",
+        "pt": "O catálogo não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entrada Heteropygia maculata",
+            "en": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entry Heteropygia maculata",
+            "pt": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, verbete Heteropygia maculata"
+          },
+          "u": "https://archive.org/details/catalogueofbirds24brit/page/n577/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1908",
+      "tipo": "sinonimo",
+      "nombre": "Pisobia maculata",
+      "carril": "Calidris melanotos",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "American Ornithologists' Union",
+      "decision": "1908",
+      "resumen": {
+        "es": "La AOU usa otro nombre para esta ave: *Pisobia maculata*.",
+        "en": "AOU uses another name for this bird: *Pisobia maculata*.",
+        "pt": "A AOU usa outro nome para esta ave: *Pisobia maculata*."
+      },
+      "detalle": {
+        "es": "Lo registra Ridgway (1919).",
+        "en": "Ridgway (1919) lists it.",
+        "pt": "Ridgway (1919) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Pisobia maculata",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Pisobia maculata",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Pisobia maculata"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n297/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1926",
+      "tipo": "sinonimo",
+      "nombre": "Pisobia melanotos",
+      "carril": "Calidris melanotos",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Alexander Wetmore",
+      "decision": "1926",
+      "resumen": {
+        "es": "Wetmore vuelve a un nombre más antiguo: *Pisobia melanotos*.",
+        "en": "Wetmore returns to an older name: *Pisobia melanotos*.",
+        "pt": "Wetmore volta a um nome mais antigo: *Pisobia melanotos*."
+      },
+      "detalle": {
+        "es": "Lo registran Hellmayr y Conover (1948).",
+        "en": "Hellmayr and Conover (1948) list it.",
+        "pt": "Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "En esa página no explica el cambio.",
+        "en": "He does not explain the change on that page.",
+        "pt": "Nessa página não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": "Wetmore 1926, Bulletin of the United States National Museum 133, p. 153",
+          "u": "https://archive.org/details/bulletinunitedst1331926unit/page/n172/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Pisobia melanotos",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Pisobia melanotos",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Pisobia melanotos"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n206/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1934",
+      "tipo": "genero",
+      "nombre": "Erolia melanotos",
+      "carril": "Calidris melanotos",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "James Lee Peters",
+      "decision": "1934",
+      "resumen": {
+        "es": "Peters la pone en *Erolia*.",
+        "en": "Peters places it in *Erolia*.",
+        "pt": "Peters a coloca em *Erolia*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registran Hellmayr y Conover (1948).",
+        "en": "It is the earliest use of this name we have found. Hellmayr and Conover (1948) list it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Erolia melanotos",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Erolia melanotos",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Erolia melanotos"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n206/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1965",
+      "tipo": "genero",
+      "nombre": "Calidris melanotos",
+      "carril": "Calidris melanotos",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Charles Vaurie",
+      "decision": "1965",
+      "resumen": {
+        "es": "*Erolia* se une a *Calidris*, el género que tiene hoy.",
+        "en": "*Erolia* is merged into *Calidris*, the genus it has today.",
+        "pt": "*Erolia* se une a *Calidris*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "El SACC cita a Vaurie (1965) y a Jehl (1968) como base de la unión. La AOU ya la tenía en *Calidris* en su lista de 1983. No sabemos cuándo entró en Clements.",
+        "en": "SACC cites Vaurie (1965) and Jehl (1968) as the basis for the merger. AOU already had it in *Calidris* in its 1983 list. We do not know when it entered Clements.",
+        "pt": "O SACC cita Vaurie (1965) e Jehl (1968) como base da união. A AOU já a tinha em *Calidris* em sua lista de 1983. Não sabemos quando entrou no Clements."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos el libro de Vaurie.",
+        "en": "We have not opened Vaurie's book.",
+        "pt": "Não abrimos o livro de Vaurie."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Scolopacidae",
+            "en": "SACC, baseline list, part 4, notes on Scolopacidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Scolopacidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 197",
+            "en": "AOU 1983, Check-list of North American Birds, 6th ed., p. 197",
+            "pt": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 197"
+          },
+          "u": "https://archive.org/details/checklistofnorth1983amer/page/n230/mode/1up",
+          "v": true
+        },
+        {
+          "t": "Vaurie 1965, The Birds of the Palearctic Fauna: Non-Passeriformes",
+          "v": false
+        }
+      ]
+    }
+  ]
+}

@@ -22,8 +22,8 @@
  },
  "familia": "Caprimulgidae",
  "imagen": "antrostomus-rufus.webp",
- "aprobada": false,
- "falta": "detalles",
+ "aprobada": true,
+ "revisada": "2027-01-01",
  "vigencia": "v2026",
  "carriles": [
   "Antrostomus rufus"
@@ -68,31 +68,36 @@
    ]
   },
   {
-   "anio": "1851",
+   "anio": "1850",
    "tipo": "genero",
    "nombre": "Antrostomus rufus",
    "carril": "Antrostomus rufus",
    "estado": "respaldo",
    "evidencia": "original",
-   "autoridad": "John Cassin",
-   "decision": "1851",
+   "autoridad": "Charles Lucien Bonaparte",
+   "decision": "1850",
    "resumen": {
-    "es": "Cassin la pone en *Antrostomus*.",
-    "en": "Cassin places it in *Antrostomus*.",
-    "pt": "Cassin a coloca em *Antrostomus*."
+    "es": "Bonaparte la pone en *Antrostomus*.",
+    "en": "Bonaparte places it in *Antrostomus*.",
+    "pt": "Bonaparte a coloca em *Antrostomus*."
    },
    "detalle": {
-    "es": "Hartert (1892) registra este uso. Bonaparte ya la había puesto en *Antrostomus* en 1850.",
-    "en": "Hartert (1892) lists this use. Bonaparte had already placed it in *Antrostomus* in 1850.",
-    "pt": "Hartert (1892) registra este uso. Bonaparte já a havia colocado em *Antrostomus* em 1850."
+    "es": "Es el uso más antiguo de este nombre que encontramos. Cassin la puso en el mismo género en 1851, y es el uso que registra Hartert (1892).",
+    "en": "It is the earliest use of this name we have found. Cassin placed it in the same genus in 1851, and that is the use Hartert (1892) lists.",
+    "pt": "É o uso mais antigo deste nome que encontramos. Cassin a pôs no mesmo gênero em 1851, e é o uso que Hartert (1892) registra."
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "La obra de Cassin es una lista: pone el ave en ese género, pero no explica por qué.",
-    "en": "The work by Cassin is a list: it places the bird in that genus but does not explain why.",
-    "pt": "A obra de Cassin é uma lista: põe a ave nesse gênero, mas não explica por quê."
+    "es": "La obra de Bonaparte es una lista: pone el ave en ese género, pero no explica por qué.",
+    "en": "The work by Bonaparte is a list: it places the bird in that genus but does not explain why.",
+    "pt": "A obra de Bonaparte é uma lista: põe a ave nesse gênero, mas não explica por quê."
    },
    "docs": [
+    {
+     "t": "Bonaparte 1850, Conspectus generum avium, vol. 1, p. 60-61",
+     "u": "https://archive.org/details/conspectusgeneru11850bona/page/n112/mode/1up",
+     "v": true
+    },
     {
      "t": "Cassin 1851, Catalogue of the Caprimulgidae, en Proceedings of the Academy of Natural Sciences of Philadelphia 5",
      "u": "https://archive.org/details/proceedingsofaca05acad/page/n348/mode/1up",
@@ -124,9 +129,9 @@
     "pt": "Hartert a devolve a *Caprimulgus*."
    },
    "detalle": {
-    "es": "En su catálogo figura como *Caprimulgus rufus*. Puede haber usos anteriores que no revisamos.",
-    "en": "In his catalogue it appears as *Caprimulgus rufus*. There may be earlier uses that we have not checked.",
-    "pt": "Em seu catálogo figura como *Caprimulgus rufus*. Pode haver usos anteriores que não verificamos."
+    "es": "En su catálogo figura como *Caprimulgus rufus*. Es el primer autor que encontramos que vuelve a este nombre.",
+    "en": "In his catalogue it appears as *Caprimulgus rufus*. This is the first author we have found who returns to this name.",
+    "pt": "Em seu catálogo figura como *Caprimulgus rufus*. É o primeiro autor que encontramos que volta a este nome."
    },
    "motivo": null,
    "sinMotivo": {
@@ -161,9 +166,9 @@
     "pt": "Ridgway a devolve a *Antrostomus*."
    },
    "detalle": {
-    "es": "Cory (1918) registra este uso. Puede haber usos anteriores que no revisamos.",
-    "en": "Cory (1918) lists this use. There may be earlier uses that we have not checked.",
-    "pt": "Cory (1918) registra este uso. Pode haver usos anteriores que não verificamos."
+    "es": "Es el primer autor que encontramos que vuelve a este nombre. Lo registra Cory (1918).",
+    "en": "This is the first author we have found who returns to this name. It is listed by Cory (1918).",
+    "pt": "É o primeiro autor que encontramos que volta a este nome. Cory (1918) registra este uso."
    },
    "motivo": {
     "es": "Ridgway separaba *Antrostomus* de *Caprimulgus* porque las especies de Europa en que se basa este último difieren en varios rasgos de estructura de todas las americanas.",
@@ -206,9 +211,9 @@
     "pt": "Peters a devolve a *Caprimulgus*."
    },
    "detalle": {
-    "es": "En su catálogo figura como *Caprimulgus rufus*. Puede haber usos anteriores que no revisamos.",
-    "en": "In his catalogue it appears as *Caprimulgus rufus*. There may be earlier uses that we have not checked.",
-    "pt": "Em seu catálogo figura como *Caprimulgus rufus*. Pode haver usos anteriores que não verificamos."
+    "es": "En su catálogo figura como *Caprimulgus rufus*. Es el primer autor que encontramos que vuelve a este nombre.",
+    "en": "In his catalogue it appears as *Caprimulgus rufus*. This is the first author we have found who returns to this name.",
+    "pt": "Em seu catálogo figura como *Caprimulgus rufus*. É o primeiro autor que encontramos que volta a este nome."
    },
    "motivo": null,
    "sinMotivo": {

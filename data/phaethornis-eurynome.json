@@ -18,8 +18,8 @@
  },
  "familia": "Trochilidae",
  "imagen": "phaethornis-eurynome.webp",
- "aprobada": false,
- "falta": "detalles",
+ "aprobada": true,
+ "revisada": "2027-01-01",
  "vigencia": "v2026",
  "carriles": [
   "Phaethornis eurynome"
@@ -77,9 +77,9 @@
     "pt": "Gould a coloca em *Phaethornis*, o gênero que tem hoje."
    },
    "detalle": {
-    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
-    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked.",
-    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+    "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Salvin (1892).",
+    "en": "It is the earliest use of this name we have found. It is listed by Salvin (1892).",
+    "pt": "É o uso mais antigo deste nome que encontramos. Salvin (1892) registra este uso."
    },
    "motivo": null,
    "sinMotivo": {

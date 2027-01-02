@@ -146,33 +146,33 @@
    ]
   },
   {
-   "anio": "1916",
+   "anio": "1856",
    "tipo": "genero",
    "nombre": "Oreopeleia montana",
    "carril": "Oreopeleia",
    "estado": "respaldo",
    "evidencia": "original",
-   "autoridad": "Robert Ridgway",
-   "decision": "1916",
+   "autoridad": "Hermann Burmeister",
+   "decision": "1856",
    "resumen": {
-    "es": "Ridgway la pone en *Oreopeleia* y deja *Geotrygon* solo para la especie de Jamaica.",
-    "en": "Ridgway places it in *Oreopeleia* and leaves *Geotrygon* only for the species from Jamaica.",
-    "pt": "Ridgway a põe em *Oreopeleia* e deixa *Geotrygon* só para a espécie da Jamaica."
+    "es": "Burmeister la pone en *Oreopeleia*.",
+    "en": "Burmeister places it in *Oreopeleia*.",
+    "pt": "Burmeister a coloca em *Oreopeleia*."
    },
    "detalle": {
-    "es": "Reichenbach había creado *Oreopeleia* en 1852 para la paloma de la Martinica. Ya la había usado Burmeister en 1856. Peters, en 1937, y Hellmayr y Conover, en 1942, mantuvieron la misma división.",
-    "en": "Reichenbach had created *Oreopeleia* in 1852 for the dove of Martinique. Burmeister had already used it in 1856. Peters, in 1937, and Hellmayr and Conover, in 1942, kept the same division.",
-    "pt": "Reichenbach havia criado *Oreopeleia* em 1852 para a pomba da Martinica. Burmeister já o havia usado em 1856. Peters, em 1937, e Hellmayr e Conover, em 1942, mantiveram a mesma divisão."
+    "es": "Es el uso más antiguo de este nombre que encontramos. En la página figura como *Oreopelia montana*. Reichenbach había creado *Oreopeleia* en 1852 para la paloma de la Martinica, como una división de *Peristera*; Salvadori (1893) cita esa página también para esta especie, pero ahí solo figura la de la Martinica. Otros autores siguieron con *Geotrygon*. Ridgway volvió a *Oreopeleia* en 1916 y dejó *Geotrygon* solo para la especie de Jamaica. Peters, en 1937, y Hellmayr y Conover, en 1942, mantuvieron esa separación.",
+    "en": "It is the earliest use of this name we have found. On the page it appears as *Oreopelia montana*. Reichenbach had created *Oreopeleia* in 1852 for the dove of Martinique, as a division of *Peristera*; Salvadori (1893) also cites that page for this species, but only the dove of Martinique appears there. Other authors kept *Geotrygon*. Ridgway went back to *Oreopeleia* in 1916 and left *Geotrygon* only for the species from Jamaica. Peters, in 1937, and Hellmayr and Conover, in 1942, kept that separation.",
+    "pt": "É o uso mais antigo deste nome que encontramos. Na página figura como *Oreopelia montana*. Reichenbach havia criado *Oreopeleia* em 1852 para a pomba da Martinica, como uma divisão de *Peristera*; Salvadori (1893) cita essa página também para esta espécie, mas ali só figura a da Martinica. Outros autores continuaram com *Geotrygon*. Ridgway voltou a *Oreopeleia* em 1916 e deixou *Geotrygon* só para a espécie da Jamaica. Peters, em 1937, e Hellmayr e Conover, em 1942, mantiveram essa separação."
    },
    "motivo": {
-    "es": "Según Ridgway, estas palomas se parecen a la *Geotrygon* de Jamaica, pero tienen el pico más chico y débil, la cola redondeada y las plumas de la nuca sin alargar.",
-    "en": "According to Ridgway, these doves resemble the *Geotrygon* of Jamaica, but have a smaller, weaker bill, a rounded tail, and nape feathers that are not elongated.",
-    "pt": "Segundo Ridgway, estas pombas se parecem com a *Geotrygon* da Jamaica, mas têm o bico menor e mais fraco, a cauda arredondada e as penas da nuca sem alongar."
+    "es": "Burmeister describe el género por el pico muy fino, las plumas cortas y firmes, la cola muy corta y las patas de tarso grueso y liso. Ridgway, en 1916, explicó por qué lo separaba de la *Geotrygon* de Jamaica: el pico más chico y débil, la cola redondeada y las plumas de la nuca sin alargar.",
+    "en": "Burmeister describes the genus by its very fine bill, short firm feathers, very short tail, and legs with a thick, smooth tarsus. In 1916 Ridgway explained why he separated it from the *Geotrygon* of Jamaica: the smaller, weaker bill, the rounded tail, and nape feathers that are not elongated.",
+    "pt": "Burmeister descreve o gênero pelo bico muito fino, as penas curtas e firmes, a cauda muito curta e as patas de tarso grosso e liso. Ridgway, em 1916, explicou por que o separava da *Geotrygon* da Jamaica: o bico menor e mais fraco, a cauda arredondada e as penas da nuca sem alongar."
    },
    "docs": [
     {
-     "t": "Ridgway 1916, The Birds of North and Middle America, vol. 7, p. 467-469, 478",
-     "u": "https://archive.org/details/bulletinunitedst5071916unit",
+     "t": "Burmeister 1856, Systematische Uebersicht der Thiere Brasiliens, vol. 3, p. 306-307",
+     "u": "https://archive.org/details/systematischeueb03burm/page/n329/mode/1up",
      "v": true
     },
     {
@@ -181,8 +181,17 @@
      "v": true
     },
     {
-     "t": "Burmeister 1856, Systematische Uebersicht der Thiere Brasiliens, vol. 3, p. 306",
-     "u": "https://archive.org/details/systematischeueb03burm",
+     "t": {
+      "es": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21",
+      "en": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21",
+      "pt": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21"
+     },
+     "u": "https://archive.org/details/catalogueofbirds21brit",
+     "v": true
+    },
+    {
+     "t": "Ridgway 1916, The Birds of North and Middle America, vol. 7, p. 467-469, 478",
+     "u": "https://archive.org/details/bulletinunitedst5071916unit",
      "v": true
     },
     {

@@ -1,0 +1,107 @@
+{
+  "slug": "sterna-hirundinacea",
+  "nombre": "Sterna hirundinacea",
+  "comunes": {
+    "en": "South American Tern",
+    "es": "Charrán sudamericano",
+    "es_AR": "Gaviotín Sudamericano",
+    "es_BO": "Gaviotín Sudamericano",
+    "es_CL": "Gaviotín sudamericano",
+    "es_EC": "Gaviotín Sudamericano",
+    "es_ES": "Charrán sudamericano",
+    "es_MX": "Charrán sudamericano",
+    "es_PE": "Gaviotín Sudamericano",
+    "es_PY": "Charrán sudamericano",
+    "es_UY": "Gaviotín Cola Larga",
+    "pt_BR": "trinta-réis-de-bico-vermelho",
+    "pt_PT": "Trinta-réis-de-bico-vermelho",
+    "fr": "Sterne hirundinacée",
+    "de": "Falklandseeschwalbe"
+  },
+  "familia": "Laridae",
+  "imagen": "sterna-hirundinacea.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Sterna hirundinacea"
+  ],
+  "cambios": [
+    {
+      "anio": "1831",
+      "tipo": "original",
+      "nombre": "Sterna hirundinacea",
+      "carril": "Sterna hirundinacea",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "René Primevère Lesson",
+      "decision": "1831",
+      "resumen": {
+        "es": "Lesson le pone nombre científico. El ave venía de la costa de Brasil.",
+        "en": "Lesson gives it its scientific name. The bird came from the coast of Brazil.",
+        "pt": "Lesson lhe dá nome científico. A ave vinha da costa do Brasil."
+      },
+      "detalle": {
+        "es": "Se publicó como *Sterna hirundinacea*. El lugar de origen es el que da AviList. Lesson toma el nombre de Cuvier, que lo usaba en el museo de París.",
+        "en": "It was published as *Sterna hirundinacea*. The place of origin is the one given by AviList. Lesson takes the name from Cuvier, who used it in the Paris museum.",
+        "pt": "Foi publicado como *Sterna hirundinacea*. O lugar de origem é o dado pela AviList. Lesson toma o nome de Cuvier, que o usava no museu de Paris."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Lesson 1831, Traité d'ornithologie, p. 621",
+          "u": "https://archive.org/details/traitdornitholog01less/page/n658/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1860",
+      "tipo": "sinonimo",
+      "nombre": "Sterna cassinii",
+      "carril": "Sterna hirundinacea",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Philip Lutley Sclater",
+      "decision": "1860",
+      "resumen": {
+        "es": "Sclater usa otro nombre para esta ave: *Sterna cassinii*.",
+        "en": "Sclater uses another name for this bird: *Sterna cassinii*.",
+        "pt": "Sclater usa outro nome para esta ave: *Sterna cassinii*."
+      },
+      "detalle": {
+        "es": "Lo registran Hellmayr y Conover (1948).",
+        "en": "Hellmayr and Conover (1948) list it.",
+        "pt": "Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Sterna cassinii",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Sterna cassinii",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Sterna cassinii"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n316/mode/1up",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

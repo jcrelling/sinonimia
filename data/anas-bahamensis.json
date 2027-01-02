@@ -35,8 +35,8 @@
  },
  "familia": "Anatidae",
  "imagen": "anas-bahamensis.webp",
- "aprobada": true,
- "revisada": "2027-01-01",
+ "aprobada": false,
+ "falta": "detalles",
  "vigencia": "v2026",
  "carriles": [
   "Anas",
@@ -280,29 +280,29 @@
    ]
   },
   {
-   "anio": "1895",
+   "anio": "1845",
    "tipo": "genero",
    "nombre": "Poecilonetta bahamensis",
    "carril": "Paecilonitta",
    "estado": "respaldo",
-   "evidencia": "original",
-   "autoridad": "Tommaso Salvadori",
-   "decision": "1895",
+   "evidencia": "posteriores",
+   "autoridad": "Ludwig Reichenbach",
+   "decision": "1845",
    "resumen": {
-    "es": "Salvadori vuelve al género de Eyton, con otra ortografía.",
-    "en": "Salvadori returns to Eyton's genus, with a different spelling.",
-    "pt": "Salvadori volta ao gênero de Eyton, com outra ortografia."
+    "es": "Reichenbach vuelve al género de Eyton, con otra ortografía.",
+    "en": "Reichenbach returns to Eyton's genus, with a different spelling.",
+    "pt": "Reichenbach volta ao gênero de Eyton, com outra ortografia."
    },
    "detalle": {
-    "es": "Reichenbach ya había usado esta combinación en 1845. El género se escribió de varias formas: *Paecilonitta*, *Poecilonitta*, *Poecilonetta*. Hellmayr usó *Paecilonitta* para las aves de Chile en 1932.",
-    "en": "Reichenbach had already used this combination in 1845. The genus was spelled in several ways: *Paecilonitta*, *Poecilonitta*, *Poecilonetta*. Hellmayr used *Paecilonitta* for the birds of Chile in 1932.",
-    "pt": "Reichenbach já havia usado esta combinação em 1845. O gênero foi escrito de várias formas: *Paecilonitta*, *Poecilonitta*, *Poecilonetta*. Hellmayr usou *Paecilonitta* para as aves do Chile em 1932."
+    "es": "Es el primer autor que encontramos que vuelve a este género. Lo registra Salvadori (1895), que también lo usó. Otros siguieron con *Dafila*. El género se escribió de varias formas: *Paecilonitta*, *Poecilonitta*, *Poecilonetta*. Hellmayr usó *Paecilonitta* para las aves de Chile en 1932.",
+    "en": "He is the first author we have found who returns to this genus. It is listed by Salvadori (1895), who also used it. Others kept *Dafila*. The genus was spelled in several ways: *Paecilonitta*, *Poecilonitta*, *Poecilonetta*. Hellmayr used *Paecilonitta* for the birds of Chile in 1932.",
+    "pt": "É o primeiro autor que encontramos que volta a este gênero. Salvadori (1895) registra este uso e também o adotou. Outros continuaram com *Dafila*. O gênero foi escrito de várias formas: *Paecilonitta*, *Poecilonitta*, *Poecilonetta*. Hellmayr usou *Paecilonitta* para as aves do Chile em 1932."
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "Salvadori no explica el cambio en la parte que leímos.",
-    "en": "Salvadori does not explain the change in the part we read.",
-    "pt": "Salvadori não explica a mudança na parte que lemos."
+    "es": "La fuente que consultamos no explica por qué.",
+    "en": "The source we consulted does not explain why.",
+    "pt": "A fonte que consultamos não explica por quê."
    },
    "docs": [
     {

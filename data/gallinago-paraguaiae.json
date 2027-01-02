@@ -1,0 +1,296 @@
+{
+  "slug": "gallinago-paraguaiae",
+  "nombre": "Gallinago paraguaiae",
+  "comunes": {
+    "en": "Pantanal Snipe",
+    "es": "Agachadiza paraguaya",
+    "es_AR": "Becasina de Bañado",
+    "es_BO": "Becasina Sudamericana",
+    "es_EC": "Becasina Sudamericana",
+    "es_ES": "Agachadiza paraguaya",
+    "es_MX": "Agachadiza paraguaya",
+    "es_PE": "Becasina Sudamericana",
+    "es_PY": "Becasina chica",
+    "es_UY": "Becasina Común",
+    "es_VE": "Becasina Paraguaya",
+    "pt_BR": "narceja",
+    "fr": "Bécassine du Paraguay",
+    "de": "Pantanalbekassine"
+  },
+  "familia": "Scolopacidae",
+  "imagen": "gallinago-paraguaiae.webp",
+  "aprobada": false,
+  "falta": "cambio",
+  "vigencia": "v2026",
+  "carriles": [
+    "Gallinago paraguaiae"
+  ],
+  "cambios": [
+    {
+      "anio": "1816",
+      "tipo": "original",
+      "nombre": "Scolopax paraguaiae",
+      "carril": "Gallinago paraguaiae",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Louis Jean Pierre Vieillot",
+      "decision": "1816",
+      "resumen": {
+        "es": "Vieillot le pone nombre científico. El ave venía de Paraguay.",
+        "en": "Vieillot gives it its scientific name. The bird came from Paraguay.",
+        "pt": "Vieillot lhe dá nome científico. A ave vinha do Paraguai."
+      },
+      "detalle": {
+        "es": "Se publicó como *Scolopax paraguaiae*. El lugar de origen es el que da AviList. Vieillot se basó en la descripción de Azara.",
+        "en": "It was published as *Scolopax paraguaiae*. The place of origin is the one given by AviList. Vieillot based it on Azara's description.",
+        "pt": "Foi publicado como *Scolopax paraguaiae*. O lugar de origem é o dado pela AviList. Vieillot se baseou na descrição de Azara."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Vieillot 1816, Nouveau dictionnaire d'histoire naturelle, tomo 3, p. 356",
+            "en": "Vieillot 1816, Nouveau dictionnaire d'histoire naturelle, vol. 3, p. 356",
+            "pt": "Vieillot 1816, Nouveau dictionnaire d'histoire naturelle, tomo 3, p. 356"
+          },
+          "u": "https://archive.org/details/b33488022_0003/page/n377/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1844",
+      "tipo": "genero",
+      "nombre": "Gallinago paraguaiae",
+      "carril": "Gallinago paraguaiae",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "George Robert Gray",
+      "decision": "1844",
+      "resumen": {
+        "es": "Gray la pone en *Gallinago*.",
+        "en": "Gray places it in *Gallinago*.",
+        "pt": "Gray a coloca em *Gallinago*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Sharpe (1896).",
+        "en": "It is the earliest use of this name we have found. Sharpe (1896) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Sharpe (1896) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entrada Gallinago paraguaiae",
+            "en": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entry Gallinago paraguaiae",
+            "pt": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, verbete Gallinago paraguaiae"
+          },
+          "u": "https://archive.org/details/catalogueofbirds24brit/page/n661/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1923",
+      "tipo": "genero",
+      "nombre": "Capella paraguaiae",
+      "carril": "Gallinago paraguaiae",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "José Pereyra",
+      "decision": "1923",
+      "resumen": {
+        "es": "Pereyra la pone en *Capella*.",
+        "en": "Pereyra places it in *Capella*.",
+        "pt": "Pereyra a coloca em *Capella*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registran Hellmayr y Conover (1948). Peters (1934) y Hellmayr y Conover (1948) también usaron *Capella*.",
+        "en": "It is the earliest use of this name we have found. Hellmayr and Conover (1948) list it. Peters (1934) and Hellmayr and Conover (1948) also used *Capella*.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Hellmayr e Conover (1948) o registram. Peters (1934) e Hellmayr e Conover (1948) também usaram *Capella*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Capella paraguaiae",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Capella paraguaiae",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Capella paraguaiae"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n165/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1970",
+      "tipo": "lump",
+      "nombre": "Gallinago gallinago",
+      "carril": "Gallinago paraguaiae",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Rodolphe Meyer de Schauensee",
+      "decision": "1970",
+      "hermanas": [
+        "Gallinago gallinago"
+      ],
+      "resumen": {
+        "es": "Meyer de Schauensee la une a la especie del Viejo Mundo, *Gallinago gallinago*.",
+        "en": "Meyer de Schauensee merges it into the Old World species, *Gallinago gallinago*.",
+        "pt": "Meyer de Schauensee a une à espécie do Velho Mundo, *Gallinago gallinago*."
+      },
+      "detalle": {
+        "es": "Lo cuenta el SACC. Blake hizo lo mismo en 1977. Según la propuesta 843, Phelps y Phelps ya las unían en 1958. Sobre el género, el SACC remite a Mayr (1963) para *Gallinago* en lugar de *Capella*.",
+        "en": "SACC reports this. Blake did the same in 1977. According to proposal 843, Phelps and Phelps already merged them in 1958. On the genus, SACC refers to Mayr (1963) for *Gallinago* instead of *Capella*.",
+        "pt": "O SACC conta isso. Blake fez o mesmo em 1977. Segundo a proposta 843, Phelps e Phelps já as uniam em 1958. Sobre o gênero, o SACC remete a Mayr (1963) para *Gallinago* em vez de *Capella*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "Según el SACC, las divisiones entre estas becasinas se hicieron sin dar el motivo o con datos anecdóticos.",
+        "en": "According to SACC, arrangements among these snipes were made with no stated reason or on anecdotal data.",
+        "pt": "Segundo o SACC, as divisões entre estas narcejas foram feitas sem dar o motivo ou com dados anedóticos."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Scolopacidae",
+            "en": "SACC, baseline list, part 4, notes on Scolopacidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Scolopacidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, propuesta 843",
+            "en": "SACC, proposal 843",
+            "pt": "SACC, proposta 843"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCprop843.htm",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1990",
+      "tipo": "split",
+      "nombre": "Gallinago paraguaiae",
+      "carril": "Gallinago paraguaiae",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Jon Fjeldså & Niels Krabbe",
+      "decision": "1990",
+      "hermanas": [
+        "Gallinago gallinago"
+      ],
+      "resumen": {
+        "es": "Fjeldså y Krabbe la tratan como especie sudamericana, separada de *Gallinago gallinago*.",
+        "en": "Fjeldså and Krabbe treat it as a South American species, separate from *Gallinago gallinago*.",
+        "pt": "Fjeldså e Krabbe a tratam como espécie sul-americana, separada de *Gallinago gallinago*."
+      },
+      "detalle": {
+        "es": "Lo cuenta el SACC, que aclara que la llamaron *magellanica* por error. Sibley y Monroe (1990) también la separaban. Peters ya lo hacía en 1934. No sabemos cuándo entró en Clements.",
+        "en": "SACC reports this and notes that they called it *magellanica* by mistake. Sibley and Monroe (1990) also separated it. Peters already did so in 1934. We do not know when it entered Clements.",
+        "pt": "O SACC conta isso e esclarece que a chamaram de *magellanica* por engano. Sibley e Monroe (1990) também a separavam. Peters já o fazia em 1934. Não sabemos quando entrou no Clements."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "Según el SACC, las divisiones entre estas becasinas se hicieron sin dar el motivo o con datos anecdóticos.",
+        "en": "According to SACC, arrangements among these snipes were made with no stated reason or on anecdotal data.",
+        "pt": "Segundo o SACC, as divisões entre estas narcejas foram feitas sem dar o motivo ou com dados anedóticos."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Scolopacidae",
+            "en": "SACC, baseline list, part 4, notes on Scolopacidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Scolopacidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "2020",
+      "tipo": "split",
+      "nombre": "Gallinago paraguaiae",
+      "carril": "Gallinago paraguaiae",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": {
+        "es": "SACC (comité sudamericano)",
+        "en": "SACC (South American committee)",
+        "pt": "SACC (comitê sul-americano)"
+      },
+      "decision": "2020",
+      "hermanas": [
+        "Gallinago magellanica"
+      ],
+      "resumen": {
+        "es": "La becasina del sur pasa a ser otra especie, *Gallinago magellanica*. Esta conserva el nombre.",
+        "en": "The southern snipe becomes another species, *Gallinago magellanica*. This one keeps its name.",
+        "pt": "A narceja do sul passa a ser outra espécie, *Gallinago magellanica*. Esta conserva o nome."
+      },
+      "detalle": {
+        "es": "Es la propuesta 843 del SACC, aprobada el 8 de junio de 2020. No sabemos cuándo entró en Clements.",
+        "en": "This is SACC proposal 843, approved on 8 June 2020. We do not know when it entered Clements.",
+        "pt": "É a proposta 843 do SACC, aprovada em 8 de junho de 2020. Não sabemos quando entrou no Clements."
+      },
+      "motivo": {
+        "es": "Las voces y los vuelos de exhibición de las dos son distintos, según grabaciones medidas por Miller et al. (2019).",
+        "en": "The voices and display flights of the two are different, according to recordings measured by Miller et al. (2019).",
+        "pt": "As vozes e os voos de exibição das duas são diferentes, segundo gravações medidas por Miller et al. (2019)."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "SACC, propuesta 843",
+            "en": "SACC, proposal 843",
+            "pt": "SACC, proposta 843"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCprop843.htm",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista de propuestas con su resultado",
+            "en": "SACC, list of proposals with their outcome",
+            "pt": "SACC, lista de propostas com seu resultado"
+          },
+          "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Scolopacidae",
+            "en": "SACC, baseline list, part 4, notes on Scolopacidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Scolopacidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

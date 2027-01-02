@@ -1,0 +1,201 @@
+{
+  "slug": "phoenicoparrus-andinus",
+  "nombre": "Phoenicoparrus andinus",
+  "comunes": {
+    "en": "Andean Flamingo",
+    "es": "Parina grande",
+    "es_AR": "Parina Grande",
+    "es_BO": "Parina Grande",
+    "es_CL": "Parina grande",
+    "es_EC": "Parina Grande",
+    "es_ES": "Parina grande",
+    "es_MX": "Parina grande",
+    "es_PE": "Parina Grande",
+    "es_PY": "Parina grande",
+    "es_UY": "Flamenco Andino Grande",
+    "pt_BR": "flamingo-dos-andes",
+    "pt_PT": "Flamingo-grande-dos-andes",
+    "fr": "Flamant des Andes",
+    "de": "Andenflamingo"
+  },
+  "familia": "Phoenicopteridae",
+  "imagen": "phoenicoparrus-andinus.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Phoenicoparrus andinus"
+  ],
+  "cambios": [
+    {
+      "anio": "1854",
+      "tipo": "original",
+      "nombre": "Phoenicopterus andinus",
+      "carril": "Phoenicoparrus andinus",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Rudolph Amandus Philippi",
+      "decision": "1854",
+      "resumen": {
+        "es": "Philippi le pone nombre científico. El ave venía de una laguna salada de Antofagasta, en Chile.",
+        "en": "Philippi gives it its scientific name. The bird came from a salt lake in Antofagasta, in Chile.",
+        "pt": "Philippi lhe dá nome científico. A ave vinha de uma lagoa salgada de Antofagasta, no Chile."
+      },
+      "detalle": {
+        "es": "Se publicó como *Phoenicopterus andinus*. El lugar de origen es el que da AviList.",
+        "en": "It was published as *Phoenicopterus andinus*. The place of origin is the one given by AviList.",
+        "pt": "Foi publicado como *Phoenicopterus andinus*. O lugar de origem é o dado pela AviList."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la descripción original.",
+        "en": "We have not opened the original description.",
+        "pt": "Não abrimos a descrição original."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Philippi 1854, Anales de la Universidad de Chile 11: 337",
+          "v": false
+        }
+      ]
+    },
+    {
+      "anio": "1856",
+      "tipo": "genero",
+      "nombre": "Phoenicoparrus andinus",
+      "carril": "Phoenicoparrus andinus",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Charles Lucien Bonaparte",
+      "decision": "1856",
+      "resumen": {
+        "es": "Bonaparte la pone en *Phoenicoparrus*.",
+        "en": "Bonaparte places it in *Phoenicoparrus*.",
+        "pt": "Bonaparte a coloca em *Phoenicoparrus*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Salvadori (1895). Bonaparte creó *Phoenicoparrus* en ese trabajo.",
+        "en": "It is the earliest use of this name we have found. Salvadori (1895) lists it. Bonaparte created *Phoenicoparrus* in that paper.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Salvadori (1895) o registra. Bonaparte criou *Phoenicoparrus* nesse trabalho."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, entrada Phoenicoparrus andinus",
+            "en": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, entry Phoenicoparrus andinus",
+            "pt": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, verbete Phoenicoparrus andinus"
+          },
+          "u": "https://archive.org/details/catalogueofbirds27brit/page/n42/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1990",
+      "tipo": "genero",
+      "nombre": "Phoenicopterus andinus",
+      "carril": "Phoenicoparrus andinus",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Charles Sibley & Burt Monroe",
+      "decision": "1990",
+      "resumen": {
+        "es": "Sibley y Monroe unen *Phoenicoparrus* con *Phoenicopterus*.",
+        "en": "Sibley and Monroe merge *Phoenicoparrus* into *Phoenicopterus*.",
+        "pt": "Sibley e Monroe unem *Phoenicoparrus* a *Phoenicopterus*."
+      },
+      "detalle": {
+        "es": "Lo cuenta el SACC. Otros autores de esos años mantuvieron los dos géneros.",
+        "en": "SACC reports this. Other authors of those years kept the two genera.",
+        "pt": "O SACC conta isso. Outros autores desses anos mantiveram os dois gêneros."
+      },
+      "motivo": {
+        "es": "Se basaron en que el ADN de los flamencos se diferencia poco. El SACC agrega que los géneros se distinguían por el pico.",
+        "en": "They relied on the small DNA differences among flamingos. SACC adds that the genera were distinguished by the bill.",
+        "pt": "Basearam-se em que o DNA dos flamingos se diferencia pouco. O SACC acrescenta que os gêneros se distinguiam pelo bico."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "SACC, lista base, parte 1, notas sobre Phoenicopteridae",
+            "en": "SACC, baseline list, part 1, notes on Phoenicopteridae",
+            "pt": "SACC, lista base, parte 1, notas sobre Phoenicopteridae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "2009",
+      "tipo": "genero",
+      "nombre": "Phoenicoparrus andinus",
+      "carril": "Phoenicoparrus andinus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Clements Checklist",
+      "decision": "2009",
+      "entrada": {
+        "es": "Clements, diciembre de 2009",
+        "en": "Clements, December 2009",
+        "pt": "Clements, dezembro de 2009"
+      },
+      "resumen": {
+        "es": "Clements la devuelve a *Phoenicoparrus*, el género que tiene hoy.",
+        "en": "Clements returns it to *Phoenicoparrus*, the genus it has today.",
+        "pt": "O Clements a devolve a *Phoenicoparrus*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Dice que sigue al SACC. En 2015 el SACC no aprobó unir los dos géneros (propuesta 644A).",
+        "en": "It says it follows SACC. In 2015 SACC did not approve merging the two genera (proposal 644A).",
+        "pt": "Diz que segue o SACC. Em 2015 o SACC não aprovou unir os dois gêneros (proposta 644A)."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "Clements no da el motivo.",
+        "en": "Clements does not give the reason.",
+        "pt": "O Clements não dá o motivo."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Clements, correcciones de diciembre de 2009",
+            "en": "Clements, corrections of December 2009",
+            "pt": "Clements, correções de dezembro de 2009"
+          },
+          "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/dec09overview/dec09/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 1, notas sobre Phoenicopteridae",
+            "en": "SACC, baseline list, part 1, notes on Phoenicopteridae",
+            "pt": "SACC, lista base, parte 1, notas sobre Phoenicopteridae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista de propuestas con su resultado",
+            "en": "SACC, list of proposals with their outcome",
+            "pt": "SACC, lista de propostas com seu resultado"
+          },
+          "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

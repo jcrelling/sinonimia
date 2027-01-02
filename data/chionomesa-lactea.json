@@ -20,8 +20,8 @@
  },
  "familia": "Trochilidae",
  "imagen": "chionomesa-lactea.webp",
- "aprobada": false,
- "falta": "detalles",
+ "aprobada": true,
+ "revisada": "2027-01-01",
  "vigencia": "v2026",
  "carriles": [
   "Chionomesa lactea"
@@ -75,31 +75,36 @@
    ]
   },
   {
-   "anio": "1850",
+   "anio": "1848",
    "tipo": "genero",
    "nombre": "Hylocharis lactea",
    "carril": "Chionomesa lactea",
    "estado": "respaldo",
    "evidencia": "original",
-   "autoridad": "Charles Lucien Bonaparte",
-   "decision": "1850",
+   "autoridad": "George Robert Gray",
+   "decision": "1848",
    "resumen": {
-    "es": "Bonaparte la pone en *Hylocharis*.",
-    "en": "Bonaparte places it in *Hylocharis*.",
-    "pt": "Bonaparte a coloca em *Hylocharis*."
+    "es": "Gray la pone en *Hylocharis*.",
+    "en": "Gray places it in *Hylocharis*.",
+    "pt": "Gray a coloca em *Hylocharis*."
    },
    "detalle": {
-    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
-    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked.",
-    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+    "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Salvin (1892). La entrega está fechada en diciembre de 1848. Bonaparte usó el mismo nombre en 1850.",
+    "en": "It is the earliest use of this name we have found. It is listed by Salvin (1892). The instalment is dated December 1848. Bonaparte used the same name in 1850.",
+    "pt": "É o uso mais antigo deste nome que encontramos. Salvin (1892) registra este uso. O fascículo está datado de dezembro de 1848. Bonaparte usou o mesmo nome em 1850."
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "La obra de Bonaparte es una lista: pone el ave en ese género, pero no explica por qué.",
-    "en": "The work by Bonaparte is a list: it places the bird in that genus but does not explain why.",
-    "pt": "A obra de Bonaparte é uma lista: põe a ave nesse gênero, mas não explica por quê."
+    "es": "La obra de Gray es una lista: pone el ave en ese género, pero no explica por qué.",
+    "en": "The work by Gray is a list: it places the bird in that genus but does not explain why.",
+    "pt": "A obra de Gray é uma lista: põe a ave nesse gênero, mas não explica por quê."
    },
    "docs": [
+    {
+     "t": "Gray 1848, The Genera of Birds, vol. 1, p. 115",
+     "u": "https://archive.org/details/generabirdsIGray/page/115/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Bonaparte 1850, Conspectus generum avium, tomo 1, p. 74",
@@ -135,9 +140,9 @@
     "pt": "Cory a coloca em *Agyrtrina*."
    },
    "detalle": {
-    "es": "En su catálogo figura como *Agyrtrina lactea*. Puede haber usos anteriores que no revisamos.",
-    "en": "In his catalogue it appears as *Agyrtrina lactea*. There may be earlier uses that we have not checked.",
-    "pt": "Em seu catálogo figura como *Agyrtrina lactea*. Pode haver usos anteriores que não verificamos."
+    "es": "En su catálogo figura como *Agyrtrina lactea*. Es el uso más antiguo de este nombre que encontramos.",
+    "en": "In his catalogue it appears as *Agyrtrina lactea*. It is the earliest use of this name we have found.",
+    "pt": "Em seu catálogo figura como *Agyrtrina lactea*. É o uso mais antigo deste nome que encontramos."
    },
    "motivo": null,
    "sinMotivo": {
@@ -172,9 +177,9 @@
     "pt": "Peters a coloca em *Amazilia*."
    },
    "detalle": {
-    "es": "En su catálogo figura como *Amazilia lactea*. Puede haber usos anteriores que no revisamos.",
-    "en": "In his catalogue it appears as *Amazilia lactea*. There may be earlier uses that we have not checked.",
-    "pt": "Em seu catálogo figura como *Amazilia lactea*. Pode haver usos anteriores que não verificamos."
+    "es": "En su catálogo figura como *Amazilia lactea*. Es el uso más antiguo de este nombre que encontramos.",
+    "en": "In his catalogue it appears as *Amazilia lactea*. It is the earliest use of this name we have found.",
+    "pt": "Em seu catálogo figura como *Amazilia lactea*. É o uso mais antigo deste nome que encontramos."
    },
    "motivo": null,
    "sinMotivo": {

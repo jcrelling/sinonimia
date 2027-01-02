@@ -1,0 +1,201 @@
+{
+  "slug": "tringa-melanoleuca",
+  "nombre": "Tringa melanoleuca",
+  "comunes": {
+    "en": "Greater Yellowlegs",
+    "es": "Archibebe patigualdo grande",
+    "es_AR": "Pitotoy Grande",
+    "es_BO": "Playero Pata Amarilla Mayor",
+    "es_CL": "Pitotoy grande",
+    "es_CR": "Patiamarillo Mayor",
+    "es_CU": "Zarapico Patiamarillo Grande",
+    "es_DO": "Patas Amarillas Mayor",
+    "es_EC": "Patiamarrilo Mayor",
+    "es_ES": "Archibebe patigualdo grande",
+    "es_HN": "Playero Patas Amarillas Mayor",
+    "es_MX": "Patamarilla Mayor",
+    "es_PA": "Patiamarillo Mayor",
+    "es_PE": "Playero Pata Amarilla Mayor",
+    "es_PR": "Playero Guineílla Mayor",
+    "es_PY": "Pitotoi grande",
+    "es_UY": "Playero Mayor Patas Amarillas",
+    "es_VE": "Tigüi-Tigüe Grande",
+    "pt_BR": "maçarico-grande-de-perna-amarela",
+    "pt_PT": "Perna-amarela-grande",
+    "fr": "Grand Chevalier",
+    "de": "Tüpfelgelbschenkel"
+  },
+  "familia": "Scolopacidae",
+  "imagen": "tringa-melanoleuca.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Tringa melanoleuca"
+  ],
+  "cambios": [
+    {
+      "anio": "1789",
+      "tipo": "original",
+      "nombre": "Scolopax melanoleuca",
+      "carril": "Tringa melanoleuca",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Johann Friedrich Gmelin",
+      "decision": "1789",
+      "resumen": {
+        "es": "Gmelin le pone nombre científico. El ave venía de Labrador, en Canadá.",
+        "en": "Gmelin gives it its scientific name. The bird came from Labrador, in Canada.",
+        "pt": "Gmelin lhe dá nome científico. A ave vinha do Labrador, no Canadá."
+      },
+      "detalle": {
+        "es": "Se publicó como *Scolopax melanoleuca*. El lugar de origen es el que da AviList. *Melanoleuca* quiere decir negro y blanco en griego. Gmelin describe así el plumaje.",
+        "en": "It was published as *Scolopax melanoleuca*. The place of origin is the one given by AviList. *Melanoleuca* means black and white in Greek. Gmelin describes the plumage that way.",
+        "pt": "Foi publicado como *Scolopax melanoleuca*. O lugar de origem é o dado pela AviList. *Melanoleuca* quer dizer preto e branco em grego. Gmelin descreve assim a plumagem."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Gmelin 1789, Systema Naturae, 13.ª ed., vol. 1, parte 2, p. 659",
+            "en": "Gmelin 1789, Systema Naturae, 13th ed., vol. 1, part 2, p. 659",
+            "pt": "Gmelin 1789, Systema Naturae, 13.ª ed., vol. 1, parte 2, p. 659"
+          },
+          "u": "https://archive.org/details/carolilinnesyst2linn/page/n164/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1816",
+      "tipo": "genero",
+      "nombre": "Totanus melanoleucus",
+      "carril": "Tringa melanoleuca",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Louis Jean Pierre Vieillot",
+      "decision": "1816",
+      "resumen": {
+        "es": "Vieillot la pone en *Totanus*.",
+        "en": "Vieillot places it in *Totanus*.",
+        "pt": "Vieillot a coloca em *Totanus*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Ridgway (1919).",
+        "en": "It is the earliest use of this name we have found. Ridgway (1919) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Ridgway (1919) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "En esa página no explica el cambio.",
+        "en": "He does not explain the change on that page.",
+        "pt": "Nessa página não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Vieillot 1816, Nouveau dictionnaire d'histoire naturelle, tomo 6, p. 398",
+            "en": "Vieillot 1816, Nouveau dictionnaire d'histoire naturelle, vol. 6, p. 398",
+            "pt": "Vieillot 1816, Nouveau dictionnaire d'histoire naturelle, tomo 6, p. 398"
+          },
+          "u": "https://archive.org/details/b33488022_0006/page/n421/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Totanus melanoleucus",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Totanus melanoleucus",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Totanus melanoleucus"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n356/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1919",
+      "tipo": "genero",
+      "nombre": "Neoglottis melanoleuca",
+      "carril": "Tringa melanoleuca",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Robert Ridgway",
+      "decision": "1919",
+      "resumen": {
+        "es": "Ridgway la pone en *Neoglottis*.",
+        "en": "Ridgway places it in *Neoglottis*.",
+        "pt": "Ridgway a coloca em *Neoglottis*."
+      },
+      "detalle": {
+        "es": "En su catálogo figura como *Neoglottis melanoleuca*.",
+        "en": "In his catalogue it appears as *Neoglottis melanoleuca*.",
+        "pt": "Em seu catálogo figura como *Neoglottis melanoleuca*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "El catálogo no explica el cambio.",
+        "en": "The catalogue does not explain the change.",
+        "pt": "O catálogo não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Neoglottis melanoleuca",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Neoglottis melanoleuca",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Neoglottis melanoleuca"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n353/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1929",
+      "tipo": "genero",
+      "nombre": "Tringa melanoleuca",
+      "carril": "Tringa melanoleuca",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "William Rowan",
+      "decision": "1929",
+      "resumen": {
+        "es": "Rowan la pone en *Tringa*, el género que tiene hoy.",
+        "en": "Rowan places it in *Tringa*, the genus it has today.",
+        "pt": "Rowan a coloca em *Tringa*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registran Hellmayr y Conover (1948).",
+        "en": "It is the earliest use of this name we have found. Hellmayr and Conover (1948) list it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Tringa melanoleuca",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Tringa melanoleuca",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Tringa melanoleuca"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n126/mode/1up",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

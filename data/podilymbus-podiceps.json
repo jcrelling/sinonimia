@@ -1,0 +1,163 @@
+{
+  "slug": "podilymbus-podiceps",
+  "nombre": "Podilymbus podiceps",
+  "comunes": {
+    "en": "Pied-billed Grebe",
+    "es": "Zampullín picogrueso",
+    "es_AR": "Macá Pico Grueso",
+    "es_BO": "Zambullidor Pico Grueso",
+    "es_CL": "Picurio",
+    "es_CR": "Zambullidor Piquipinto",
+    "es_CU": "Zaramagullón Grande",
+    "es_DO": "Zaramagullón",
+    "es_EC": "Zambullidor Piquipinto",
+    "es_ES": "Zampullín picogrueso",
+    "es_HN": "Zambullidor Pico Anillado",
+    "es_MX": "Zambullidor Pico Grueso",
+    "es_PA": "Zambullidor Piquipinto",
+    "es_PE": "Zambullidor de Pico Grueso",
+    "es_PR": "Zaramago",
+    "es_PY": "Macá pico grueso",
+    "es_UY": "Macá Pico Grueso",
+    "es_VE": "Buzo",
+    "pt_BR": "mergulhão-caçador",
+    "pt_PT": "Mergulhão-caçador",
+    "fr": "Grèbe à bec bigarré",
+    "de": "Bindentaucher"
+  },
+  "familia": "Podicipedidae",
+  "imagen": "podilymbus-podiceps.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Podilymbus podiceps"
+  ],
+  "cambios": [
+    {
+      "anio": "1758",
+      "tipo": "original",
+      "nombre": "Colymbus podiceps",
+      "carril": "Podilymbus podiceps",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": {
+        "es": "Carl von Linné (Linneo)",
+        "en": "Carl Linnaeus",
+        "pt": "Carl von Linné (Lineu)"
+      },
+      "decision": "1758",
+      "resumen": {
+        "es": "Linneo le pone nombre científico. El ave venía de Carolina del Sur, en Estados Unidos.",
+        "en": "Linnaeus gives it its scientific name. The bird came from South Carolina, in the United States.",
+        "pt": "Lineu lhe dá nome científico. A ave vinha da Carolina do Sul, nos Estados Unidos."
+      },
+      "detalle": {
+        "es": "Se publicó como *Colymbus podiceps*. El lugar de origen es el que da AviList. Linneo cita a Catesby, que la llamaba *Podiceps minor*.",
+        "en": "It was published as *Colymbus podiceps*. The place of origin is the one given by AviList. Linnaeus cites Catesby, who called it *Podiceps minor*.",
+        "pt": "Foi publicado como *Colymbus podiceps*. O lugar de origem é o dado pela AviList. Lineu cita Catesby, que a chamava de *Podiceps minor*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Linnaeus 1758, Systema Naturae, 10.ª ed., p. 136",
+            "en": "Linnaeus 1758, Systema Naturae, 10th ed., p. 136",
+            "pt": "Linnaeus 1758, Systema Naturae, 10.ª ed., p. 136"
+          },
+          "u": "https://archive.org/details/bub_gb_E20ZAAAAYAAJ/page/n147/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1790",
+      "tipo": "sinonimo",
+      "nombre": "Podiceps carolinensis",
+      "carril": "Podilymbus podiceps",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "John Latham",
+      "decision": "1790",
+      "resumen": {
+        "es": "Latham usa otro nombre para esta ave: *Podiceps carolinensis*.",
+        "en": "Latham uses another name for this bird: *Podiceps carolinensis*.",
+        "pt": "Latham usa outro nome para esta ave: *Podiceps carolinensis*."
+      },
+      "detalle": {
+        "es": "Lo registra Ogilvie-Grant (1898).",
+        "en": "Ogilvie-Grant (1898) lists it.",
+        "pt": "Ogilvie-Grant (1898) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ogilvie-Grant 1898, Catalogue of the Birds in the British Museum, vol. 26, entrada Podiceps carolinensis",
+            "en": "Ogilvie-Grant 1898, Catalogue of the Birds in the British Museum, vol. 26, entry Podiceps carolinensis",
+            "pt": "Ogilvie-Grant 1898, Catalogue of the Birds in the British Museum, vol. 26, verbete Podiceps carolinensis"
+          },
+          "u": "https://archive.org/details/catalogueofbirds26brit/page/n576/mode/1up",
+          "v": true
+        },
+        {
+          "t": "Lesson 1831, Traité d'ornithologie, p. 595",
+          "u": "https://archive.org/details/traitdornitholog01less/page/n632/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1859",
+      "tipo": "genero",
+      "nombre": "Podilymbus podiceps",
+      "carril": "Podilymbus podiceps",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Philip Lutley Sclater & Osbert Salvin",
+      "decision": "1859",
+      "resumen": {
+        "es": "Sclater y Salvin la ponen en *Podilymbus*, el género que tiene hoy.",
+        "en": "Sclater and Salvin place it in *Podilymbus*, the genus it has today.",
+        "pt": "Sclater e Salvin a colocam em *Podilymbus*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Ogilvie-Grant (1898). Lesson había creado *Podilymbus* en 1831, como subgénero de *Podiceps*. Gray ya la ponía ahí en 1844, como *Podilymbus carolinensis*.",
+        "en": "It is the earliest use of this name we have found. Ogilvie-Grant (1898) lists it. Lesson had created *Podilymbus* in 1831, as a subgenus of *Podiceps*. Gray already placed it there in 1844, as *Podilymbus carolinensis*.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Ogilvie-Grant (1898) o registra. Lesson havia criado *Podilymbus* em 1831, como subgênero de *Podiceps*. Gray já a colocava aí em 1844, como *Podilymbus carolinensis*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ogilvie-Grant 1898, Catalogue of the Birds in the British Museum, vol. 26, entrada Podilymbus podiceps",
+            "en": "Ogilvie-Grant 1898, Catalogue of the Birds in the British Museum, vol. 26, entry Podilymbus podiceps",
+            "pt": "Ogilvie-Grant 1898, Catalogue of the Birds in the British Museum, vol. 26, verbete Podilymbus podiceps"
+          },
+          "u": "https://archive.org/details/catalogueofbirds26brit/page/n577/mode/1up",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

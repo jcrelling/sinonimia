@@ -1,0 +1,66 @@
+{
+  "slug": "haematopus-leucopodus",
+  "nombre": "Haematopus leucopodus",
+  "comunes": {
+    "en": "Magellanic Oystercatcher",
+    "es": "Ostrero magallánico",
+    "es_AR": "Ostrero Austral",
+    "es_BO": "Ostrero Austral",
+    "es_CL": "Pilpilén austral",
+    "es_EC": "Pilpilén austral",
+    "es_ES": "Ostrero magallánico",
+    "es_MX": "Ostrero magallánico",
+    "es_PY": "Ostrero magallánico",
+    "es_UY": "Ostrero Austral",
+    "fr": "Huîtrier de Garnot",
+    "de": "Magellanausternfischer"
+  },
+  "familia": "Haematopodidae",
+  "imagen": "haematopus-leucopodus.webp",
+  "aprobada": true,
+  "revisada": "2027-01-01",
+  "vigencia": "v2026",
+  "carriles": [
+    "Haematopus leucopodus"
+  ],
+  "cambios": [
+    {
+      "anio": "1826",
+      "tipo": "original",
+      "nombre": "Haematopus leucopodus",
+      "carril": "Haematopus leucopodus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Prosper Garnot",
+      "decision": "1826",
+      "resumen": {
+        "es": "Garnot le pone nombre científico. El ave venía de las islas Malvinas.",
+        "en": "Garnot gives it its scientific name. The bird came from the Falkland Islands.",
+        "pt": "Garnot lhe dá nome científico. A ave vinha das ilhas Malvinas."
+      },
+      "detalle": {
+        "es": "Se publicó como *Haematopus leucopodus*. El lugar de origen es el que da AviList. Garnot dice que se distingue del ostrero europeo por la forma del pico. También anota las patas blancas.",
+        "en": "It was published as *Haematopus leucopodus*. The place of origin is the one given by AviList. Garnot says it differs from the European oystercatcher in the shape of its bill. He also notes its white feet.",
+        "pt": "Foi publicado como *Haematopus leucopodus*. O lugar de origem é o dado pela AviList. Garnot diz que se distingue do ostraceiro europeu pela forma do bico. Também anota os pés brancos."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Garnot 1826, Annales des sciences naturelles 7, p. 47",
+          "u": "https://archive.org/details/annalesdesscienc07natr/page/n60/mode/1up",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

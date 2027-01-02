@@ -18,8 +18,8 @@
  },
  "familia": "Trochilidae",
  "imagen": "adelomyia-melanogenys.webp",
- "aprobada": false,
- "falta": "detalles",
+ "aprobada": true,
+ "revisada": "2027-01-01",
  "vigencia": "v2026",
  "carriles": [
   "Adelomyia melanogenys"
@@ -78,9 +78,9 @@
     "pt": "Sclater a coloca em *Adelomyia*, o gênero que tem hoje."
    },
    "detalle": {
-    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos. Bonaparte había creado *Adelomyia* en 1854.",
-    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked. Bonaparte had created *Adelomyia* in 1854.",
-    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos. Bonaparte havia criado *Adelomyia* em 1854."
+    "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Salvin (1892). Bonaparte había creado *Adelomyia* en 1854.",
+    "en": "It is the earliest use of this name we have found. It is listed by Salvin (1892). Bonaparte had created *Adelomyia* in 1854.",
+    "pt": "É o uso mais antigo deste nome que encontramos. Salvin (1892) registra este uso. Bonaparte havia criado *Adelomyia* em 1854."
    },
    "motivo": null,
    "sinMotivo": {

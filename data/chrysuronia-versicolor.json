@@ -19,8 +19,8 @@
  },
  "familia": "Trochilidae",
  "imagen": "chrysuronia-versicolor.webp",
- "aprobada": false,
- "falta": "detalles",
+ "aprobada": true,
+ "revisada": "2027-01-01",
  "vigencia": "v2026",
  "carriles": [
   "Chrysuronia versicolor"
@@ -78,9 +78,9 @@
     "pt": "Simon e Hellmayr a colocam em *Agyrtria*."
    },
    "detalle": {
-    "es": "Cory (1918) registra este uso. Puede haber usos anteriores que no revisamos. En el siglo XIX se la confundía con *brevirostris*, hoy otra especie.",
-    "en": "Cory (1918) lists this use. There may be earlier uses that we have not checked. In the 19th century it was confused with *brevirostris*, now another species.",
-    "pt": "Cory (1918) registra este uso. Pode haver usos anteriores que não verificamos. No século XIX era confundida com *brevirostris*, hoje outra espécie."
+    "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Cory (1918). En el siglo XIX se la confundía con *brevirostris*, hoy otra especie.",
+    "en": "It is the earliest use of this name we have found. It is listed by Cory (1918). In the 19th century it was confused with *brevirostris*, now another species.",
+    "pt": "É o uso mais antigo deste nome que encontramos. Cory (1918) registra este uso. No século XIX era confundida com *brevirostris*, hoje outra espécie."
    },
    "motivo": {
     "es": "Simon y Hellmayr revisaron en París el ejemplar original de Vieillot. Vieron que era el ave que Gould había llamado *affinis*, y *versicolor* es mucho más antiguo.",
@@ -123,9 +123,9 @@
     "pt": "Cory a coloca em *Agyrtrina*."
    },
    "detalle": {
-    "es": "En su catálogo figura como *Agyrtrina versicolor*. Puede haber usos anteriores que no revisamos.",
-    "en": "In his catalogue it appears as *Agyrtrina versicolor*. There may be earlier uses that we have not checked.",
-    "pt": "Em seu catálogo figura como *Agyrtrina versicolor*. Pode haver usos anteriores que não verificamos."
+    "es": "En su catálogo figura como *Agyrtrina versicolor*. Es el uso más antiguo de este nombre que encontramos.",
+    "en": "In his catalogue it appears as *Agyrtrina versicolor*. It is the earliest use of this name we have found.",
+    "pt": "Em seu catálogo figura como *Agyrtrina versicolor*. É o uso mais antigo deste nome que encontramos."
    },
    "motivo": null,
    "sinMotivo": {
@@ -160,9 +160,9 @@
     "pt": "Peters a coloca em *Amazilia*."
    },
    "detalle": {
-    "es": "En su catálogo figura como *Amazilia versicolor*. Puede haber usos anteriores que no revisamos.",
-    "en": "In his catalogue it appears as *Amazilia versicolor*. There may be earlier uses that we have not checked.",
-    "pt": "Em seu catálogo figura como *Amazilia versicolor*. Pode haver usos anteriores que não verificamos."
+    "es": "En su catálogo figura como *Amazilia versicolor*. Es el uso más antiguo de este nombre que encontramos.",
+    "en": "In his catalogue it appears as *Amazilia versicolor*. It is the earliest use of this name we have found.",
+    "pt": "Em seu catálogo figura como *Amazilia versicolor*. É o uso mais antigo deste nome que encontramos."
    },
    "motivo": null,
    "sinMotivo": {

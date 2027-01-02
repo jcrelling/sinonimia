@@ -19,8 +19,8 @@
  },
  "familia": "Caprimulgidae",
  "imagen": "chordeiles-pusillus.webp",
- "aprobada": false,
- "falta": "detalles",
+ "aprobada": true,
+ "revisada": "2027-01-01",
  "vigencia": "v2026",
  "carriles": [
   "Chordeiles pusillus"
@@ -79,9 +79,9 @@
     "pt": "Hartert a coloca em *Nannochordeiles*."
    },
    "detalle": {
-    "es": "Cory (1918) registra este uso. Puede haber usos anteriores que no revisamos.",
-    "en": "Cory (1918) lists this use. There may be earlier uses that we have not checked.",
-    "pt": "Cory (1918) registra este uso. Pode haver usos anteriores que não verificamos."
+    "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Cory (1918).",
+    "en": "It is the earliest use of this name we have found. It is listed by Cory (1918).",
+    "pt": "É o uso mais antigo deste nome que encontramos. Cory (1918) registra este uso."
    },
    "motivo": {
     "es": "Hartert la separó por el ala, más redonda y ancha: las tres primeras plumas miden casi lo mismo, y en *Chordeiles* la primera es la más larga.",

@@ -1,0 +1,238 @@
+{
+  "slug": "chlidonias-niger",
+  "nombre": "Chlidonias niger",
+  "comunes": {
+    "en": "Black Tern",
+    "es": "Fumarel común",
+    "es_AR": "Gaviotín Negro",
+    "es_BO": "Gaviotín Negro",
+    "es_CL": "Gaviotín negro",
+    "es_CR": "Charrancito Negro",
+    "es_CU": "Gaviotica Prieta",
+    "es_DO": "Charrán Negro",
+    "es_EC": "Gaviotín Negro",
+    "es_ES": "Fumarel común",
+    "es_HN": "Gaviotín Negro",
+    "es_MX": "Charrán Negro",
+    "es_PA": "Gaviotín Negro",
+    "es_PE": "Gaviotín Negro",
+    "es_PR": "Fumarel Común",
+    "es_PY": "Fumarel común",
+    "es_UY": "Gaviotín Negro",
+    "es_VE": "Gaviota Negra",
+    "pt_BR": "trinta-réis-negro",
+    "pt_PT": "Gaivina-preta",
+    "fr": "Guifette noire",
+    "de": "Trauerseeschwalbe",
+    "it": "Mignattino comune"
+  },
+  "familia": "Laridae",
+  "imagen": "chlidonias-niger.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Chlidonias niger"
+  ],
+  "cambios": [
+    {
+      "anio": "1758",
+      "tipo": "original",
+      "nombre": "Sterna nigra",
+      "carril": "Chlidonias niger",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": {
+        "es": "Carl von Linné (Linneo)",
+        "en": "Carl Linnaeus",
+        "pt": "Carl von Linné (Lineu)"
+      },
+      "decision": "1758",
+      "resumen": {
+        "es": "Linneo le pone nombre científico. El ave venía de cerca de Upsala, en Suecia.",
+        "en": "Linnaeus gives it its scientific name. The bird came from near Uppsala, in Sweden.",
+        "pt": "Lineu lhe dá nome científico. A ave vinha de perto de Uppsala, na Suécia."
+      },
+      "detalle": {
+        "es": "Se publicó como *Sterna nigra*. El lugar de origen es el que da AviList.",
+        "en": "It was published as *Sterna nigra*. The place of origin is the one given by AviList.",
+        "pt": "Foi publicado como *Sterna nigra*. O lugar de origem é o dado pela AviList."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Linnaeus 1758, Systema Naturae, 10.ª ed., p. 137",
+            "en": "Linnaeus 1758, Systema Naturae, 10th ed., p. 137",
+            "pt": "Linnaeus 1758, Systema Naturae, 10.ª ed., p. 137"
+          },
+          "u": "https://archive.org/details/bub_gb_E20ZAAAAYAAJ/page/n148/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1822",
+      "tipo": "genero",
+      "nombre": "Hydrochelidon nigra",
+      "carril": "Chlidonias niger",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Friedrich Boie",
+      "decision": "1822",
+      "resumen": {
+        "es": "Boie la pone en *Hydrochelidon*.",
+        "en": "Boie places it in *Hydrochelidon*.",
+        "pt": "Boie a coloca em *Hydrochelidon*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Ridgway (1919).",
+        "en": "It is the earliest use of this name we have found. Ridgway (1919) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Ridgway (1919) o registra."
+      },
+      "motivo": {
+        "es": "Para Boie, lo que distingue al género es el plumaje oscuro.",
+        "en": "For Boie, the dark plumage is what distinguishes the genus.",
+        "pt": "Para Boie, o que distingue o gênero é a plumagem escura."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Boie 1822, Isis von Oken, columna 563",
+            "en": "Boie 1822, Isis von Oken, column 563",
+            "pt": "Boie 1822, Isis von Oken, coluna 563"
+          },
+          "u": "https://archive.org/details/isisvonoken1822oken/page/n289/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Hydrochelidon nigra",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Hydrochelidon nigra",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Hydrochelidon nigra"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n550/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1912",
+      "tipo": "genero",
+      "nombre": "Chlidonias nigra",
+      "carril": "Chlidonias niger",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Samuel Rhoads",
+      "decision": "1912",
+      "resumen": {
+        "es": "Rhoads la pone en *Chlidonias*.",
+        "en": "Rhoads places it in *Chlidonias*.",
+        "pt": "Rhoads a coloca em *Chlidonias*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Ridgway (1919). Rafinesque había creado *Chlidonias* en 1822 para esta ave, con el nombre de *Chlidonias melanops*.",
+        "en": "It is the earliest use of this name we have found. Ridgway (1919) lists it. Rafinesque had created *Chlidonias* in 1822 for this bird, under the name *Chlidonias melanops*.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Ridgway (1919) o registra. Rafinesque havia criado *Chlidonias* em 1822 para esta ave, com o nome de *Chlidonias melanops*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Chlidonias nigra surinamensis",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Chlidonias nigra surinamensis",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Chlidonias nigra surinamensis"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n558/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1957",
+      "tipo": "sinonimo",
+      "nombre": "Chlidonias niger",
+      "carril": "Chlidonias niger",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "American Ornithologists' Union",
+      "decision": "1957",
+      "resumen": {
+        "es": "La terminación se corrige: de *nigra* a *niger*.",
+        "en": "The ending is corrected: from *nigra* to *niger*.",
+        "pt": "A terminação é corrigida: de *nigra* para *niger*."
+      },
+      "detalle": {
+        "es": "Es la lista más antigua que encontramos con esa forma. No sabemos cuándo entró en Clements.",
+        "en": "It is the earliest list we have found with that form. We do not know when it entered Clements.",
+        "pt": "É a lista mais antiga que encontramos com essa forma. Não sabemos quando entrou no Clements."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La AOU no da el motivo.",
+        "en": "AOU does not give the reason.",
+        "pt": "A AOU não dá o motivo."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "AOU 1957, Check-list of North American Birds, 5.ª ed., p. 242",
+            "en": "AOU 1957, Check-list of North American Birds, 5th ed., p. 242",
+            "pt": "AOU 1957, Check-list of North American Birds, 5.ª ed., p. 242"
+          },
+          "u": "https://archive.org/details/checklistofnort00amer/page/n259/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1959",
+      "tipo": "genero",
+      "nombre": "Sterna nigra",
+      "carril": "Chlidonias niger",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Martin Moynihan",
+      "decision": "1959",
+      "resumen": {
+        "es": "Moynihan une *Chlidonias* con *Sterna*.",
+        "en": "Moynihan merges *Chlidonias* into *Sterna*.",
+        "pt": "Moynihan une *Chlidonias* a *Sterna*."
+      },
+      "detalle": {
+        "es": "El SACC y AviList mantienen *Chlidonias*.",
+        "en": "SACC and AviList keep *Chlidonias*.",
+        "pt": "O SACC e a AviList mantêm *Chlidonias*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La lista de esa página no da un motivo para cada género.",
+        "en": "The list on that page does not give a reason for each genus.",
+        "pt": "A lista dessa página não dá um motivo para cada gênero."
+      },
+      "docs": [
+        {
+          "t": "Moynihan 1959, American Museum Novitates 1928, p. 39",
+          "u": "https://archive.org/details/revisionfamilyl1928moyn/page/n38/mode/1up",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "slug": "calidris-canutus",
+  "nombre": "Calidris canutus",
+  "comunes": {
+    "en": "Red Knot",
+    "es": "Correlimos gordo",
+    "es_AR": "Playero Rojizo",
+    "es_BO": "Playero Pecho Rufo",
+    "es_CL": "Playero ártico",
+    "es_CR": "Correlimos Grande",
+    "es_CU": "Zarapico Raro",
+    "es_DO": "Playero Pechirrojo",
+    "es_EC": "Playero Rojo",
+    "es_ES": "Correlimos gordo",
+    "es_HN": "Playero Rojo",
+    "es_MX": "Playero Rojo",
+    "es_PA": "Playero Rojo",
+    "es_PE": "Playero de Pecho Rufo",
+    "es_PR": "Playero Gordo",
+    "es_PY": "Playerito rojizo",
+    "es_UY": "Playero Rojizo",
+    "es_VE": "Playero Pecho Rufo",
+    "pt_BR": "maçarico-de-papo-vermelho",
+    "pt_PT": "Seixoeira",
+    "fr": "Bécasseau maubèche",
+    "de": "Knutt",
+    "it": "Piovanello maggiore"
+  },
+  "familia": "Scolopacidae",
+  "imagen": "calidris-canutus.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Calidris canutus"
+  ],
+  "cambios": [
+    {
+      "anio": "1758",
+      "tipo": "original",
+      "nombre": "Tringa canutus",
+      "carril": "Calidris canutus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": {
+        "es": "Carl von Linné (Linneo)",
+        "en": "Carl Linnaeus",
+        "pt": "Carl von Linné (Lineu)"
+      },
+      "decision": "1758",
+      "resumen": {
+        "es": "Linneo le pone nombre científico. El ave venía de Suecia.",
+        "en": "Linnaeus gives it its scientific name. The bird came from Sweden.",
+        "pt": "Lineu lhe dá nome científico. A ave vinha da Suécia."
+      },
+      "detalle": {
+        "es": "Se publicó como *Tringa canutus*. El lugar de origen es el que da AviList.",
+        "en": "It was published as *Tringa canutus*. The place of origin is the one given by AviList.",
+        "pt": "Foi publicado como *Tringa canutus*. O lugar de origem é o dado pela AviList."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Linnaeus 1758, Systema Naturae, 10.ª ed., p. 149",
+            "en": "Linnaeus 1758, Systema Naturae, 10th ed., p. 149",
+            "pt": "Linnaeus 1758, Systema Naturae, 10.ª ed., p. 149"
+          },
+          "u": "https://archive.org/details/bub_gb_E20ZAAAAYAAJ/page/n160/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1817",
+      "tipo": "genero",
+      "nombre": "Calidris canutus",
+      "carril": "Calidris canutus",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Georges Cuvier",
+      "decision": "1817",
+      "resumen": {
+        "es": "Cuvier la pone en *Calidris*, el género que tiene hoy.",
+        "en": "Cuvier places it in *Calidris*, the genus it has today.",
+        "pt": "Cuvier a coloca em *Calidris*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Ridgway (1919).",
+        "en": "It is the earliest use of this name we have found. Ridgway (1919) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Ridgway (1919) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Calidris canutus",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Calidris canutus",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Calidris canutus"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n260/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1913",
+      "tipo": "genero",
+      "nombre": "Canutus canutus",
+      "carril": "Calidris canutus",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Gregory Mathews",
+      "decision": "1913",
+      "resumen": {
+        "es": "Mathews la pone en *Canutus*.",
+        "en": "Mathews places it in *Canutus*.",
+        "pt": "Mathews a coloca em *Canutus*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registran Hellmayr y Conover (1948).",
+        "en": "It is the earliest use of this name we have found. Hellmayr and Conover (1948) list it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Canutus canutus rufus",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Canutus canutus rufus",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Canutus canutus rufus"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n180/mode/1up",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

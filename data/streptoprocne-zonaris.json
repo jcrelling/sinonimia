@@ -163,9 +163,9 @@
     "pt": "Cabanis e Heine a colocam em *Hemiprocne*."
    },
    "detalle": {
-    "es": "Hartert (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
-    "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked.",
-    "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+    "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Hartert (1892).",
+    "en": "It is the earliest use of this name we have found. It is listed by Hartert (1892).",
+    "pt": "É o uso mais antigo deste nome que encontramos. Hartert (1892) registra este uso."
    },
    "motivo": null,
    "sinMotivo": {
@@ -195,31 +195,36 @@
    ]
   },
   {
-   "anio": "1862",
+   "anio": "1861",
    "tipo": "genero",
    "nombre": "Chaetura zonaris",
    "carril": "Streptoprocne zonaris",
    "estado": "respaldo",
    "evidencia": "original",
    "autoridad": "Philip Lutley Sclater",
-   "decision": "1862",
+   "decision": "1861",
    "resumen": {
     "es": "Sclater la pone en *Chaetura*.",
     "en": "Sclater places it in *Chaetura*.",
     "pt": "Sclater a coloca em *Chaetura*."
    },
    "detalle": {
-    "es": "Hartert (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
-    "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked.",
-    "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+    "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Hartert (1892). Sclater comparó ejemplares de Jamaica con los del continente y no vio diferencias importantes. En 1862 repitió el nombre en el catálogo de su colección.",
+    "en": "It is the earliest use of this name we have found. It is listed by Hartert (1892). Sclater compared specimens from Jamaica with those from the mainland and saw no important differences. In 1862 he used the name again in the catalogue of his collection.",
+    "pt": "É o uso mais antigo deste nome que encontramos. Hartert (1892) registra este uso. Sclater comparou exemplares da Jamaica com os do continente e não viu diferenças importantes. Em 1862 repetiu o nome no catálogo de sua coleção."
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "La obra de Sclater es una lista: pone el ave en ese género, pero no explica por qué.",
-    "en": "The work by Sclater is a list: it places the bird in that genus but does not explain why.",
-    "pt": "A obra de Sclater é uma lista: põe a ave nesse gênero, mas não explica por quê."
+    "es": "Sclater usa ese nombre en una lista de aves de Jamaica, pero no explica el cambio.",
+    "en": "Sclater uses that name in a list of birds from Jamaica but does not explain the change.",
+    "pt": "Sclater usa esse nome em uma lista de aves da Jamaica, mas não explica a mudança."
    },
    "docs": [
+    {
+     "t": "Sclater 1861, Proceedings of the Zoological Society of London 1861, p. 79",
+     "u": "https://archive.org/details/per_proceedings-of-the-scientific-meetings-of-the_1861_1/page/n120/mode/1up",
+     "v": true
+    },
     {
      "t": "Sclater 1862, Catalogue of a Collection of American Birds, p. 282",
      "u": "https://archive.org/details/catalogueofcolle00scla/page/n589/mode/1up",
@@ -251,9 +256,9 @@
     "pt": "Ridgway a coloca em *Streptoprocne*, o gênero que tem hoje."
    },
    "detalle": {
-    "es": "Cory (1918) registra este uso. Puede haber usos anteriores que no revisamos. Oberholser había creado *Streptoprocne* en 1906 para esta especie.",
-    "en": "Cory (1918) lists this use. There may be earlier uses that we have not checked. Oberholser had created *Streptoprocne* in 1906 for this species.",
-    "pt": "Cory (1918) registra este uso. Pode haver usos anteriores que não verificamos. Oberholser havia criado *Streptoprocne* em 1906 para esta espécie."
+    "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Cory (1918). Oberholser había creado *Streptoprocne* en 1906 para esta especie.",
+    "en": "It is the earliest use of this name we have found. It is listed by Cory (1918). Oberholser had created *Streptoprocne* in 1906 for this species.",
+    "pt": "É o uso mais antigo deste nome que encontramos. Cory (1918) registra este uso. Oberholser havia criado *Streptoprocne* em 1906 para esta espécie."
    },
    "motivo": null,
    "sinMotivo": {

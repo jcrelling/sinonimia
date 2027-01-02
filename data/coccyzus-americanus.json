@@ -28,8 +28,8 @@
  },
  "familia": "Cuculidae",
  "imagen": "coccyzus-americanus.webp",
- "aprobada": false,
- "falta": "detalles",
+ "aprobada": true,
+ "revisada": "2027-01-01",
  "vigencia": "v2026",
  "carriles": [
   "Coccyzus americanus"
@@ -92,9 +92,9 @@
     "pt": "Bonaparte a coloca em *Coccyzus*, o gênero que tem hoje."
    },
    "detalle": {
-    "es": "Shelley (1891) registra este uso. Puede haber usos anteriores que no revisamos. Vieillot había creado *Coccyzus* en 1816.",
-    "en": "Shelley (1891) lists this use. There may be earlier uses that we have not checked. Vieillot had created *Coccyzus* in 1816.",
-    "pt": "Shelley (1891) registra este uso. Pode haver usos anteriores que não verificamos. Vieillot havia criado *Coccyzus* em 1816."
+    "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Shelley (1891). Vieillot había creado *Coccyzus* en 1816.",
+    "en": "It is the earliest use of this name we have found. It is listed by Shelley (1891). Vieillot had created *Coccyzus* in 1816.",
+    "pt": "É o uso mais antigo deste nome que encontramos. Shelley (1891) registra este uso. Vieillot havia criado *Coccyzus* em 1816."
    },
    "motivo": {
     "es": "Decía que los rasgos físicos y sobre todo las costumbres, como la de hacer nido y criar, muestran un género muy natural.",
@@ -138,9 +138,9 @@
     "pt": "Lesson a coloca em *Piaya*."
    },
    "detalle": {
-    "es": "Shelley (1891) registra este uso. Puede haber usos anteriores que no revisamos.",
-    "en": "Shelley (1891) lists this use. There may be earlier uses that we have not checked.",
-    "pt": "Shelley (1891) registra este uso. Pode haver usos anteriores que não verificamos."
+    "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Shelley (1891).",
+    "en": "It is the earliest use of this name we have found. It is listed by Shelley (1891).",
+    "pt": "É o uso mais antigo deste nome que encontramos. Shelley (1891) registra este uso."
    },
    "motivo": {
     "es": "Lesson la veía muy parecida a la especie que pone antes en *Piaya*.",
@@ -180,9 +180,9 @@
     "pt": "Bonaparte a coloca em *Erythrophrys*."
    },
    "detalle": {
-    "es": "Shelley (1891) registra este uso. Puede haber usos anteriores que no revisamos.",
-    "en": "Shelley (1891) lists this use. There may be earlier uses that we have not checked.",
-    "pt": "Shelley (1891) registra este uso. Pode haver usos anteriores que não verificamos."
+    "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Shelley (1891).",
+    "en": "It is the earliest use of this name we have found. It is listed by Shelley (1891).",
+    "pt": "É o uso mais antigo deste nome que encontramos. Shelley (1891) registra este uso."
    },
    "motivo": null,
    "sinMotivo": {

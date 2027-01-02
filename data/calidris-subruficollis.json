@@ -1,0 +1,232 @@
+{
+  "slug": "calidris-subruficollis",
+  "nombre": "Calidris subruficollis",
+  "comunes": {
+    "en": "Buff-breasted Sandpiper",
+    "es": "Correlimos canelo",
+    "es_AR": "Playerito Canela",
+    "es_BO": "Playero Acanelado",
+    "es_CL": "Playero canela",
+    "es_CR": "Praderito Pechianteado",
+    "es_CU": "Zarapico Piquicorto",
+    "es_DO": "Playero de Pecho Crema",
+    "es_EC": "Praderito Canelo",
+    "es_ES": "Correlimos canelo",
+    "es_HN": "Playero Pecho Ocre",
+    "es_MX": "Playero Ocre",
+    "es_PA": "Playero Pechiacanelado",
+    "es_PE": "Playero Acanelado",
+    "es_PR": "Playero Canelo",
+    "es_PY": "Playerito canela",
+    "es_UY": "Playerito Canela",
+    "es_VE": "Playerito Dorado",
+    "pt_BR": "maçarico-acanelado",
+    "pt_PT": "Pilrito-acanelado",
+    "fr": "Bécasseau roussâtre",
+    "de": "Grasläufer",
+    "it": "Piro piro fulvo"
+  },
+  "familia": "Scolopacidae",
+  "imagen": "calidris-subruficollis.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Calidris subruficollis"
+  ],
+  "cambios": [
+    {
+      "anio": "1819",
+      "tipo": "original",
+      "nombre": "Tringa subruficollis",
+      "carril": "Calidris subruficollis",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Louis Jean Pierre Vieillot",
+      "decision": "1819",
+      "resumen": {
+        "es": "Vieillot le pone nombre científico. El ave venía de Paraguay.",
+        "en": "Vieillot gives it its scientific name. The bird came from Paraguay.",
+        "pt": "Vieillot lhe dá nome científico. A ave vinha do Paraguai."
+      },
+      "detalle": {
+        "es": "Se publicó como *Tringa subruficollis*. El lugar de origen es el que da AviList. Vieillot dice que se la ve en Paraguay en noviembre.",
+        "en": "It was published as *Tringa subruficollis*. The place of origin is the one given by AviList. Vieillot says it is seen in Paraguay in November.",
+        "pt": "Foi publicado como *Tringa subruficollis*. O lugar de origem é o dado pela AviList. Vieillot diz que é vista no Paraguai em novembro."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Vieillot 1819, Nouveau dictionnaire d'histoire naturelle, tomo 34, p. 465",
+            "en": "Vieillot 1819, Nouveau dictionnaire d'histoire naturelle, vol. 34, p. 465",
+            "pt": "Vieillot 1819, Nouveau dictionnaire d'histoire naturelle, tomo 34, p. 465"
+          },
+          "u": "https://archive.org/details/b33488022_0034/page/n488/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1857",
+      "tipo": "sinonimo",
+      "nombre": "Tryngites rufescens",
+      "carril": "Calidris subruficollis",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Jean Cabanis",
+      "decision": "1857",
+      "resumen": {
+        "es": "Cabanis usa otro nombre para esta ave: *Tryngites rufescens*.",
+        "en": "Cabanis uses another name for this bird: *Tryngites rufescens*.",
+        "pt": "Cabanis usa outro nome para esta ave: *Tryngites rufescens*."
+      },
+      "detalle": {
+        "es": "Lo registra Ridgway (1919). Cabanis crea *Tryngites* ese año.",
+        "en": "Ridgway (1919) lists it. Cabanis creates *Tryngites* that year.",
+        "pt": "Ridgway (1919) o registra. Cabanis cria *Tryngites* nesse ano."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Tryngites rufescens",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Tryngites rufescens",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Tryngites rufescens"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n252/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1885",
+      "tipo": "genero",
+      "nombre": "Tryngites subruficollis",
+      "carril": "Calidris subruficollis",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Robert Ridgway",
+      "decision": "1885",
+      "resumen": {
+        "es": "Ridgway la pone en *Tryngites*.",
+        "en": "Ridgway places it in *Tryngites*.",
+        "pt": "Ridgway a coloca em *Tryngites*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registran Hellmayr y Conover (1948).",
+        "en": "It is the earliest use of this name we have found. Hellmayr and Conover (1948) list it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "En esa página no explica el cambio.",
+        "en": "He does not explain the change on that page.",
+        "pt": "Nessa página não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": "Ridgway 1885, Proceedings of the United States National Museum 8, p. 356",
+          "u": "https://archive.org/details/proceedingsofuni81885unit/page/n369/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Tryngites subruficollis",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Tryngites subruficollis",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Tryngites subruficollis"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n219/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "2013",
+      "tipo": "genero",
+      "nombre": "Calidris subruficollis",
+      "carril": "Calidris subruficollis",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": {
+        "es": "NACC (comité norteamericano)",
+        "en": "NACC (North American committee)",
+        "pt": "NACC (comitê norte-americano)"
+      },
+      "decision": "2013",
+      "entrada": {
+        "es": "eBird/Clements, agosto de 2013",
+        "en": "eBird/Clements, August 2013",
+        "pt": "eBird/Clements, agosto de 2013"
+      },
+      "resumen": {
+        "es": "El comité norteamericano une *Tryngites* con *Calidris*, el género que tiene hoy.",
+        "en": "The North American committee merges *Tryngites* into *Calidris*, the genus it has today.",
+        "pt": "O comitê norte-americano une *Tryngites* a *Calidris*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Es el 54.º suplemento de su lista. El SACC lo aprobó en mayo de 2015, en su propuesta 665.",
+        "en": "It is the 54th supplement to its list. SACC approved it in May 2015, in its proposal 665.",
+        "pt": "É o 54.º suplemento de sua lista. O SACC o aprovou em maio de 2015, em sua proposta 665."
+      },
+      "motivo": {
+        "es": "El ADN la ubica dentro de *Calidris*. Era la única especie de *Tryngites*.",
+        "en": "DNA places it within *Calidris*. It was the only species of *Tryngites*.",
+        "pt": "O DNA a situa dentro de *Calidris*. Era a única espécie de *Tryngites*."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Chesser et al. 2013, NACC, 54.º suplemento",
+            "en": "Chesser et al. 2013, NACC, supplement 54",
+            "pt": "Chesser et al. 2013, NACC, 54.º suplemento"
+          },
+          "u": "https://americanornithology.org/wp-content/uploads/2022/08/NACC_Supplements_2000_2022.pdf",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Clements, correcciones de agosto de 2013",
+            "en": "Clements, corrections of August 2013",
+            "pt": "Clements, correções de agosto de 2013"
+          },
+          "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/overview-august-2013/updates-and-corrections-august-2013/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, propuesta 665",
+            "en": "SACC, proposal 665",
+            "pt": "SACC, proposta 665"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCprop665.htm",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista de propuestas con su resultado",
+            "en": "SACC, list of proposals with their outcome",
+            "pt": "SACC, lista de propostas com seu resultado"
+          },
+          "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

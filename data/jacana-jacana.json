@@ -1,0 +1,194 @@
+{
+  "slug": "jacana-jacana",
+  "nombre": "Jacana jacana",
+  "comunes": {
+    "en": "Wattled Jacana",
+    "es": "Jacana sudamericana",
+    "es_AR": "Jacana",
+    "es_BO": "Gallito del Agua (Jacana)",
+    "es_CL": "Jacana",
+    "es_CR": "Jacana Sureña",
+    "es_EC": "Jacana Carunculada",
+    "es_ES": "Jacana sudamericana",
+    "es_MX": "Jacana sudamericana",
+    "es_PA": "Jacana Carunculada",
+    "es_PE": "Gallito de Agua de Frente Roja",
+    "es_PY": "Jacana",
+    "es_UY": "Jacana",
+    "es_VE": "Gallito de Laguna",
+    "pt_BR": "jaçanã",
+    "fr": "Jacana noir",
+    "de": "Rotstirn-Blatthühnchen"
+  },
+  "familia": "Jacanidae",
+  "imagen": "jacana-jacana.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Jacana jacana"
+  ],
+  "cambios": [
+    {
+      "anio": "1766",
+      "tipo": "original",
+      "nombre": "Parra jacana",
+      "carril": "Jacana jacana",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": {
+        "es": "Carl von Linné (Linneo)",
+        "en": "Carl Linnaeus",
+        "pt": "Carl von Linné (Lineu)"
+      },
+      "decision": "1766",
+      "resumen": {
+        "es": "Linneo le pone nombre científico. El ave venía de Surinam.",
+        "en": "Linnaeus gives it its scientific name. The bird came from Suriname.",
+        "pt": "Lineu lhe dá nome científico. A ave vinha do Suriname."
+      },
+      "detalle": {
+        "es": "Se publicó como *Parra jacana*. El lugar de origen es el que da AviList. Linneo cita el *Jacana* de Marcgrave, como fuente.",
+        "en": "It was published as *Parra jacana*. The place of origin is the one given by AviList. Linnaeus cites Marcgrave's *Jacana* as his source.",
+        "pt": "Foi publicado como *Parra jacana*. O lugar de origem é o dado pela AviList. Lineu cita o *Jacana* de Marcgrave como fonte."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Linnaeus 1766, Systema Naturae, 12.ª ed., p. 259",
+            "en": "Linnaeus 1766, Systema Naturae, 12th ed., p. 259",
+            "pt": "Linnaeus 1766, Systema Naturae, 12.ª ed., p. 259"
+          },
+          "u": "https://archive.org/details/systemanaturaepe01linn/page/n262/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1888",
+      "tipo": "genero",
+      "nombre": "Jacana jacana",
+      "carril": "Jacana jacana",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Daniel Giraud Elliot",
+      "decision": "1888",
+      "resumen": {
+        "es": "Elliot la pone en *Jacana*, el género que tiene hoy.",
+        "en": "Elliot places it in *Jacana*, the genus it has today.",
+        "pt": "Elliot a coloca em *Jacana*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registran Hellmayr y Conover (1948).",
+        "en": "It is the earliest use of this name we have found. Hellmayr and Conover (1948) list it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "En esa página no explica el cambio.",
+        "en": "He does not explain the change on that page.",
+        "pt": "Nessa página não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": "Elliot 1888, The Auk 5, p. 294",
+          "u": "https://archive.org/details/sim_auk_1888-07_5_3/page/n71/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Jacana jacana",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Jacana jacana",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Jacana jacana"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n21/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1929",
+      "tipo": "lump",
+      "nombre": "Jacana spinosa",
+      "carril": "Jacana jacana",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Charles Hellmayr",
+      "decision": "1929",
+      "hermanas": [
+        "Jacana spinosa"
+      ],
+      "resumen": {
+        "es": "Hellmayr la une a *Jacana spinosa*, de América Central.",
+        "en": "Hellmayr merges it into *Jacana spinosa*, of Central America.",
+        "pt": "Hellmayr a une a *Jacana spinosa*, da América Central."
+      },
+      "detalle": {
+        "es": "La trata como subespecie, y Peters lo sigue en 1934. La AOU las separa en 1983: se cruzan poco, en el oeste de Panamá. El SACC y AviList también las separan.",
+        "en": "He treats it as a subspecies, and Peters follows him in 1934. AOU separates them in 1983: they interbreed little, in western Panama. SACC and AviList also separate them.",
+        "pt": "Trata-a como subespécie, e Peters o segue em 1934. A AOU as separa em 1983: cruzam-se pouco, no oeste do Panamá. O SACC e a AviList também as separam."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación de Hellmayr.",
+        "en": "We have not opened Hellmayr's publication.",
+        "pt": "Não abrimos a publicação de Hellmayr."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Jacana spinosa jacana",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Jacana spinosa jacana",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Jacana spinosa jacana"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n25/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Peters 1934, Check-list of Birds of the World, vol. 2, entrada Jacana spinosa jacana",
+            "en": "Peters 1934, Check-list of Birds of the World, vol. 2, entry Jacana spinosa jacana",
+            "pt": "Peters 1934, Check-list of Birds of the World, vol. 2, verbete Jacana spinosa jacana"
+          },
+          "u": "https://archive.org/details/checklistofbirds21934pete/page/n250/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 176",
+            "en": "AOU 1983, Check-list of North American Birds, 6th ed., p. 176",
+            "pt": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 176"
+          },
+          "u": "https://archive.org/details/checklistofnorth1983amer/page/n209/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Jacanidae",
+            "en": "SACC, baseline list, part 4, notes on Jacanidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Jacanidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        },
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

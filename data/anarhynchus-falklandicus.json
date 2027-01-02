@@ -1,0 +1,373 @@
+{
+  "slug": "anarhynchus-falklandicus",
+  "nombre": "Anarhynchus falklandicus",
+  "comunes": {
+    "en": "Two-banded Plover",
+    "es": "Chorlitejo malvinero",
+    "es_AR": "Chorlito Doble Collar",
+    "es_BO": "Chorlo de Doble Collar",
+    "es_CL": "Chorlo de doble collar",
+    "es_EC": "Chorlo de Doble Collar",
+    "es_ES": "Chorlitejo malvinero",
+    "es_MX": "Chorlitejo malvinero",
+    "es_PE": "Chorlo de Doble Collar",
+    "es_PY": "Chorlitejo malvinero",
+    "es_UY": "Chorlito Doble Collar",
+    "pt_BR": "batuíra-de-coleira-dupla",
+    "pt_PT": "Batuíra-de-coleira-dupla",
+    "fr": "Pluvier des Falkland",
+    "de": "Falkland-Regenpfeifer"
+  },
+  "familia": "Charadriidae",
+  "imagen": "anarhynchus-falklandicus.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Anarhynchus falklandicus"
+  ],
+  "cambios": [
+    {
+      "anio": "1790",
+      "tipo": "original",
+      "nombre": "Charadrius falklandicus",
+      "carril": "Anarhynchus falklandicus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "John Latham",
+      "decision": "1790",
+      "resumen": {
+        "es": "Latham le pone nombre científico. El ave venía de las islas Malvinas.",
+        "en": "Latham gives it its scientific name. The bird came from the Falkland Islands.",
+        "pt": "Latham lhe dá nome científico. A ave vinha das ilhas Malvinas."
+      },
+      "detalle": {
+        "es": "Se publicó como *Charadrius falklandicus*. El lugar de origen es el que da AviList.",
+        "en": "It was published as *Charadrius falklandicus*. The place of origin is the one given by AviList.",
+        "pt": "Foi publicado como *Charadrius falklandicus*. O lugar de origem é o dado pela AviList."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Latham 1790, Index ornithologicus, vol. 2, p. 747",
+          "u": "https://archive.org/details/indexornithologi21790lath/page/n286/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1844",
+      "tipo": "genero",
+      "nombre": "Hiaticula falklandica",
+      "carril": "Anarhynchus falklandicus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "George Robert Gray",
+      "decision": "1844",
+      "resumen": {
+        "es": "Gray la pone en *Hiaticula*.",
+        "en": "Gray places it in *Hiaticula*.",
+        "pt": "Gray a coloca em *Hiaticula*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Sharpe (1896).",
+        "en": "It is the earliest use of this name we have found. Sharpe (1896) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Sharpe (1896) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "En esa página no explica el cambio.",
+        "en": "He does not explain the change on that page.",
+        "pt": "Nessa página não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Gray 1844, List of the Specimens of Birds in the Collection of the British Museum, parte 3, p. 71",
+            "en": "Gray 1844, List of the Specimens of Birds in the Collection of the British Museum, part 3, p. 71",
+            "pt": "Gray 1844, List of the Specimens of Birds in the Collection of the British Museum, parte 3, p. 71"
+          },
+          "u": "https://archive.org/details/listspeci00britrich/page/n142/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entrada Hiaticula falklandica",
+            "en": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entry Hiaticula falklandica",
+            "pt": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, verbete Hiaticula falklandica"
+          },
+          "u": "https://archive.org/details/catalogueofbirds24brit/page/n310/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1860",
+      "tipo": "genero",
+      "nombre": "Aegialitis falklandica",
+      "carril": "Anarhynchus falklandicus",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Philip Lutley Sclater",
+      "decision": "1860",
+      "resumen": {
+        "es": "Sclater la pone en *Aegialitis*.",
+        "en": "Sclater places it in *Aegialitis*.",
+        "pt": "Sclater a coloca em *Aegialitis*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Sharpe (1896).",
+        "en": "It is the earliest use of this name we have found. Sharpe (1896) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Sharpe (1896) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entrada Aegialitis falklandica",
+            "en": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entry Aegialitis falklandica",
+            "pt": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, verbete Aegialitis falklandica"
+          },
+          "u": "https://archive.org/details/catalogueofbirds24brit/page/n310/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1918",
+      "tipo": "genero",
+      "nombre": "Pernettyva falklandica",
+      "carril": "Anarhynchus falklandicus",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Harry Oberholser",
+      "decision": "1918",
+      "resumen": {
+        "es": "Oberholser la pone en *Pernettyva*.",
+        "en": "Oberholser places it in *Pernettyva*.",
+        "pt": "Oberholser a coloca em *Pernettyva*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registran Hellmayr y Conover (1948).",
+        "en": "It is the earliest use of this name we have found. Hellmayr and Conover (1948) list it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Pernettyva falklandica",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Pernettyva falklandica",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Pernettyva falklandica"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n75/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1923",
+      "tipo": "genero",
+      "nombre": "Leucopolius falklandicus",
+      "carril": "Anarhynchus falklandicus",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "James Lee Peters",
+      "decision": "1923",
+      "resumen": {
+        "es": "Peters la pone en *Leucopolius*.",
+        "en": "Peters places it in *Leucopolius*.",
+        "pt": "Peters a coloca em *Leucopolius*."
+      },
+      "detalle": {
+        "es": "Lo registran Hellmayr y Conover (1948).",
+        "en": "Hellmayr and Conover (1948) list it.",
+        "pt": "Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Leucopolius falklandicus",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Leucopolius falklandicus",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Leucopolius falklandicus"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n76/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1934",
+      "tipo": "genero",
+      "nombre": "Charadrius falklandicus",
+      "carril": "Anarhynchus falklandicus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "James Lee Peters",
+      "decision": "1934",
+      "resumen": {
+        "es": "Peters la devuelve a *Charadrius*.",
+        "en": "Peters returns it to *Charadrius*.",
+        "pt": "Peters a devolve a *Charadrius*."
+      },
+      "detalle": {
+        "es": "En su catálogo figura como *Charadrius falklandicus*.",
+        "en": "In his catalogue it appears as *Charadrius falklandicus*.",
+        "pt": "Em seu catálogo figura como *Charadrius falklandicus*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "El catálogo no explica el cambio.",
+        "en": "The catalogue does not explain the change.",
+        "pt": "O catálogo não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Peters 1934, Check-list of Birds of the World, vol. 2, entrada Charadrius falklandicus",
+            "en": "Peters 1934, Check-list of Birds of the World, vol. 2, entry Charadrius falklandicus",
+            "pt": "Peters 1934, Check-list of Birds of the World, vol. 2, verbete Charadrius falklandicus"
+          },
+          "u": "https://archive.org/details/checklistofbirds21934pete/page/n267/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1958",
+      "tipo": "lump",
+      "nombre": "Charadrius falklandicus",
+      "carril": "Anarhynchus falklandicus",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Walter Bock",
+      "decision": "1958",
+      "hermanas": [
+        "Charadrius alticola"
+      ],
+      "hermanasHoy": {
+        "Charadrius alticola": "Anarhynchus alticola"
+      },
+      "resumen": {
+        "es": "Bock le une el chorlito puneño, *alticola*, como subespecie.",
+        "en": "Bock merges the Puna Plover, *alticola*, into it as a subspecies.",
+        "pt": "Bock une a ela a batuíra-da-puna, *alticola*, como subespécie."
+      },
+      "detalle": {
+        "es": "Según el SACC, hay pocos argumentos publicados para unirlas o para separarlas. AviList las separa.",
+        "en": "According to SACC, few arguments have been published for either merging or separating them. AviList separates them.",
+        "pt": "Segundo o SACC, há poucos argumentos publicados para uni-las ou separá-las. A AviList as separa."
+      },
+      "motivo": {
+        "es": "Para Bock, las diferencias son menores frente a lo mucho que se parecen, y las dos no conviven.",
+        "en": "For Bock, the differences are slight compared with how similar they are, and the two do not overlap in range.",
+        "pt": "Para Bock, as diferenças são pequenas diante do quanto se parecem, e as duas não convivem."
+      },
+      "docs": [
+        {
+          "t": "Bock 1958, Bulletin of the Museum of Comparative Zoology 118, p. 73",
+          "u": "https://archive.org/details/biostor-858/page/n48/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Charadriidae",
+            "en": "SACC, baseline list, part 4, notes on Charadriidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Charadriidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        },
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "2023",
+      "tipo": "genero",
+      "nombre": "Anarhynchus falklandicus",
+      "carril": "Anarhynchus falklandicus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "WGAC & Clements Checklist",
+      "decision": "2023",
+      "entrada": {
+        "es": "eBird/Clements v2023, octubre de 2023",
+        "en": "eBird/Clements v2023, October 2023",
+        "pt": "eBird/Clements v2023, outubro de 2023"
+      },
+      "resumen": {
+        "es": "El género *Charadrius* se divide y esta especie pasa a *Anarhynchus*, el género que tiene hoy.",
+        "en": "The genus *Charadrius* is divided and this species moves to *Anarhynchus*, the genus it has today.",
+        "pt": "O gênero *Charadrius* é dividido e esta espécie passa a *Anarhynchus*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "El SACC también aprobó el cambio. Otra propuesta, la de usar *Ochthodromus*, no se aprobó.",
+        "en": "SACC also approved the change. Another proposal, to use *Ochthodromus*, was not approved.",
+        "pt": "O SACC também aprovou a mudança. Outra proposta, a de usar *Ochthodromus*, não foi aprovada."
+      },
+      "motivo": {
+        "es": "El ADN mostró que *Charadrius* reunía ramas que no son parientes directas entre sí. *Anarhynchus* es el nombre más antiguo para esta rama.",
+        "en": "DNA showed that *Charadrius* brought together branches that are not directly related to each other. *Anarhynchus* is the oldest name for this branch.",
+        "pt": "O DNA mostrou que *Charadrius* reunia ramos que não são parentes diretos entre si. *Anarhynchus* é o nome mais antigo para este ramo."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Clements, correcciones de octubre de 2023",
+            "en": "Clements, corrections of October 2023",
+            "pt": "Clements, correções de outubro de 2023"
+          },
+          "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/october-2023/updates-and-corrections/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Charadriidae",
+            "en": "SACC, baseline list, part 4, notes on Charadriidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Charadriidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        },
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

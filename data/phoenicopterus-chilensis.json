@@ -1,0 +1,130 @@
+{
+  "slug": "phoenicopterus-chilensis",
+  "nombre": "Phoenicopterus chilensis",
+  "comunes": {
+    "en": "Chilean Flamingo",
+    "es": "Flamenco chileno",
+    "es_AR": "Flamenco Austral",
+    "es_BO": "Flamenco Austral",
+    "es_CL": "Flamenco chileno",
+    "es_EC": "Flamenco Chileno",
+    "es_ES": "Flamenco chileno",
+    "es_MX": "Flamenco Chileno",
+    "es_PE": "Flamenco Chileno",
+    "es_PY": "Flamenco",
+    "es_UY": "Flamenco Austral",
+    "pt_BR": "flamingo-chileno",
+    "pt_PT": "Flamingo-chileno",
+    "fr": "Flamant du Chili",
+    "de": "Chileflamingo",
+    "it": "Fenicottero cileno"
+  },
+  "familia": "Phoenicopteridae",
+  "imagen": "phoenicopterus-chilensis.webp",
+  "aprobada": true,
+  "revisada": "2027-01-01",
+  "vigencia": "v2026",
+  "carriles": [
+    "Phoenicopterus chilensis"
+  ],
+  "cambios": [
+    {
+      "anio": "1782",
+      "tipo": "original",
+      "nombre": "Phoenicopterus chilensis",
+      "carril": "Phoenicopterus chilensis",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Giovanni Ignazio Molina",
+      "decision": "1782",
+      "resumen": {
+        "es": "Molina le pone nombre científico. El ave venía de Chile.",
+        "en": "Molina gives it its scientific name. The bird came from Chile.",
+        "pt": "Molina lhe dá nome científico. A ave vinha do Chile."
+      },
+      "detalle": {
+        "es": "Se publicó como *Phoenicopterus chilensis*. El lugar de origen es el que da AviList. Molina la describe como una de las aves más lindas de las aguas dulces de Chile.",
+        "en": "It was published as *Phoenicopterus chilensis*. The place of origin is the one given by AviList. Molina describes it as one of the most beautiful birds of Chile's fresh waters.",
+        "pt": "Foi publicado como *Phoenicopterus chilensis*. O lugar de origem é o dado pela AviList. Molina a descreve como uma das aves mais belas das águas doces do Chile."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Molina 1782, Saggio sulla storia naturale del Chili, p. 242",
+          "u": "https://archive.org/details/bub_gb_xPgQxmAM5eYC/page/n251/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1932",
+      "tipo": "lump",
+      "nombre": "Phoenicopterus ruber",
+      "carril": "Phoenicopterus chilensis",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Charles Hellmayr",
+      "decision": "1932",
+      "hermanas": [
+        "Phoenicopterus ruber"
+      ],
+      "resumen": {
+        "es": "Hellmayr la une al flamenco del Caribe, *Phoenicopterus ruber*.",
+        "en": "Hellmayr merges it into the American Flamingo, *Phoenicopterus ruber*.",
+        "pt": "Hellmayr a une ao flamingo do Caribe, *Phoenicopterus ruber*."
+      },
+      "detalle": {
+        "es": "La trata como subespecie. Pinto hizo lo mismo en 1938, según el SACC. Peters las separaba en 1931. El SACC y AviList las separan.",
+        "en": "He treats it as a subspecies. Pinto did the same in 1938, according to SACC. Peters separated them in 1931. SACC and AviList separate them.",
+        "pt": "Trata-a como subespécie. Pinto fez o mesmo em 1938, segundo o SACC. Peters as separava em 1931. O SACC e a AviList as separam."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "El catálogo no explica la unión.",
+        "en": "The catalogue does not explain the merger.",
+        "pt": "O catálogo não explica a união."
+      },
+      "docs": [
+        {
+          "t": "Hellmayr 1932, The Birds of Chile, p. 311",
+          "u": "https://archive.org/details/birdsofchile191hell/page/n318/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Peters 1931, Check-list of Birds of the World, vol. 1, entrada Phoenicopterus chilensis",
+            "en": "Peters 1931, Check-list of Birds of the World, vol. 1, entry Phoenicopterus chilensis",
+            "pt": "Peters 1931, Check-list of Birds of the World, vol. 1, verbete Phoenicopterus chilensis"
+          },
+          "u": "https://archive.org/details/checklistofbirds11931pete/page/n162/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 1, notas sobre Phoenicopteridae",
+            "en": "SACC, baseline list, part 1, notes on Phoenicopteridae",
+            "pt": "SACC, lista base, parte 1, notas sobre Phoenicopteridae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+          "v": true
+        },
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

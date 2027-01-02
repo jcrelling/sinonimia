@@ -1,0 +1,104 @@
+{
+  "slug": "phegornis-mitchellii",
+  "nombre": "Phegornis mitchellii",
+  "comunes": {
+    "en": "Diademed Sandpiper-Plover",
+    "es": "Chorlitejo cordillerano",
+    "es_AR": "Chorlito de Vincha",
+    "es_BO": "Chorlo Cordillerano",
+    "es_CL": "Chorlito cordillerano",
+    "es_EC": "Chorlo Cordillerano",
+    "es_ES": "Chorlitejo cordillerano",
+    "es_MX": "Chorlitejo cordillerano",
+    "es_PE": "Chorlo Cordillerano",
+    "es_PY": "Chorlitejo cordillerano",
+    "es_UY": "Chorlito de Vincha",
+    "fr": "Pluvier des Andes",
+    "de": "Diademregenpfeifer"
+  },
+  "familia": "Charadriidae",
+  "imagen": "phegornis-mitchellii.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Phegornis mitchellii"
+  ],
+  "cambios": [
+    {
+      "anio": "1845",
+      "tipo": "original",
+      "nombre": "Leptopus mitchellii",
+      "carril": "Phegornis mitchellii",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Louis Fraser",
+      "decision": "1845",
+      "resumen": {
+        "es": "Fraser le pone nombre científico. El ave venía de Chile.",
+        "en": "Fraser gives it its scientific name. The bird came from Chile.",
+        "pt": "Fraser lhe dá nome científico. A ave vinha do Chile."
+      },
+      "detalle": {
+        "es": "Se publicó como *Leptopus mitchellii*. El lugar de origen es el que da AviList. Fraser compara el pico con el de un pitotoy y las patas con las de un chorlito.",
+        "en": "It was published as *Leptopus mitchellii*. The place of origin is the one given by AviList. Fraser compares its bill to that of a sandpiper and its feet to those of a plover.",
+        "pt": "Foi publicado como *Leptopus mitchellii*. O lugar de origem é o dado pela AviList. Fraser compara o bico ao de um maçarico e os pés aos de uma batuíra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Fraser 1845, Proceedings of the Zoological Society of London 12, p. 157",
+          "u": "https://archive.org/details/in.ernet.dli.2015.32927/page/n167/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1846",
+      "tipo": "genero",
+      "nombre": "Phegornis mitchellii",
+      "carril": "Phegornis mitchellii",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "George Robert Gray",
+      "decision": "1846",
+      "resumen": {
+        "es": "Gray la pone en *Phegornis*, el género que tiene hoy.",
+        "en": "Gray places it in *Phegornis*, the genus it has today.",
+        "pt": "Gray a coloca em *Phegornis*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registran Hellmayr y Conover (1948).",
+        "en": "It is the earliest use of this name we have found. Hellmayr and Conover (1948) list it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Phegornis mitchellii",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Phegornis mitchellii",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Phegornis mitchellii"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n98/mode/1up",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

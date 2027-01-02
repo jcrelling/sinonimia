@@ -1,0 +1,242 @@
+{
+  "slug": "pluvialis-dominica",
+  "nombre": "Pluvialis dominica",
+  "comunes": {
+    "en": "American Golden Plover",
+    "es": "Chorlito dorado americano",
+    "es_AR": "Chorlo Pampa",
+    "es_BO": "Chorlo Dorado Americano",
+    "es_CL": "Chorlo dorado",
+    "es_CR": "Chorlito Dorado Menor",
+    "es_CU": "Pluvial Dorado",
+    "es_DO": "Chorlo Americano",
+    "es_EC": "Chorlo Dorado Americano",
+    "es_ES": "Chorlito dorado americano",
+    "es_HN": "Chorlo Dorado Americano",
+    "es_MX": "Chorlo Dorado Americano",
+    "es_PA": "Chorlo Dorado Americano",
+    "es_PE": "Chorlo Dorado Americano",
+    "es_PR": "Chorlito Dorado",
+    "es_PY": "Chorlo dorado",
+    "es_UY": "Chorlo Dorado",
+    "es_VE": "Playero Dorado",
+    "pt_BR": "batuiruçu",
+    "pt_PT": "Batuiruçu",
+    "fr": "Pluvier bronzé",
+    "de": "Prärie-Goldregenpfeifer",
+    "it": "Piviere americano"
+  },
+  "familia": "Charadriidae",
+  "imagen": "pluvialis-dominica.webp",
+  "aprobada": false,
+  "falta": "cambio",
+  "vigencia": "v2026",
+  "carriles": [
+    "Pluvialis dominica"
+  ],
+  "cambios": [
+    {
+      "anio": "1776",
+      "tipo": "original",
+      "nombre": "Charadrius dominicus",
+      "carril": "Pluvialis dominica",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Philipp Ludwig Statius Müller",
+      "decision": "1776",
+      "resumen": {
+        "es": "Müller le pone nombre científico. El ave venía de La Española.",
+        "en": "Müller gives it its scientific name. The bird came from Hispaniola.",
+        "pt": "Müller lhe dá nome científico. A ave vinha da Hispaniola."
+      },
+      "detalle": {
+        "es": "Se publicó como *Charadrius dominicus*. El lugar de origen es el que da AviList. Müller se basó en un ave de Brisson.",
+        "en": "It was published as *Charadrius dominicus*. The place of origin is the one given by AviList. Müller based it on a bird of Brisson's.",
+        "pt": "Foi publicado como *Charadrius dominicus*. O lugar de origem é o dado pela AviList. Müller se baseou em uma ave de Brisson."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Müller 1776, Natursystems Supplements- und Register-Band, p. 116",
+          "u": "https://archive.org/details/desritterscarlvo1776mlle/page/n135/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1872",
+      "tipo": "lump",
+      "nombre": "Charadrius fulvus",
+      "carril": "Pluvialis dominica",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Elliott Coues",
+      "decision": "1872",
+      "hermanas": [
+        "Charadrius fulvus"
+      ],
+      "hermanasHoy": {
+        "Charadrius fulvus": "Pluvialis fulva"
+      },
+      "resumen": {
+        "es": "Coues la une al chorlo dorado del Pacífico, *Charadrius fulvus*.",
+        "en": "Coues merges it into the Pacific Golden Plover, *Charadrius fulvus*.",
+        "pt": "Coues a une à batuíra-dourada do Pacífico, *Charadrius fulvus*."
+      },
+      "detalle": {
+        "es": "La trata como variedad, con el nombre de *virginicus*. Es la unión más antigua que encontramos. La registra Ridgway (1919).",
+        "en": "He treats it as a variety, under the name *virginicus*. It is the earliest merger we have found. Ridgway (1919) lists it.",
+        "pt": "Trata-a como variedade, com o nome de *virginicus*. É a união mais antiga que encontramos. Ridgway (1919) a registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Charadrius fulvus var. virginicus",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Charadrius fulvus var. virginicus",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Charadrius fulvus var. virginicus"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n110/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1880",
+      "tipo": "sinonimo",
+      "nombre": "Charadrius dominicus",
+      "carril": "Pluvialis dominica",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Robert Ridgway",
+      "decision": "1880",
+      "resumen": {
+        "es": "Ridgway vuelve a un nombre más antiguo: *Charadrius dominicus*.",
+        "en": "Ridgway returns to an older name: *Charadrius dominicus*.",
+        "pt": "Ridgway volta a um nome mais antigo: *Charadrius dominicus*."
+      },
+      "detalle": {
+        "es": "Lo registra Ridgway (1919). Mantiene unidas las dos formas, con *fulvus* como subespecie.",
+        "en": "Ridgway (1919) lists it. He keeps the two forms merged, with *fulvus* as a subspecies.",
+        "pt": "Ridgway (1919) o registra. Mantém unidas as duas formas, com *fulvus* como subespécie."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Charadrius dominicus fulvus",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Charadrius dominicus fulvus",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Charadrius dominicus fulvus"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n115/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1913",
+      "tipo": "genero",
+      "nombre": "Pluvialis dominica",
+      "carril": "Pluvialis dominica",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Gregory Mathews",
+      "decision": "1913",
+      "resumen": {
+        "es": "Mathews la pone en *Pluvialis*, el género que tiene hoy.",
+        "en": "Mathews places it in *Pluvialis*, the genus it has today.",
+        "pt": "Mathews a coloca em *Pluvialis*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Ridgway (1919). Mathews escribe *dominicus*.",
+        "en": "It is the earliest use of this name we have found. Ridgway (1919) lists it. Mathews spells it *dominicus*.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Ridgway (1919) o registra. Mathews escreve *dominicus*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Pluvialis dominicus fulvus",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Pluvialis dominicus fulvus",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Pluvialis dominicus fulvus"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n115/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1993",
+      "tipo": "split",
+      "nombre": "Pluvialis dominica",
+      "carril": "Pluvialis dominica",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "American Ornithologists' Union",
+      "decision": "1993",
+      "hermanas": [
+        "Pluvialis fulva"
+      ],
+      "resumen": {
+        "es": "La AOU separa al chorlo dorado del Pacífico, *Pluvialis fulva*. Esta conserva el nombre.",
+        "en": "AOU separates the Pacific Golden Plover, *Pluvialis fulva*. This one keeps its name.",
+        "pt": "A AOU separa a batuíra-dourada do Pacífico, *Pluvialis fulva*. Esta conserva o nome."
+      },
+      "detalle": {
+        "es": "Es el 39.º suplemento de su lista. En 1983 todavía las tenía unidas, pero avisaba que podían ser dos especies. No sabemos cuándo entró en Clements.",
+        "en": "It is the 39th supplement to its list. In 1983 it still had them merged, but noted that they might be two species. We do not know when it entered Clements.",
+        "pt": "É o 39.º suplemento de sua lista. Em 1983 ainda as tinha unidas, mas avisava que podiam ser duas espécies. Não sabemos quando entrou no Clements."
+      },
+      "motivo": {
+        "es": "Los estudios de Connors et al. (1993) mostraron que las dos no se cruzan.",
+        "en": "Studies by Connors et al. (1993) showed that the two are reproductively isolated.",
+        "pt": "Os estudos de Connors et al. (1993) mostraram que as duas não se cruzam."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "AOU 1993, 39.º suplemento de la lista, The Auk 110: 675-682",
+            "en": "AOU 1993, 39th supplement to the list, The Auk 110: 675-682",
+            "pt": "AOU 1993, 39.º suplemento da lista, The Auk 110: 675-682"
+          },
+          "u": "https://sora-dev.unm.edu/sites/default/files/journals/auk/v110n03/p0675-p0682.pdf",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 166-167",
+            "en": "AOU 1983, Check-list of North American Birds, 6th ed., p. 166-167",
+            "pt": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 166-167"
+          },
+          "u": "https://archive.org/details/checklistofnorth1983amer/page/n199/mode/1up",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

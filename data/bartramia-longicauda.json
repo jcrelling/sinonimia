@@ -1,0 +1,191 @@
+{
+  "slug": "bartramia-longicauda",
+  "nombre": "Bartramia longicauda",
+  "comunes": {
+    "en": "Upland Sandpiper",
+    "es": "Correlimos batitú",
+    "es_AR": "Batitú",
+    "es_BO": "Playero Batitú",
+    "es_CL": "Batitú",
+    "es_CR": "Pradero",
+    "es_CU": "Ganga",
+    "es_EC": "Praderito Colilargo (Cuviví)",
+    "es_ES": "Correlimos batitú",
+    "es_HN": "Playero Sabanero",
+    "es_MX": "Zarapito Ganga",
+    "es_PA": "Pradero",
+    "es_PE": "Playero Batitú",
+    "es_PR": "Playero Pradero",
+    "es_PY": "Batitú",
+    "es_UY": "Batitú",
+    "es_VE": "Tibi-Tibe",
+    "pt_BR": "maçarico-do-campo",
+    "pt_PT": "Maçarico-do-campo",
+    "fr": "Maubèche des champs",
+    "de": "Prärieläufer",
+    "it": "Piro piro codalunga"
+  },
+  "familia": "Scolopacidae",
+  "imagen": "bartramia-longicauda.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Bartramia longicauda"
+  ],
+  "cambios": [
+    {
+      "anio": "1812",
+      "tipo": "original",
+      "nombre": "Tringa longicauda",
+      "carril": "Bartramia longicauda",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Johann Matthäus Bechstein",
+      "decision": "1812",
+      "resumen": {
+        "es": "Bechstein le pone nombre científico. El ave venía de América del Norte.",
+        "en": "Bechstein gives it its scientific name. The bird came from North America.",
+        "pt": "Bechstein lhe dá nome científico. A ave vinha da América do Norte."
+      },
+      "detalle": {
+        "es": "Se publicó como *Tringa longicauda*. El lugar de origen es el que da AviList.",
+        "en": "It was published as *Tringa longicauda*. The place of origin is the one given by AviList.",
+        "pt": "Foi publicado como *Tringa longicauda*. O lugar de origem é o dado pela AviList."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la descripción original.",
+        "en": "We have not opened the original description.",
+        "pt": "Não abrimos a descrição original."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Bechstein 1812, Johann Lathams allgemeine Uebersicht der Vögel 4 (2): 453",
+          "v": false
+        }
+      ]
+    },
+    {
+      "anio": "1831",
+      "tipo": "sinonimo",
+      "nombre": "Bartramia laticauda",
+      "carril": "Bartramia longicauda",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "René Primevère Lesson",
+      "decision": "1831",
+      "resumen": {
+        "es": "Lesson usa otro nombre para esta ave: *Bartramia laticauda*.",
+        "en": "Lesson uses another name for this bird: *Bartramia laticauda*.",
+        "pt": "Lesson usa outro nome para esta ave: *Bartramia laticauda*."
+      },
+      "detalle": {
+        "es": "Lo registran Hellmayr y Conover (1948). Lesson crea el género *Bartramia*.",
+        "en": "Hellmayr and Conover (1948) list it. Lesson creates the genus *Bartramia*.",
+        "pt": "Hellmayr e Conover (1948) o registram. Lesson cria o gênero *Bartramia*."
+      },
+      "motivo": {
+        "es": "Lesson distingue el género por la cola larga y pareja y por el pico del largo de la cabeza.",
+        "en": "Lesson distinguishes the genus by its long, even tail and a bill as long as the head.",
+        "pt": "Lesson distingue o gênero pela cauda longa e uniforme e pelo bico do comprimento da cabeça."
+      },
+      "docs": [
+        {
+          "t": "Lesson 1831, Traité d'ornithologie, p. 553",
+          "u": "https://archive.org/details/traitdornitholog01less/page/n590/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Bartramia laticauda",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Bartramia laticauda",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Bartramia laticauda"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n99/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1867",
+      "tipo": "genero",
+      "nombre": "Bartramia longicauda",
+      "carril": "Bartramia longicauda",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Côme-Damien Degland & Zéphirin Gerbe",
+      "decision": "1867",
+      "resumen": {
+        "es": "Degland y Gerbe la ponen en *Bartramia*, el género que tiene hoy.",
+        "en": "Degland and Gerbe place it in *Bartramia*, the genus it has today.",
+        "pt": "Degland e Gerbe a colocam em *Bartramia*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Ridgway (1919). Bonaparte ya había escrito *Bartramius longicaudus* en 1857.",
+        "en": "It is the earliest use of this name we have found. Ridgway (1919) lists it. Bonaparte had already written *Bartramius longicaudus* in 1857.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Ridgway (1919) o registra. Bonaparte já havia escrito *Bartramius longicaudus* em 1857."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Bartramia longicauda",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Bartramia longicauda",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Bartramia longicauda"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n404/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1879",
+      "tipo": "genero",
+      "nombre": "Actiturus longicauda",
+      "carril": "Bartramia longicauda",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Philip Lutley Sclater & Osbert Salvin",
+      "decision": "1879",
+      "resumen": {
+        "es": "Sclater y Salvin la ponen en *Actiturus*.",
+        "en": "Sclater and Salvin place it in *Actiturus*.",
+        "pt": "Sclater e Salvin a colocam em *Actiturus*."
+      },
+      "detalle": {
+        "es": "Lo registran Hellmayr y Conover (1948). Bonaparte había creado *Actiturus* en 1838.",
+        "en": "Hellmayr and Conover (1948) list it. Bonaparte had created *Actiturus* in 1838.",
+        "pt": "Hellmayr e Conover (1948) o registram. Bonaparte havia criado *Actiturus* em 1838."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Actiturus longicauda",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Actiturus longicauda",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Actiturus longicauda"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n101/mode/1up",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

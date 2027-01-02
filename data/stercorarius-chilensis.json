@@ -1,0 +1,347 @@
+{
+  "slug": "stercorarius-chilensis",
+  "nombre": "Stercorarius chilensis",
+  "comunes": {
+    "en": "Chilean Skua",
+    "es": "Págalo chileno",
+    "es_AR": "Escúa Canela",
+    "es_BO": "Salteador Chileno",
+    "es_CL": "Salteador chileno",
+    "es_EC": "Salteador Chileno",
+    "es_ES": "Págalo chileno",
+    "es_MX": "Págalo chileno",
+    "es_PE": "Salteador Chileno",
+    "es_PY": "Págalo chileno",
+    "es_UY": "Escúa Chilena",
+    "pt_BR": "mandrião-chileno",
+    "pt_PT": "Alcaide-chileno",
+    "fr": "Labbe du Chili",
+    "de": "Chileskua"
+  },
+  "familia": "Stercorariidae",
+  "imagen": "stercorarius-chilensis.webp",
+  "aprobada": false,
+  "falta": "cambio",
+  "vigencia": "v2026",
+  "carriles": [
+    "Stercorarius chilensis"
+  ],
+  "cambios": [
+    {
+      "anio": "1856",
+      "tipo": "original",
+      "nombre": "Stercorarius antarcticus chilensis",
+      "carril": "Stercorarius chilensis",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Charles Lucien Bonaparte",
+      "decision": "1856",
+      "resumen": {
+        "es": "Bonaparte le pone nombre científico. El ave venía de Chile.",
+        "en": "Bonaparte gives it its scientific name. The bird came from Chile.",
+        "pt": "Bonaparte lhe dá nome científico. A ave vinha do Chile."
+      },
+      "detalle": {
+        "es": "Se publicó como *Stercorarius antarcticus chilensis*. El lugar de origen es el que da AviList. Bonaparte la da como una forma de la escúa antártica, y compara el pico con el de la europea: apenas más corto y más bien fino.",
+        "en": "It was published as *Stercorarius antarcticus chilensis*. The place of origin is the one given by AviList. Bonaparte gives it as a form of the Brown Skua and compares its bill with that of the European one: barely shorter, and rather slender.",
+        "pt": "Foi publicado como *Stercorarius antarcticus chilensis*. O lugar de origem é o dado pela AviList. Bonaparte a dá como uma forma da escua-antártica e compara o bico com o da europeia: apenas mais curto e antes fino."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Bonaparte 1856, Conspectus generum avium, tomo 2, p. 207",
+            "en": "Bonaparte 1856, Conspectus generum avium, vol. 2, p. 207",
+            "pt": "Bonaparte 1856, Conspectus generum avium, tomo 2, p. 207"
+          },
+          "u": "https://archive.org/details/conspectusg1218501865bona/page/n764/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1876",
+      "tipo": "split",
+      "nombre": "Stercorarius chilensis",
+      "carril": "Stercorarius chilensis",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Howard Saunders",
+      "decision": "1876",
+      "hermanas": [
+        "Stercorarius antarcticus"
+      ],
+      "resumen": {
+        "es": "Saunders la trata como especie, separada de la escúa antártica.",
+        "en": "Saunders treats it as a species, separate from the Brown Skua.",
+        "pt": "Saunders a trata como espécie, separada da escua-antártica."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registran Hellmayr y Conover (1948).",
+        "en": "It is the earliest use of this name we have found. Hellmayr and Conover (1948) list it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Stercorarius chilensis",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Stercorarius chilensis",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Stercorarius chilensis"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n255/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1896",
+      "tipo": "genero",
+      "nombre": "Megalestris chilensis",
+      "carril": "Stercorarius chilensis",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Howard Saunders",
+      "decision": "1896",
+      "resumen": {
+        "es": "Saunders la pone en *Megalestris*.",
+        "en": "Saunders places it in *Megalestris*.",
+        "pt": "Saunders a coloca em *Megalestris*."
+      },
+      "detalle": {
+        "es": "En su catálogo figura como *Megalestris chilensis*.",
+        "en": "In his catalogue it appears as *Megalestris chilensis*.",
+        "pt": "Em seu catálogo figura como *Megalestris chilensis*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "El catálogo no explica el cambio.",
+        "en": "The catalogue does not explain the change.",
+        "pt": "O catálogo não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Saunders 1896, Catalogue of the Birds in the British Museum, vol. 25, entrada Megalestris chilensis",
+            "en": "Saunders 1896, Catalogue of the Birds in the British Museum, vol. 25, entry Megalestris chilensis",
+            "pt": "Saunders 1896, Catalogue of the Birds in the British Museum, vol. 25, verbete Megalestris chilensis"
+          },
+          "u": "https://archive.org/details/catalogueofbirds25brit/page/n337/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1913",
+      "tipo": "genero",
+      "nombre": "Catharacta chilensis",
+      "carril": "Stercorarius chilensis",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Gregory Mathews",
+      "decision": "1913",
+      "resumen": {
+        "es": "Mathews la pone en *Catharacta*.",
+        "en": "Mathews places it in *Catharacta*.",
+        "pt": "Mathews a coloca em *Catharacta*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Ridgway (1919).",
+        "en": "It is the earliest use of this name we have found. Ridgway (1919) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Ridgway (1919) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Catharacta chilensis",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Catharacta chilensis",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Catharacta chilensis"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n699/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1934",
+      "tipo": "lump",
+      "nombre": "Catharacta skua",
+      "carril": "Stercorarius chilensis",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "James Lee Peters",
+      "decision": "1934",
+      "hermanas": [
+        "Catharacta skua"
+      ],
+      "resumen": {
+        "es": "Peters la une a *Catharacta skua*, del Atlántico Norte.",
+        "en": "Peters merges it into *Catharacta skua*, of the North Atlantic.",
+        "pt": "Peters a une a *Catharacta skua*, do Atlântico Norte."
+      },
+      "detalle": {
+        "es": "La trata como subespecie: *Catharacta skua chilensis*. Hellmayr y Conover hicieron lo mismo en 1948.",
+        "en": "He treats it as a subspecies: *Catharacta skua chilensis*. Hellmayr and Conover did the same in 1948.",
+        "pt": "Trata-a como subespécie: *Catharacta skua chilensis*. Hellmayr e Conover fizeram o mesmo em 1948."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "El catálogo no explica la unión.",
+        "en": "The catalogue does not explain the merger.",
+        "pt": "O catálogo não explica a união."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Peters 1934, Check-list of Birds of the World, vol. 2, entrada Catharacta skua chilensis",
+            "en": "Peters 1934, Check-list of Birds of the World, vol. 2, entry Catharacta skua chilensis",
+            "pt": "Peters 1934, Check-list of Birds of the World, vol. 2, verbete Catharacta skua chilensis"
+          },
+          "u": "https://archive.org/details/checklistofbirds21934pete/page/n331/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Stercorariidae",
+            "en": "SACC, baseline list, part 4, notes on Stercorariidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Stercorariidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1983",
+      "tipo": "split",
+      "nombre": "Catharacta chilensis",
+      "carril": "Stercorarius chilensis",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "American Ornithologists' Union",
+      "decision": "1983",
+      "hermanas": [
+        "Catharacta skua"
+      ],
+      "resumen": {
+        "es": "La AOU la trata como especie, separada de *Catharacta skua*.",
+        "en": "AOU treats it as a species, separate from *Catharacta skua*.",
+        "pt": "A AOU a trata como espécie, separada de *Catharacta skua*."
+      },
+      "detalle": {
+        "es": "Es la lista más antigua que encontramos que vuelve a hacerlo. El SACC cita a Devillers (1978), Parmelee (1988) y Furness (1996) como base para separar tres de las escúas o las cuatro. No sabemos cuándo entró en Clements.",
+        "en": "It is the earliest list we have found that does so again. SACC cites Devillers (1978), Parmelee (1988) and Furness (1996) as the basis for separating three of the skuas or all four. We do not know when it entered Clements.",
+        "pt": "É a lista mais antiga que encontramos que volta a fazê-lo. O SACC cita Devillers (1978), Parmelee (1988) e Furness (1996) como base para separar três das escuas ou as quatro. Não sabemos quando entrou no Clements."
+      },
+      "motivo": {
+        "es": "Según la AOU, se cruza poco con *antarctica* donde las dos crían, en la costa argentina.",
+        "en": "According to AOU, it interbreeds little with *antarctica* where both breed, on the coast of Argentina.",
+        "pt": "Segundo a AOU, cruza-se pouco com *antarctica* onde as duas se reproduzem, na costa argentina."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 784",
+            "en": "AOU 1983, Check-list of North American Birds, 6th ed., p. 784",
+            "pt": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 784"
+          },
+          "u": "https://archive.org/details/checklistofnorth1983amer/page/n245/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Stercorariidae",
+            "en": "SACC, baseline list, part 4, notes on Stercorariidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Stercorariidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "2000",
+      "tipo": "genero",
+      "nombre": "Stercorarius chilensis",
+      "carril": "Stercorarius chilensis",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": {
+        "es": "NACC (comité norteamericano)",
+        "en": "NACC (North American committee)",
+        "pt": "NACC (comitê norte-americano)"
+      },
+      "decision": "2000",
+      "resumen": {
+        "es": "El comité norteamericano une *Catharacta* con *Stercorarius*, el género que tiene hoy.",
+        "en": "The North American committee merges *Catharacta* into *Stercorarius*, the genus it has today.",
+        "pt": "O comitê norte-americano une *Catharacta* a *Stercorarius*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Es el 42.º suplemento de su lista. Moynihan ya los había unido en 1959. En el SACC, la propuesta 831, para volver a dos géneros, no se aprobó. No sabemos cuándo entró en Clements.",
+        "en": "It is the 42nd supplement to its list. Moynihan had already merged them in 1959. In SACC, proposal 831, to return to two genera, was not approved. We do not know when it entered Clements.",
+        "pt": "É o 42.º suplemento de sua lista. Moynihan já os havia unido em 1959. No SACC, a proposta 831, para voltar a dois gêneros, não foi aprovada. Não sabemos quando entrou no Clements."
+      },
+      "motivo": {
+        "es": "Varios estudios de ADN mostraron que el parentesco entre escúas y salteadores se expresa mejor con un solo género.",
+        "en": "Several DNA studies showed that the relationships between skuas and jaegers are best expressed with a single genus.",
+        "pt": "Vários estudos de DNA mostraram que o parentesco entre escuas e mandriões se expressa melhor com um só gênero."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "AOU 2000, NACC, 42.º suplemento",
+            "en": "AOU 2000, NACC, supplement 42",
+            "pt": "AOU 2000, NACC, 42.º suplemento"
+          },
+          "u": "https://americanornithology.org/wp-content/uploads/2022/08/NACC_Supplements_2000_2022.pdf",
+          "v": true
+        },
+        {
+          "t": "Moynihan 1959, American Museum Novitates 1928, p. 39",
+          "u": "https://archive.org/details/revisionfamilyl1928moyn/page/n38/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Stercorariidae",
+            "en": "SACC, baseline list, part 4, notes on Stercorariidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Stercorariidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista de propuestas con su resultado",
+            "en": "SACC, list of proposals with their outcome",
+            "pt": "SACC, lista de propostas com seu resultado"
+          },
+          "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

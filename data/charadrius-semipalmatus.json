@@ -1,0 +1,223 @@
+{
+  "slug": "charadrius-semipalmatus",
+  "nombre": "Charadrius semipalmatus",
+  "comunes": {
+    "en": "Semipalmated Plover",
+    "es": "Chorlitejo semipalmeado",
+    "es_AR": "Chorlito Palmado",
+    "es_BO": "Chorlo Semipalmado",
+    "es_CL": "Chorlo semipalmado",
+    "es_CR": "Chorlitejo Semipalmado",
+    "es_CU": "Frailecillo Semipalmeado",
+    "es_DO": "Chorlito Semipalmado",
+    "es_EC": "Chorlo Semipalmado",
+    "es_ES": "Chorlitejo semipalmeado",
+    "es_HN": "Chorlito Pico Anaranjado",
+    "es_MX": "Chorlo Semipalmeado",
+    "es_PA": "Chorlo Semipalmeado",
+    "es_PE": "Chorlo Semipalmado",
+    "es_PR": "Chorlito Acollarado",
+    "es_PY": "Chorlito palmado",
+    "es_UY": "Chorlito Palmado",
+    "es_VE": "Playero Acollarado",
+    "pt_BR": "batuíra-de-bando",
+    "pt_PT": "Batuíra-de-bando",
+    "fr": "Pluvier semipalmé",
+    "de": "Eskimoregenpfeifer"
+  },
+  "familia": "Charadriidae",
+  "imagen": "charadrius-semipalmatus.webp",
+  "aprobada": false,
+  "falta": "cambio",
+  "vigencia": "v2026",
+  "carriles": [
+    "Charadrius semipalmatus"
+  ],
+  "cambios": [
+    {
+      "anio": "1825",
+      "tipo": "original",
+      "nombre": "Charadrius semipalmatus",
+      "carril": "Charadrius semipalmatus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Charles Lucien Bonaparte",
+      "decision": "1825",
+      "resumen": {
+        "es": "Bonaparte le pone nombre científico. El ave venía de Nueva Jersey, en Estados Unidos.",
+        "en": "Bonaparte gives it its scientific name. The bird came from New Jersey, in the United States.",
+        "pt": "Bonaparte lhe dá nome científico. A ave vinha de Nova Jersey, nos Estados Unidos."
+      },
+      "detalle": {
+        "es": "Se publicó como *Charadrius semipalmatus*. El lugar de origen es el que da AviList. Ya la habían descripto como si fuera la especie europea, *Charadrius hiaticula*.",
+        "en": "It was published as *Charadrius semipalmatus*. The place of origin is the one given by AviList. It had already been described as if it were the European species, *Charadrius hiaticula*.",
+        "pt": "Foi publicado como *Charadrius semipalmatus*. O lugar de origem é o dado pela AviList. Já havia sido descrita como se fosse a espécie europeia, *Charadrius hiaticula*."
+      },
+      "motivo": {
+        "es": "Bonaparte propone el nombre para el caso de que fuera distinta de la especie europea, de lo que no dudaba.",
+        "en": "Bonaparte proposes the name in case it proved distinct from the European species, which he did not doubt.",
+        "pt": "Bonaparte propõe o nome para o caso de ser distinta da espécie europeia, do que não duvidava."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Bonaparte 1825, Journal of the Academy of Natural Sciences of Philadelphia 5, p. 98",
+          "u": "https://archive.org/details/journalacademyn03philgoog/page/n115/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1838",
+      "tipo": "genero",
+      "nombre": "Aegialites semipalmatus",
+      "carril": "Charadrius semipalmatus",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Charles Lucien Bonaparte",
+      "decision": "1838",
+      "resumen": {
+        "es": "Bonaparte la pone en *Aegialites*.",
+        "en": "Bonaparte places it in *Aegialites*.",
+        "pt": "Bonaparte a coloca em *Aegialites*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Ridgway (1919).",
+        "en": "It is the earliest use of this name we have found. Ridgway (1919) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Ridgway (1919) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Aegialites semipalmatus",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Aegialites semipalmatus",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Aegialites semipalmatus"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n141/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1934",
+      "tipo": "lump",
+      "nombre": "Charadrius hiaticula",
+      "carril": "Charadrius semipalmatus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "James Lee Peters",
+      "decision": "1934",
+      "hermanas": [
+        "Charadrius hiaticula"
+      ],
+      "resumen": {
+        "es": "Peters la une a *Charadrius hiaticula*, del Viejo Mundo.",
+        "en": "Peters merges it into *Charadrius hiaticula*, of the Old World.",
+        "pt": "Peters a une a *Charadrius hiaticula*, do Velho Mundo."
+      },
+      "detalle": {
+        "es": "La trata como subespecie. Salomonsen ya lo hacía en 1930. Hellmayr y Conover hicieron lo mismo en 1948. La AOU la mantuvo como especie en 1957.",
+        "en": "He treats it as a subspecies. Salomonsen already did so in 1930. Hellmayr and Conover did the same in 1948. AOU kept it as a species in 1957.",
+        "pt": "Trata-a como subespécie. Salomonsen já o fazia em 1930. Hellmayr e Conover fizeram o mesmo em 1948. A AOU a manteve como espécie em 1957."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "El catálogo no explica la unión.",
+        "en": "The catalogue does not explain the merger.",
+        "pt": "O catálogo não explica a união."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Peters 1934, Check-list of Birds of the World, vol. 2, entrada Charadrius hiaticula semipalmatus",
+            "en": "Peters 1934, Check-list of Birds of the World, vol. 2, entry Charadrius hiaticula semipalmatus",
+            "pt": "Peters 1934, Check-list of Birds of the World, vol. 2, verbete Charadrius hiaticula semipalmatus"
+          },
+          "u": "https://archive.org/details/checklistofbirds21934pete/page/n268/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Charadrius hiaticula semipalmatus",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Charadrius hiaticula semipalmatus",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Charadrius hiaticula semipalmatus"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n67/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Charadriidae",
+            "en": "SACC, baseline list, part 4, notes on Charadriidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Charadriidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "AOU 1957, Check-list of North American Birds, 5.ª ed.",
+            "en": "AOU 1957, Check-list of North American Birds, 5th ed.",
+            "pt": "AOU 1957, Check-list of North American Birds, 5.ª ed."
+          },
+          "u": "https://archive.org/details/checklistofnort00amer/page/n183/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1959",
+      "tipo": "split",
+      "nombre": "Charadrius semipalmatus",
+      "carril": "Charadrius semipalmatus",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Walter Bock",
+      "decision": "1959",
+      "hermanas": [
+        "Charadrius hiaticula"
+      ],
+      "resumen": {
+        "es": "Bock la vuelve a separar de *Charadrius hiaticula*.",
+        "en": "Bock separates it again from *Charadrius hiaticula*.",
+        "pt": "Bock volta a separá-la de *Charadrius hiaticula*."
+      },
+      "detalle": {
+        "es": "El SACC lo cita como base para tratarla como especie. No sabemos cuándo entró en Clements.",
+        "en": "SACC cites him as the basis for treating it as a species. We do not know when it entered Clements.",
+        "pt": "O SACC o cita como base para tratá-la como espécie. Não sabemos quando entrou no Clements."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "El SACC no cuenta el motivo.",
+        "en": "SACC does not give the reason.",
+        "pt": "O SACC não conta o motivo."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Charadriidae",
+            "en": "SACC, baseline list, part 4, notes on Charadriidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Charadriidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        },
+        {
+          "t": "Bock 1959, The Auk 76: 98-100",
+          "v": false
+        }
+      ]
+    }
+  ]
+}

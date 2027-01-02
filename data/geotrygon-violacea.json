@@ -144,30 +144,44 @@
    ]
   },
   {
-   "anio": "1916",
+   "anio": "1862",
    "tipo": "genero",
    "nombre": "Oreopeleia violacea",
    "carril": "Oreopeleia",
    "estado": "respaldo",
-   "evidencia": "original",
-   "autoridad": "Robert Ridgway",
-   "decision": "1916",
+   "evidencia": "posteriores",
+   "autoridad": "Ludwig Reichenbach",
+   "decision": "1862",
    "resumen": {
-    "es": "Ridgway la pasa a *Oreopeleia*, con casi todas las palomas de este grupo.",
-    "en": "Ridgway moves it to *Oreopeleia*, with almost all the doves of this group.",
-    "pt": "Ridgway a passa a *Oreopeleia*, com quase todas as pombas deste grupo."
+    "es": "Reichenbach la pone en *Oreopeleia*.",
+    "en": "Reichenbach places it in *Oreopeleia*.",
+    "pt": "Reichenbach a coloca em *Oreopeleia*."
    },
    "detalle": {
-    "es": "Reichenbach ya había usado ese nombre en 1862, y Pelzeln, en 1870. Roberto Dabbene la citó así para Misiones en 1919. Peters, en 1937, y Hellmayr y Conover, en 1942, también usaron *Oreopeleia*.",
-    "en": "Reichenbach had already used that name in 1862, and Pelzeln in 1870. Roberto Dabbene cited it that way from Misiones, Argentina, in 1919. Peters, in 1937, and Hellmayr and Conover, in 1942, also used *Oreopeleia*.",
-    "pt": "Reichenbach já havia usado esse nome em 1862, e Pelzeln, em 1870. Roberto Dabbene a citou assim para Misiones, na Argentina, em 1919. Peters, em 1937, e Hellmayr e Conover, em 1942, também usaram *Oreopeleia*."
+    "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Salvadori (1893), que siguió con *Geotrygon*. Pelzeln también la puso en *Oreopeleia*, en su obra sobre las aves de Brasil. Ridgway volvió al nombre en 1916, para casi todas las palomas de este grupo, y Roberto Dabbene la citó así para Misiones en 1919. Peters, en 1937, y Hellmayr y Conover, en 1942, también lo usaron.",
+    "en": "It is the earliest use of this name we have found. It is listed by Salvadori (1893), who kept *Geotrygon*. Pelzeln also placed it in *Oreopeleia*, in his work on the birds of Brazil. Ridgway went back to the name in 1916, for almost all the doves of this group, and Roberto Dabbene cited it that way from Misiones, Argentina, in 1919. Peters, in 1937, and Hellmayr and Conover, in 1942, also used it.",
+    "pt": "É o uso mais antigo deste nome que encontramos. Salvadori (1893) registra este uso, mas continuou com *Geotrygon*. Pelzeln também a pôs em *Oreopeleia*, em sua obra sobre as aves do Brasil. Ridgway voltou ao nome em 1916, para quase todas as pombas deste grupo, e Roberto Dabbene a citou assim para Misiones, na Argentina, em 1919. Peters, em 1937, e Hellmayr e Conover, em 1942, também o usaram."
    },
    "motivo": {
-    "es": "Según Ridgway, estas palomas se parecen a la *Geotrygon* de Jamaica, pero tienen el pico más chico y débil, la cola redondeada y las plumas de la nuca sin alargar.",
-    "en": "According to Ridgway, these doves resemble the *Geotrygon* of Jamaica, but have a smaller, weaker bill, a rounded tail, and nape feathers that are not elongated.",
-    "pt": "Segundo Ridgway, estas pombas se parecem com a *Geotrygon* da Jamaica, mas têm o bico menor e mais fraco, a cauda arredondada e as penas da nuca sem alongar."
+    "es": "No abrimos la obra de Reichenbach. Ridgway, que volvió a usar el género en 1916, lo separaba de la *Geotrygon* de Jamaica por el pico más chico y débil, la cola redondeada y las plumas de la nuca sin alargar.",
+    "en": "We did not open Reichenbach's work. Ridgway, who used the genus again in 1916, separated it from the *Geotrygon* of Jamaica by the smaller, weaker bill, the rounded tail, and nape feathers that are not elongated.",
+    "pt": "Não abrimos a obra de Reichenbach. Ridgway, que voltou a usar o gênero em 1916, o separava da *Geotrygon* da Jamaica pelo bico menor e mais fraco, a cauda arredondada e as penas da nuca sem alongar."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 566",
+      "en": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 566",
+      "pt": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 566"
+     },
+     "u": "https://archive.org/details/catalogueofbirds21brit",
+     "v": true
+    },
+    {
+     "t": "Pelzeln 1871, Zur Ornithologie Brasiliens, p. 279",
+     "u": "https://archive.org/details/zurornithologieb00pelz/page/n288/mode/1up",
+     "v": true
+    },
     {
      "t": "Ridgway 1916, The Birds of North and Middle America, vol. 7, p. 467-469, 484",
      "u": "https://archive.org/details/bulletinunitedst5071916unit",
@@ -185,15 +199,6 @@
     {
      "t": "Peters 1937, Check-list of Birds of the World, vol. 3, p. 128-130",
      "u": "https://archive.org/details/checklistofbirds31937pete",
-     "v": true
-    },
-    {
-     "t": {
-      "es": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 566",
-      "en": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 566",
-      "pt": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, p. 566"
-     },
-     "u": "https://archive.org/details/catalogueofbirds21brit",
      "v": true
     }
    ]

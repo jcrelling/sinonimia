@@ -1,0 +1,241 @@
+{
+  "slug": "oreopholus-ruficollis",
+  "nombre": "Oreopholus ruficollis",
+  "comunes": {
+    "en": "Tawny-throated Dotterel",
+    "es": "Chorlito cabezón",
+    "es_AR": "Chorlo Cabezón",
+    "es_BO": "Chorlo Garganta Rufa",
+    "es_CL": "Chorlo de campo",
+    "es_EC": "Chorlo Cabezón Cuellicanelo",
+    "es_ES": "Chorlito cabezón",
+    "es_MX": "Chorlito cabezón",
+    "es_PE": "Chorlo de Campo",
+    "es_PY": "Chorlito cabezón",
+    "es_UY": "Chorlo Cabezón",
+    "pt_BR": "batuíra-de-papo-ferrugíneo",
+    "pt_PT": "Batuíra-de-papo-ruivo",
+    "fr": "Pluvier oréophile",
+    "de": "Orangekehl-Regenpfeifer"
+  },
+  "familia": "Charadriidae",
+  "imagen": "oreopholus-ruficollis.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Oreopholus ruficollis"
+  ],
+  "cambios": [
+    {
+      "anio": "1829",
+      "tipo": "original",
+      "nombre": "Charadrius ruficollis",
+      "carril": "Oreopholus ruficollis",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Johann Georg Wagler",
+      "decision": "1829",
+      "resumen": {
+        "es": "Wagler le pone nombre científico. El ave venía de Canelones, en Uruguay.",
+        "en": "Wagler gives it its scientific name. The bird came from Canelones, in Uruguay.",
+        "pt": "Wagler lhe dá nome científico. A ave vinha de Canelones, no Uruguai."
+      },
+      "detalle": {
+        "es": "Se publicó como *Charadrius ruficollis*. El lugar de origen es el que da AviList. En latín, *ruficollis* quiere decir «de cuello rojizo». Wagler destaca el color del cuello en la descripción.",
+        "en": "It was published as *Charadrius ruficollis*. The place of origin is the one given by AviList. In Latin, *ruficollis* means \"rufous-necked\". Wagler points out the colour of the neck in the description.",
+        "pt": "Foi publicado como *Charadrius ruficollis*. O lugar de origem é o dado pela AviList. Em latim, *ruficollis* quer dizer «de pescoço avermelhado». Wagler destaca a cor do pescoço na descrição."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Wagler 1829, Isis von Oken 22, columna 653",
+            "en": "Wagler 1829, Isis von Oken 22, column 653",
+            "pt": "Wagler 1829, Isis von Oken 22, coluna 653"
+          },
+          "u": "https://archive.org/details/isisvonoken1829oken/page/n334/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1835",
+      "tipo": "sinonimo",
+      "nombre": "Oreopholus totanirostris",
+      "carril": "Oreopholus ruficollis",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "William Jardine & Prideaux John Selby",
+      "decision": "1835",
+      "resumen": {
+        "es": "Jardine y Selby usan otro nombre para esta ave: *Oreopholus totanirostris*.",
+        "en": "Jardine and Selby use another name for this bird: *Oreopholus totanirostris*.",
+        "pt": "Jardine e Selby usam outro nome para esta ave: *Oreopholus totanirostris*."
+      },
+      "detalle": {
+        "es": "Lo registran Hellmayr y Conover (1948). Crearon *Oreopholus* para esta ave.",
+        "en": "Hellmayr and Conover (1948) list it. They created *Oreopholus* for this bird.",
+        "pt": "Hellmayr e Conover (1948) o registram. Criaram *Oreopholus* para esta ave."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Oreopholus totanirostris",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Oreopholus totanirostris",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Oreopholus totanirostris"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n90/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1854",
+      "tipo": "genero",
+      "nombre": "Oreophilus ruficollis",
+      "carril": "Oreopholus ruficollis",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Martin Lichtenstein",
+      "decision": "1854",
+      "resumen": {
+        "es": "Lichtenstein la pone en *Oreophilus*.",
+        "en": "Lichtenstein places it in *Oreophilus*.",
+        "pt": "Lichtenstein a coloca em *Oreophilus*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Sharpe (1896). Lichtenstein escribe *Oreophilus*.",
+        "en": "It is the earliest use of this name we have found. Sharpe (1896) lists it. Lichtenstein spells it *Oreophilus*.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Sharpe (1896) o registra. Lichtenstein escreve *Oreophilus*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entrada Oreophilus ruficollis",
+            "en": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entry Oreophilus ruficollis",
+            "pt": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, verbete Oreophilus ruficollis"
+          },
+          "u": "https://archive.org/details/catalogueofbirds24brit/page/n138/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1923",
+      "tipo": "genero",
+      "nombre": "Oreopholus ruficollis",
+      "carril": "Oreopholus ruficollis",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "James Lee Peters",
+      "decision": "1923",
+      "resumen": {
+        "es": "Peters la pone en *Oreopholus*, el género que tiene hoy.",
+        "en": "Peters places it in *Oreopholus*, the genus it has today.",
+        "pt": "Peters a coloca em *Oreopholus*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registran Hellmayr y Conover (1948). Recupera la grafía original del género.",
+        "en": "It is the earliest use of this name we have found. Hellmayr and Conover (1948) list it. It restores the original spelling of the genus.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Hellmayr e Conover (1948) o registram. Recupera a grafia original do gênero."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "En esa página no explica el cambio.",
+        "en": "He does not explain the change on that page.",
+        "pt": "Nessa página não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": "Peters 1923, Bulletin of the Museum of Comparative Zoology 65, p. 294",
+          "u": "https://archive.org/details/bulletinofmuseum6519211924harv/page/n325/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Oreopholus ruficollis ruficollis",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Oreopholus ruficollis ruficollis",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Oreopholus ruficollis ruficollis"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n92/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1958",
+      "tipo": "genero",
+      "nombre": "Eudromias ruficollis",
+      "carril": "Oreopholus ruficollis",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Walter Bock",
+      "decision": "1958",
+      "resumen": {
+        "es": "Bock une *Oreopholus* con *Eudromias*.",
+        "en": "Bock merges *Oreopholus* into *Eudromias*.",
+        "pt": "Bock une *Oreopholus* a *Eudromias*."
+      },
+      "detalle": {
+        "es": "Algunos autores lo siguieron, según el SACC. AviList mantiene *Oreopholus*.",
+        "en": "Some authors followed him, according to SACC. AviList keeps *Oreopholus*.",
+        "pt": "Alguns autores o seguiram, segundo o SACC. A AviList mantém *Oreopholus*."
+      },
+      "motivo": {
+        "es": "Según Bock, los chorlos, sin contar las avefrías, son tan parecidos que alcanza con un género grande, *Charadrius*, uno muy cercano y tres chicos.",
+        "en": "According to Bock, the plovers, leaving aside the lapwings, are so similar that one large genus, *Charadrius*, one very close to it and three small ones are enough.",
+        "pt": "Segundo Bock, as batuíras, sem contar os quero-queros, são tão parecidas que bastam um gênero grande, *Charadrius*, um muito próximo e três pequenos."
+      },
+      "docs": [
+        {
+          "t": "Bock 1958, Bulletin of the Museum of Comparative Zoology 118, p. 58",
+          "u": "https://archive.org/details/biostor-858/page/n33/mode/1up",
+          "v": true
+        },
+        {
+          "t": "Bock 1958, Bulletin of the Museum of Comparative Zoology 118, p. 56",
+          "u": "https://archive.org/details/biostor-858/page/n31/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Charadriidae",
+            "en": "SACC, baseline list, part 4, notes on Charadriidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Charadriidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        },
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

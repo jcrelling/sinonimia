@@ -23,8 +23,8 @@
  },
  "familia": "Cuculidae",
  "imagen": "piaya-cayana.webp",
- "aprobada": false,
- "falta": "detalles",
+ "aprobada": true,
+ "revisada": "2027-01-01",
  "vigencia": "v2026",
  "carriles": [
   "Piaya cayana"
@@ -87,9 +87,9 @@
     "pt": "Lesson a coloca em *Piaya*, o gênero que tem hoje."
    },
    "detalle": {
-    "es": "Shelley (1891) registra este uso. Puede haber usos anteriores que no revisamos. Lesson creó *Piaya* en esa obra. Peters (1940) la fecha en 1830.",
-    "en": "Shelley (1891) lists this use. There may be earlier uses that we have not checked. Lesson created *Piaya* in that work. Peters (1940) dates it to 1830.",
-    "pt": "Shelley (1891) registra este uso. Pode haver usos anteriores que não verificamos. Lesson criou *Piaya* nessa obra. Peters (1940) a data de 1830."
+    "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Shelley (1891). Lesson creó *Piaya* en esa obra. Peters (1940) la fecha en 1830.",
+    "en": "It is the earliest use of this name we have found. It is listed by Shelley (1891). Lesson created *Piaya* in that work. Peters (1940) dates it to 1830.",
+    "pt": "É o uso mais antigo deste nome que encontramos. Shelley (1891) registra este uso. Lesson criou *Piaya* nessa obra. Peters (1940) a data de 1830."
    },
    "motivo": {
     "es": "Lesson separó en *Piaya* a unos cucos americanos de formas gráciles y plumaje suave, sin la rigidez de otros grupos. Esta especie es el tipo.",

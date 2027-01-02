@@ -1,0 +1,66 @@
+{
+  "slug": "recurvirostra-andina",
+  "nombre": "Recurvirostra andina",
+  "comunes": {
+    "en": "Andean Avocet",
+    "es": "Avoceta andina",
+    "es_AR": "Avoceta Andina",
+    "es_BO": "Avoceta Andina",
+    "es_CL": "Caití",
+    "es_EC": "Avoceta Andina",
+    "es_ES": "Avoceta andina",
+    "es_MX": "Avoceta andina",
+    "es_PE": "Avoceta Andina",
+    "es_PY": "Avoceta andina",
+    "es_UY": "Avoceta Andina",
+    "fr": "Avocette des Andes",
+    "de": "Andensäbelschnäbler"
+  },
+  "familia": "Recurvirostridae",
+  "imagen": "recurvirostra-andina.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Recurvirostra andina"
+  ],
+  "cambios": [
+    {
+      "anio": "1861",
+      "tipo": "original",
+      "nombre": "Recurvirostra andina",
+      "carril": "Recurvirostra andina",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Rudolph Amandus Philippi & Ludwig Landbeck",
+      "decision": "1861",
+      "resumen": {
+        "es": "Philippi y Landbeck le ponen nombre científico. El ave venía de la laguna de Parinacota, en el norte de Chile.",
+        "en": "Philippi and Landbeck give it its scientific name. The bird came from Lake Parinacota, in northern Chile.",
+        "pt": "Philippi e Landbeck lhe dão nome científico. A ave vinha da lagoa de Parinacota, no norte do Chile."
+      },
+      "detalle": {
+        "es": "Se publicó como *Recurvirostra andina*. El lugar de origen es el que da AviList.",
+        "en": "It was published as *Recurvirostra andina*. The place of origin is the one given by AviList.",
+        "pt": "Foi publicado como *Recurvirostra andina*. O lugar de origem é o dado pela AviList."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la descripción original.",
+        "en": "We have not opened the original description.",
+        "pt": "Não abrimos a descrição original."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Philippi & Landbeck 1861, Anales de la Universidad de Chile 19: 618",
+          "v": false
+        }
+      ]
+    }
+  ]
+}

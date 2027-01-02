@@ -1,0 +1,255 @@
+{
+  "slug": "zonibyx-modestus",
+  "nombre": "Zonibyx modestus",
+  "comunes": {
+    "en": "Rufous-chested Dotterel",
+    "es": "Chorlito chileno",
+    "es_AR": "Chorlito Pecho Canela",
+    "es_BO": "Chorlo Chileno",
+    "es_CL": "Chorlo chileno",
+    "es_EC": "Chorlo Chileno",
+    "es_ES": "Chorlito chileno",
+    "es_MX": "Chorlito chileno",
+    "es_PE": "Chorlo Chileno",
+    "es_PY": "Chorlito pecho colorado",
+    "es_UY": "Chorlito Pecho Canela",
+    "pt_BR": "batuíra-de-peito-tijolo",
+    "pt_PT": "Batuíra-de-peito-tijolo",
+    "fr": "Pluvier de d'Urville",
+    "de": "Rotbrust-Regenpfeifer"
+  },
+  "familia": "Charadriidae",
+  "imagen": "zonibyx-modestus.webp",
+  "aprobada": true,
+  "revisada": "2027-01-01",
+  "vigencia": "v2026",
+  "carriles": [
+    "Zonibyx modestus"
+  ],
+  "cambios": [
+    {
+      "anio": "1823",
+      "tipo": "original",
+      "nombre": "Charadrius modestus",
+      "carril": "Zonibyx modestus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Martin Lichtenstein",
+      "decision": "1823",
+      "resumen": {
+        "es": "Lichtenstein le pone nombre científico. El ave venía de Montevideo, en Uruguay.",
+        "en": "Lichtenstein gives it its scientific name. The bird came from Montevideo, in Uruguay.",
+        "pt": "Lichtenstein lhe dá nome científico. A ave vinha de Montevidéu, no Uruguai."
+      },
+      "detalle": {
+        "es": "Se publicó como *Charadrius modestus*. El lugar de origen es el que da AviList.",
+        "en": "It was published as *Charadrius modestus*. The place of origin is the one given by AviList.",
+        "pt": "Foi publicado como *Charadrius modestus*. O lugar de origem é o dado pela AviList."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Lichtenstein 1823, Verzeichniss der Doubletten, p. 71",
+          "u": "https://archive.org/details/verzeichnissderd00lich/page/n90/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1856",
+      "tipo": "genero",
+      "nombre": "Vanellus modestus",
+      "carril": "Zonibyx modestus",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Hermann Burmeister",
+      "decision": "1856",
+      "resumen": {
+        "es": "Burmeister la pone en *Vanellus*.",
+        "en": "Burmeister places it in *Vanellus*.",
+        "pt": "Burmeister a coloca em *Vanellus*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registran Hellmayr y Conover (1948).",
+        "en": "It is the earliest use of this name we have found. Hellmayr and Conover (1948) list it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "En esa página no explica el cambio.",
+        "en": "He does not explain the change on that page.",
+        "pt": "Nessa página não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": "Burmeister 1856, Systematische Uebersicht der Thiere Brasiliens 3, p. 362",
+          "u": "https://archive.org/details/systematischeueb03burm/page/n385/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Vanellus modestus",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Vanellus modestus",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Vanellus modestus"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n95/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1889",
+      "tipo": "genero",
+      "nombre": "Zonibyx modestus",
+      "carril": "Zonibyx modestus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Robert Ridgway",
+      "decision": "1889",
+      "resumen": {
+        "es": "Ridgway la pone en *Zonibyx*.",
+        "en": "Ridgway places it in *Zonibyx*.",
+        "pt": "Ridgway a coloca em *Zonibyx*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registran Hellmayr y Conover (1948). Ridgway escribe *modesta*. Reichenbach había creado *Zonibyx* en 1852.",
+        "en": "It is the earliest use of this name we have found. Hellmayr and Conover (1948) list it. Ridgway spells it *modesta*. Reichenbach had created *Zonibyx* in 1852.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Hellmayr e Conover (1948) o registram. Ridgway escreve *modesta*. Reichenbach havia criado *Zonibyx* em 1852."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "En esa página no explica el cambio.",
+        "en": "He does not explain the change on that page.",
+        "pt": "Nessa página não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": "Ridgway 1889, Proceedings of the United States National Museum 12, p. 137",
+          "u": "https://archive.org/details/proceedingsofuni121889unit/page/n160/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Zonibyx modestus",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Zonibyx modestus",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Zonibyx modestus"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n96/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1958",
+      "tipo": "genero",
+      "nombre": "Charadrius modestus",
+      "carril": "Zonibyx modestus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Walter Bock",
+      "decision": "1958",
+      "resumen": {
+        "es": "Bock une *Zonibyx* con *Charadrius*.",
+        "en": "Bock merges *Zonibyx* into *Charadrius*.",
+        "pt": "Bock une *Zonibyx* a *Charadrius*."
+      },
+      "detalle": {
+        "es": "Varias listas posteriores lo siguieron, según el SACC.",
+        "en": "Several later lists followed him, according to SACC.",
+        "pt": "Várias listas posteriores o seguiram, segundo o SACC."
+      },
+      "motivo": {
+        "es": "Según Bock, los chorlos, sin contar las avefrías, son tan parecidos que alcanza con un género grande, *Charadrius*, uno muy cercano y tres chicos.",
+        "en": "According to Bock, the plovers, leaving aside the lapwings, are so similar that one large genus, *Charadrius*, one very close to it and three small ones are enough.",
+        "pt": "Segundo Bock, as batuíras, sem contar os quero-queros, são tão parecidas que bastam um gênero grande, *Charadrius*, um muito próximo e três pequenos."
+      },
+      "docs": [
+        {
+          "t": "Bock 1958, Bulletin of the Museum of Comparative Zoology 118, p. 58",
+          "u": "https://archive.org/details/biostor-858/page/n33/mode/1up",
+          "v": true
+        },
+        {
+          "t": "Bock 1958, Bulletin of the Museum of Comparative Zoology 118, p. 56",
+          "u": "https://archive.org/details/biostor-858/page/n31/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Charadriidae",
+            "en": "SACC, baseline list, part 4, notes on Charadriidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Charadriidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "2023",
+      "tipo": "genero",
+      "nombre": "Zonibyx modestus",
+      "carril": "Zonibyx modestus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "WGAC & Clements Checklist",
+      "decision": "2023",
+      "entrada": {
+        "es": "eBird/Clements v2023, octubre de 2023",
+        "en": "eBird/Clements v2023, October 2023",
+        "pt": "eBird/Clements v2023, outubro de 2023"
+      },
+      "resumen": {
+        "es": "La especie vuelve a *Zonibyx*, el género que tiene hoy.",
+        "en": "The species returns to *Zonibyx*, the genus it has today.",
+        "pt": "A espécie volta a *Zonibyx*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "El SACC también recuperó *Zonibyx*. La propuesta de ponerla en *Phegornis* no se aprobó.",
+        "en": "SACC also revived *Zonibyx*. The proposal to place it in *Phegornis* was not approved.",
+        "pt": "O SACC também recuperou *Zonibyx*. A proposta de colocá-la em *Phegornis* não foi aprovada."
+      },
+      "motivo": {
+        "es": "El ADN la muestra como pariente lejana de *Phegornis*, un ave de aspecto muy distinto, y no de los demás *Charadrius*.",
+        "en": "DNA shows it to be a distant relative of *Phegornis*, a bird of very different appearance, and not of the other *Charadrius*.",
+        "pt": "O DNA a mostra como parente distante de *Phegornis*, uma ave de aspecto muito diferente, e não dos demais *Charadrius*."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Clements, correcciones de octubre de 2023",
+            "en": "Clements, corrections of October 2023",
+            "pt": "Clements, correções de outubro de 2023"
+          },
+          "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/october-2023/updates-and-corrections/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Charadriidae",
+            "en": "SACC, baseline list, part 4, notes on Charadriidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Charadriidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        },
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

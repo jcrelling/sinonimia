@@ -1,0 +1,273 @@
+{
+  "slug": "calidris-ferruginea",
+  "nombre": "Calidris ferruginea",
+  "comunes": {
+    "en": "Curlew Sandpiper",
+    "es": "Correlimos zarapitín",
+    "es_AR": "Playerito Zarapitín",
+    "es_BO": "Playero Zarapito",
+    "es_CL": "Playero zarapito",
+    "es_CR": "Correlimos Zarapitín",
+    "es_CU": "Correlimos Zarapitín",
+    "es_EC": "Playero Zarapito",
+    "es_ES": "Correlimos zarapitín",
+    "es_MX": "Playero Zarapito",
+    "es_PA": "Playero Zarapito",
+    "es_PE": "Playero Zarapito",
+    "es_PR": "Playero Zarapitín",
+    "es_PY": "Correlimos zarapitín",
+    "es_UY": "Playerito Ferrugíneo",
+    "pt_BR": "maçarico-de-bico-curvo",
+    "pt_PT": "Pilrito-de-bico-comprido",
+    "fr": "Bécasseau cocorli",
+    "de": "Sichelstrandläufer",
+    "it": "Piovanello comune"
+  },
+  "familia": "Scolopacidae",
+  "imagen": "calidris-ferruginea.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Calidris ferruginea"
+  ],
+  "cambios": [
+    {
+      "anio": "1763",
+      "tipo": "original",
+      "nombre": "Tringa ferrugineus",
+      "carril": "Calidris ferruginea",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Erik Pontoppidan",
+      "decision": "1763",
+      "resumen": {
+        "es": "Pontoppidan le pone nombre científico.",
+        "en": "Pontoppidan gives it its scientific name.",
+        "pt": "Pontoppidan lhe dá nome científico."
+      },
+      "detalle": {
+        "es": "Se publicó como *Tringa ferrugineus*. Hellmayr y Conover dan como lugar de origen Islandia y la isla danesa de Christiansø. Para AviList no se conoce.",
+        "en": "It was published as *Tringa ferrugineus*. Hellmayr and Conover give the place of origin as Iceland and the Danish island of Christiansø. AviList treats it as unknown.",
+        "pt": "Foi publicado como *Tringa ferrugineus*. Hellmayr e Conover dão como lugar de origem a Islândia e a ilha dinamarquesa de Christiansø. Para a AviList, não é conhecido."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la descripción original.",
+        "en": "We have not opened the original description.",
+        "pt": "Não abrimos a descrição original."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Pontoppidan 1763, Den Danske Atlas 1: 624",
+          "v": false
+        }
+      ]
+    },
+    {
+      "anio": "1764",
+      "tipo": "sinonimo",
+      "nombre": "Scolopax testacea",
+      "carril": "Calidris ferruginea",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Peter Simon Pallas",
+      "decision": "1764",
+      "resumen": {
+        "es": "Pallas usa otro nombre para esta ave: *Scolopax testacea*.",
+        "en": "Pallas uses another name for this bird: *Scolopax testacea*.",
+        "pt": "Pallas usa outro nome para esta ave: *Scolopax testacea*."
+      },
+      "detalle": {
+        "es": "Lo registran Hellmayr y Conover (1948).",
+        "en": "Hellmayr and Conover (1948) list it.",
+        "pt": "Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Scolopax testacea",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Scolopax testacea",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Scolopax testacea"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n215/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1816",
+      "tipo": "sinonimo",
+      "nombre": "Erolia variegata",
+      "carril": "Calidris ferruginea",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Louis Jean Pierre Vieillot",
+      "decision": "1816",
+      "resumen": {
+        "es": "Vieillot usa otro nombre para esta ave: *Erolia variegata*.",
+        "en": "Vieillot uses another name for this bird: *Erolia variegata*.",
+        "pt": "Vieillot usa outro nome para esta ave: *Erolia variegata*."
+      },
+      "detalle": {
+        "es": "Lo registra Ridgway (1919). Vieillot crea *Erolia* para esta ave.",
+        "en": "Ridgway (1919) lists it. Vieillot creates *Erolia* for this bird.",
+        "pt": "Ridgway (1919) o registra. Vieillot cria *Erolia* para esta ave."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Erolia variegata",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Erolia variegata",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Erolia variegata"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n278/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1829",
+      "tipo": "sinonimo",
+      "nombre": "Ancylocheilus subarquatus",
+      "carril": "Calidris ferruginea",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Johann Jakob Kaup",
+      "decision": "1829",
+      "resumen": {
+        "es": "Kaup usa otro nombre para esta ave: *Ancylocheilus subarquatus*.",
+        "en": "Kaup uses another name for this bird: *Ancylocheilus subarquatus*.",
+        "pt": "Kaup usa outro nome para esta ave: *Ancylocheilus subarquatus*."
+      },
+      "detalle": {
+        "es": "Lo registra Ridgway (1919). Sigue un nombre de Güldenstädt, *Scolopax subarquata*, de 1775. Sharpe todavía lo usaba en 1896.",
+        "en": "Ridgway (1919) lists it. It follows a name of Güldenstädt's, *Scolopax subarquata*, of 1775. Sharpe still used it in 1896.",
+        "pt": "Ridgway (1919) o registra. Segue um nome de Güldenstädt, *Scolopax subarquata*, de 1775. Sharpe ainda o usava em 1896."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Ancylocheilus subarquatus",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Ancylocheilus subarquatus",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Ancylocheilus subarquatus"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n277/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1904",
+      "tipo": "genero",
+      "nombre": "Erolia ferruginea",
+      "carril": "Calidris ferruginea",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "John Lewis Childs",
+      "decision": "1904",
+      "resumen": {
+        "es": "Childs la pone en *Erolia*.",
+        "en": "Childs places it in *Erolia*.",
+        "pt": "Childs a coloca em *Erolia*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Ridgway (1919). Recupera el nombre de Pontoppidan, más antiguo.",
+        "en": "It is the earliest use of this name we have found. Ridgway (1919) lists it. It restores Pontoppidan's older name.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Ridgway (1919) o registra. Recupera o nome de Pontoppidan, mais antigo."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Erolia ferruginea",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Erolia ferruginea",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Erolia ferruginea"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n275/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1965",
+      "tipo": "genero",
+      "nombre": "Calidris ferruginea",
+      "carril": "Calidris ferruginea",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Charles Vaurie",
+      "decision": "1965",
+      "resumen": {
+        "es": "*Erolia* se une a *Calidris*, el género que tiene hoy.",
+        "en": "*Erolia* is merged into *Calidris*, the genus it has today.",
+        "pt": "*Erolia* se une a *Calidris*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "El SACC cita a Vaurie (1965) y a Jehl (1968) como base de la unión. La AOU ya la tenía en *Calidris* en su lista de 1983. No sabemos cuándo entró en Clements.",
+        "en": "SACC cites Vaurie (1965) and Jehl (1968) as the basis for the merger. AOU already had it in *Calidris* in its 1983 list. We do not know when it entered Clements.",
+        "pt": "O SACC cita Vaurie (1965) e Jehl (1968) como base da união. A AOU já a tinha em *Calidris* em sua lista de 1983. Não sabemos quando entrou no Clements."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos el libro de Vaurie.",
+        "en": "We have not opened Vaurie's book.",
+        "pt": "Não abrimos o livro de Vaurie."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Scolopacidae",
+            "en": "SACC, baseline list, part 4, notes on Scolopacidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Scolopacidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 200",
+            "en": "AOU 1983, Check-list of North American Birds, 6th ed., p. 200",
+            "pt": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 200"
+          },
+          "u": "https://archive.org/details/checklistofnorth1983amer/page/n233/mode/1up",
+          "v": true
+        },
+        {
+          "t": "Vaurie 1965, The Birds of the Palearctic Fauna: Non-Passeriformes",
+          "v": false
+        }
+      ]
+    }
+  ]
+}

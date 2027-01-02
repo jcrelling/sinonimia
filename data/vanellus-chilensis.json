@@ -1,0 +1,256 @@
+{
+  "slug": "vanellus-chilensis",
+  "nombre": "Vanellus chilensis",
+  "comunes": {
+    "en": "Southern Lapwing",
+    "es": "Avefría tero",
+    "es_AR": "Tero",
+    "es_BO": "Leque Leque de los Llanos",
+    "es_CL": "Queltehue común",
+    "es_CR": "Chorlitazo Sureño",
+    "es_EC": "Avefría Sureña (Ligle Sureño)",
+    "es_ES": "Avefría tero",
+    "es_HN": "Chorlo Avefría",
+    "es_MX": "Avefría Tero",
+    "es_PA": "Tero Sureño",
+    "es_PE": "Avefría Tero",
+    "es_PY": "Tero tero",
+    "es_UY": "Tero",
+    "es_VE": "Alcaraván",
+    "pt_BR": "quero-quero",
+    "pt_PT": "Quero-quero",
+    "fr": "Vanneau téro",
+    "de": "Bronzekiebitz"
+  },
+  "familia": "Charadriidae",
+  "imagen": "vanellus-chilensis.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Vanellus chilensis"
+  ],
+  "cambios": [
+    {
+      "anio": "1782",
+      "tipo": "original",
+      "nombre": "Parra chilensis",
+      "carril": "Vanellus chilensis",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Giovanni Ignazio Molina",
+      "decision": "1782",
+      "resumen": {
+        "es": "Molina le pone nombre científico. El ave venía de Chile.",
+        "en": "Molina gives it its scientific name. The bird came from Chile.",
+        "pt": "Molina lhe dá nome científico. A ave vinha do Chile."
+      },
+      "detalle": {
+        "es": "Se publicó como *Parra chilensis*. El lugar de origen es el que da AviList. Molina la llama Theghel, su nombre en Chile.",
+        "en": "It was published as *Parra chilensis*. The place of origin is the one given by AviList. Molina calls it Theghel, its name in Chile.",
+        "pt": "Foi publicado como *Parra chilensis*. O lugar de origem é o dado pela AviList. Molina a chama de Theghel, seu nome no Chile."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Molina 1782, Saggio sulla storia naturale del Chili, p. 258",
+          "u": "https://archive.org/details/bub_gb_xPgQxmAM5eYC/page/n267/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1847",
+      "tipo": "genero",
+      "nombre": "Vanellus chilensis",
+      "carril": "Vanellus chilensis",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "William Yarrell",
+      "decision": "1847",
+      "resumen": {
+        "es": "Yarrell la pone en *Vanellus*.",
+        "en": "Yarrell places it in *Vanellus*.",
+        "pt": "Yarrell a coloca em *Vanellus*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registran Hellmayr y Conover (1948). Yarrell escribe *chiliensis*.",
+        "en": "It is the earliest use of this name we have found. Hellmayr and Conover (1948) list it. Yarrell spells it *chiliensis*.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Hellmayr e Conover (1948) o registram. Yarrell escreve *chiliensis*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Vanellus chilensis",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Vanellus chilensis",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Vanellus chilensis"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n48/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1889",
+      "tipo": "genero",
+      "nombre": "Belonopterus chilensis",
+      "carril": "Vanellus chilensis",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Robert Ridgway",
+      "decision": "1889",
+      "resumen": {
+        "es": "Ridgway la pone en *Belonopterus*.",
+        "en": "Ridgway places it in *Belonopterus*.",
+        "pt": "Ridgway a coloca em *Belonopterus*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registran Hellmayr y Conover (1948).",
+        "en": "It is the earliest use of this name we have found. Hellmayr and Conover (1948) list it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "En esa página no explica el cambio.",
+        "en": "He does not explain the change on that page.",
+        "pt": "Nessa página não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": "Ridgway 1889, Proceedings of the United States National Museum 12, p. 136",
+          "u": "https://archive.org/details/proceedingsofuni121889unit/page/n159/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Belonopterus chilensis",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Belonopterus chilensis",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Belonopterus chilensis"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n49/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1934",
+      "tipo": "lump",
+      "nombre": "Belonopterus chilensis",
+      "carril": "Vanellus chilensis",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "James Lee Peters",
+      "decision": "1934",
+      "hermanas": [
+        "Belonopterus cayennensis"
+      ],
+      "resumen": {
+        "es": "Peters le une el tero del norte, *cayennensis*, como subespecie.",
+        "en": "Peters merges the northern form, *cayennensis*, into it as a subspecies.",
+        "pt": "Peters une a ela o quero-quero do norte, *cayennensis*, como subespécie."
+      },
+      "detalle": {
+        "es": "Seebohm ya las unía en 1887, con el nombre de *Vanellus cayennensis*. Hellmayr y Conover (1948) también usaron *cayennensis*: para ellos, la descripción de Molina mezcla a esta ave con la jacana. AviList las mantiene unidas.",
+        "en": "Seebohm already merged them in 1887, under the name *Vanellus cayennensis*. Hellmayr and Conover (1948) also used *cayennensis*: for them, Molina's description mixes this bird with the jacana. AviList keeps them merged.",
+        "pt": "Seebohm já as unia em 1887, com o nome de *Vanellus cayennensis*. Hellmayr e Conover (1948) também usaram *cayennensis*: para eles, a descrição de Molina mistura esta ave com a jaçanã. A AviList as mantém unidas."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "El catálogo no explica la unión.",
+        "en": "The catalogue does not explain the merger.",
+        "pt": "O catálogo não explica a união."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Peters 1934, Check-list of Birds of the World, vol. 2, entrada Belonopterus chilensis",
+            "en": "Peters 1934, Check-list of Birds of the World, vol. 2, entry Belonopterus chilensis",
+            "pt": "Peters 1934, Check-list of Birds of the World, vol. 2, verbete Belonopterus chilensis"
+          },
+          "u": "https://archive.org/details/checklistofbirds21934pete/page/n257/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Belonopterus cayennensis occidentalis",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Belonopterus cayennensis occidentalis",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Belonopterus cayennensis occidentalis"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n48/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Charadriidae",
+            "en": "SACC, baseline list, part 4, notes on Charadriidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Charadriidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1958",
+      "tipo": "genero",
+      "nombre": "Vanellus chilensis",
+      "carril": "Vanellus chilensis",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Walter Bock",
+      "decision": "1958",
+      "resumen": {
+        "es": "Bock la devuelve a *Vanellus*, el género que tiene hoy.",
+        "en": "Bock returns it to *Vanellus*, the genus it has today.",
+        "pt": "Bock a devolve a *Vanellus*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Une *Belonopterus* con *Vanellus*. No sabemos cuándo entró en Clements.",
+        "en": "He merges *Belonopterus* into *Vanellus*. We do not know when it entered Clements.",
+        "pt": "Une *Belonopterus* a *Vanellus*. Não sabemos quando entrou no Clements."
+      },
+      "motivo": {
+        "es": "Para Bock, las carúnculas, los espolones y el dibujo de la cabeza sirven para separar especies de avefrías, no géneros.",
+        "en": "For Bock, wattles, wing spurs and head pattern serve to separate species of lapwings, not genera.",
+        "pt": "Para Bock, as carúnculas, os esporões e o desenho da cabeça servem para separar espécies de quero-queros, não gêneros."
+      },
+      "docs": [
+        {
+          "t": "Bock 1958, Bulletin of the Museum of Comparative Zoology 118, p. 58",
+          "u": "https://archive.org/details/biostor-858/page/n33/mode/1up",
+          "v": true
+        },
+        {
+          "t": "Bock 1958, Bulletin of the Museum of Comparative Zoology 118, p. 61",
+          "u": "https://archive.org/details/biostor-858/page/n36/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Charadriidae",
+            "en": "SACC, baseline list, part 4, notes on Charadriidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Charadriidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

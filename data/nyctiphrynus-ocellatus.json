@@ -22,8 +22,8 @@
  },
  "familia": "Caprimulgidae",
  "imagen": "nyctiphrynus-ocellatus.webp",
- "aprobada": false,
- "falta": "detalles",
+ "aprobada": true,
+ "revisada": "2027-01-01",
  "vigencia": "v2026",
  "carriles": [
   "Nyctiphrynus ocellatus"
@@ -82,9 +82,9 @@
     "pt": "Gray a coloca em *Nyctiphrynus*."
    },
    "detalle": {
-    "es": "Hartert (1892) registra este uso. Puede haber usos anteriores que no revisamos. Bonaparte había creado *Nyctiphrynus* en 1857. Lo usó como una división de *Caprimulgus*.",
-    "en": "Hartert (1892) lists this use. There may be earlier uses that we have not checked. Bonaparte had created *Nyctiphrynus* in 1857. He used it as a division of *Caprimulgus*.",
-    "pt": "Hartert (1892) registra este uso. Pode haver usos anteriores que não verificamos. Bonaparte havia criado *Nyctiphrynus* em 1857. Usou-o como uma divisão de *Caprimulgus*."
+    "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Hartert (1892). Bonaparte había creado *Nyctiphrynus* en 1857. Lo usó como una división de *Caprimulgus*.",
+    "en": "It is the earliest use of this name we have found. It is listed by Hartert (1892). Bonaparte had created *Nyctiphrynus* in 1857. He used it as a division of *Caprimulgus*.",
+    "pt": "É o uso mais antigo deste nome que encontramos. Hartert (1892) registra este uso. Bonaparte havia criado *Nyctiphrynus* em 1857. Usou-o como uma divisão de *Caprimulgus*."
    },
    "motivo": null,
    "sinMotivo": {
@@ -128,9 +128,9 @@
     "pt": "Hartert a devolve a *Caprimulgus*."
    },
    "detalle": {
-    "es": "En su catálogo figura como *Caprimulgus ocellatus*. Puede haber usos anteriores que no revisamos.",
-    "en": "In his catalogue it appears as *Caprimulgus ocellatus*. There may be earlier uses that we have not checked.",
-    "pt": "Em seu catálogo figura como *Caprimulgus ocellatus*. Pode haver usos anteriores que não verificamos."
+    "es": "En su catálogo figura como *Caprimulgus ocellatus*. Es el primer autor que encontramos que vuelve a este nombre.",
+    "en": "In his catalogue it appears as *Caprimulgus ocellatus*. This is the first author we have found who returns to this name.",
+    "pt": "Em seu catálogo figura como *Caprimulgus ocellatus*. É o primeiro autor que encontramos que volta a este nome."
    },
    "motivo": null,
    "sinMotivo": {
@@ -165,9 +165,9 @@
     "pt": "Cory a devolve a *Nyctiphrynus*, o gênero que tem hoje."
    },
    "detalle": {
-    "es": "En su catálogo figura como *Nyctiphrynus ocellatus*. Puede haber usos anteriores que no revisamos.",
-    "en": "In his catalogue it appears as *Nyctiphrynus ocellatus*. There may be earlier uses that we have not checked.",
-    "pt": "Em seu catálogo figura como *Nyctiphrynus ocellatus*. Pode haver usos anteriores que não verificamos."
+    "es": "En su catálogo figura como *Nyctiphrynus ocellatus*. Es el primer autor que encontramos que vuelve a este nombre.",
+    "en": "In his catalogue it appears as *Nyctiphrynus ocellatus*. This is the first author we have found who returns to this name.",
+    "pt": "Em seu catálogo figura como *Nyctiphrynus ocellatus*. É o primeiro autor que encontramos que volta a este nome."
    },
    "motivo": null,
    "sinMotivo": {

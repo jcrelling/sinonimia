@@ -1,0 +1,110 @@
+{
+  "slug": "larus-atlanticus",
+  "nombre": "Larus atlanticus",
+  "comunes": {
+    "en": "Olrog's Gull",
+    "es": "Gaviota cangrejera",
+    "es_AR": "Gaviota Cangrejera",
+    "es_BO": "Gaviota Cangrejera",
+    "es_EC": "Gaviota Cangrejera",
+    "es_ES": "Gaviota cangrejera",
+    "es_MX": "Gaviota cangrejera",
+    "es_PY": "Gaviota cangrejera",
+    "es_UY": "Gaviota Cangrejera",
+    "pt_BR": "gaivota-de-rabo-preto",
+    "pt_PT": "Gaivota-de-cauda-preta",
+    "fr": "Goéland d'Olrog",
+    "de": "Olrogmöwe"
+  },
+  "familia": "Laridae",
+  "imagen": "larus-atlanticus.webp",
+  "aprobada": false,
+  "falta": "cambio",
+  "vigencia": "v2026",
+  "carriles": [
+    "Larus atlanticus"
+  ],
+  "cambios": [
+    {
+      "anio": "1958",
+      "tipo": "original",
+      "nombre": "Larus belcheri atlanticus",
+      "carril": "Larus atlanticus",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Claes Olrog",
+      "decision": "1958",
+      "resumen": {
+        "es": "Olrog le pone nombre científico. El ave venía de Mar del Plata, en Argentina.",
+        "en": "Olrog gives it its scientific name. The bird came from Mar del Plata, in Argentina.",
+        "pt": "Olrog lhe dá nome científico. A ave vinha de Mar del Plata, na Argentina."
+      },
+      "detalle": {
+        "es": "Se publicó como *Larus belcheri atlanticus*. El lugar de origen es el que da AviList. Olrog la describió como subespecie de la gaviota del Pacífico, *Larus belcheri*.",
+        "en": "It was published as *Larus belcheri atlanticus*. The place of origin is the one given by AviList. Olrog described it as a subspecies of the Pacific species, *Larus belcheri*.",
+        "pt": "Foi publicado como *Larus belcheri atlanticus*. O lugar de origem é o dado pela AviList. Olrog a descreveu como subespécie da gaivota do Pacífico, *Larus belcheri*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la descripción original.",
+        "en": "We have not opened the original description.",
+        "pt": "Não abrimos a descrição original."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Olrog 1958, Acta Zoológica Lilloana 15: 8",
+          "v": false
+        }
+      ]
+    },
+    {
+      "anio": "1977",
+      "tipo": "split",
+      "nombre": "Larus atlanticus",
+      "carril": "Larus atlanticus",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Pierre Devillers",
+      "decision": "1977",
+      "hermanas": [
+        "Larus belcheri"
+      ],
+      "resumen": {
+        "es": "Devillers la separa de *Larus belcheri* como especie.",
+        "en": "Devillers separates it from *Larus belcheri* as a species.",
+        "pt": "Devillers a separa de *Larus belcheri* como espécie."
+      },
+      "detalle": {
+        "es": "El SACC lo cita y dice que la mayoría de los autores lo siguió. No sabemos cuándo entró en Clements.",
+        "en": "SACC cites him and says that most authors followed him. We do not know when it entered Clements.",
+        "pt": "O SACC o cita e diz que a maioria dos autores o seguiu. Não sabemos quando entrou no Clements."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "El SACC no cuenta el motivo.",
+        "en": "SACC does not give the reason.",
+        "pt": "O SACC não conta o motivo."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Laridae",
+            "en": "SACC, baseline list, part 4, notes on Laridae",
+            "pt": "SACC, lista base, parte 4, notas sobre Laridae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        },
+        {
+          "t": "Devillers 1977, Gerfaut 67: 22-43",
+          "v": false
+        }
+      ]
+    }
+  ]
+}

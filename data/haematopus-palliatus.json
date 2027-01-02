@@ -1,0 +1,139 @@
+{
+  "slug": "haematopus-palliatus",
+  "nombre": "Haematopus palliatus",
+  "comunes": {
+    "en": "American Oystercatcher",
+    "es": "Ostrero pío americano",
+    "es_AR": "Ostrero Pardo",
+    "es_BO": "Ostrero Americano",
+    "es_CL": "Pilpilén común",
+    "es_CR": "Ostrero Americano",
+    "es_CU": "Ostrero",
+    "es_DO": "Caracolero",
+    "es_EC": "Ostrero Americano",
+    "es_ES": "Ostrero pío americano",
+    "es_HN": "Ostrero Americano",
+    "es_MX": "Ostrero Americano",
+    "es_PA": "Ostrero Americano",
+    "es_PE": "Ostrero Americano",
+    "es_PR": "Ostrero",
+    "es_PY": "Ostrero pío americano",
+    "es_UY": "Ostrero Común",
+    "es_VE": "Caracolero",
+    "pt_BR": "piru-piru",
+    "pt_PT": "Piru-piru",
+    "fr": "Huîtrier d'Amérique",
+    "de": "Braunmantel-Austernfischer"
+  },
+  "familia": "Haematopodidae",
+  "imagen": "haematopus-palliatus.webp",
+  "aprobada": true,
+  "revisada": "2027-01-01",
+  "vigencia": "v2026",
+  "carriles": [
+    "Haematopus palliatus"
+  ],
+  "cambios": [
+    {
+      "anio": "1820",
+      "tipo": "original",
+      "nombre": "Haematopus palliatus",
+      "carril": "Haematopus palliatus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Coenraad Jacob Temminck",
+      "decision": "1820",
+      "resumen": {
+        "es": "Temminck le pone nombre científico. El ave venía de Venezuela.",
+        "en": "Temminck gives it its scientific name. The bird came from Venezuela.",
+        "pt": "Temminck lhe dá nome científico. A ave vinha da Venezuela."
+      },
+      "detalle": {
+        "es": "Se publicó como *Haematopus palliatus*. El lugar de origen es el que da AviList. La separa de la especie europea por el dorso pardo ceniciento y por el pico y las patas más largos.",
+        "en": "It was published as *Haematopus palliatus*. The place of origin is the one given by AviList. He separates it from the European species by its ash-brown back and its longer bill and legs.",
+        "pt": "Foi publicado como *Haematopus palliatus*. O lugar de origem é o dado pela AviList. Ele a separa da espécie europeia pelo dorso pardo-acinzentado e pelo bico e pernas mais longos."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Temminck 1820, Manuel d'ornithologie, 2.ª ed., tomo 2, p. 532",
+            "en": "Temminck 1820, Manuel d'ornithologie, 2nd ed., vol. 2, p. 532",
+            "pt": "Temminck 1820, Manuel d'ornithologie, 2.ª ed., tomo 2, p. 532"
+          },
+          "u": "https://archive.org/details/manueldornitholo22temm/page/n103/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1934",
+      "tipo": "lump",
+      "nombre": "Haematopus ostralegus",
+      "carril": "Haematopus palliatus",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "James Lee Peters",
+      "decision": "1934",
+      "hermanas": [
+        "Haematopus ostralegus"
+      ],
+      "resumen": {
+        "es": "Peters la une a *Haematopus ostralegus*, de Europa.",
+        "en": "Peters merges it into *Haematopus ostralegus*, of Europe.",
+        "pt": "Peters a une a *Haematopus ostralegus*, da Europa."
+      },
+      "detalle": {
+        "es": "La trata como subespecie. Stresemann ya lo hacía en 1927. El SACC cita a Wetmore (1965) en contra.",
+        "en": "He treats it as a subspecies. Stresemann already did so in 1927. SACC cites Wetmore (1965) against it.",
+        "pt": "Trata-a como subespécie. Stresemann já o fazia em 1927. O SACC cita Wetmore (1965) contra isso."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "El catálogo no explica la unión.",
+        "en": "The catalogue does not explain the merger.",
+        "pt": "O catálogo não explica a união."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Peters 1934, Check-list of Birds of the World, vol. 2, entrada Haematopus ostralegus palliatus",
+            "en": "Peters 1934, Check-list of Birds of the World, vol. 2, entry Haematopus ostralegus palliatus",
+            "pt": "Peters 1934, Check-list of Birds of the World, vol. 2, verbete Haematopus ostralegus palliatus"
+          },
+          "u": "https://archive.org/details/checklistofbirds21934pete/page/n252/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Haematopus ostralegus palliatus",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Haematopus ostralegus palliatus",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Haematopus ostralegus palliatus"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n33/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Haematopodidae",
+            "en": "SACC, baseline list, part 4, notes on Haematopodidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Haematopodidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

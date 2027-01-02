@@ -201,31 +201,45 @@
    ]
   },
   {
-   "anio": "1889",
+   "anio": "1887",
    "tipo": "genero",
    "nombre": "Columbigallina talpacoti",
    "carril": "Columbigallina",
    "estado": "respaldo",
    "evidencia": "original",
-   "autoridad": "Joel Asaph Allen",
-   "decision": "1889",
+   "autoridad": "Hans von Berlepsch",
+   "decision": "1887",
    "resumen": {
-    "es": "Allen usa otro nombre para el género: *Columbigallina*.",
-    "en": "Allen uses another name for the genus: *Columbigallina*.",
-    "pt": "Allen usa outro nome para o gênero: *Columbigallina*."
+    "es": "Berlepsch usa otro nombre para el género: *Columbigallina*.",
+    "en": "Berlepsch uses another name for the genus: *Columbigallina*.",
+    "pt": "Berlepsch usa outro nome para o gênero: *Columbigallina*."
    },
    "detalle": {
-    "es": "Es el uso más antiguo que registran Hellmayr y Conover, con aves del río Beni, en Bolivia. Boie había creado *Columbigallina* en 1826, un año antes que *Chamaepelia*. Peters lo usó en su lista mundial de 1937.",
-    "en": "It is the earliest use recorded by Hellmayr and Conover, from birds from the Beni River, in Bolivia. Boie had created *Columbigallina* in 1826, a year before *Chamaepelia*. Peters used it in his 1937 world list.",
-    "pt": "É o uso mais antigo registrado por Hellmayr e Conover, com aves do rio Beni, na Bolívia. Boie havia criado *Columbigallina* em 1826, um ano antes de *Chamaepelia*. Peters o usou em sua lista mundial de 1937."
+    "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Salvadori (1893). Hellmayr y Conover empiezan por el de Allen, de 1889, con aves del río Beni, en Bolivia. Boie había creado *Columbigallina* en 1826, un año antes que *Chamaepelia*. Peters lo usó en su lista mundial de 1937.",
+    "en": "It is the earliest use of this name we have found. It is listed by Salvadori (1893). Hellmayr and Conover start with that of Allen, from 1889, with birds from the Beni River, in Bolivia. Boie had created *Columbigallina* in 1826, a year before *Chamaepelia*. Peters used it in his 1937 world list.",
+    "pt": "É o uso mais antigo deste nome que encontramos. Salvadori (1893) registra este uso. Hellmayr e Conover começam pelo de Allen, de 1889, com aves do rio Beni, na Bolívia. Boie havia criado *Columbigallina* em 1826, um ano antes de *Chamaepelia*. Peters o usou em sua lista mundial de 1937."
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "Allen 1889 usa ese nombre sin explicar el cambio.",
-    "en": "Allen 1889 uses that name without explaining the change.",
-    "pt": "Allen 1889 usa esse nome sem explicar a mudança."
+    "es": "Berlepsch usa ese nombre en una lista de aves de Paraguay, sin explicar el cambio.",
+    "en": "Berlepsch uses that name in a list of birds from Paraguay, without explaining the change.",
+    "pt": "Berlepsch usa esse nome em uma lista de aves do Paraguai, sem explicar a mudança."
    },
    "docs": [
+    {
+     "t": "Berlepsch 1887, Journal für Ornithologie 35, p. 124",
+     "u": "https://archive.org/details/journalfrornit351887deut/page/n135/mode/1up",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, entrada de la especie",
+      "en": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, entry for the species",
+      "pt": "Salvadori 1893, Catalogue of the Birds in the British Museum, vol. 21, verbete da espécie"
+     },
+     "u": "https://archive.org/details/catalogueofbirds21brit",
+     "v": true
+    },
     {
      "t": {
       "es": "Hellmayr y Conover 1942, Catalogue of Birds of the Americas, parte I, n.º 1, p. 513, 537",

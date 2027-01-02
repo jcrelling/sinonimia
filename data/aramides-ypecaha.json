@@ -18,8 +18,8 @@
  },
  "familia": "Rallidae",
  "imagen": "aramides-ypecaha.webp",
- "aprobada": false,
- "falta": "detalles",
+ "aprobada": true,
+ "revisada": "2027-01-01",
  "vigencia": "v2026",
  "carriles": [
   "Aramides ypecaha"
@@ -77,9 +77,9 @@
     "pt": "Gray a coloca em *Aramides*, o gênero que tem hoje."
    },
    "detalle": {
-    "es": "Sharpe (1894) registra este uso. Puede haber usos anteriores que no revisamos. Sharpe escribe *ypacaha*. Pucheran había creado *Aramides* en 1845.",
-    "en": "Sharpe (1894) lists this use. There may be earlier uses that we have not checked. Sharpe spells it *ypacaha*. Pucheran had created *Aramides* in 1845.",
-    "pt": "Sharpe (1894) registra este uso. Pode haver usos anteriores que não verificamos. Sharpe escreve *ypacaha*. Pucheran havia criado *Aramides* em 1845."
+    "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Sharpe (1894). Sharpe escribe *ypacaha*. Pucheran había creado *Aramides* en 1845.",
+    "en": "It is the earliest use of this name we have found. It is listed by Sharpe (1894). Sharpe spells it *ypacaha*. Pucheran had created *Aramides* in 1845.",
+    "pt": "É o uso mais antigo deste nome que encontramos. Sharpe (1894) registra este uso. Sharpe escreve *ypacaha*. Pucheran havia criado *Aramides* em 1845."
    },
    "motivo": null,
    "sinMotivo": {

@@ -1,0 +1,217 @@
+{
+  "slug": "anarhynchus-alticola",
+  "nombre": "Anarhynchus alticola",
+  "comunes": {
+    "en": "Puna Plover",
+    "es": "Chorlitejo andino",
+    "es_AR": "Chorlito Puneño",
+    "es_BO": "Chorlo Puneño",
+    "es_CL": "Chorlo de la puna",
+    "es_EC": "Chorlo de la Puna",
+    "es_ES": "Chorlitejo andino",
+    "es_MX": "Chorlitejo andino",
+    "es_PE": "Chorlo de la Puna",
+    "es_PY": "Chorlitejo andino",
+    "es_UY": "Chorlito Puneño",
+    "fr": "Pluvier de la puna",
+    "de": "Punaregenpfeifer"
+  },
+  "familia": "Charadriidae",
+  "imagen": "anarhynchus-alticola.webp",
+  "aprobada": true,
+  "revisada": "2027-01-01",
+  "vigencia": "v2026",
+  "carriles": [
+    "Anarhynchus alticola"
+  ],
+  "cambios": [
+    {
+      "anio": "1902",
+      "tipo": "original",
+      "nombre": "Aegialitis alticola",
+      "carril": "Anarhynchus alticola",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Hans von Berlepsch & Jan Sztolcman",
+      "decision": "1902",
+      "resumen": {
+        "es": "Berlepsch y Sztolcman le ponen nombre científico. El ave venía de Ingapirca, en Junín, Perú.",
+        "en": "Berlepsch and Sztolcman give it its scientific name. The bird came from Ingapirca, in Junín, Peru.",
+        "pt": "Berlepsch e Sztolcman lhe dão nome científico. A ave vinha de Ingapirca, em Junín, Peru."
+      },
+      "detalle": {
+        "es": "Se publicó como *Aegialitis alticola*. El lugar de origen es el que da AviList. La comparan con *falklandicus*: es más chica y de pico más fino y más corto.",
+        "en": "It was published as *Aegialitis alticola*. The place of origin is the one given by AviList. They compare it with *falklandicus*: it is smaller, with a finer and shorter bill.",
+        "pt": "Foi publicado como *Aegialitis alticola*. O lugar de origem é o dado pela AviList. Comparam-na com *falklandicus*: é menor e de bico mais fino e mais curto."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Berlepsch & Stolzmann 1902, Proceedings of the Zoological Society of London 1902 (2), p. 51",
+          "u": "https://archive.org/details/in.ernet.dli.2015.26726/page/n491/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1932",
+      "tipo": "genero",
+      "nombre": "Charadrius alticola",
+      "carril": "Anarhynchus alticola",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Charles Hellmayr",
+      "decision": "1932",
+      "resumen": {
+        "es": "Hellmayr la pone en *Charadrius*.",
+        "en": "Hellmayr places it in *Charadrius*.",
+        "pt": "Hellmayr a coloca em *Charadrius*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registran Hellmayr y Conover (1948).",
+        "en": "It is the earliest use of this name we have found. Hellmayr and Conover (1948) list it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "En esa página no explica el cambio.",
+        "en": "He does not explain the change on that page.",
+        "pt": "Nessa página não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": "Hellmayr 1932, The Birds of Chile, p. 372",
+          "u": "https://archive.org/details/birdsofchile191hell/page/n379/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Charadrius alticola",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Charadrius alticola",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Charadrius alticola"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n77/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1958",
+      "tipo": "lump",
+      "nombre": "Charadrius falklandicus",
+      "carril": "Anarhynchus alticola",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Walter Bock",
+      "decision": "1958",
+      "hermanas": [
+        "Charadrius falklandicus"
+      ],
+      "hermanasHoy": {
+        "Charadrius falklandicus": "Anarhynchus falklandicus"
+      },
+      "resumen": {
+        "es": "Bock la une al chorlito doble collar, *Charadrius falklandicus*.",
+        "en": "Bock merges it into the Two-banded Plover, *Charadrius falklandicus*.",
+        "pt": "Bock a une à batuíra-de-coleira-dupla, *Charadrius falklandicus*."
+      },
+      "detalle": {
+        "es": "La trata como subespecie. Según el SACC, hay pocos argumentos publicados para unirlas o para separarlas. AviList las separa.",
+        "en": "He treats it as a subspecies. According to SACC, few arguments have been published for either merging or separating them. AviList separates them.",
+        "pt": "Trata-a como subespécie. Segundo o SACC, há poucos argumentos publicados para uni-las ou separá-las. A AviList as separa."
+      },
+      "motivo": {
+        "es": "Para Bock, las diferencias son menores frente a lo mucho que se parecen, y las dos no conviven.",
+        "en": "For Bock, the differences are slight compared with how similar they are, and the two do not overlap in range.",
+        "pt": "Para Bock, as diferenças são pequenas diante do quanto se parecem, e as duas não convivem."
+      },
+      "docs": [
+        {
+          "t": "Bock 1958, Bulletin of the Museum of Comparative Zoology 118, p. 73",
+          "u": "https://archive.org/details/biostor-858/page/n48/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Charadriidae",
+            "en": "SACC, baseline list, part 4, notes on Charadriidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Charadriidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        },
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "2023",
+      "tipo": "genero",
+      "nombre": "Anarhynchus alticola",
+      "carril": "Anarhynchus alticola",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "WGAC & Clements Checklist",
+      "decision": "2023",
+      "entrada": {
+        "es": "eBird/Clements v2023, octubre de 2023",
+        "en": "eBird/Clements v2023, October 2023",
+        "pt": "eBird/Clements v2023, outubro de 2023"
+      },
+      "resumen": {
+        "es": "El género *Charadrius* se divide y esta especie pasa a *Anarhynchus*, el género que tiene hoy.",
+        "en": "The genus *Charadrius* is divided and this species moves to *Anarhynchus*, the genus it has today.",
+        "pt": "O gênero *Charadrius* é dividido e esta espécie passa a *Anarhynchus*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "El SACC también aprobó el cambio. Otra propuesta, la de usar *Ochthodromus*, no se aprobó.",
+        "en": "SACC also approved the change. Another proposal, to use *Ochthodromus*, was not approved.",
+        "pt": "O SACC também aprovou a mudança. Outra proposta, a de usar *Ochthodromus*, não foi aprovada."
+      },
+      "motivo": {
+        "es": "El ADN mostró que *Charadrius* reunía ramas que no son parientes directas entre sí. *Anarhynchus* es el nombre más antiguo para esta rama.",
+        "en": "DNA showed that *Charadrius* brought together branches that are not directly related to each other. *Anarhynchus* is the oldest name for this branch.",
+        "pt": "O DNA mostrou que *Charadrius* reunia ramos que não são parentes diretos entre si. *Anarhynchus* é o nome mais antigo para este ramo."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Clements, correcciones de octubre de 2023",
+            "en": "Clements, corrections of October 2023",
+            "pt": "Clements, correções de outubro de 2023"
+          },
+          "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/october-2023/updates-and-corrections/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Charadriidae",
+            "en": "SACC, baseline list, part 4, notes on Charadriidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Charadriidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        },
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

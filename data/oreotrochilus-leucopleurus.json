@@ -17,8 +17,8 @@
  },
  "familia": "Trochilidae",
  "imagen": "oreotrochilus-leucopleurus.webp",
- "aprobada": false,
- "falta": "detalles",
+ "aprobada": true,
+ "revisada": "2027-01-01",
  "vigencia": "v2026",
  "carriles": [
   "Oreotrochilus leucopleurus"

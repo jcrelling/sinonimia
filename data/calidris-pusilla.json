@@ -1,0 +1,206 @@
+{
+  "slug": "calidris-pusilla",
+  "nombre": "Calidris pusilla",
+  "comunes": {
+    "en": "Semipalmated Sandpiper",
+    "es": "Correlimos semipalmeado",
+    "es_AR": "Playerito Enano",
+    "es_BO": "Playerito Semipalmado",
+    "es_CL": "Playero semipalmado",
+    "es_CR": "Correlimos Semipalmado",
+    "es_CU": "Zarapico Semipalmeado",
+    "es_DO": "Playerito Semipalmado",
+    "es_EC": "Playero Semipalmeado",
+    "es_ES": "Correlimos semipalmeado",
+    "es_HN": "Playerito Semipalmado",
+    "es_MX": "Playero Semipalmeado",
+    "es_PA": "Playero Semipalmeado",
+    "es_PE": "Playerito Semipalmado",
+    "es_PR": "Playero Gracioso",
+    "es_PY": "Playerito escudado",
+    "es_UY": "Playerito Enano",
+    "es_VE": "Playerito Semipalmeado",
+    "pt_BR": "maçarico-rasteirinho",
+    "pt_PT": "Pilrito-rasteirinho",
+    "fr": "Bécasseau semipalmé",
+    "de": "Sandstrandläufer",
+    "it": "Gambecchio semipalmato"
+  },
+  "familia": "Scolopacidae",
+  "imagen": "calidris-pusilla.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Calidris pusilla"
+  ],
+  "cambios": [
+    {
+      "anio": "1766",
+      "tipo": "original",
+      "nombre": "Tringa pusilla",
+      "carril": "Calidris pusilla",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": {
+        "es": "Carl von Linné (Linneo)",
+        "en": "Carl Linnaeus",
+        "pt": "Carl von Linné (Lineu)"
+      },
+      "decision": "1766",
+      "resumen": {
+        "es": "Linneo le pone nombre científico. El ave venía de La Española.",
+        "en": "Linnaeus gives it its scientific name. The bird came from Hispaniola.",
+        "pt": "Lineu lhe dá nome científico. A ave vinha da Hispaniola."
+      },
+      "detalle": {
+        "es": "Se publicó como *Tringa pusilla*. El lugar de origen es el que da AviList. Linneo se basó en un ave de Brisson. *Pusilla* quiere decir muy chica en latín. Brisson la llamaba «pequeña alondra de mar».",
+        "en": "It was published as *Tringa pusilla*. The place of origin is the one given by AviList. Linnaeus based it on a bird of Brisson's. *Pusilla* means very small in Latin. Brisson called it the \"little sea lark\".",
+        "pt": "Foi publicado como *Tringa pusilla*. O lugar de origem é o dado pela AviList. Lineu se baseou em uma ave de Brisson. *Pusilla* quer dizer muito pequena em latim. Brisson a chamava de «pequena cotovia-do-mar»."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Linnaeus 1766, Systema Naturae, 12.ª ed., p. 252",
+            "en": "Linnaeus 1766, Systema Naturae, 12th ed., p. 252",
+            "pt": "Linnaeus 1766, Systema Naturae, 12.ª ed., p. 252"
+          },
+          "u": "https://archive.org/details/systemanaturaepe01linn/page/n255/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1860",
+      "tipo": "genero",
+      "nombre": "Ereunetes pusillus",
+      "carril": "Calidris pusilla",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "John Cassin",
+      "decision": "1860",
+      "resumen": {
+        "es": "Cassin la pone en *Ereunetes*.",
+        "en": "Cassin places it in *Ereunetes*.",
+        "pt": "Cassin a coloca em *Ereunetes*."
+      },
+      "detalle": {
+        "es": "Lo registra Coues (1861), que lo sigue.",
+        "en": "Coues (1861) lists this and follows him.",
+        "pt": "Coues (1861) registra isso e o segue."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": "Coues 1861, Proceedings of the Academy of Natural Sciences of Philadelphia 13, p. 177",
+          "u": "https://archive.org/details/proceedingsofaca13acad/page/n188/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1933",
+      "tipo": "genero",
+      "nombre": "Erolia pusilla",
+      "carril": "Calidris pusilla",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Claud Ticehurst",
+      "decision": "1933",
+      "resumen": {
+        "es": "Ticehurst la pone en *Erolia*.",
+        "en": "Ticehurst places it in *Erolia*.",
+        "pt": "Ticehurst a coloca em *Erolia*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registran Hellmayr y Conover (1948).",
+        "en": "It is the earliest use of this name we have found. Hellmayr and Conover (1948) list it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Erolia pusilla",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Erolia pusilla",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Erolia pusilla"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n188/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1965",
+      "tipo": "genero",
+      "nombre": "Calidris pusilla",
+      "carril": "Calidris pusilla",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Charles Vaurie",
+      "decision": "1965",
+      "resumen": {
+        "es": "*Ereunetes* se une a *Calidris*, el género que tiene hoy.",
+        "en": "*Ereunetes* is merged into *Calidris*, the genus it has today.",
+        "pt": "*Ereunetes* se une a *Calidris*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "El SACC cita a Vaurie (1965) y a Jehl (1968) como base de la unión. La AOU ya la tenía en *Calidris* en su lista de 1983. No sabemos cuándo entró en Clements.",
+        "en": "SACC cites Vaurie (1965) and Jehl (1968) as the basis for the merger. AOU already had it in *Calidris* in its 1983 list. We do not know when it entered Clements.",
+        "pt": "O SACC cita Vaurie (1965) e Jehl (1968) como base da união. A AOU já a tinha em *Calidris* em sua lista de 1983. Não sabemos quando entrou no Clements."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos el libro de Vaurie.",
+        "en": "We have not opened Vaurie's book.",
+        "pt": "Não abrimos o livro de Vaurie."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Scolopacidae",
+            "en": "SACC, baseline list, part 4, notes on Scolopacidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Scolopacidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 193",
+            "en": "AOU 1983, Check-list of North American Birds, 6th ed., p. 193",
+            "pt": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 193"
+          },
+          "u": "https://archive.org/details/checklistofnorth1983amer/page/n226/mode/1up",
+          "v": true
+        },
+        {
+          "t": "Vaurie 1965, The Birds of the Palearctic Fauna: Non-Passeriformes",
+          "v": false
+        }
+      ]
+    }
+  ]
+}

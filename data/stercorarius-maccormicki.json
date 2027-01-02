@@ -1,0 +1,308 @@
+{
+  "slug": "stercorarius-maccormicki",
+  "nombre": "Stercorarius maccormicki",
+  "comunes": {
+    "en": "South Polar Skua",
+    "es": "Págalo polar",
+    "es_AR": "Escúa Polar",
+    "es_BO": "Salteador del Polo Sur",
+    "es_CL": "Salteador polar",
+    "es_CR": "Salteador Polar",
+    "es_CU": "Skua del Polo Sur",
+    "es_EC": "Salteador del Polo Sur",
+    "es_ES": "Págalo polar",
+    "es_MX": "Págalo Sureño",
+    "es_PA": "Salteador Polar",
+    "es_PE": "Salteador del Polo Sur",
+    "es_PR": "Págalo Polar",
+    "es_PY": "Págalo polar",
+    "es_UY": "Escúa Polar",
+    "es_VE": "Salteador Aliblanco",
+    "pt_BR": "mandrião-do-sul",
+    "pt_PT": "Alcaide-do-antárctico",
+    "fr": "Labbe de McCormick",
+    "de": "Südpolarskua"
+  },
+  "familia": "Stercorariidae",
+  "imagen": "stercorarius-maccormicki.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Stercorarius maccormicki"
+  ],
+  "cambios": [
+    {
+      "anio": "1893",
+      "tipo": "original",
+      "nombre": "Stercorarius maccormicki",
+      "carril": "Stercorarius maccormicki",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Howard Saunders",
+      "decision": "1893",
+      "resumen": {
+        "es": "Saunders le pone nombre científico. El ave venía de la isla Possession, en la Antártida.",
+        "en": "Saunders gives it its scientific name. The bird came from Possession Island, in Antarctica.",
+        "pt": "Saunders lhe dá nome científico. A ave vinha da ilha Possession, na Antártida."
+      },
+      "detalle": {
+        "es": "Se publicó como *Stercorarius maccormicki*. El lugar de origen es el que da AviList. McCormick consiguió los ejemplares en la expedición antártica de 1841.",
+        "en": "It was published as *Stercorarius maccormicki*. The place of origin is the one given by AviList. McCormick obtained the specimens on the Antarctic expedition of 1841.",
+        "pt": "Foi publicado como *Stercorarius maccormicki*. O lugar de origem é o dado pela AviList. McCormick conseguiu os exemplares na expedição antártica de 1841."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Saunders 1893, Bulletin of the British Ornithologists' Club 3, p. xii",
+          "u": "https://archive.org/details/bulletinofbritis19189299b/page/n109/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1896",
+      "tipo": "genero",
+      "nombre": "Megalestris maccormicki",
+      "carril": "Stercorarius maccormicki",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Howard Saunders",
+      "decision": "1896",
+      "resumen": {
+        "es": "Saunders la pone en *Megalestris*.",
+        "en": "Saunders places it in *Megalestris*.",
+        "pt": "Saunders a coloca em *Megalestris*."
+      },
+      "detalle": {
+        "es": "En su catálogo figura como *Megalestris maccormicki*.",
+        "en": "In his catalogue it appears as *Megalestris maccormicki*.",
+        "pt": "Em seu catálogo figura como *Megalestris maccormicki*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "El catálogo no explica el cambio.",
+        "en": "The catalogue does not explain the change.",
+        "pt": "O catálogo não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Saunders 1896, Catalogue of the Birds in the British Museum, vol. 25, entrada Megalestris maccormicki",
+            "en": "Saunders 1896, Catalogue of the Birds in the British Museum, vol. 25, entry Megalestris maccormicki",
+            "pt": "Saunders 1896, Catalogue of the Birds in the British Museum, vol. 25, verbete Megalestris maccormicki"
+          },
+          "u": "https://archive.org/details/catalogueofbirds25brit/page/n340/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1913",
+      "tipo": "genero",
+      "nombre": "Catharacta maccormicki",
+      "carril": "Stercorarius maccormicki",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Gregory Mathews",
+      "decision": "1913",
+      "resumen": {
+        "es": "Mathews la pone en *Catharacta*.",
+        "en": "Mathews places it in *Catharacta*.",
+        "pt": "Mathews a coloca em *Catharacta*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registran Hellmayr y Conover (1948).",
+        "en": "It is the earliest use of this name we have found. Hellmayr and Conover (1948) list it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Catharacta maccormicki wilsoni",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Catharacta maccormicki wilsoni",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Catharacta maccormicki wilsoni"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n259/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1934",
+      "tipo": "lump",
+      "nombre": "Catharacta skua",
+      "carril": "Stercorarius maccormicki",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "James Lee Peters",
+      "decision": "1934",
+      "hermanas": [
+        "Catharacta skua"
+      ],
+      "resumen": {
+        "es": "Peters la une a *Catharacta skua*, del Atlántico Norte.",
+        "en": "Peters merges it into *Catharacta skua*, of the North Atlantic.",
+        "pt": "Peters a une a *Catharacta skua*, do Atlântico Norte."
+      },
+      "detalle": {
+        "es": "La trata como subespecie: *Catharacta skua maccormicki*. Hellmayr y Conover hicieron lo mismo en 1948.",
+        "en": "He treats it as a subspecies: *Catharacta skua maccormicki*. Hellmayr and Conover did the same in 1948.",
+        "pt": "Trata-a como subespécie: *Catharacta skua maccormicki*. Hellmayr e Conover fizeram o mesmo em 1948."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "El catálogo no explica la unión.",
+        "en": "The catalogue does not explain the merger.",
+        "pt": "O catálogo não explica a união."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Peters 1934, Check-list of Birds of the World, vol. 2, entrada Catharacta skua maccormicki",
+            "en": "Peters 1934, Check-list of Birds of the World, vol. 2, entry Catharacta skua maccormicki",
+            "pt": "Peters 1934, Check-list of Birds of the World, vol. 2, verbete Catharacta skua maccormicki"
+          },
+          "u": "https://archive.org/details/checklistofbirds21934pete/page/n331/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Stercorariidae",
+            "en": "SACC, baseline list, part 4, notes on Stercorariidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Stercorariidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1983",
+      "tipo": "split",
+      "nombre": "Catharacta maccormicki",
+      "carril": "Stercorarius maccormicki",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "American Ornithologists' Union",
+      "decision": "1983",
+      "hermanas": [
+        "Catharacta skua"
+      ],
+      "resumen": {
+        "es": "La AOU la trata como especie, separada de *Catharacta skua*.",
+        "en": "AOU treats it as a species, separate from *Catharacta skua*.",
+        "pt": "A AOU a trata como espécie, separada de *Catharacta skua*."
+      },
+      "detalle": {
+        "es": "Es la lista más antigua que encontramos que vuelve a hacerlo. El SACC cita a Devillers (1978), Parmelee (1988) y Furness (1996) como base para separar tres de las escúas o las cuatro. Mota et al. (2023) hallaron mucho intercambio de genes entre esta especie y *Stercorarius antarcticus*, y propusieron unirlas. El SACC espera una propuesta. No sabemos cuándo entró en Clements.",
+        "en": "It is the earliest list we have found that does so again. SACC cites Devillers (1978), Parmelee (1988) and Furness (1996) as the basis for separating three of the skuas or all four. Mota et al. (2023) found much gene flow between this species and *Stercorarius antarcticus*, and proposed merging them. SACC is awaiting a proposal. We do not know when it entered Clements.",
+        "pt": "É a lista mais antiga que encontramos que volta a fazê-lo. O SACC cita Devillers (1978), Parmelee (1988) e Furness (1996) como base para separar três das escuas ou as quatro. Mota et al. (2023) encontraram muito fluxo gênico entre esta espécie e *Stercorarius antarcticus*, e propuseram uni-las. O SACC aguarda uma proposta. Não sabemos quando entrou no Clements."
+      },
+      "motivo": {
+        "es": "Según la AOU, cría junto a *lonnbergi*, de las islas del sur, sin cruzarse con ella.",
+        "en": "According to AOU, it breeds alongside *lonnbergi*, of the southern islands, without hybridizing.",
+        "pt": "Segundo a AOU, reproduz-se junto de *lonnbergi*, das ilhas do sul, sem se cruzar com ela."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 212",
+            "en": "AOU 1983, Check-list of North American Birds, 6th ed., p. 212",
+            "pt": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 212"
+          },
+          "u": "https://archive.org/details/checklistofnorth1983amer/page/n245/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Stercorariidae",
+            "en": "SACC, baseline list, part 4, notes on Stercorariidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Stercorariidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "2000",
+      "tipo": "genero",
+      "nombre": "Stercorarius maccormicki",
+      "carril": "Stercorarius maccormicki",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": {
+        "es": "NACC (comité norteamericano)",
+        "en": "NACC (North American committee)",
+        "pt": "NACC (comitê norte-americano)"
+      },
+      "decision": "2000",
+      "resumen": {
+        "es": "El comité norteamericano une *Catharacta* con *Stercorarius*, el género que tiene hoy.",
+        "en": "The North American committee merges *Catharacta* into *Stercorarius*, the genus it has today.",
+        "pt": "O comitê norte-americano une *Catharacta* a *Stercorarius*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Es el 42.º suplemento de su lista. Moynihan ya los había unido en 1959. En el SACC, la propuesta 831, para volver a dos géneros, no se aprobó. No sabemos cuándo entró en Clements.",
+        "en": "It is the 42nd supplement to its list. Moynihan had already merged them in 1959. In SACC, proposal 831, to return to two genera, was not approved. We do not know when it entered Clements.",
+        "pt": "É o 42.º suplemento de sua lista. Moynihan já os havia unido em 1959. No SACC, a proposta 831, para voltar a dois gêneros, não foi aprovada. Não sabemos quando entrou no Clements."
+      },
+      "motivo": {
+        "es": "Varios estudios de ADN mostraron que el parentesco entre escúas y salteadores se expresa mejor con un solo género.",
+        "en": "Several DNA studies showed that the relationships between skuas and jaegers are best expressed with a single genus.",
+        "pt": "Vários estudos de DNA mostraram que o parentesco entre escuas e mandriões se expressa melhor com um só gênero."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "AOU 2000, NACC, 42.º suplemento",
+            "en": "AOU 2000, NACC, supplement 42",
+            "pt": "AOU 2000, NACC, 42.º suplemento"
+          },
+          "u": "https://americanornithology.org/wp-content/uploads/2022/08/NACC_Supplements_2000_2022.pdf",
+          "v": true
+        },
+        {
+          "t": "Moynihan 1959, American Museum Novitates 1928, p. 39",
+          "u": "https://archive.org/details/revisionfamilyl1928moyn/page/n38/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Stercorariidae",
+            "en": "SACC, baseline list, part 4, notes on Stercorariidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Stercorariidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista de propuestas con su resultado",
+            "en": "SACC, list of proposals with their outcome",
+            "pt": "SACC, lista de propostas com seu resultado"
+          },
+          "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

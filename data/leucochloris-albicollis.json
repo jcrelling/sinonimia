@@ -20,8 +20,8 @@
  },
  "familia": "Trochilidae",
  "imagen": "leucochloris-albicollis.webp",
- "aprobada": false,
- "falta": "detalles",
+ "aprobada": true,
+ "revisada": "2027-01-01",
  "vigencia": "v2026",
  "carriles": [
   "Leucochloris albicollis"
@@ -66,6 +66,43 @@
    ]
   },
   {
+   "anio": "1831",
+   "tipo": "genero",
+   "nombre": "Basilinna albicollis",
+   "carril": "Leucochloris albicollis",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Friedrich Boie",
+   "decision": "1831",
+   "resumen": {
+    "es": "Boie la pone en *Basilinna*.",
+    "en": "Boie places it in *Basilinna*.",
+    "pt": "Boie a coloca em *Basilinna*."
+   },
+   "detalle": {
+    "es": "En la página figura como *Troch. albicollis*, dentro de *Basilinna*. No fue el género que quedó.",
+    "en": "On the page it appears as *Troch. albicollis*, within *Basilinna*. It was not the genus that remained.",
+    "pt": "Na página figura como *Troch. albicollis*, dentro de *Basilinna*. Não foi o gênero que ficou."
+   },
+   "motivo": {
+    "es": "Boie reúne en el género a picaflores de dorso verde y vientre blanco, con el pico recto y la mandíbula inferior de color.",
+    "en": "Boie groups in the genus hummingbirds with a green back and white underparts, a straight bill and a coloured lower mandible.",
+    "pt": "Boie reúne no gênero beija-flores de dorso verde e ventre branco, com o bico reto e a mandíbula inferior colorida."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Boie 1831, Isis von Oken, columna 546",
+      "en": "Boie 1831, Isis von Oken, column 546",
+      "pt": "Boie 1831, Isis von Oken, coluna 546"
+     },
+     "u": "https://archive.org/details/isisvonoken1831oken/page/n298/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
    "anio": "1854",
    "tipo": "genero",
    "nombre": "Leucochloris albicollis",
@@ -80,9 +117,9 @@
     "pt": "Reichenbach a coloca em *Leucochloris*, o gênero que tem hoje."
    },
    "detalle": {
-    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos. Reichenbach creó *Leucochloris* ese año para esta especie.",
-    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked. Reichenbach created *Leucochloris* that year for this species.",
-    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos. Reichenbach criou *Leucochloris* nesse ano para esta espécie."
+    "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Salvin (1892). Reichenbach creó *Leucochloris* ese año para esta especie.",
+    "en": "It is the earliest use of this name we have found. It is listed by Salvin (1892). Reichenbach created *Leucochloris* that year for this species.",
+    "pt": "É o uso mais antigo deste nome que encontramos. Salvin (1892) registra este uso. Reichenbach criou *Leucochloris* nesse ano para esta espécie."
    },
    "motivo": null,
    "sinMotivo": {

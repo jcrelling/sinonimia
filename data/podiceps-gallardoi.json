@@ -1,0 +1,65 @@
+{
+  "slug": "podiceps-gallardoi",
+  "nombre": "Podiceps gallardoi",
+  "comunes": {
+    "en": "Hooded Grebe",
+    "es": "Zampullín tobiano",
+    "es_AR": "Macá Tobiano",
+    "es_BO": "Macá Tobiano",
+    "es_CL": "Pimpollo tobiano",
+    "es_EC": "Pimpollo tobiano",
+    "es_ES": "Zampullín tobiano",
+    "es_MX": "Zampullín tobiano",
+    "es_PY": "Zampullín tobiano",
+    "es_UY": "Macá Tobiano",
+    "fr": "Grèbe mitré",
+    "de": "Goldscheiteltaucher"
+  },
+  "familia": "Podicipedidae",
+  "imagen": "podiceps-gallardoi.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Podiceps gallardoi"
+  ],
+  "cambios": [
+    {
+      "anio": "1974",
+      "tipo": "original",
+      "nombre": "Podiceps gallardoi",
+      "carril": "Podiceps gallardoi",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Mauricio Rumboll",
+      "decision": "1974",
+      "resumen": {
+        "es": "Rumboll le pone nombre científico. El ave venía de la laguna Las Escarchadas, en Santa Cruz, Argentina.",
+        "en": "Rumboll gives it its scientific name. The bird came from Las Escarchadas lake, in Santa Cruz, Argentina.",
+        "pt": "Rumboll lhe dá nome científico. A ave vinha da lagoa Las Escarchadas, em Santa Cruz, Argentina."
+      },
+      "detalle": {
+        "es": "Se publicó como *Podiceps gallardoi*. El lugar de origen es el que da AviList.",
+        "en": "It was published as *Podiceps gallardoi*. The place of origin is the one given by AviList.",
+        "pt": "Foi publicado como *Podiceps gallardoi*. O lugar de origem é o dado pela AviList."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la descripción original.",
+        "en": "We have not opened the original description.",
+        "pt": "Não abrimos a descrição original."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Rumboll 1974, Comunicaciones del Museo Argentino de Ciencias Naturales, Zoología 4: 33",
+          "v": false
+        }
+      ]
+    }
+  ]
+}

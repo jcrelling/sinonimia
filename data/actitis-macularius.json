@@ -1,0 +1,260 @@
+{
+  "slug": "actitis-macularius",
+  "nombre": "Actitis macularius",
+  "comunes": {
+    "en": "Spotted Sandpiper",
+    "es": "Andarríos maculado",
+    "es_AR": "Playerito Manchado",
+    "es_BO": "Playero Coleador",
+    "es_CL": "Playero manchado",
+    "es_CR": "Andarríos Maculado",
+    "es_CU": "Zarapico Manchado",
+    "es_DO": "Playerito Manchado",
+    "es_EC": "Andarríos Coleador",
+    "es_ES": "Andarríos maculado",
+    "es_HN": "Playero Manchado",
+    "es_MX": "Playero Alzacolita",
+    "es_PA": "Playero Coleador",
+    "es_PE": "Playero Coleador",
+    "es_PR": "Playero Coleador",
+    "es_PY": "Playerito manchado",
+    "es_UY": "Playerito Manchado",
+    "es_VE": "Playero Coleador",
+    "pt_BR": "maçarico-pintado",
+    "pt_PT": "Maçarico-pintado",
+    "fr": "Chevalier grivelé",
+    "de": "Drosseluferläufer",
+    "it": "Piro piro macchiato"
+  },
+  "familia": "Scolopacidae",
+  "imagen": "actitis-macularius.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Actitis macularius"
+  ],
+  "cambios": [
+    {
+      "anio": "1766",
+      "tipo": "original",
+      "nombre": "Tringa macularia",
+      "carril": "Actitis macularius",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": {
+        "es": "Carl von Linné (Linneo)",
+        "en": "Carl Linnaeus",
+        "pt": "Carl von Linné (Lineu)"
+      },
+      "decision": "1766",
+      "resumen": {
+        "es": "Linneo le pone nombre científico. El ave venía de Pensilvania, en Estados Unidos.",
+        "en": "Linnaeus gives it its scientific name. The bird came from Pennsylvania, in the United States.",
+        "pt": "Lineu lhe dá nome científico. A ave vinha da Pensilvânia, nos Estados Unidos."
+      },
+      "detalle": {
+        "es": "Se publicó como *Tringa macularia*. El lugar de origen es el que da AviList. Linneo la describe manchada por todo el cuerpo.",
+        "en": "It was published as *Tringa macularia*. The place of origin is the one given by AviList. Linnaeus describes it as spotted all over the body.",
+        "pt": "Foi publicado como *Tringa macularia*. O lugar de origem é o dado pela AviList. Lineu a descreve manchada por todo o corpo."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Linnaeus 1766, Systema Naturae, 12.ª ed., p. 249",
+            "en": "Linnaeus 1766, Systema Naturae, 12th ed., p. 249",
+            "pt": "Linnaeus 1766, Systema Naturae, 12.ª ed., p. 249"
+          },
+          "u": "https://archive.org/details/systemanaturaepe01linn/page/n252/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1815",
+      "tipo": "genero",
+      "nombre": "Totanus macularius",
+      "carril": "Actitis macularius",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Coenraad Jacob Temminck",
+      "decision": "1815",
+      "resumen": {
+        "es": "Temminck la pone en *Totanus*.",
+        "en": "Temminck places it in *Totanus*.",
+        "pt": "Temminck a coloca em *Totanus*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Ridgway (1919).",
+        "en": "It is the earliest use of this name we have found. Ridgway (1919) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Ridgway (1919) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "En esa página no explica el cambio.",
+        "en": "He does not explain the change on that page.",
+        "pt": "Nessa página não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": "Temminck 1815, Manuel d'ornithologie, p. 422",
+          "u": "https://archive.org/details/manueldornithol00natugoog/page/n466/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Totanus macularius",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Totanus macularius",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Totanus macularius"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n397/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1826",
+      "tipo": "genero",
+      "nombre": "Actitis macularia",
+      "carril": "Actitis macularius",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Friedrich Boie",
+      "decision": "1826",
+      "resumen": {
+        "es": "Boie la pone en *Actitis*.",
+        "en": "Boie places it in *Actitis*.",
+        "pt": "Boie a coloca em *Actitis*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Sharpe (1896).",
+        "en": "It is the earliest use of this name we have found. Sharpe (1896) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Sharpe (1896) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "En esa página no explica el cambio.",
+        "en": "He does not explain the change on that page.",
+        "pt": "Nessa página não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Boie 1826, Isis von Oken, columna 979",
+            "en": "Boie 1826, Isis von Oken, column 979",
+            "pt": "Boie 1826, Isis von Oken, coluna 979"
+          },
+          "u": "https://archive.org/details/isisvonoken1826oken/page/n537/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entrada Actitis macularia",
+            "en": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entry Actitis macularia",
+            "pt": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, verbete Actitis macularia"
+          },
+          "u": "https://archive.org/details/catalogueofbirds24brit/page/n483/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1846",
+      "tipo": "genero",
+      "nombre": "Tringoides macularia",
+      "carril": "Actitis macularius",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "George Robert Gray",
+      "decision": "1846",
+      "resumen": {
+        "es": "Gray la pone en *Tringoides*.",
+        "en": "Gray places it in *Tringoides*.",
+        "pt": "Gray a coloca em *Tringoides*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Sharpe (1896).",
+        "en": "It is the earliest use of this name we have found. Sharpe (1896) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Sharpe (1896) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entrada Tringoides macularia",
+            "en": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entry Tringoides macularia",
+            "pt": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, verbete Tringoides macularia"
+          },
+          "u": "https://archive.org/details/catalogueofbirds24brit/page/n484/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "2002",
+      "tipo": "sinonimo",
+      "nombre": "Actitis macularius",
+      "carril": "Actitis macularius",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Normand David & Michel Gosselin",
+      "decision": "2002",
+      "resumen": {
+        "es": "La terminación se corrige: de *macularia* a *macularius*.",
+        "en": "The ending is corrected: from *macularia* to *macularius*.",
+        "pt": "A terminação é corrigida: de *macularia* para *macularius*."
+      },
+      "detalle": {
+        "es": "El SACC los cita. El NACC hizo la corrección en 2004, en su 45.º suplemento.",
+        "en": "SACC cites them. NACC made the correction in 2004, in its 45th supplement.",
+        "pt": "O SACC os cita. O NACC fez a correção em 2004, em seu 45.º suplemento."
+      },
+      "motivo": {
+        "es": "El nombre de la especie tiene que concordar con *Actitis*, que es masculino.",
+        "en": "The species name must agree with *Actitis*, which is masculine.",
+        "pt": "O nome da espécie tem de concordar com *Actitis*, que é masculino."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Banks et al. 2004, NACC, 45.º suplemento",
+            "en": "Banks et al. 2004, NACC, supplement 45",
+            "pt": "Banks et al. 2004, NACC, 45.º suplemento"
+          },
+          "u": "https://americanornithology.org/wp-content/uploads/2022/08/NACC_Supplements_2000_2022.pdf",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Scolopacidae",
+            "en": "SACC, baseline list, part 4, notes on Scolopacidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Scolopacidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        },
+        {
+          "t": "David & Gosselin 2002, Bulletin of the British Ornithologists' Club 122: 257-282",
+          "v": false
+        }
+      ]
+    }
+  ]
+}

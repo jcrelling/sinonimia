@@ -1,0 +1,202 @@
+{
+  "slug": "phoenicoparrus-jamesi",
+  "nombre": "Phoenicoparrus jamesi",
+  "comunes": {
+    "en": "James's Flamingo",
+    "es": "Parina chica",
+    "es_AR": "Parina Chica",
+    "es_BO": "Parina Chica",
+    "es_CL": "Parina chica",
+    "es_EC": "Parina Chica",
+    "es_ES": "Parina chica",
+    "es_MX": "Parina chica",
+    "es_PE": "Parina Chica",
+    "es_PY": "Parina chica",
+    "es_UY": "Flamenco Chico",
+    "pt_BR": "flamingo-da-puna",
+    "pt_PT": "Flamingo-da-puna",
+    "fr": "Flamant de James",
+    "de": "Jamesflamingo"
+  },
+  "familia": "Phoenicopteridae",
+  "imagen": "phoenicoparrus-jamesi.webp",
+  "aprobada": false,
+  "falta": "ninguno",
+  "vigencia": "v2026",
+  "carriles": [
+    "Phoenicoparrus jamesi"
+  ],
+  "cambios": [
+    {
+      "anio": "1886",
+      "tipo": "original",
+      "nombre": "Phoenicopterus jamesi",
+      "carril": "Phoenicoparrus jamesi",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Philip Lutley Sclater",
+      "decision": "1886",
+      "resumen": {
+        "es": "Sclater le pone nombre científico. El ave venía de Sitani, al pie del volcán Isluga, en Tarapacá, Chile.",
+        "en": "Sclater gives it its scientific name. The bird came from Sitani, at the foot of Isluga volcano, in Tarapacá, Chile.",
+        "pt": "Sclater lhe dá nome científico. A ave vinha de Sitani, ao pé do vulcão Isluga, em Tarapacá, Chile."
+      },
+      "detalle": {
+        "es": "Se publicó como *Phoenicopterus jamesi*. El lugar de origen es el que da AviList. El nombre lo propuso Carlos Rahmer, que juntó los ejemplares para H. Berkeley James. Sclater la compara con la parina grande, *Phoenicopterus andinus*.",
+        "en": "It was published as *Phoenicopterus jamesi*. The place of origin is the one given by AviList. The name was proposed by Carlos Rahmer, who collected the specimens for H. Berkeley James. Sclater compares it with the Andean Flamingo, *Phoenicopterus andinus*.",
+        "pt": "Foi publicado como *Phoenicopterus jamesi*. O lugar de origem é o dado pela AviList. O nome foi proposto por Carlos Rahmer, que reuniu os exemplares para H. Berkeley James. Sclater a compara com o flamingo-dos-andes, *Phoenicopterus andinus*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Sclater 1886, Proceedings of the Zoological Society of London 1886, p. 399",
+          "u": "https://archive.org/details/per_proceedings-of-the-scientific-meetings-of-the_1886_26/page/n491/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1895",
+      "tipo": "genero",
+      "nombre": "Phoenicoparrus jamesi",
+      "carril": "Phoenicoparrus jamesi",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Tommaso Salvadori",
+      "decision": "1895",
+      "resumen": {
+        "es": "Salvadori la pone en *Phoenicoparrus*.",
+        "en": "Salvadori places it in *Phoenicoparrus*.",
+        "pt": "Salvadori a coloca em *Phoenicoparrus*."
+      },
+      "detalle": {
+        "es": "En su catálogo figura como *Phoenicoparrus jamesi*.",
+        "en": "In his catalogue it appears as *Phoenicoparrus jamesi*.",
+        "pt": "Em seu catálogo figura como *Phoenicoparrus jamesi*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "El catálogo no explica el cambio.",
+        "en": "The catalogue does not explain the change.",
+        "pt": "O catálogo não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, entrada Phoenicoparrus jamesi",
+            "en": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, entry Phoenicoparrus jamesi",
+            "pt": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, verbete Phoenicoparrus jamesi"
+          },
+          "u": "https://archive.org/details/catalogueofbirds27brit/page/n43/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1990",
+      "tipo": "genero",
+      "nombre": "Phoenicopterus jamesi",
+      "carril": "Phoenicoparrus jamesi",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Charles Sibley & Burt Monroe",
+      "decision": "1990",
+      "resumen": {
+        "es": "Sibley y Monroe unen *Phoenicoparrus* con *Phoenicopterus*.",
+        "en": "Sibley and Monroe merge *Phoenicoparrus* into *Phoenicopterus*.",
+        "pt": "Sibley e Monroe unem *Phoenicoparrus* a *Phoenicopterus*."
+      },
+      "detalle": {
+        "es": "Lo cuenta el SACC. Otros autores de esos años mantuvieron los dos géneros.",
+        "en": "SACC reports this. Other authors of those years kept the two genera.",
+        "pt": "O SACC conta isso. Outros autores desses anos mantiveram os dois gêneros."
+      },
+      "motivo": {
+        "es": "Se basaron en que el ADN de los flamencos se diferencia poco. El SACC agrega que los géneros se distinguían por el pico.",
+        "en": "They relied on the small DNA differences among flamingos. SACC adds that the genera were distinguished by the bill.",
+        "pt": "Basearam-se em que o DNA dos flamingos se diferencia pouco. O SACC acrescenta que os gêneros se distinguiam pelo bico."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "SACC, lista base, parte 1, notas sobre Phoenicopteridae",
+            "en": "SACC, baseline list, part 1, notes on Phoenicopteridae",
+            "pt": "SACC, lista base, parte 1, notas sobre Phoenicopteridae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "2009",
+      "tipo": "genero",
+      "nombre": "Phoenicoparrus jamesi",
+      "carril": "Phoenicoparrus jamesi",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Clements Checklist",
+      "decision": "2009",
+      "entrada": {
+        "es": "Clements, diciembre de 2009",
+        "en": "Clements, December 2009",
+        "pt": "Clements, dezembro de 2009"
+      },
+      "resumen": {
+        "es": "Clements la devuelve a *Phoenicoparrus*, el género que tiene hoy.",
+        "en": "Clements returns it to *Phoenicoparrus*, the genus it has today.",
+        "pt": "O Clements a devolve a *Phoenicoparrus*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Dice que sigue al SACC. En 2015 el SACC no aprobó unir los dos géneros (propuesta 644A).",
+        "en": "It says it follows SACC. In 2015 SACC did not approve merging the two genera (proposal 644A).",
+        "pt": "Diz que segue o SACC. Em 2015 o SACC não aprovou unir os dois gêneros (proposta 644A)."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "Clements no da el motivo.",
+        "en": "Clements does not give the reason.",
+        "pt": "O Clements não dá o motivo."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Clements, correcciones de diciembre de 2009",
+            "en": "Clements, corrections of December 2009",
+            "pt": "Clements, correções de dezembro de 2009"
+          },
+          "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/dec09overview/dec09/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 1, notas sobre Phoenicopteridae",
+            "en": "SACC, baseline list, part 1, notes on Phoenicopteridae",
+            "pt": "SACC, lista base, parte 1, notas sobre Phoenicopteridae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista de propuestas con su resultado",
+            "en": "SACC, list of proposals with their outcome",
+            "pt": "SACC, lista de propostas com seu resultado"
+          },
+          "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

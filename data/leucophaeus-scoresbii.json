@@ -1,0 +1,237 @@
+{
+  "slug": "leucophaeus-scoresbii",
+  "nombre": "Leucophaeus scoresbii",
+  "comunes": {
+    "en": "Dolphin Gull",
+    "es": "Gaviota patagona",
+    "es_AR": "Gaviota Gris",
+    "es_BO": "Gaviota Gris",
+    "es_CL": "Gaviota austral",
+    "es_EC": "Gaviota austral",
+    "es_ES": "Gaviota patagona",
+    "es_MX": "Gaviota patagona",
+    "es_PY": "Gaviota patagona",
+    "es_UY": "Gaviota Gris",
+    "fr": "Goéland de Scoresby",
+    "de": "Blutschnabelmöwe"
+  },
+  "familia": "Laridae",
+  "imagen": "leucophaeus-scoresbii.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Leucophaeus scoresbii"
+  ],
+  "cambios": [
+    {
+      "anio": "1823",
+      "tipo": "original",
+      "nombre": "Larus scoresbii",
+      "carril": "Leucophaeus scoresbii",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Thomas Stewart Traill",
+      "decision": "1823",
+      "resumen": {
+        "es": "Traill le pone nombre científico. El ave venía de las islas Shetland del Sur.",
+        "en": "Traill gives it its scientific name. The bird came from the South Shetland Islands.",
+        "pt": "Traill lhe dá nome científico. A ave vinha das ilhas Shetland do Sul."
+      },
+      "detalle": {
+        "es": "Se publicó como *Larus scoresbii*. El lugar de origen es el que da AviList. Traill la da como especie no descripta, a partir de un ejemplar del museo de Liverpool.",
+        "en": "It was published as *Larus scoresbii*. The place of origin is the one given by AviList. Traill gives it as an undescribed species, from a specimen in the Liverpool museum.",
+        "pt": "Foi publicado como *Larus scoresbii*. O lugar de origem é o dado pela AviList. Traill a dá como espécie não descrita, a partir de um exemplar do museu de Liverpool."
+      },
+      "motivo": {
+        "es": "Traill dice que la nombró en honor del célebre navegante de los mares helados, Scoresby.",
+        "en": "Traill says he named it in honour of the celebrated navigator of the icy seas, Scoresby.",
+        "pt": "Traill diz que a nomeou em homenagem ao célebre navegante dos mares gelados, Scoresby."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Traill 1823, Memoirs of the Wernerian Natural History Society 4 (2), p. 514",
+          "u": "https://archive.org/details/memoirswerneria05scotgoog/page/n288/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1853",
+      "tipo": "sinonimo",
+      "nombre": "Leucophaeus haematorhynchus",
+      "carril": "Leucophaeus scoresbii",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Carl Friedrich Bruch",
+      "decision": "1853",
+      "resumen": {
+        "es": "Bruch usa otro nombre para esta ave: *Leucophaeus haematorhynchus*.",
+        "en": "Bruch uses another name for this bird: *Leucophaeus haematorhynchus*.",
+        "pt": "Bruch usa outro nome para esta ave: *Leucophaeus haematorhynchus*."
+      },
+      "detalle": {
+        "es": "Lo registran Hellmayr y Conover (1948). Bruch pone en *Leucophaeus* un nombre más nuevo de esta ave.",
+        "en": "Hellmayr and Conover (1948) list it. Bruch places in *Leucophaeus* a newer name of this bird.",
+        "pt": "Hellmayr e Conover (1948) o registram. Bruch coloca em *Leucophaeus* um nome mais novo desta ave."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Leucophaeus haematorhynchus",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Leucophaeus haematorhynchus",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Leucophaeus haematorhynchus"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n264/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1857",
+      "tipo": "genero",
+      "nombre": "Leucophaeus scoresbii",
+      "carril": "Leucophaeus scoresbii",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Charles Lucien Bonaparte",
+      "decision": "1857",
+      "resumen": {
+        "es": "Bonaparte la pone en *Leucophaeus*, el género que tiene hoy.",
+        "en": "Bonaparte places it in *Leucophaeus*, the genus it has today.",
+        "pt": "Bonaparte a coloca em *Leucophaeus*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registran Hellmayr y Conover (1948).",
+        "en": "It is the earliest use of this name we have found. Hellmayr and Conover (1948) list it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": {
+        "es": "Bonaparte destaca el pico muy robusto y la membrana de las patas muy recortada.",
+        "en": "Bonaparte points out the very stout bill and the deeply cut webbing of the feet.",
+        "pt": "Bonaparte destaca o bico muito robusto e a membrana dos pés muito recortada."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Bonaparte 1857, Conspectus generum avium, tomo 2, p. 231",
+            "en": "Bonaparte 1857, Conspectus generum avium, vol. 2, p. 231",
+            "pt": "Bonaparte 1857, Conspectus generum avium, tomo 2, p. 231"
+          },
+          "u": "https://archive.org/details/conspectusg1218501865bona/page/n788/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Leucophaeus scoresbii",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Leucophaeus scoresbii",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Leucophaeus scoresbii"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n264/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1934",
+      "tipo": "genero",
+      "nombre": "Gabianus scoresbii",
+      "carril": "Leucophaeus scoresbii",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "James Lee Peters",
+      "decision": "1934",
+      "resumen": {
+        "es": "Peters la pone en *Gabianus*.",
+        "en": "Peters places it in *Gabianus*.",
+        "pt": "Peters a coloca em *Gabianus*."
+      },
+      "detalle": {
+        "es": "En su catálogo figura como *Gabianus scoresbii*.",
+        "en": "In his catalogue it appears as *Gabianus scoresbii*.",
+        "pt": "Em seu catálogo figura como *Gabianus scoresbii*."
+      },
+      "motivo": {
+        "es": "Según el SACC, Peters se basó en la forma del pico.",
+        "en": "According to SACC, Peters relied on the shape of the bill.",
+        "pt": "Segundo o SACC, Peters se baseou na forma do bico."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Peters 1934, Check-list of Birds of the World, vol. 2, entrada Gabianus scoresbii",
+            "en": "Peters 1934, Check-list of Birds of the World, vol. 2, entry Gabianus scoresbii",
+            "pt": "Peters 1934, Check-list of Birds of the World, vol. 2, verbete Gabianus scoresbii"
+          },
+          "u": "https://archive.org/details/checklistofbirds21934pete/page/n334/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Laridae",
+            "en": "SACC, baseline list, part 4, notes on Laridae",
+            "pt": "SACC, lista base, parte 4, notas sobre Laridae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1959",
+      "tipo": "genero",
+      "nombre": "Larus scoresbii",
+      "carril": "Leucophaeus scoresbii",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Martin Moynihan",
+      "decision": "1959",
+      "resumen": {
+        "es": "Moynihan la pone en un *Larus* muy amplio.",
+        "en": "Moynihan places it in a very broad *Larus*.",
+        "pt": "Moynihan a coloca em um *Larus* muito amplo."
+      },
+      "detalle": {
+        "es": "Lo cuenta el SACC. Otros autores lo siguieron, como Blake (1977). El SACC y AviList usan *Leucophaeus*.",
+        "en": "SACC reports this. Other authors followed him, such as Blake (1977). SACC and AviList use *Leucophaeus*.",
+        "pt": "O SACC conta isso. Outros autores o seguiram, como Blake (1977). O SACC e a AviList usam *Leucophaeus*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "El SACC no cuenta el motivo.",
+        "en": "SACC does not give the reason.",
+        "pt": "O SACC não conta o motivo."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Laridae",
+            "en": "SACC, baseline list, part 4, notes on Laridae",
+            "pt": "SACC, lista base, parte 4, notas sobre Laridae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        },
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

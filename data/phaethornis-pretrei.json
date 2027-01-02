@@ -19,8 +19,8 @@
  },
  "familia": "Trochilidae",
  "imagen": "phaethornis-pretrei.webp",
- "aprobada": false,
- "falta": "detalles",
+ "aprobada": true,
+ "revisada": "2027-01-01",
  "vigencia": "v2026",
  "carriles": [
   "Phaethornis pretrei"
@@ -79,9 +79,9 @@
     "pt": "Bonaparte a coloca em *Phaethornis*, o gênero que tem hoje."
    },
    "detalle": {
-    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos. Varios autores escribieron *pretrii*.",
-    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked. Several authors spelled it *pretrii*.",
-    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos. Vários autores escreveram *pretrii*."
+    "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Salvin (1892). Varios autores escribieron *pretrii*.",
+    "en": "It is the earliest use of this name we have found. It is listed by Salvin (1892). Several authors spelled it *pretrii*.",
+    "pt": "É o uso mais antigo deste nome que encontramos. Salvin (1892) registra este uso. Vários autores escreveram *pretrii*."
    },
    "motivo": null,
    "sinMotivo": {

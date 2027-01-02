@@ -1,0 +1,249 @@
+{
+  "slug": "phalaropus-tricolor",
+  "nombre": "Phalaropus tricolor",
+  "comunes": {
+    "en": "Wilson's Phalarope",
+    "es": "Falaropo tricolor",
+    "es_AR": "Falaropo Común",
+    "es_BO": "Phalaropo Tricolor",
+    "es_CL": "Pollito de mar tricolor",
+    "es_CR": "Falaropo Tricolor",
+    "es_CU": "Zarapico de Wilson",
+    "es_DO": "Falaropo de Wilson",
+    "es_EC": "Falaropo Tricolor (de Wilson)",
+    "es_ES": "Falaropo tricolor",
+    "es_HN": "Falaropo Pico Largo",
+    "es_MX": "Falaropo Pico Largo",
+    "es_PA": "Falaropo Tricolor",
+    "es_PE": "Faláropo Tricolor",
+    "es_PR": "Falaropo Tricolor",
+    "es_PY": "Falaropo tricolor",
+    "es_UY": "Falaropo Común",
+    "es_VE": "Falaropa Pico Largo",
+    "pt_BR": "pisa-n’água",
+    "pt_PT": "Pisa-n'água",
+    "fr": "Phalarope de Wilson",
+    "de": "Wilsonwassertreter",
+    "it": "Falaropo di Wilson"
+  },
+  "familia": "Scolopacidae",
+  "imagen": "phalaropus-tricolor.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Phalaropus tricolor"
+  ],
+  "cambios": [
+    {
+      "anio": "1819",
+      "tipo": "original",
+      "nombre": "Steganopus tricolor",
+      "carril": "Phalaropus tricolor",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Louis Jean Pierre Vieillot",
+      "decision": "1819",
+      "resumen": {
+        "es": "Vieillot le pone nombre científico. El ave venía de Paraguay.",
+        "en": "Vieillot gives it its scientific name. The bird came from Paraguay.",
+        "pt": "Vieillot lhe dá nome científico. A ave vinha do Paraguai."
+      },
+      "detalle": {
+        "es": "Se publicó como *Steganopus tricolor*. El lugar de origen es el que da AviList. Vieillot se basó en la descripción de Azara.",
+        "en": "It was published as *Steganopus tricolor*. The place of origin is the one given by AviList. Vieillot based it on Azara's description.",
+        "pt": "Foi publicado como *Steganopus tricolor*. O lugar de origem é o dado pela AviList. Vieillot se baseou na descrição de Azara."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Vieillot 1819, Nouveau dictionnaire d'histoire naturelle, tomo 32, p. 136",
+            "en": "Vieillot 1819, Nouveau dictionnaire d'histoire naturelle, vol. 32, p. 136",
+            "pt": "Vieillot 1819, Nouveau dictionnaire d'histoire naturelle, tomo 32, p. 136"
+          },
+          "u": "https://archive.org/details/b33488022_0032/page/n151/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1823",
+      "tipo": "sinonimo",
+      "nombre": "Phalaropus wilsonii",
+      "carril": "Phalaropus tricolor",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Joseph Sabine",
+      "decision": "1823",
+      "resumen": {
+        "es": "Sabine usa otro nombre para esta ave: *Phalaropus wilsonii*.",
+        "en": "Sabine uses another name for this bird: *Phalaropus wilsonii*.",
+        "pt": "Sabine usa outro nome para esta ave: *Phalaropus wilsonii*."
+      },
+      "detalle": {
+        "es": "Lo registran Hellmayr y Conover (1948).",
+        "en": "Hellmayr and Conover (1948) list it.",
+        "pt": "Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Phalaropus wilsonii",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Phalaropus wilsonii",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Phalaropus wilsonii"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n234/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1885",
+      "tipo": "genero",
+      "nombre": "Phalaropus tricolor",
+      "carril": "Phalaropus tricolor",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Leonhard Stejneger",
+      "decision": "1885",
+      "resumen": {
+        "es": "Stejneger la pone en *Phalaropus*.",
+        "en": "Stejneger places it in *Phalaropus*.",
+        "pt": "Stejneger a coloca em *Phalaropus*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registran Hellmayr y Conover (1948).",
+        "en": "It is the earliest use of this name we have found. Hellmayr and Conover (1948) list it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "En esa página no explica el cambio.",
+        "en": "He does not explain the change on that page.",
+        "pt": "Nessa página não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": "Stejneger 1885, The Auk 2, p. 183",
+          "u": "https://archive.org/details/sim_auk_1885-04_2_2/page/n62/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Phalaropus tricolor",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Phalaropus tricolor",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Phalaropus tricolor"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n236/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1919",
+      "tipo": "genero",
+      "nombre": "Steganopus tricolor",
+      "carril": "Phalaropus tricolor",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Robert Ridgway",
+      "decision": "1919",
+      "resumen": {
+        "es": "Ridgway la devuelve a *Steganopus*.",
+        "en": "Ridgway returns it to *Steganopus*.",
+        "pt": "Ridgway a devolve a *Steganopus*."
+      },
+      "detalle": {
+        "es": "En su catálogo figura como *Steganopus tricolor*. Peters (1934) y Hellmayr y Conover (1948) también usaron *Steganopus*.",
+        "en": "In his catalogue it appears as *Steganopus tricolor*. Peters (1934) and Hellmayr and Conover (1948) also used *Steganopus*.",
+        "pt": "Em seu catálogo figura como *Steganopus tricolor*. Peters (1934) e Hellmayr e Conover (1948) também usaram *Steganopus*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "El catálogo no explica el cambio.",
+        "en": "The catalogue does not explain the change.",
+        "pt": "O catálogo não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Steganopus tricolor",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Steganopus tricolor",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Steganopus tricolor"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n453/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1983",
+      "tipo": "genero",
+      "nombre": "Phalaropus tricolor",
+      "carril": "Phalaropus tricolor",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "American Ornithologists' Union",
+      "decision": "1983",
+      "resumen": {
+        "es": "La AOU la tiene en *Phalaropus*, el género que tiene hoy.",
+        "en": "AOU has it in *Phalaropus*, the genus it has today.",
+        "pt": "A AOU a tem em *Phalaropus*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Es la lista más antigua que encontramos que la vuelve a poner ahí. AviList lo mantiene (caso 913): el ADN une a los tres falaropos. No sabemos cuándo entró en Clements.",
+        "en": "It is the earliest list we have found that puts it back there. AviList keeps it there (case 913): DNA groups the three phalaropes together. We do not know when it entered Clements.",
+        "pt": "É a lista mais antiga que encontramos que volta a colocá-la aí. A AviList mantém isso (caso 913): o DNA une os três falaropos. Não sabemos quando entrou no Clements."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La AOU no da el motivo.",
+        "en": "AOU does not give the reason.",
+        "pt": "A AOU não dá o motivo."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 207",
+            "en": "AOU 1983, Check-list of North American Birds, 6th ed., p. 207",
+            "pt": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 207"
+          },
+          "u": "https://archive.org/details/checklistofnorth1983amer/page/n240/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "AviList, caso 913 (2025)",
+            "en": "AviList, case 913 (2025)",
+            "pt": "AviList, caso 913 (2025)"
+          },
+          "u": "https://github.com/aviantaxonomy/Proposals-Public/blob/main/v2025/taxonomic/issues/913.md",
+          "v": true
+        },
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

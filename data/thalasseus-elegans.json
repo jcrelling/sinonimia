@@ -1,0 +1,200 @@
+{
+  "slug": "thalasseus-elegans",
+  "nombre": "Thalasseus elegans",
+  "comunes": {
+    "en": "Elegant Tern",
+    "es": "Charrán elegante",
+    "es_AR": "Gaviotín Elegante",
+    "es_BO": "Gaviotín Elegante",
+    "es_CL": "Gaviotín elegante",
+    "es_CR": "Pagaza Elegante",
+    "es_EC": "Gaviotín Elegante",
+    "es_ES": "Charrán elegante",
+    "es_HN": "Gaviotín Elegante",
+    "es_MX": "Charrán Elegante",
+    "es_PA": "Gaviotín Elegante",
+    "es_PE": "Gaviotín Elegante",
+    "es_PY": "Charrán elegante",
+    "es_UY": "Gaviotín Elegante",
+    "pt_BR": "garajau-elegante",
+    "pt_PT": "Garajau-elegante",
+    "fr": "Sterne élégante",
+    "de": "Schmuckseeschwalbe"
+  },
+  "familia": "Laridae",
+  "imagen": "thalasseus-elegans.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Thalasseus elegans"
+  ],
+  "cambios": [
+    {
+      "anio": "1849",
+      "tipo": "original",
+      "nombre": "Sterna elegans",
+      "carril": "Thalasseus elegans",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "William Gambel",
+      "decision": "1849",
+      "resumen": {
+        "es": "Gambel le pone nombre científico. El ave venía de Mazatlán, en México.",
+        "en": "Gambel gives it its scientific name. The bird came from Mazatlán, in Mexico.",
+        "pt": "Gambel lhe dá nome científico. A ave vinha de Mazatlán, no México."
+      },
+      "detalle": {
+        "es": "Se publicó como *Sterna elegans*. El lugar de origen es el que da AviList.",
+        "en": "It was published as *Sterna elegans*. The place of origin is the one given by AviList.",
+        "pt": "Foi publicado como *Sterna elegans*. O lugar de origem é o dado pela AviList."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Gambel 1849, Proceedings of the Academy of Natural Sciences of Philadelphia 4, p. 129",
+          "u": "https://archive.org/details/proceedingsofacad04acad/page/n152/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1849",
+      "tipo": "genero",
+      "nombre": "Thalasseus elegans",
+      "carril": "Thalasseus elegans",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "William Gambel",
+      "decision": "1849",
+      "resumen": {
+        "es": "Gambel la pone en *Thalasseus*.",
+        "en": "Gambel places it in *Thalasseus*.",
+        "pt": "Gambel a coloca em *Thalasseus*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Saunders (1896). Gambel la cambia de género el mismo año en que la describe.",
+        "en": "It is the earliest use of this name we have found. Saunders (1896) lists it. Gambel moves it to another genus the same year he describes it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Saunders (1896) o registra. Gambel a muda de gênero no mesmo ano em que a descreve."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Saunders 1896, Catalogue of the Birds in the British Museum, vol. 25, entrada Thalasseus elegans",
+            "en": "Saunders 1896, Catalogue of the Birds in the British Museum, vol. 25, entry Thalasseus elegans",
+            "pt": "Saunders 1896, Catalogue of the Birds in the British Museum, vol. 25, verbete Thalasseus elegans"
+          },
+          "u": "https://archive.org/details/catalogueofbirds25brit/page/n103/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1959",
+      "tipo": "genero",
+      "nombre": "Sterna elegans",
+      "carril": "Thalasseus elegans",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Martin Moynihan",
+      "decision": "1959",
+      "resumen": {
+        "es": "Moynihan une *Thalasseus* con *Sterna*.",
+        "en": "Moynihan merges *Thalasseus* into *Sterna*.",
+        "pt": "Moynihan une *Thalasseus* a *Sterna*."
+      },
+      "detalle": {
+        "es": "La AOU también usó *Sterna* en 1983.",
+        "en": "AOU also used *Sterna* in 1983.",
+        "pt": "A AOU também usou *Sterna* em 1983."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La lista de esa página no da un motivo para cada género.",
+        "en": "The list on that page does not give a reason for each genus.",
+        "pt": "A lista dessa página não dá um motivo para cada gênero."
+      },
+      "docs": [
+        {
+          "t": "Moynihan 1959, American Museum Novitates 1928, p. 39",
+          "u": "https://archive.org/details/revisionfamilyl1928moyn/page/n38/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 228",
+            "en": "AOU 1983, Check-list of North American Birds, 6th ed., p. 228",
+            "pt": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 228"
+          },
+          "u": "https://archive.org/details/checklistofnorth1983amer/page/n261/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "2006",
+      "tipo": "genero",
+      "nombre": "Thalasseus elegans",
+      "carril": "Thalasseus elegans",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": {
+        "es": "NACC (comité norteamericano)",
+        "en": "NACC (North American committee)",
+        "pt": "NACC (comitê norte-americano)"
+      },
+      "decision": "2006",
+      "resumen": {
+        "es": "El comité norteamericano la devuelve a *Thalasseus*, el género que tiene hoy.",
+        "en": "The North American committee returns it to *Thalasseus*, the genus it has today.",
+        "pt": "O comitê norte-americano a devolve a *Thalasseus*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Es el 47.º suplemento de su lista. El SACC también lo aprobó. No sabemos cuándo entró en Clements.",
+        "en": "It is the 47th supplement to its list. SACC also approved it. We do not know when it entered Clements.",
+        "pt": "É o 47.º suplemento de sua lista. O SACC também o aprovou. Não sabemos quando entrou no Clements."
+      },
+      "motivo": {
+        "es": "El ADN mostró que *Sterna*, tal como se usaba, no formaba un grupo natural. Los grupos del ADN coinciden con el dibujo de la corona.",
+        "en": "DNA showed that *Sterna*, as it was used, did not form a natural group. The DNA groups match the crown patterns.",
+        "pt": "O DNA mostrou que *Sterna*, tal como era usado, não formava um grupo natural. Os grupos do DNA coincidem com o desenho da coroa."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Banks et al. 2006, NACC, 47.º suplemento",
+            "en": "Banks et al. 2006, NACC, supplement 47",
+            "pt": "Banks et al. 2006, NACC, 47.º suplemento"
+          },
+          "u": "https://americanornithology.org/wp-content/uploads/2022/08/NACC_Supplements_2000_2022.pdf",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Laridae",
+            "en": "SACC, baseline list, part 4, notes on Laridae",
+            "pt": "SACC, lista base, parte 4, notas sobre Laridae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

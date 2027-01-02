@@ -1,0 +1,266 @@
+{
+  "slug": "calidris-pugnax",
+  "nombre": "Calidris pugnax",
+  "comunes": {
+    "en": "Ruff",
+    "es": "Combatiente",
+    "es_AR": "Playero Combatiente",
+    "es_BO": "Playero Combatiente",
+    "es_CL": "Combatiente",
+    "es_CR": "Combatiente",
+    "es_CU": "Combatiente",
+    "es_EC": "Combatiente",
+    "es_ES": "Combatiente",
+    "es_MX": "Playero Combatiente",
+    "es_PA": "Combatiente",
+    "es_PE": "Playero Combatiente",
+    "es_PR": "Combatiente",
+    "es_PY": "Combatiente",
+    "es_UY": "Playero Combatiente",
+    "es_VE": "Rufo",
+    "pt_BR": "combatente",
+    "pt_PT": "Combatente",
+    "fr": "Combattant varié",
+    "de": "Kampfläufer",
+    "it": "Combattente"
+  },
+  "familia": "Scolopacidae",
+  "imagen": "calidris-pugnax.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Calidris pugnax"
+  ],
+  "cambios": [
+    {
+      "anio": "1758",
+      "tipo": "original",
+      "nombre": "Tringa pugnax",
+      "carril": "Calidris pugnax",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": {
+        "es": "Carl von Linné (Linneo)",
+        "en": "Carl Linnaeus",
+        "pt": "Carl von Linné (Lineu)"
+      },
+      "decision": "1758",
+      "resumen": {
+        "es": "Linneo le pone nombre científico. El ave venía de Suecia.",
+        "en": "Linnaeus gives it its scientific name. The bird came from Sweden.",
+        "pt": "Lineu lhe dá nome científico. A ave vinha da Suécia."
+      },
+      "detalle": {
+        "es": "Se publicó como *Tringa pugnax*. El lugar de origen es el que da AviList. Linneo cita a Aldrovandi, que la llamaba *Avis pugnax*.",
+        "en": "It was published as *Tringa pugnax*. The place of origin is the one given by AviList. Linnaeus cites Aldrovandi, who called it *Avis pugnax*.",
+        "pt": "Foi publicado como *Tringa pugnax*. O lugar de origem é o dado pela AviList. Lineu cita Aldrovandi, que a chamava de *Avis pugnax*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Linnaeus 1758, Systema Naturae, 10.ª ed., p. 148",
+            "en": "Linnaeus 1758, Systema Naturae, 10th ed., p. 148",
+            "pt": "Linnaeus 1758, Systema Naturae, 10.ª ed., p. 148"
+          },
+          "u": "https://archive.org/details/bub_gb_E20ZAAAAYAAJ/page/n159/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1816",
+      "tipo": "genero",
+      "nombre": "Pavoncella pugnax",
+      "carril": "Calidris pugnax",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "William Elford Leach",
+      "decision": "1816",
+      "resumen": {
+        "es": "Leach la pone en *Pavoncella*.",
+        "en": "Leach places it in *Pavoncella*.",
+        "pt": "Leach a coloca em *Pavoncella*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Sharpe (1896). Sharpe todavía usaba este nombre en 1896.",
+        "en": "It is the earliest use of this name we have found. Sharpe (1896) lists it. Sharpe still used this name in 1896.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Sharpe (1896) o registra. Sharpe ainda usava este nome em 1896."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entrada Pavoncella pugnax",
+            "en": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entry Pavoncella pugnax",
+            "pt": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, verbete Pavoncella pugnax"
+          },
+          "u": "https://archive.org/details/catalogueofbirds24brit/page/n515/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1817",
+      "tipo": "genero",
+      "nombre": "Machetes pugnax",
+      "carril": "Calidris pugnax",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Georges Cuvier",
+      "decision": "1817",
+      "resumen": {
+        "es": "Cuvier la pone en *Machetes*.",
+        "en": "Cuvier places it in *Machetes*.",
+        "pt": "Cuvier a coloca em *Machetes*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Sharpe (1896).",
+        "en": "It is the earliest use of this name we have found. Sharpe (1896) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Sharpe (1896) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entrada Machetes pugnax",
+            "en": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entry Machetes pugnax",
+            "pt": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, verbete Machetes pugnax"
+          },
+          "u": "https://archive.org/details/catalogueofbirds24brit/page/n515/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1841",
+      "tipo": "genero",
+      "nombre": "Philomachus pugnax",
+      "carril": "Calidris pugnax",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "George Robert Gray",
+      "decision": "1841",
+      "resumen": {
+        "es": "Gray la pone en *Philomachus*.",
+        "en": "Gray places it in *Philomachus*.",
+        "pt": "Gray a coloca em *Philomachus*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Sharpe (1896). En 1844, Gray lo usa también en la lista del museo británico.",
+        "en": "It is the earliest use of this name we have found. Sharpe (1896) lists it. In 1844, Gray also uses it in the British Museum list.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Sharpe (1896) o registra. Em 1844, Gray o usa também na lista do museu britânico."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entrada Philomachus pugnax",
+            "en": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entry Philomachus pugnax",
+            "pt": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, verbete Philomachus pugnax"
+          },
+          "u": "https://archive.org/details/catalogueofbirds24brit/page/n517/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "2013",
+      "tipo": "genero",
+      "nombre": "Calidris pugnax",
+      "carril": "Calidris pugnax",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": {
+        "es": "NACC (comité norteamericano)",
+        "en": "NACC (North American committee)",
+        "pt": "NACC (comitê norte-americano)"
+      },
+      "decision": "2013",
+      "entrada": {
+        "es": "eBird/Clements, agosto de 2013",
+        "en": "eBird/Clements, August 2013",
+        "pt": "eBird/Clements, agosto de 2013"
+      },
+      "resumen": {
+        "es": "El comité norteamericano une *Philomachus* con *Calidris*, el género que tiene hoy.",
+        "en": "The North American committee merges *Philomachus* into *Calidris*, the genus it has today.",
+        "pt": "O comitê norte-americano une *Philomachus* a *Calidris*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Es el 54.º suplemento de su lista. El SACC lo aprobó en mayo de 2015, en su propuesta 665.",
+        "en": "It is the 54th supplement to its list. SACC approved it in May 2015, in its proposal 665.",
+        "pt": "É o 54.º suplemento de sua lista. O SACC o aprovou em maio de 2015, em sua proposta 665."
+      },
+      "motivo": {
+        "es": "El ADN la ubica dentro de *Calidris*. Era la única especie de *Philomachus*.",
+        "en": "DNA places it within *Calidris*. It was the only species of *Philomachus*.",
+        "pt": "O DNA a situa dentro de *Calidris*. Era a única espécie de *Philomachus*."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Chesser et al. 2013, NACC, 54.º suplemento",
+            "en": "Chesser et al. 2013, NACC, supplement 54",
+            "pt": "Chesser et al. 2013, NACC, 54.º suplemento"
+          },
+          "u": "https://americanornithology.org/wp-content/uploads/2022/08/NACC_Supplements_2000_2022.pdf",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Clements, correcciones de agosto de 2013",
+            "en": "Clements, corrections of August 2013",
+            "pt": "Clements, correções de agosto de 2013"
+          },
+          "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/overview-august-2013/updates-and-corrections-august-2013/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, propuesta 665",
+            "en": "SACC, proposal 665",
+            "pt": "SACC, proposta 665"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCprop665.htm",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista de propuestas con su resultado",
+            "en": "SACC, list of proposals with their outcome",
+            "pt": "SACC, lista de propostas com seu resultado"
+          },
+          "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

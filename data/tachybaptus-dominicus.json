@@ -1,0 +1,251 @@
+{
+  "slug": "tachybaptus-dominicus",
+  "nombre": "Tachybaptus dominicus",
+  "comunes": {
+    "en": "Least Grebe",
+    "es": "Zampullín macacito",
+    "es_AR": "Macá Gris",
+    "es_BO": "Zambullidor Menor",
+    "es_CR": "Zambullidor Enano",
+    "es_CU": "Zaramagullón Chico",
+    "es_DO": "Tígua",
+    "es_EC": "Zambullidor Menor",
+    "es_ES": "Zampullín macacito",
+    "es_HN": "Zambullidor Menor",
+    "es_MX": "Zambullidor Menor",
+    "es_PA": "Zambullidor Menor",
+    "es_PE": "Zambullidor Menor",
+    "es_PR": "Tigua",
+    "es_PY": "Macacito gris",
+    "es_UY": "Macá Gris",
+    "es_VE": "Patico Zambullidor",
+    "pt_BR": "mergulhão-pequeno",
+    "pt_PT": "Mergulhão-pequeno-americano",
+    "fr": "Grèbe minime",
+    "de": "Schwarzkopf-Zwergtaucher"
+  },
+  "familia": "Podicipedidae",
+  "imagen": "tachybaptus-dominicus.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Tachybaptus dominicus"
+  ],
+  "cambios": [
+    {
+      "anio": "1766",
+      "tipo": "original",
+      "nombre": "Colymbus dominicus",
+      "carril": "Tachybaptus dominicus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": {
+        "es": "Carl von Linné (Linneo)",
+        "en": "Carl Linnaeus",
+        "pt": "Carl von Linné (Lineu)"
+      },
+      "decision": "1766",
+      "resumen": {
+        "es": "Linneo le pone nombre científico. El ave venía de Santo Domingo.",
+        "en": "Linnaeus gives it its scientific name. The bird came from Santo Domingo.",
+        "pt": "Lineu lhe dá nome científico. A ave vinha de Santo Domingo."
+      },
+      "detalle": {
+        "es": "Se publicó como *Colymbus dominicus*. El lugar de origen es el que da AviList. Linneo se basó en un ave de Brisson.",
+        "en": "It was published as *Colymbus dominicus*. The place of origin is the one given by AviList. Linnaeus based it on a bird of Brisson's.",
+        "pt": "Foi publicado como *Colymbus dominicus*. O lugar de origem é o dado pela AviList. Lineu se baseou em uma ave de Brisson."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Linnaeus 1766, Systema Naturae, 12.ª ed., p. 223",
+            "en": "Linnaeus 1766, Systema Naturae, 12th ed., p. 223",
+            "pt": "Linnaeus 1766, Systema Naturae, 12.ª ed., p. 223"
+          },
+          "u": "https://archive.org/details/systemanaturaepe01linn/page/n226/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1790",
+      "tipo": "genero",
+      "nombre": "Podiceps dominicus",
+      "carril": "Tachybaptus dominicus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "John Latham",
+      "decision": "1790",
+      "resumen": {
+        "es": "Latham la pone en *Podiceps*.",
+        "en": "Latham places it in *Podiceps*.",
+        "pt": "Latham a coloca em *Podiceps*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Ogilvie-Grant (1898). Muchos lo siguieron hasta el siglo XX, según el SACC.",
+        "en": "It is the earliest use of this name we have found. Ogilvie-Grant (1898) lists it. Many followed him into the 20th century, according to SACC.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Ogilvie-Grant (1898) o registra. Muitos o seguiram até o século XX, segundo o SACC."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "En esa página no explica el cambio.",
+        "en": "He does not explain the change on that page.",
+        "pt": "Nessa página não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": "Latham 1790, Index ornithologicus, vol. 2, p. 785",
+          "u": "https://archive.org/details/indexornithologi21790lath/page/n324/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Ogilvie-Grant 1898, Catalogue of the Birds in the British Museum, vol. 26, entrada Podiceps dominicus",
+            "en": "Ogilvie-Grant 1898, Catalogue of the Birds in the British Museum, vol. 26, entry Podiceps dominicus",
+            "pt": "Ogilvie-Grant 1898, Catalogue of the Birds in the British Museum, vol. 26, verbete Podiceps dominicus"
+          },
+          "u": "https://archive.org/details/catalogueofbirds26brit/page/n543/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1857",
+      "tipo": "genero",
+      "nombre": "Tachybaptus dominicus",
+      "carril": "Tachybaptus dominicus",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Charles Lucien Bonaparte",
+      "decision": "1857",
+      "resumen": {
+        "es": "Bonaparte la pone en *Tachybaptus*.",
+        "en": "Bonaparte places it in *Tachybaptus*.",
+        "pt": "Bonaparte a coloca em *Tachybaptus*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registran Hellmayr y Conover (1948).",
+        "en": "It is the earliest use of this name we have found. Hellmayr and Conover (1948) list it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, entrada Tachybaptus dominicus",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, entry Tachybaptus dominicus",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, verbete Tachybaptus dominicus"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1312hell/page/n39/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1931",
+      "tipo": "genero",
+      "nombre": "Poliocephalus dominicus",
+      "carril": "Tachybaptus dominicus",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "James Lee Peters",
+      "decision": "1931",
+      "resumen": {
+        "es": "Peters la pone en *Poliocephalus*.",
+        "en": "Peters places it in *Poliocephalus*.",
+        "pt": "Peters a coloca em *Poliocephalus*."
+      },
+      "detalle": {
+        "es": "En su catálogo figura como *Poliocephalus dominicus*.",
+        "en": "In his catalogue it appears as *Poliocephalus dominicus*.",
+        "pt": "Em seu catálogo figura como *Poliocephalus dominicus*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "El catálogo no explica el cambio.",
+        "en": "The catalogue does not explain the change.",
+        "pt": "O catálogo não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Peters 1931, Check-list of Birds of the World, vol. 1, entrada Poliocephalus dominicus",
+            "en": "Peters 1931, Check-list of Birds of the World, vol. 1, entry Poliocephalus dominicus",
+            "pt": "Peters 1931, Check-list of Birds of the World, vol. 1, verbete Poliocephalus dominicus"
+          },
+          "u": "https://archive.org/details/checklistofbirds11931pete/page/n58/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1976",
+      "tipo": "genero",
+      "nombre": "Tachybaptus dominicus",
+      "carril": "Tachybaptus dominicus",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Robert Storer",
+      "decision": "1976",
+      "resumen": {
+        "es": "Storer la devuelve a *Tachybaptus*, el género que tiene hoy.",
+        "en": "Storer returns it to *Tachybaptus*, the genus it has today.",
+        "pt": "Storer a devolve a *Tachybaptus*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Lo cuenta el SACC. La AOU ya usaba *Tachybaptus* en su lista de 1983. No sabemos cuándo entró en Clements.",
+        "en": "SACC reports this. AOU already used *Tachybaptus* in its 1983 list. We do not know when it entered Clements.",
+        "pt": "O SACC conta isso. A AOU já usava *Tachybaptus* em sua lista de 1983. Não sabemos quando entrou no Clements."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "El SACC no cuenta el motivo.",
+        "en": "SACC does not give the reason.",
+        "pt": "O SACC não conta o motivo."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "SACC, lista base, parte 1, notas sobre Podicipedidae",
+            "en": "SACC, baseline list, part 1, notes on Podicipedidae",
+            "pt": "SACC, lista base, parte 1, notas sobre Podicipedidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 7",
+            "en": "AOU 1983, Check-list of North American Birds, 6th ed., p. 7",
+            "pt": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 7"
+          },
+          "u": "https://archive.org/details/checklistofnorth1983amer/page/n40/mode/1up",
+          "v": true
+        },
+        {
+          "t": "Storer 1976, Transactions of the San Diego Society of Natural History 18: 113-126",
+          "v": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "slug": "gallinago-andina",
+  "nombre": "Gallinago andina",
+  "comunes": {
+    "en": "Puna Snipe",
+    "es": "Agachadiza de la puna",
+    "es_AR": "Becasina Andina",
+    "es_BO": "Becasina Puneña",
+    "es_CL": "Becacina de la puna",
+    "es_EC": "Becasina de Puna",
+    "es_ES": "Agachadiza de la puna",
+    "es_MX": "Agachadiza de la puna",
+    "es_PE": "Becasina de la Puna",
+    "es_PY": "Agachadiza de la puna",
+    "es_UY": "Becasina Andina",
+    "fr": "Bécassine de la puna",
+    "de": "Punabekassine"
+  },
+  "familia": "Scolopacidae",
+  "imagen": "gallinago-andina.webp",
+  "aprobada": false,
+  "falta": "cambio",
+  "vigencia": "v2026",
+  "carriles": [
+    "Gallinago andina"
+  ],
+  "cambios": [
+    {
+      "anio": "1875",
+      "tipo": "original",
+      "nombre": "Gallinago andina",
+      "carril": "Gallinago andina",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Władysław Taczanowski",
+      "decision": "1875",
+      "resumen": {
+        "es": "Taczanowski le pone nombre científico. El ave venía de Junín, en Perú.",
+        "en": "Taczanowski gives it its scientific name. The bird came from Junín, in Peru.",
+        "pt": "Taczanowski lhe dá nome científico. A ave vinha de Junín, no Peru."
+      },
+      "detalle": {
+        "es": "Se publicó como *Gallinago andina*. El lugar de origen es el que da AviList. Taczanowski la compara con *Gallinago frenata*: es más chica y de pico más corto y fino.",
+        "en": "It was published as *Gallinago andina*. The place of origin is the one given by AviList. Taczanowski compares it with *Gallinago frenata*: it is smaller, with a shorter and finer bill.",
+        "pt": "Foi publicado como *Gallinago andina*. O lugar de origem é o dado pela AviList. Taczanowski a compara com *Gallinago frenata*: é menor e de bico mais curto e fino."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Taczanowski 1875, Proceedings of the Zoological Society of London 1874, p. 561",
+          "u": "https://archive.org/details/per_proceedings-of-the-scientific-meetings-of-the_1874_14/page/n705/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1886",
+      "tipo": "lump",
+      "nombre": "Scolopax frenata",
+      "carril": "Gallinago andina",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Henry Seebohm",
+      "decision": "1886",
+      "hermanas": [
+        "Scolopax frenata"
+      ],
+      "hermanasHoy": {
+        "Scolopax frenata": "Gallinago paraguaiae"
+      },
+      "resumen": {
+        "es": "Seebohm la une a la especie de las tierras bajas, *Scolopax frenata*.",
+        "en": "Seebohm merges it into the lowland species, *Scolopax frenata*.",
+        "pt": "Seebohm a une à espécie das terras baixas, *Scolopax frenata*."
+      },
+      "detalle": {
+        "es": "*Scolopax frenata* es otro nombre de *Gallinago paraguaiae*. Lo registran Hellmayr y Conover (1948). Ellos, Meinertzhagen (1926) y Peters (1934) también la trataron como subespecie, dentro de *Capella paraguaiae*.",
+        "en": "*Scolopax frenata* is another name for *Gallinago paraguaiae*. Hellmayr and Conover (1948) list this. They, Meinertzhagen (1926) and Peters (1934) also treated it as a subspecies, within *Capella paraguaiae*.",
+        "pt": "*Scolopax frenata* é outro nome de *Gallinago paraguaiae*. Hellmayr e Conover (1948) registram isso. Eles, Meinertzhagen (1926) e Peters (1934) também a trataram como subespécie, dentro de *Capella paraguaiae*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación de Seebohm.",
+        "en": "We have not opened Seebohm's publication.",
+        "pt": "Não abrimos a publicação de Seebohm."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Capella paraguaiae andina",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Capella paraguaiae andina",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Capella paraguaiae andina"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n169/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Peters 1934, Check-list of Birds of the World, vol. 2, entrada Capella paraguaiae andina",
+            "en": "Peters 1934, Check-list of Birds of the World, vol. 2, entry Capella paraguaiae andina",
+            "pt": "Peters 1934, Check-list of Birds of the World, vol. 2, verbete Capella paraguaiae andina"
+          },
+          "u": "https://archive.org/details/checklistofbirds21934pete/page/n298/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Scolopacidae",
+            "en": "SACC, baseline list, part 4, notes on Scolopacidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Scolopacidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1970",
+      "tipo": "split",
+      "nombre": "Gallinago andina",
+      "carril": "Gallinago andina",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Rodolphe Meyer de Schauensee",
+      "decision": "1970",
+      "hermanas": [
+        "Gallinago gallinago"
+      ],
+      "resumen": {
+        "es": "Meyer de Schauensee la vuelve a tratar como especie.",
+        "en": "Meyer de Schauensee treats it as a species again.",
+        "pt": "Meyer de Schauensee volta a tratá-la como espécie."
+      },
+      "detalle": {
+        "es": "Lo cuenta el SACC. Fjeldså y Krabbe (1990) hicieron lo mismo por la cola, las voces y el tamaño. Miller et al. (2019) dieron los primeros datos medidos de las voces. No sabemos cuándo entró en Clements.",
+        "en": "SACC reports this. Fjeldså and Krabbe (1990) did the same on the basis of tail, voice and size. Miller et al. (2019) provided the first measured data on the voices. We do not know when it entered Clements.",
+        "pt": "O SACC conta isso. Fjeldså e Krabbe (1990) fizeram o mesmo pela cauda, as vozes e o tamanho. Miller et al. (2019) deram os primeiros dados medidos das vozes. Não sabemos quando entrou no Clements."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "Según el SACC, las divisiones entre estas becasinas se hicieron sin dar el motivo o con datos anecdóticos.",
+        "en": "According to SACC, arrangements among these snipes were made with no stated reason or on anecdotal data.",
+        "pt": "Segundo o SACC, as divisões entre estas narcejas foram feitas sem dar o motivo ou com dados anedóticos."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Scolopacidae",
+            "en": "SACC, baseline list, part 4, notes on Scolopacidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Scolopacidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

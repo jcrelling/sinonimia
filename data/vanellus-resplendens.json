@@ -1,0 +1,187 @@
+{
+  "slug": "vanellus-resplendens",
+  "nombre": "Vanellus resplendens",
+  "comunes": {
+    "en": "Andean Lapwing",
+    "es": "Avefría andina",
+    "es_AR": "Tero Serrano",
+    "es_BO": "Leque Leque Andino",
+    "es_CL": "Queltehue de la puna",
+    "es_EC": "Avefría Andina (Ligle Andino)",
+    "es_ES": "Avefría andina",
+    "es_MX": "Avefría andina",
+    "es_PE": "Avefría Andina",
+    "es_PY": "Avefría andina",
+    "es_UY": "Tero Serrano",
+    "fr": "Vanneau des Andes",
+    "de": "Andenkiebitz"
+  },
+  "familia": "Charadriidae",
+  "imagen": "vanellus-resplendens.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Vanellus resplendens"
+  ],
+  "cambios": [
+    {
+      "anio": "1843",
+      "tipo": "original",
+      "nombre": "Charadrius resplendens",
+      "carril": "Vanellus resplendens",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Johann Jakob von Tschudi",
+      "decision": "1843",
+      "resumen": {
+        "es": "Tschudi le pone nombre científico. El ave venía de los Andes de Perú.",
+        "en": "Tschudi gives it its scientific name. The bird came from the Andes of Peru.",
+        "pt": "Tschudi lhe dá nome científico. A ave vinha dos Andes do Peru."
+      },
+      "detalle": {
+        "es": "Se publicó como *Charadrius resplendens*. El lugar de origen es el que da AviList.",
+        "en": "It was published as *Charadrius resplendens*. The place of origin is the one given by AviList.",
+        "pt": "Foi publicado como *Charadrius resplendens*. O lugar de origem é o dado pela AviList."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Tschudi 1843, Archiv für Naturgeschichte 9 (1), p. 388",
+          "u": "https://archive.org/details/archivfrnaturg43berl/page/n397/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1847",
+      "tipo": "genero",
+      "nombre": "Vanellus resplendens",
+      "carril": "Vanellus resplendens",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "George Robert Gray",
+      "decision": "1847",
+      "resumen": {
+        "es": "Gray la pone en *Vanellus*.",
+        "en": "Gray places it in *Vanellus*.",
+        "pt": "Gray a coloca em *Vanellus*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Sharpe (1896).",
+        "en": "It is the earliest use of this name we have found. Sharpe (1896) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Sharpe (1896) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entrada Vanellus resplendens",
+            "en": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entry Vanellus resplendens",
+            "pt": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, verbete Vanellus resplendens"
+          },
+          "u": "https://archive.org/details/catalogueofbirds24brit/page/n152/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1856",
+      "tipo": "genero",
+      "nombre": "Ptiloscelys resplendens",
+      "carril": "Vanellus resplendens",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Charles Lucien Bonaparte",
+      "decision": "1856",
+      "resumen": {
+        "es": "Bonaparte la pone en *Ptiloscelys*.",
+        "en": "Bonaparte places it in *Ptiloscelys*.",
+        "pt": "Bonaparte a coloca em *Ptiloscelys*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Sharpe (1896). Bonaparte crea el género en ese trabajo. Sharpe todavía lo usaba en 1896, escrito *Ptiloscelis*.",
+        "en": "It is the earliest use of this name we have found. Sharpe (1896) lists it. Bonaparte creates the genus in that paper. Sharpe still used it in 1896, spelled *Ptiloscelis*.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Sharpe (1896) o registra. Bonaparte cria o gênero nesse trabalho. Sharpe ainda o usava em 1896, escrito *Ptiloscelis*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entrada Ptiloscelys resplendens",
+            "en": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entry Ptiloscelys resplendens",
+            "pt": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, verbete Ptiloscelys resplendens"
+          },
+          "u": "https://archive.org/details/catalogueofbirds24brit/page/n152/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1958",
+      "tipo": "genero",
+      "nombre": "Vanellus resplendens",
+      "carril": "Vanellus resplendens",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Walter Bock",
+      "decision": "1958",
+      "resumen": {
+        "es": "Bock la devuelve a *Vanellus*, el género que tiene hoy.",
+        "en": "Bock returns it to *Vanellus*, the genus it has today.",
+        "pt": "Bock a devolve a *Vanellus*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Une *Ptiloscelys* con *Vanellus*. No sabemos cuándo entró en Clements.",
+        "en": "He merges *Ptiloscelys* into *Vanellus*. We do not know when it entered Clements.",
+        "pt": "Une *Ptiloscelys* a *Vanellus*. Não sabemos quando entrou no Clements."
+      },
+      "motivo": {
+        "es": "Para Bock, las carúnculas, los espolones y el dibujo de la cabeza sirven para separar especies de avefrías, no géneros.",
+        "en": "For Bock, wattles, wing spurs and head pattern serve to separate species of lapwings, not genera.",
+        "pt": "Para Bock, as carúnculas, os esporões e o desenho da cabeça servem para separar espécies de quero-queros, não gêneros."
+      },
+      "docs": [
+        {
+          "t": "Bock 1958, Bulletin of the Museum of Comparative Zoology 118, p. 58",
+          "u": "https://archive.org/details/biostor-858/page/n33/mode/1up",
+          "v": true
+        },
+        {
+          "t": "Bock 1958, Bulletin of the Museum of Comparative Zoology 118, p. 61",
+          "u": "https://archive.org/details/biostor-858/page/n36/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Charadriidae",
+            "en": "SACC, baseline list, part 4, notes on Charadriidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Charadriidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

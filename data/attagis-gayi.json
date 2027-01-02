@@ -1,0 +1,116 @@
+{
+  "slug": "attagis-gayi",
+  "nombre": "Attagis gayi",
+  "comunes": {
+    "en": "Rufous-bellied Seedsnipe",
+    "es": "Agachona grande",
+    "es_AR": "Agachona Grande",
+    "es_BO": "Agachona Grande",
+    "es_CL": "Perdicita cordillerana",
+    "es_EC": "Agachona Ventrirrufa",
+    "es_ES": "Agachona grande",
+    "es_MX": "Agachona grande",
+    "es_PE": "Agachona de Vientre Rufo",
+    "es_PY": "Agachona grande",
+    "es_UY": "Agachona Grande",
+    "fr": "Attagis de Gay",
+    "de": "Rotbauch-Höhenläufer"
+  },
+  "familia": "Thinocoridae",
+  "imagen": "attagis-gayi.webp",
+  "aprobada": false,
+  "falta": "cambio",
+  "vigencia": "v2026",
+  "carriles": [
+    "Attagis gayi"
+  ],
+  "cambios": [
+    {
+      "anio": "1831",
+      "tipo": "original",
+      "nombre": "Attagis gayi",
+      "carril": "Attagis gayi",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Isidore Geoffroy Saint-Hilaire & René Primevère Lesson",
+      "decision": "1831",
+      "resumen": {
+        "es": "Geoffroy Saint-Hilaire y Lesson le ponen nombre científico. El ave venía de Santiago, en Chile.",
+        "en": "Geoffroy Saint-Hilaire and Lesson give it its scientific name. The bird came from Santiago, in Chile.",
+        "pt": "Geoffroy Saint-Hilaire e Lesson lhe dão nome científico. A ave vinha de Santiago, no Chile."
+      },
+      "detalle": {
+        "es": "Se publicó como *Attagis gayi*. El lugar de origen es el que da AviList. Claudio Gay envió desde Chile aves de este grupo al museo de París.",
+        "en": "It was published as *Attagis gayi*. The place of origin is the one given by AviList. Claudio Gay sent birds of this group from Chile to the Paris museum.",
+        "pt": "Foi publicado como *Attagis gayi*. O lugar de origem é o dado pela AviList. Claudio Gay enviou do Chile aves deste grupo ao museu de Paris."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Geoffroy Saint-Hilaire & Lesson 1831, Centurie zoologique, p. 135",
+          "u": "https://archive.org/details/centuriezoologiq00less/page/n230/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1919",
+      "tipo": "lump",
+      "nombre": "Attagis gayi",
+      "carril": "Attagis gayi",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Charles Chubb",
+      "decision": "1919",
+      "hermanas": [
+        "Attagis chimborazensis"
+      ],
+      "resumen": {
+        "es": "Chubb le une la agachona de los Andes de Ecuador, *Attagis chimborazensis*.",
+        "en": "Chubb merges the seedsnipe of the Andes of Ecuador, *Attagis chimborazensis*, into it.",
+        "pt": "Chubb une a ela a ave dos Andes do Equador, *Attagis chimborazensis*."
+      },
+      "detalle": {
+        "es": "La trata como subespecie, con el nombre de *latreillii*. Sharpe todavía las separaba en 1896. Es la unión más antigua que encontramos.",
+        "en": "He treats it as a subspecies, under the name *latreillii*. Sharpe still separated them in 1896. It is the earliest merger we have found.",
+        "pt": "Trata-a como subespécie, com o nome de *latreillii*. Sharpe ainda as separava em 1896. É a união mais antiga que encontramos."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Attagis gayi latreillii",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Attagis gayi latreillii",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Attagis gayi latreillii"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n242/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entrada Attagis chimborazensis",
+            "en": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entry Attagis chimborazensis",
+            "pt": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, verbete Attagis chimborazensis"
+          },
+          "u": "https://archive.org/details/catalogueofbirds24brit/page/n731/mode/1up",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "slug": "sternula-antillarum",
+  "nombre": "Sternula antillarum",
+  "comunes": {
+    "en": "Least Tern",
+    "es": "Charrancito americano",
+    "es_AR": "Gaviotín Chico Boreal",
+    "es_BO": "Gaviotín Chico",
+    "es_CL": "Gaviotín chico boreal",
+    "es_CR": "Charrán Chico",
+    "es_CU": "Gaviotica",
+    "es_DO": "Charrán Menor",
+    "es_EC": "Gaviotín Menor",
+    "es_ES": "Charrancito americano",
+    "es_HN": "Gaviotín Menudo",
+    "es_MX": "Charrán Mínimo",
+    "es_PA": "Gaviotín Menor",
+    "es_PE": "Gaviotín Chico",
+    "es_PR": "Charrancito",
+    "es_PY": "Charrancito americano",
+    "es_UY": "Gaviotín Enano",
+    "es_VE": "Gaviota Filico",
+    "pt_BR": "trinta-réis-miúdo",
+    "pt_PT": "Trinta-réis-miúdo",
+    "fr": "Petite Sterne",
+    "de": "Antillenseeschwalbe"
+  },
+  "familia": "Laridae",
+  "imagen": "sternula-antillarum.webp",
+  "aprobada": false,
+  "falta": "cambio",
+  "vigencia": "v2026",
+  "carriles": [
+    "Sternula antillarum"
+  ],
+  "cambios": [
+    {
+      "anio": "1847",
+      "tipo": "original",
+      "nombre": "Sternula antillarum",
+      "carril": "Sternula antillarum",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "René Primevère Lesson",
+      "decision": "1847",
+      "resumen": {
+        "es": "Lesson le pone nombre científico. El ave venía de la isla de Guadalupe.",
+        "en": "Lesson gives it its scientific name. The bird came from the island of Guadeloupe.",
+        "pt": "Lesson lhe dá nome científico. A ave vinha da ilha de Guadalupe."
+      },
+      "detalle": {
+        "es": "Se publicó como *Sternula antillarum*. El lugar de origen es el que da AviList.",
+        "en": "It was published as *Sternula antillarum*. The place of origin is the one given by AviList.",
+        "pt": "Foi publicado como *Sternula antillarum*. O lugar de origem é o dado pela AviList."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la descripción original.",
+        "en": "We have not opened the original description.",
+        "pt": "Não abrimos a descrição original."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Lesson 1847, Compléments aux Oeuvres de Buffon 20: 256",
+          "v": false
+        }
+      ]
+    },
+    {
+      "anio": "1927",
+      "tipo": "lump",
+      "nombre": "Sterna albifrons",
+      "carril": "Sternula antillarum",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Alexander Wetmore",
+      "decision": "1927",
+      "hermanas": [
+        "Sterna albifrons"
+      ],
+      "hermanasHoy": {
+        "Sterna albifrons": "Sternula albifrons"
+      },
+      "resumen": {
+        "es": "Wetmore la une a *Sterna albifrons*, del Viejo Mundo.",
+        "en": "Wetmore merges it into *Sterna albifrons*, of the Old World.",
+        "pt": "Wetmore a une a *Sterna albifrons*, do Velho Mundo."
+      },
+      "detalle": {
+        "es": "Lo registran Hellmayr y Conover (1948). Casi todos lo siguieron, según el SACC.",
+        "en": "Hellmayr and Conover (1948) list this. Almost everyone followed him, according to SACC.",
+        "pt": "Hellmayr e Conover (1948) registram isso. Quase todos o seguiram, segundo o SACC."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación de Wetmore.",
+        "en": "We have not opened Wetmore's publication.",
+        "pt": "Não abrimos a publicação de Wetmore."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Sterna albifrons antillarum",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Sterna albifrons antillarum",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Sterna albifrons antillarum"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n334/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Laridae",
+            "en": "SACC, baseline list, part 4, notes on Laridae",
+            "pt": "SACC, lista base, parte 4, notas sobre Laridae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1983",
+      "tipo": "split",
+      "nombre": "Sterna antillarum",
+      "carril": "Sternula antillarum",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "American Ornithologists' Union",
+      "decision": "1983",
+      "hermanas": [
+        "Sterna albifrons"
+      ],
+      "hermanasHoy": {
+        "Sterna albifrons": "Sternula albifrons"
+      },
+      "resumen": {
+        "es": "La AOU la vuelve a separar de *Sterna albifrons*.",
+        "en": "AOU separates it again from *Sterna albifrons*.",
+        "pt": "A AOU volta a separá-la de *Sterna albifrons*."
+      },
+      "detalle": {
+        "es": "Es la lista más antigua que encontramos que lo hace. Remite a Massey (1976). No sabemos cuándo entró en Clements.",
+        "en": "It is the earliest list we have found that does so. It refers to Massey (1976). We do not know when it entered Clements.",
+        "pt": "É a lista mais antiga que encontramos que faz isso. Remete a Massey (1976). Não sabemos quando entrou no Clements."
+      },
+      "motivo": {
+        "es": "Las voces son distintas, según Massey (1976). Lo cuenta el SACC.",
+        "en": "Their voices are different, according to Massey (1976). SACC reports this.",
+        "pt": "As vozes são diferentes, segundo Massey (1976). O SACC conta isso."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 232",
+            "en": "AOU 1983, Check-list of North American Birds, 6th ed., p. 232",
+            "pt": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 232"
+          },
+          "u": "https://archive.org/details/checklistofnorth1983amer/page/n265/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Laridae",
+            "en": "SACC, baseline list, part 4, notes on Laridae",
+            "pt": "SACC, lista base, parte 4, notas sobre Laridae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "2006",
+      "tipo": "genero",
+      "nombre": "Sternula antillarum",
+      "carril": "Sternula antillarum",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": {
+        "es": "NACC (comité norteamericano)",
+        "en": "NACC (North American committee)",
+        "pt": "NACC (comitê norte-americano)"
+      },
+      "decision": "2006",
+      "resumen": {
+        "es": "El comité norteamericano la devuelve a *Sternula*, el género que tiene hoy.",
+        "en": "The North American committee returns it to *Sternula*, the genus it has today.",
+        "pt": "O comitê norte-americano a devolve a *Sternula*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Es el 47.º suplemento de su lista. El SACC también lo aprobó. No sabemos cuándo entró en Clements.",
+        "en": "It is the 47th supplement to its list. SACC also approved it. We do not know when it entered Clements.",
+        "pt": "É o 47.º suplemento de sua lista. O SACC também o aprovou. Não sabemos quando entrou no Clements."
+      },
+      "motivo": {
+        "es": "El ADN mostró que *Sterna*, tal como se usaba, no formaba un grupo natural. Los grupos del ADN coinciden con el dibujo de la corona.",
+        "en": "DNA showed that *Sterna*, as it was used, did not form a natural group. The DNA groups match the crown patterns.",
+        "pt": "O DNA mostrou que *Sterna*, tal como era usado, não formava um grupo natural. Os grupos do DNA coincidem com o desenho da coroa."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Banks et al. 2006, NACC, 47.º suplemento",
+            "en": "Banks et al. 2006, NACC, supplement 47",
+            "pt": "Banks et al. 2006, NACC, 47.º suplemento"
+          },
+          "u": "https://americanornithology.org/wp-content/uploads/2022/08/NACC_Supplements_2000_2022.pdf",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Laridae",
+            "en": "SACC, baseline list, part 4, notes on Laridae",
+            "pt": "SACC, lista base, parte 4, notas sobre Laridae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

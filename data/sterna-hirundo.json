@@ -1,0 +1,123 @@
+{
+  "slug": "sterna-hirundo",
+  "nombre": "Sterna hirundo",
+  "comunes": {
+    "en": "Common Tern",
+    "es": "Charrán común",
+    "es_AR": "Gaviotín Golondrina",
+    "es_BO": "Gaviotín Común",
+    "es_CL": "Gaviotín boreal",
+    "es_CR": "Charrán Común",
+    "es_CU": "Gaviota Común",
+    "es_DO": "Charrán Común",
+    "es_EC": "Gaviotín Común",
+    "es_ES": "Charrán común",
+    "es_HN": "Gaviotín Patas Rojas",
+    "es_MX": "Charrán Común",
+    "es_PA": "Gaviotín Común",
+    "es_PE": "Gaviotín Común",
+    "es_PR": "Charrán Común",
+    "es_PY": "Gaviotín golondrina",
+    "es_UY": "Gaviotín Golondrina",
+    "es_VE": "Tirra Medio Cuchillo",
+    "pt_BR": "trinta-réis-boreal",
+    "pt_PT": "Gaivina-comum",
+    "fr": "Sterne pierregarin",
+    "de": "Flussseeschwalbe",
+    "it": "Sterna comune"
+  },
+  "familia": "Laridae",
+  "imagen": "sterna-hirundo.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Sterna hirundo"
+  ],
+  "cambios": [
+    {
+      "anio": "1758",
+      "tipo": "original",
+      "nombre": "Sterna hirundo",
+      "carril": "Sterna hirundo",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": {
+        "es": "Carl von Linné (Linneo)",
+        "en": "Carl Linnaeus",
+        "pt": "Carl von Linné (Lineu)"
+      },
+      "decision": "1758",
+      "resumen": {
+        "es": "Linneo le pone nombre científico. El ave venía de Suecia.",
+        "en": "Linnaeus gives it its scientific name. The bird came from Sweden.",
+        "pt": "Lineu lhe dá nome científico. A ave vinha da Suécia."
+      },
+      "detalle": {
+        "es": "Se publicó como *Sterna hirundo*. El lugar de origen es el que da AviList.",
+        "en": "It was published as *Sterna hirundo*. The place of origin is the one given by AviList.",
+        "pt": "Foi publicado como *Sterna hirundo*. O lugar de origem é o dado pela AviList."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Linnaeus 1758, Systema Naturae, 10.ª ed., p. 137",
+            "en": "Linnaeus 1758, Systema Naturae, 10th ed., p. 137",
+            "pt": "Linnaeus 1758, Systema Naturae, 10.ª ed., p. 137"
+          },
+          "u": "https://archive.org/details/bub_gb_E20ZAAAAYAAJ/page/n148/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1819",
+      "tipo": "sinonimo",
+      "nombre": "Sterna fluviatilis",
+      "carril": "Sterna hirundo",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Johann Friedrich Naumann",
+      "decision": "1819",
+      "resumen": {
+        "es": "Naumann usa otro nombre para esta ave: *Sterna fluviatilis*.",
+        "en": "Naumann uses another name for this bird: *Sterna fluviatilis*.",
+        "pt": "Naumann usa outro nome para esta ave: *Sterna fluviatilis*."
+      },
+      "detalle": {
+        "es": "Lo registran Hellmayr y Conover (1948).",
+        "en": "Hellmayr and Conover (1948) list it.",
+        "pt": "Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Sterna fluviatilis",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Sterna fluviatilis",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Sterna fluviatilis"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n317/mode/1up",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

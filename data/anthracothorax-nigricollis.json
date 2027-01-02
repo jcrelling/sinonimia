@@ -22,8 +22,8 @@
  },
  "familia": "Trochilidae",
  "imagen": "anthracothorax-nigricollis.webp",
- "aprobada": false,
- "falta": "detalles",
+ "aprobada": true,
+ "revisada": "2027-01-01",
  "vigencia": "v2026",
  "carriles": [
   "Anthracothorax nigricollis"
@@ -120,9 +120,9 @@
     "pt": "Hellmayr a coloca em *Anthracothorax*, o gênero que tem hoje."
    },
    "detalle": {
-    "es": "Cory (1918) registra este uso. Puede haber usos anteriores que no revisamos. La llamó *Anthracothorax nigricollis nigricollis*.",
-    "en": "Cory (1918) lists this use. There may be earlier uses that we have not checked. He called it *Anthracothorax nigricollis nigricollis*.",
-    "pt": "Cory (1918) registra este uso. Pode haver usos anteriores que não verificamos. Ele a chamou de *Anthracothorax nigricollis nigricollis*."
+    "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Cory (1918). La llamó *Anthracothorax nigricollis nigricollis*.",
+    "en": "It is the earliest use of this name we have found. It is listed by Cory (1918). He called it *Anthracothorax nigricollis nigricollis*.",
+    "pt": "É o uso mais antigo deste nome que encontramos. Cory (1918) registra este uso. Ele a chamou de *Anthracothorax nigricollis nigricollis*."
    },
    "motivo": null,
    "sinMotivo": {

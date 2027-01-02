@@ -1,0 +1,127 @@
+{
+  "slug": "larus-dominicanus",
+  "nombre": "Larus dominicanus",
+  "comunes": {
+    "en": "Kelp Gull",
+    "es": "Gaviota cocinera",
+    "es_AR": "Gaviota Cocinera",
+    "es_BO": "Gaviota Dominicana",
+    "es_CL": "Gaviota dominicana",
+    "es_CR": "Gaviota Cocinera",
+    "es_EC": "Gaviota Dominicana",
+    "es_ES": "Gaviota cocinera",
+    "es_HN": "Gaviota Meridional",
+    "es_MX": "Gaviota Meridional",
+    "es_PA": "Gaviota Dominicana",
+    "es_PE": "Gaviota Dominicana",
+    "es_PY": "Gaviota cocinera",
+    "es_UY": "Gaviota Cocinera",
+    "es_VE": "Gaviota Cocinera",
+    "pt_BR": "gaivotão",
+    "pt_PT": "Gaivotão-austral",
+    "fr": "Goéland dominicain",
+    "de": "Dominikanermöwe"
+  },
+  "familia": "Laridae",
+  "imagen": "larus-dominicanus.webp",
+  "aprobada": true,
+  "revisada": "2027-01-01",
+  "vigencia": "v2026",
+  "carriles": [
+    "Larus dominicanus"
+  ],
+  "cambios": [
+    {
+      "anio": "1823",
+      "tipo": "original",
+      "nombre": "Larus dominicanus",
+      "carril": "Larus dominicanus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Martin Lichtenstein",
+      "decision": "1823",
+      "resumen": {
+        "es": "Lichtenstein le pone nombre científico. El ave venía de la costa de Brasil.",
+        "en": "Lichtenstein gives it its scientific name. The bird came from the coast of Brazil.",
+        "pt": "Lichtenstein lhe dá nome científico. A ave vinha da costa do Brasil."
+      },
+      "detalle": {
+        "es": "Se publicó como *Larus dominicanus*. El lugar de origen es el que da AviList. Lichtenstein la compara con *Larus fuscus*: el pico es mucho más fuerte y el manto, más negro.",
+        "en": "It was published as *Larus dominicanus*. The place of origin is the one given by AviList. Lichtenstein compares it with *Larus fuscus*: its bill is much stronger and its mantle blacker.",
+        "pt": "Foi publicado como *Larus dominicanus*. O lugar de origem é o dado pela AviList. Lichtenstein a compara com *Larus fuscus*: o bico é muito mais forte e o manto, mais preto."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Lichtenstein 1823, Verzeichniss der Doubletten, p. 82",
+          "u": "https://archive.org/details/verzeichnissderd00lich/page/n101/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1948",
+      "tipo": "lump",
+      "nombre": "Larus marinus",
+      "carril": "Larus dominicanus",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Charles Hellmayr & Boardman Conover",
+      "decision": "1948",
+      "hermanas": [
+        "Larus marinus"
+      ],
+      "resumen": {
+        "es": "Hellmayr y Conover la unen a *Larus marinus*, del Atlántico Norte.",
+        "en": "Hellmayr and Conover merge it into *Larus marinus*, of the North Atlantic.",
+        "pt": "Hellmayr e Conover a unem a *Larus marinus*, do Atlântico Norte."
+      },
+      "detalle": {
+        "es": "La tratan como subespecie. El SACC y AviList las separan.",
+        "en": "They treat it as a subspecies. SACC and AviList separate them.",
+        "pt": "Tratam-na como subespécie. O SACC e a AviList as separam."
+      },
+      "motivo": {
+        "es": "Dicen que el color es casi idéntico, sobre todo el manto oscuro, y que otros autores ya habían marcado el parentesco cercano.",
+        "en": "They say that the colouring is almost identical, notably the dark mantle, and that other authors had already pointed out their close relationship.",
+        "pt": "Dizem que a cor é quase idêntica, sobretudo o manto escuro, e que outros autores já haviam apontado o parentesco próximo."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Larus marinus dominicanus",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Larus marinus dominicanus",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Larus marinus dominicanus"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n283/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Laridae",
+            "en": "SACC, baseline list, part 4, notes on Laridae",
+            "pt": "SACC, lista base, parte 4, notas sobre Laridae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        },
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

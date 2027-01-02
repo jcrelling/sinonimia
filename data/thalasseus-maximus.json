@@ -1,0 +1,340 @@
+{
+  "slug": "thalasseus-maximus",
+  "nombre": "Thalasseus maximus",
+  "comunes": {
+    "en": "Royal Tern",
+    "es": "Charrán real americano",
+    "es_AR": "Gaviotín Real",
+    "es_BO": "Gaviotín Real",
+    "es_CL": "Gaviotín real",
+    "es_CR": "Pagaza Real",
+    "es_CU": "Gaviota Real",
+    "es_DO": "Charrán Real",
+    "es_EC": "Gaviotín Real",
+    "es_ES": "Charrán real americano",
+    "es_HN": "Gaviotín Pico Anaranjado",
+    "es_MX": "Charrán Real",
+    "es_PA": "Gaviotín Real",
+    "es_PE": "Gaviotín Real",
+    "es_PR": "Charrán Real",
+    "es_PY": "Gaviotín real",
+    "es_UY": "Gaviotín Real",
+    "es_VE": "Tirra Canalera",
+    "pt_BR": "trinta-réis-real",
+    "pt_PT": "Garajau-real",
+    "fr": "Sterne royale",
+    "de": "Königsseeschwalbe"
+  },
+  "familia": "Laridae",
+  "imagen": "thalasseus-maximus.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Thalasseus maximus"
+  ],
+  "cambios": [
+    {
+      "anio": "1783",
+      "tipo": "original",
+      "nombre": "Sterna maxima",
+      "carril": "Thalasseus maximus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Pieter Boddaert",
+      "decision": "1783",
+      "resumen": {
+        "es": "Boddaert le pone nombre científico. El ave venía de Cayena, en la Guayana Francesa.",
+        "en": "Boddaert gives it its scientific name. The bird came from Cayenne, in French Guiana.",
+        "pt": "Boddaert lhe dá nome científico. A ave vinha de Caiena, na Guiana Francesa."
+      },
+      "detalle": {
+        "es": "Se publicó como *Sterna maxima*. El lugar de origen es el que da AviList. *Maxima* quiere decir muy grande en latín. Boddaert traduce el nombre que le daba Buffon.",
+        "en": "It was published as *Sterna maxima*. The place of origin is the one given by AviList. *Maxima* means very large in Latin. Boddaert translates the name given by Buffon.",
+        "pt": "Foi publicado como *Sterna maxima*. O lugar de origem é o dado pela AviList. *Maxima* quer dizer muito grande em latim. Boddaert traduz o nome que Buffon lhe dava."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Boddaert 1783, Table des planches enluminéez, p. 58",
+          "u": "https://archive.org/details/tabledesplanches00bodd/page/n79/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1838",
+      "tipo": "sinonimo",
+      "nombre": "Thalasseus cayanus",
+      "carril": "Thalasseus maximus",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Charles Lucien Bonaparte",
+      "decision": "1838",
+      "resumen": {
+        "es": "Bonaparte usa otro nombre para esta ave: *Thalasseus cayanus*.",
+        "en": "Bonaparte uses another name for this bird: *Thalasseus cayanus*.",
+        "pt": "Bonaparte usa outro nome para esta ave: *Thalasseus cayanus*."
+      },
+      "detalle": {
+        "es": "Lo registra Ridgway (1919). Es el primer uso de *Thalasseus* para esta ave que encontramos.",
+        "en": "Ridgway (1919) lists it. It is the first use of *Thalasseus* for this bird we have found.",
+        "pt": "Ridgway (1919) o registra. É o primeiro uso de *Thalasseus* para esta ave que encontramos."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Thalasseus cayanus",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Thalasseus cayanus",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Thalasseus cayanus"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n494/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1862",
+      "tipo": "sinonimo",
+      "nombre": "Thalasseus regius",
+      "carril": "Thalasseus maximus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Elliott Coues",
+      "decision": "1862",
+      "resumen": {
+        "es": "Coues usa otro nombre para esta ave: *Thalasseus regius*.",
+        "en": "Coues uses another name for this bird: *Thalasseus regius*.",
+        "pt": "Coues usa outro nome para esta ave: *Thalasseus regius*."
+      },
+      "detalle": {
+        "es": "Lo registran Hellmayr y Conover (1948). Coues sigue a Gambel, que lo usaba desde 1849.",
+        "en": "Hellmayr and Conover (1948) list it. Coues follows Gambel, who had used it since 1849.",
+        "pt": "Hellmayr e Conover (1948) o registram. Coues segue Gambel, que o usava desde 1849."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "En esa página no explica el cambio.",
+        "en": "He does not explain the change on that page.",
+        "pt": "Nessa página não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": "Coues 1862, Proceedings of the Academy of Natural Sciences of Philadelphia 14, p. 539",
+          "u": "https://archive.org/details/proceedingsofaca14acad/page/n552/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Thalasseus regius",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Thalasseus regius",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Thalasseus regius"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n338/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1876",
+      "tipo": "genero",
+      "nombre": "Thalasseus maximus",
+      "carril": "Thalasseus maximus",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "George Newbold Lawrence",
+      "decision": "1876",
+      "resumen": {
+        "es": "Lawrence la pone en *Thalasseus*.",
+        "en": "Lawrence places it in *Thalasseus*.",
+        "pt": "Lawrence a coloca em *Thalasseus*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Ridgway (1919).",
+        "en": "It is the earliest use of this name we have found. Ridgway (1919) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Ridgway (1919) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Thalasseus maximus",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Thalasseus maximus",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Thalasseus maximus"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n493/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1959",
+      "tipo": "genero",
+      "nombre": "Sterna maxima",
+      "carril": "Thalasseus maximus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Martin Moynihan",
+      "decision": "1959",
+      "resumen": {
+        "es": "Moynihan une *Thalasseus* con *Sterna*.",
+        "en": "Moynihan merges *Thalasseus* into *Sterna*.",
+        "pt": "Moynihan une *Thalasseus* a *Sterna*."
+      },
+      "detalle": {
+        "es": "La AOU también usó *Sterna* en 1983.",
+        "en": "AOU also used *Sterna* in 1983.",
+        "pt": "A AOU também usou *Sterna* em 1983."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La lista de esa página no da un motivo para cada género.",
+        "en": "The list on that page does not give a reason for each genus.",
+        "pt": "A lista dessa página não dá um motivo para cada gênero."
+      },
+      "docs": [
+        {
+          "t": "Moynihan 1959, American Museum Novitates 1928, p. 39",
+          "u": "https://archive.org/details/revisionfamilyl1928moyn/page/n38/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 228",
+            "en": "AOU 1983, Check-list of North American Birds, 6th ed., p. 228",
+            "pt": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 228"
+          },
+          "u": "https://archive.org/details/checklistofnorth1983amer/page/n261/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "2006",
+      "tipo": "genero",
+      "nombre": "Thalasseus maximus",
+      "carril": "Thalasseus maximus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": {
+        "es": "NACC (comité norteamericano)",
+        "en": "NACC (North American committee)",
+        "pt": "NACC (comitê norte-americano)"
+      },
+      "decision": "2006",
+      "resumen": {
+        "es": "El comité norteamericano la devuelve a *Thalasseus*, el género que tiene hoy.",
+        "en": "The North American committee returns it to *Thalasseus*, the genus it has today.",
+        "pt": "O comitê norte-americano a devolve a *Thalasseus*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Es el 47.º suplemento de su lista. El SACC también lo aprobó. No sabemos cuándo entró en Clements.",
+        "en": "It is the 47th supplement to its list. SACC also approved it. We do not know when it entered Clements.",
+        "pt": "É o 47.º suplemento de sua lista. O SACC também o aprovou. Não sabemos quando entrou no Clements."
+      },
+      "motivo": {
+        "es": "El ADN mostró que *Sterna*, tal como se usaba, no formaba un grupo natural. Los grupos del ADN coinciden con el dibujo de la corona.",
+        "en": "DNA showed that *Sterna*, as it was used, did not form a natural group. The DNA groups match the crown patterns.",
+        "pt": "O DNA mostrou que *Sterna*, tal como era usado, não formava um grupo natural. Os grupos do DNA coincidem com o desenho da coroa."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Banks et al. 2006, NACC, 47.º suplemento",
+            "en": "Banks et al. 2006, NACC, supplement 47",
+            "pt": "Banks et al. 2006, NACC, 47.º suplemento"
+          },
+          "u": "https://americanornithology.org/wp-content/uploads/2022/08/NACC_Supplements_2000_2022.pdf",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Laridae",
+            "en": "SACC, baseline list, part 4, notes on Laridae",
+            "pt": "SACC, lista base, parte 4, notas sobre Laridae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "2021",
+      "tipo": "split",
+      "nombre": "Thalasseus maximus",
+      "carril": "Thalasseus maximus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": {
+        "es": "NACC (comité norteamericano)",
+        "en": "NACC (North American committee)",
+        "pt": "NACC (comitê norte-americano)"
+      },
+      "decision": "2021",
+      "hermanas": [
+        "Thalasseus albididorsalis"
+      ],
+      "resumen": {
+        "es": "La forma de África pasa a ser otra especie, *Thalasseus albididorsalis*. Esta conserva el nombre.",
+        "en": "The African form becomes another species, *Thalasseus albididorsalis*. This one keeps its name.",
+        "pt": "A forma da África passa a ser outra espécie, *Thalasseus albididorsalis*. Esta conserva o nome."
+      },
+      "detalle": {
+        "es": "Es el 62.º suplemento de su lista. AviList también las separa (caso 916). No sabemos cuándo entró en Clements.",
+        "en": "It is the 62nd supplement to its list. AviList also separates them (case 916). We do not know when it entered Clements.",
+        "pt": "É o 62.º suplemento de sua lista. A AviList também as separa (caso 916). Não sabemos quando entrou no Clements."
+      },
+      "motivo": {
+        "es": "El ADN muestra a la forma africana más cerca de *Thalasseus bengalensis* que de esta. También difieren en las voces y en el aspecto.",
+        "en": "DNA shows the African form to be closer to *Thalasseus bengalensis* than to this one. They also differ in voice and appearance.",
+        "pt": "O DNA mostra a forma africana mais próxima de *Thalasseus bengalensis* do que desta. Também diferem nas vozes e no aspecto."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Chesser et al. 2021, NACC, 62.º suplemento",
+            "en": "Chesser et al. 2021, NACC, supplement 62",
+            "pt": "Chesser et al. 2021, NACC, 62.º suplemento"
+          },
+          "u": "https://americanornithology.org/wp-content/uploads/2022/08/NACC_Supplements_2000_2022.pdf",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "AviList, caso 916 (2025)",
+            "en": "AviList, case 916 (2025)",
+            "pt": "AviList, caso 916 (2025)"
+          },
+          "u": "https://github.com/aviantaxonomy/Proposals-Public/blob/main/v2025/taxonomic/issues/916.md",
+          "v": true
+        },
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

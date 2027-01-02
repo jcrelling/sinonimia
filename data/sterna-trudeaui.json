@@ -1,0 +1,119 @@
+{
+  "slug": "sterna-trudeaui",
+  "nombre": "Sterna trudeaui",
+  "comunes": {
+    "en": "Snowy-crowned Tern",
+    "es": "Charrán coroniblanco",
+    "es_AR": "Gaviotín Lagunero",
+    "es_BO": "Gaviotín de Cabeza Blanca",
+    "es_CL": "Gaviotín piquerito",
+    "es_EC": "Gaviotín de Cabeza Blanca",
+    "es_ES": "Charrán coroniblanco",
+    "es_MX": "Charrán coroniblanco",
+    "es_PE": "Gaviotín de Cabeza Blanca",
+    "es_PY": "Gaviotín lagunero",
+    "es_UY": "Gaviotín de Antifaz",
+    "pt_BR": "trinta-réis-de-coroa-branca",
+    "pt_PT": "Trinta-réis-de-coroa-branca",
+    "fr": "Sterne de Trudeau",
+    "de": "Weißscheitel-Seeschwalbe"
+  },
+  "familia": "Laridae",
+  "imagen": "sterna-trudeaui.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Sterna trudeaui"
+  ],
+  "cambios": [
+    {
+      "anio": "1838",
+      "tipo": "original",
+      "nombre": "Sterna trudeaui",
+      "carril": "Sterna trudeaui",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "John James Audubon",
+      "decision": "1838",
+      "resumen": {
+        "es": "Audubon le pone nombre científico. El ave venía de Great Egg Harbor, en Nueva Jersey, Estados Unidos.",
+        "en": "Audubon gives it its scientific name. The bird came from Great Egg Harbor, in New Jersey, United States.",
+        "pt": "Audubon lhe dá nome científico. A ave vinha de Great Egg Harbor, em Nova Jersey, Estados Unidos."
+      },
+      "detalle": {
+        "es": "Se publicó como *Sterna trudeaui*. El lugar de origen es el que da AviList.",
+        "en": "It was published as *Sterna trudeaui*. The place of origin is the one given by AviList.",
+        "pt": "Foi publicado como *Sterna trudeaui*. O lugar de origem é o dado pela AviList."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la descripción original.",
+        "en": "We have not opened the original description.",
+        "pt": "Não abrimos a descrição original."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Audubon 1838, The Birds of America 4, lámina 409, fig. 2",
+            "en": "Audubon 1838, The Birds of America 4, plate 409, fig. 2",
+            "pt": "Audubon 1838, The Birds of America 4, prancha 409, fig. 2"
+          },
+          "v": false
+        }
+      ]
+    },
+    {
+      "anio": "1844",
+      "tipo": "genero",
+      "nombre": "Thalasseus trudeaui",
+      "carril": "Sterna trudeaui",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "George Robert Gray",
+      "decision": "1844",
+      "resumen": {
+        "es": "Gray la pone en *Thalasseus*.",
+        "en": "Gray places it in *Thalasseus*.",
+        "pt": "Gray a coloca em *Thalasseus*."
+      },
+      "detalle": {
+        "es": "Lo registran Hellmayr y Conover (1948).",
+        "en": "Hellmayr and Conover (1948) list it.",
+        "pt": "Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "En esa página no explica el cambio.",
+        "en": "He does not explain the change on that page.",
+        "pt": "Nessa página não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Gray 1844, List of the Specimens of Birds in the Collection of the British Museum, parte 3, p. 176",
+            "en": "Gray 1844, List of the Specimens of Birds in the Collection of the British Museum, part 3, p. 176",
+            "pt": "Gray 1844, List of the Specimens of Birds in the Collection of the British Museum, parte 3, p. 176"
+          },
+          "u": "https://archive.org/details/listspeci00britrich/page/n247/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Thalasseus trudeaui",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Thalasseus trudeaui",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Thalasseus trudeaui"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n323/mode/1up",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

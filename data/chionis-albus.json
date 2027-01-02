@@ -1,0 +1,149 @@
+{
+  "slug": "chionis-albus",
+  "nombre": "Chionis albus",
+  "comunes": {
+    "en": "Snowy Sheathbill",
+    "es": "Picovaina de las Malvinas",
+    "es_AR": "Paloma-Antártica",
+    "es_BO": "Paloma-Antártica",
+    "es_CL": "Paloma antártica",
+    "es_EC": "Paloma antártica",
+    "es_ES": "Picovaina de las Malvinas",
+    "es_MX": "Picovaina de las Malvinas",
+    "es_PY": "Picovaina de las Malvinas",
+    "es_UY": "Paloma Antártica",
+    "pt_BR": "pomba-antártica",
+    "pt_PT": "Pomba-antárctica",
+    "fr": "Chionis blanc",
+    "de": "Weißgesicht-Scheidenschnabel"
+  },
+  "familia": "Chionidae",
+  "imagen": "chionis-albus.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Chionis albus"
+  ],
+  "cambios": [
+    {
+      "anio": "1789",
+      "tipo": "original",
+      "nombre": "Vaginalis alba",
+      "carril": "Chionis albus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Johann Friedrich Gmelin",
+      "decision": "1789",
+      "resumen": {
+        "es": "Gmelin le pone nombre científico. El ave venía de las islas Malvinas.",
+        "en": "Gmelin gives it its scientific name. The bird came from the Falkland Islands.",
+        "pt": "Gmelin lhe dá nome científico. A ave vinha das ilhas Malvinas."
+      },
+      "detalle": {
+        "es": "Se publicó como *Vaginalis alba*. El lugar de origen es el que da AviList. Gmelin la daba para Nueva Zelanda y otras islas; AviList lo considera un error.",
+        "en": "It was published as *Vaginalis alba*. The place of origin is the one given by AviList. Gmelin gave New Zealand and other islands as its home; AviList considers this an error.",
+        "pt": "Foi publicado como *Vaginalis alba*. O lugar de origem é o dado pela AviList. Gmelin a dava para a Nova Zelândia e outras ilhas; a AviList considera isso um erro."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Gmelin 1789, Systema Naturae, 13.ª ed., vol. 1, parte 2, p. 705",
+            "en": "Gmelin 1789, Systema Naturae, 13th ed., vol. 1, part 2, p. 705",
+            "pt": "Gmelin 1789, Systema Naturae, 13.ª ed., vol. 1, parte 2, p. 705"
+          },
+          "u": "https://archive.org/details/carolilinnesyst2linn/page/n210/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1824",
+      "tipo": "genero",
+      "nombre": "Chionis alba",
+      "carril": "Chionis albus",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Jean René Constant Quoy & Joseph Paul Gaimard",
+      "decision": "1824",
+      "resumen": {
+        "es": "Quoy y Gaimard la ponen en *Chionis*.",
+        "en": "Quoy and Gaimard place it in *Chionis*.",
+        "pt": "Quoy e Gaimard a colocam em *Chionis*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Sharpe (1896).",
+        "en": "It is the earliest use of this name we have found. Sharpe (1896) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Sharpe (1896) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entrada Chionis alba",
+            "en": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entry Chionis alba",
+            "pt": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, verbete Chionis alba"
+          },
+          "u": "https://archive.org/details/catalogueofbirds24brit/page/n725/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "2002",
+      "tipo": "sinonimo",
+      "nombre": "Chionis albus",
+      "carril": "Chionis albus",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Normand David & Michel Gosselin",
+      "decision": "2002",
+      "resumen": {
+        "es": "La terminación se corrige: de *alba* a *albus*.",
+        "en": "The ending is corrected: from *alba* to *albus*.",
+        "pt": "A terminação é corrigida: de *alba* para *albus*."
+      },
+      "detalle": {
+        "es": "El SACC los cita. No sabemos cuándo entró en Clements.",
+        "en": "SACC cites them. We do not know when it entered Clements.",
+        "pt": "O SACC os cita. Não sabemos quando entrou no Clements."
+      },
+      "motivo": {
+        "es": "El nombre de la especie tiene que concordar con *Chionis*, que es masculino.",
+        "en": "The species name must agree with *Chionis*, which is masculine.",
+        "pt": "O nome da espécie tem de concordar com *Chionis*, que é masculino."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Chionidae",
+            "en": "SACC, baseline list, part 4, notes on Chionidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Chionidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        },
+        {
+          "t": "David & Gosselin 2002, Bulletin of the British Ornithologists' Club 122: 257-282",
+          "v": false
+        }
+      ]
+    }
+  ]
+}

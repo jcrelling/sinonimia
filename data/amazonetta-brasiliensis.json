@@ -246,31 +246,40 @@
    ]
   },
   {
-   "anio": "1895",
+   "anio": "1871",
    "tipo": "genero",
    "nombre": "Nettion brasiliense",
    "carril": "Nettion",
    "estado": "respaldo",
    "evidencia": "original",
-   "autoridad": "Tommaso Salvadori",
-   "decision": "1895",
+   "autoridad": "George Robert Gray",
+   "decision": "1871",
    "resumen": {
-    "es": "Salvadori la pasa a *Nettion*, otro género de patos chicos.",
-    "en": "Salvadori moves it to *Nettion*, another genus of small ducks.",
-    "pt": "Salvadori a passa para *Nettion*, outro gênero de patos pequenos."
+    "es": "Gray la pone en *Nettion*, otro grupo de patos chicos.",
+    "en": "Gray places it in *Nettion*, another group of small ducks.",
+    "pt": "Gray a coloca em *Nettion*, outro grupo de patos pequenos."
    },
    "detalle": {
-    "es": "Gray ya la había puesto en *Nettion* en 1871. El nombre se repitió en la primera mitad del siglo XX: figura en Brabourne y Chubb en 1912, como *Nettium*, en Naumburg en 1930 y todavía en Hellmayr y Conover en 1948.",
-    "en": "Gray had already placed it in *Nettion* in 1871. The name was repeated in the first half of the 20th century: it appears in Brabourne and Chubb in 1912, as *Nettium*, in Naumburg in 1930 and still in Hellmayr and Conover in 1948.",
-    "pt": "Gray já a havia posto em *Nettion* em 1871. O nome se repetiu na primeira metade do século XX: consta em Brabourne e Chubb em 1912, como *Nettium*, em Naumburg em 1930 e ainda em Hellmayr e Conover em 1948."
+    "es": "Es el uso más antiguo que encontramos. Gray lo usó como una división de *Querquedula*; en la página figura como *brasiliensis*. Salvadori pasó a tratarlo como género en 1895. El nombre se repitió en la primera mitad del siglo XX: figura en Brabourne y Chubb en 1912, como *Nettium*, en Naumburg en 1930 y todavía en Hellmayr y Conover en 1948.",
+    "en": "It is the earliest use we have found. Gray used it as a division of *Querquedula*; on the page it appears as *brasiliensis*. Salvadori treated it as a genus in 1895. The name was repeated in the first half of the 20th century: it appears in Brabourne and Chubb in 1912, as *Nettium*, in Naumburg in 1930 and still in Hellmayr and Conover in 1948.",
+    "pt": "É o uso mais antigo que encontramos. Gray o usou como uma divisão de *Querquedula*; na página figura como *brasiliensis*. Salvadori passou a tratá-lo como gênero em 1895. O nome se repetiu na primeira metade do século XX: consta em Brabourne e Chubb em 1912, como *Nettium*, em Naumburg em 1930 e ainda em Hellmayr e Conover em 1948."
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "Salvadori no explica el cambio en la parte que leímos.",
-    "en": "Salvadori does not explain the change in the part we read.",
-    "pt": "Salvadori não explica a mudança na parte que lemos."
+    "es": "La obra de Gray es una lista: pone el ave en ese grupo, pero no explica por qué.",
+    "en": "The work by Gray is a list: it places the bird in that group but does not explain why.",
+    "pt": "A obra de Gray é uma lista: põe a ave nesse grupo, mas não explica por quê."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Gray 1871, Hand-list of Genera and Species of Birds, parte 3, p. 83-84",
+      "en": "Gray 1871, Hand-list of Genera and Species of Birds, part 3, p. 83-84",
+      "pt": "Gray 1871, Hand-list of Genera and Species of Birds, parte 3, p. 83-84"
+     },
+     "u": "https://archive.org/details/handlistofgenera03brit/page/n99/mode/1up",
+     "v": true
+    },
     {
      "t": "Salvadori 1895, Catalogue of the Birds in the British Museum, vol. 27, p. 266-267",
      "u": "https://archive.org/details/catalogueofbirds27brit",

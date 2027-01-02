@@ -1,0 +1,230 @@
+{
+  "slug": "tringa-solitaria",
+  "nombre": "Tringa solitaria",
+  "comunes": {
+    "en": "Solitary Sandpiper",
+    "es": "Andarríos solitario",
+    "es_AR": "Pitotoy Solitario",
+    "es_BO": "Playero Solitario",
+    "es_CL": "Pitotoy solitario",
+    "es_CR": "Andarríos Solitario",
+    "es_CU": "Zarapico Solitario",
+    "es_DO": "Playero Solitario",
+    "es_EC": "Andarríos Solitario",
+    "es_ES": "Andarríos solitario",
+    "es_HN": "Playero Solitario",
+    "es_MX": "Playero Solitario",
+    "es_PA": "Playero Solitario",
+    "es_PE": "Playero Solitario",
+    "es_PR": "Playero Solitario",
+    "es_PY": "Pitotoi solitario",
+    "es_UY": "Playero Solitario",
+    "es_VE": "Playero Solitario",
+    "pt_BR": "maçarico-solitário",
+    "pt_PT": "Maçarico-solitário",
+    "fr": "Chevalier solitaire",
+    "de": "Einsiedelwasserläufer"
+  },
+  "familia": "Scolopacidae",
+  "imagen": "tringa-solitaria.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Tringa solitaria"
+  ],
+  "cambios": [
+    {
+      "anio": "1813",
+      "tipo": "original",
+      "nombre": "Tringa solitaria",
+      "carril": "Tringa solitaria",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Alexander Wilson",
+      "decision": "1813",
+      "resumen": {
+        "es": "Wilson le pone nombre científico. El ave venía de las montañas Pocono, en Estados Unidos.",
+        "en": "Wilson gives it its scientific name. The bird came from the Pocono Mountains, in the United States.",
+        "pt": "Wilson lhe dá nome científico. A ave vinha das montanhas Pocono, nos Estados Unidos."
+      },
+      "detalle": {
+        "es": "Se publicó como *Tringa solitaria*. El lugar de origen es el que da AviList. Wilson la da como especie nueva.",
+        "en": "It was published as *Tringa solitaria*. The place of origin is the one given by AviList. Wilson gives it as a new species.",
+        "pt": "Foi publicado como *Tringa solitaria*. O lugar de origem é o dado pela AviList. Wilson a dá como espécie nova."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Wilson 1813, American Ornithology, vol. 7, p. 53",
+          "u": "https://archive.org/details/Americanornitho7Wils/page/n64/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1825",
+      "tipo": "genero",
+      "nombre": "Totanus solitarius",
+      "carril": "Tringa solitaria",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Charles Lucien Bonaparte",
+      "decision": "1825",
+      "resumen": {
+        "es": "Bonaparte la pone en *Totanus*.",
+        "en": "Bonaparte places it in *Totanus*.",
+        "pt": "Bonaparte a coloca em *Totanus*."
+      },
+      "detalle": {
+        "es": "Lo registra Ridgway (1919). Ridgway cita también un *Totanus solitarius* de Vieillot (1816), basado en un ave de Azara.",
+        "en": "Ridgway (1919) lists it. Ridgway also cites a *Totanus solitarius* of Vieillot's (1816), based on a bird of Azara's.",
+        "pt": "Ridgway (1919) o registra. Ridgway também cita um *Totanus solitarius* de Vieillot (1816), baseado em uma ave de Azara."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Totanus solitarius",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Totanus solitarius",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Totanus solitarius"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n382/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1858",
+      "tipo": "genero",
+      "nombre": "Rhyacophilus solitarius",
+      "carril": "Tringa solitaria",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "John Cassin",
+      "decision": "1858",
+      "resumen": {
+        "es": "Cassin la pone en *Rhyacophilus*.",
+        "en": "Cassin places it in *Rhyacophilus*.",
+        "pt": "Cassin a coloca em *Rhyacophilus*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Ridgway (1919).",
+        "en": "It is the earliest use of this name we have found. Ridgway (1919) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Ridgway (1919) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "En esa página no explica el cambio.",
+        "en": "He does not explain the change on that page.",
+        "pt": "Nessa página não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": "Baird, Cassin & Lawrence 1858, Reports of Explorations and Surveys for a Railroad Route to the Pacific Ocean 9, p. 733",
+          "u": "https://archive.org/details/reportsofexplora91858unit/page/n796/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Rhyacophilus solitarius",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Rhyacophilus solitarius",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Rhyacophilus solitarius"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n383/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1896",
+      "tipo": "genero",
+      "nombre": "Helodromas solitarius",
+      "carril": "Tringa solitaria",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Richard Bowdler Sharpe",
+      "decision": "1896",
+      "resumen": {
+        "es": "Sharpe la pone en *Helodromas*.",
+        "en": "Sharpe places it in *Helodromas*.",
+        "pt": "Sharpe a coloca em *Helodromas*."
+      },
+      "detalle": {
+        "es": "En su catálogo figura como *Helodromas solitarius*.",
+        "en": "In his catalogue it appears as *Helodromas solitarius*.",
+        "pt": "Em seu catálogo figura como *Helodromas solitarius*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "El catálogo no explica el cambio.",
+        "en": "The catalogue does not explain the change.",
+        "pt": "O catálogo não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entrada Helodromas solitarius",
+            "en": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entry Helodromas solitarius",
+            "pt": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, verbete Helodromas solitarius"
+          },
+          "u": "https://archive.org/details/catalogueofbirds24brit/page/n459/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1918",
+      "tipo": "genero",
+      "nombre": "Tringa solitaria",
+      "carril": "Tringa solitaria",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Outram Bangs & Thomas Penard",
+      "decision": "1918",
+      "resumen": {
+        "es": "Bangs y Penard la devuelven a *Tringa*, el género que tiene hoy.",
+        "en": "Bangs and Penard return it to *Tringa*, the genus it has today.",
+        "pt": "Bangs e Penard a devolvem a *Tringa*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Son los primeros autores que encontramos que vuelven a este nombre. Lo registran Hellmayr y Conover (1948).",
+        "en": "They are the first authors we have found who return to this name. Hellmayr and Conover (1948) list it.",
+        "pt": "São os primeiros autores que encontramos que voltam a este nome. Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Tringa solitaria solitaria",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Tringa solitaria solitaria",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Tringa solitaria solitaria"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n131/mode/1up",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "slug": "podiceps-occipitalis",
+  "nombre": "Podiceps occipitalis",
+  "comunes": {
+    "en": "Silvery Grebe",
+    "es": "Zampullín plateado",
+    "es_AR": "Macá Plateado",
+    "es_BO": "Zambulidor Plateado",
+    "es_CL": "Blanquillo",
+    "es_EC": "Zambullidor Plateado",
+    "es_ES": "Zampullín plateado",
+    "es_MX": "Zampullín plateado",
+    "es_PE": "Zambullidor Plateado",
+    "es_PY": "Macá plateado",
+    "es_UY": "Macá Plateado",
+    "pt_BR": "mergulhão-de-orelha-amarela",
+    "pt_PT": "Mergulhão-d'orelha-amarela",
+    "fr": "Grèbe aux belles joues",
+    "de": "Silbertaucher"
+  },
+  "familia": "Podicipedidae",
+  "imagen": "podiceps-occipitalis.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Podiceps occipitalis"
+  ],
+  "cambios": [
+    {
+      "anio": "1826",
+      "tipo": "original",
+      "nombre": "Podiceps occipitalis",
+      "carril": "Podiceps occipitalis",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Prosper Garnot",
+      "decision": "1826",
+      "resumen": {
+        "es": "Garnot le pone nombre científico. El ave venía de las islas Malvinas.",
+        "en": "Garnot gives it its scientific name. The bird came from the Falkland Islands.",
+        "pt": "Garnot lhe dá nome científico. A ave vinha das ilhas Malvinas."
+      },
+      "detalle": {
+        "es": "Se publicó como *Podiceps occipitalis*. El lugar de origen es el que da AviList. Garnot la llama en francés macá de calota negra.",
+        "en": "It was published as *Podiceps occipitalis*. The place of origin is the one given by AviList. Garnot calls it in French the black-capped grebe.",
+        "pt": "Foi publicado como *Podiceps occipitalis*. O lugar de origem é o dado pela AviList. Garnot a chama em francês de mergulhão de calota preta."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Garnot 1826, Annales des sciences naturelles 7, p. 50",
+          "u": "https://archive.org/details/annalesdesscienc07natr/page/n63/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1931",
+      "tipo": "genero",
+      "nombre": "Colymbus occipitalis",
+      "carril": "Podiceps occipitalis",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "James Lee Peters",
+      "decision": "1931",
+      "resumen": {
+        "es": "Peters la pone en *Colymbus*.",
+        "en": "Peters places it in *Colymbus*.",
+        "pt": "Peters a coloca em *Colymbus*."
+      },
+      "detalle": {
+        "es": "En su catálogo figura como *Colymbus occipitalis*. Peters incluye como subespecie al macá de los Andes del norte, *juninensis*, descripto como subespecie en 1894. Salvadori y Festa (1900) y Chubb (1919) lo trataban como especie, y Del Hoyo y Collar lo separaron en 2014. El SACC (propuesta 864) y AviList (caso 238) no lo separan.",
+        "en": "In his catalogue it appears as *Colymbus occipitalis*. Peters includes as a subspecies the grebe of the northern Andes, *juninensis*, described as a subspecies in 1894. Salvadori and Festa (1900) and Chubb (1919) treated it as a species, and Del Hoyo and Collar separated it in 2014. SACC (proposal 864) and AviList (case 238) do not separate it.",
+        "pt": "Em seu catálogo figura como *Colymbus occipitalis*. Peters inclui como subespécie o mergulhão dos Andes do norte, *juninensis*, descrito como subespécie em 1894. Salvadori e Festa (1900) e Chubb (1919) o tratavam como espécie, e Del Hoyo e Collar o separaram em 2014. O SACC (proposta 864) e a AviList (caso 238) não o separam."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "El catálogo no explica el cambio.",
+        "en": "The catalogue does not explain the change.",
+        "pt": "O catálogo não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Peters 1931, Check-list of Birds of the World, vol. 1, entrada Colymbus occipitalis",
+            "en": "Peters 1931, Check-list of Birds of the World, vol. 1, entry Colymbus occipitalis",
+            "pt": "Peters 1931, Check-list of Birds of the World, vol. 1, verbete Colymbus occipitalis"
+          },
+          "u": "https://archive.org/details/checklistofbirds11931pete/page/n59/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, entrada Colymbus occipitalis juninensis",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, entry Colymbus occipitalis juninensis",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, verbete Colymbus occipitalis juninensis"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1312hell/page/n44/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, propuesta 864",
+            "en": "SACC, proposal 864",
+            "pt": "SACC, proposta 864"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCprop864.htm",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista de propuestas con su resultado",
+            "en": "SACC, list of proposals with their outcome",
+            "pt": "SACC, lista de propostas com seu resultado"
+          },
+          "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "AviList, caso 238 (2025)",
+            "en": "AviList, case 238 (2025)",
+            "pt": "AviList, caso 238 (2025)"
+          },
+          "u": "https://github.com/aviantaxonomy/Proposals-Public/blob/main/v2025/taxonomic/issues/238.md",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 1, notas sobre Podicipedidae",
+            "en": "SACC, baseline list, part 1, notes on Podicipedidae",
+            "pt": "SACC, lista base, parte 1, notas sobre Podicipedidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1951",
+      "tipo": "genero",
+      "nombre": "Podiceps occipitalis",
+      "carril": "Podiceps occipitalis",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Finn Salomonsen",
+      "decision": "1951",
+      "resumen": {
+        "es": "Los macás de América vuelven de *Colymbus* a *Podiceps*, el género que esta especie tiene hoy.",
+        "en": "The American grebes return from *Colymbus* to *Podiceps*, the genus this species has today.",
+        "pt": "Os mergulhões da América voltam de *Colymbus* a *Podiceps*, o gênero que esta espécie tem hoje."
+      },
+      "detalle": {
+        "es": "El SACC remite a Salomonsen (1951) y a Hemming (1952) para el cambio. No sabemos cuándo entró en Clements.",
+        "en": "SACC refers to Salomonsen (1951) and Hemming (1952) for the change. We do not know when it entered Clements.",
+        "pt": "O SACC remete a Salomonsen (1951) e a Hemming (1952) para a mudança. Não sabemos quando entrou no Clements."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "El SACC no cuenta el motivo.",
+        "en": "SACC does not give the reason.",
+        "pt": "O SACC não conta o motivo."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "SACC, lista base, parte 1, notas sobre Podicipedidae",
+            "en": "SACC, baseline list, part 1, notes on Podicipedidae",
+            "pt": "SACC, lista base, parte 1, notas sobre Podicipedidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

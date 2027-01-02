@@ -1,0 +1,278 @@
+{
+  "slug": "himantopus-mexicanus",
+  "nombre": "Himantopus mexicanus",
+  "comunes": {
+    "en": "Black-necked Stilt",
+    "es": "Cigüeñuela cuellinegra",
+    "es_AR": "Tero-real",
+    "es_BO": "Cigueñela Cuello Negro",
+    "es_CL": "Perrito",
+    "es_CR": "Cigüeñuela Cuellinegro",
+    "es_CU": "Cachiporra",
+    "es_DO": "Viuda",
+    "es_EC": "Cigüeñuela Cuellinegra (Tero Cuellinegro)",
+    "es_ES": "Cigüeñuela cuellinegra",
+    "es_HN": "Soldadito",
+    "es_MX": "Monjita Americana",
+    "es_PA": "Cigüeñuela Cuellinegra",
+    "es_PE": "Cigüeñuela de Cuello Negro",
+    "es_PR": "Viuda",
+    "es_PY": "Tero real",
+    "es_UY": "Tero Real",
+    "es_VE": "Viuda Patilarga",
+    "pt_BR": "pernilongo-de-costas-negras/de-costas-brancas",
+    "pt_PT": "Pernilongo-de-dorso-preto",
+    "fr": "Échasse d'Amérique",
+    "de": "Schwarznacken-Stelzenläufer"
+  },
+  "familia": "Recurvirostridae",
+  "imagen": "himantopus-mexicanus.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Himantopus mexicanus"
+  ],
+  "cambios": [
+    {
+      "anio": "1776",
+      "tipo": "original",
+      "nombre": "Charadrius mexicanus",
+      "carril": "Himantopus mexicanus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Philipp Ludwig Statius Müller",
+      "decision": "1776",
+      "resumen": {
+        "es": "Müller le pone nombre científico. El ave venía de México.",
+        "en": "Müller gives it its scientific name. The bird came from Mexico.",
+        "pt": "Müller lhe dá nome científico. A ave vinha do México."
+      },
+      "detalle": {
+        "es": "Se publicó como *Charadrius mexicanus*. El lugar de origen es el que da AviList. Müller se basó en un ave de Brisson.",
+        "en": "It was published as *Charadrius mexicanus*. The place of origin is the one given by AviList. Müller based it on a bird of Brisson's.",
+        "pt": "Foi publicado como *Charadrius mexicanus*. O lugar de origem é o dado pela AviList. Müller se baseou em uma ave de Brisson."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Müller 1776, Natursystems Supplements- und Register-Band, p. 117",
+          "u": "https://archive.org/details/desritterscarlvo1776mlle/page/n136/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1790",
+      "tipo": "genero",
+      "nombre": "Himantopus mexicanus",
+      "carril": "Himantopus mexicanus",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "John Latham",
+      "decision": "1790",
+      "resumen": {
+        "es": "Latham la pone en *Himantopus*.",
+        "en": "Latham places it in *Himantopus*.",
+        "pt": "Latham a coloca em *Himantopus*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Sharpe (1896).",
+        "en": "It is the earliest use of this name we have found. Sharpe (1896) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Sharpe (1896) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entrada Himantopus mexicanus",
+            "en": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entry Himantopus mexicanus",
+            "pt": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, verbete Himantopus mexicanus"
+          },
+          "u": "https://archive.org/details/catalogueofbirds24brit/page/n335/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1817",
+      "tipo": "sinonimo",
+      "nombre": "Himantopus nigricollis",
+      "carril": "Himantopus mexicanus",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Louis Jean Pierre Vieillot",
+      "decision": "1817",
+      "resumen": {
+        "es": "Vieillot usa otro nombre para esta ave: *Himantopus nigricollis*.",
+        "en": "Vieillot uses another name for this bird: *Himantopus nigricollis*.",
+        "pt": "Vieillot usa outro nome para esta ave: *Himantopus nigricollis*."
+      },
+      "detalle": {
+        "es": "Lo registran Hellmayr y Conover (1948).",
+        "en": "Hellmayr and Conover (1948) list it.",
+        "pt": "Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Himantopus nigricollis",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Himantopus nigricollis",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Himantopus nigricollis"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n222/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1934",
+      "tipo": "lump",
+      "nombre": "Himantopus himantopus",
+      "carril": "Himantopus mexicanus",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "James Lee Peters",
+      "decision": "1934",
+      "hermanas": [
+        "Himantopus himantopus"
+      ],
+      "resumen": {
+        "es": "Peters la une a *Himantopus himantopus*, del Viejo Mundo.",
+        "en": "Peters merges it into *Himantopus himantopus*, of the Old World.",
+        "pt": "Peters a une a *Himantopus himantopus*, do Velho Mundo."
+      },
+      "detalle": {
+        "es": "La trata como subespecie. Hellmayr ya lo hacía en 1929. La AOU, en cambio, la mantuvo como especie en 1957.",
+        "en": "He treats it as a subspecies. Hellmayr already did so in 1929. AOU, by contrast, kept it as a species in 1957.",
+        "pt": "Trata-a como subespécie. Hellmayr já o fazia em 1929. A AOU, por sua vez, manteve-a como espécie em 1957."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "El catálogo no explica la unión.",
+        "en": "The catalogue does not explain the merger.",
+        "pt": "O catálogo não explica a união."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Peters 1934, Check-list of Birds of the World, vol. 2, entrada Himantopus himantopus mexicanus",
+            "en": "Peters 1934, Check-list of Birds of the World, vol. 2, entry Himantopus himantopus mexicanus",
+            "pt": "Peters 1934, Check-list of Birds of the World, vol. 2, verbete Himantopus himantopus mexicanus"
+          },
+          "u": "https://archive.org/details/checklistofbirds21934pete/page/n311/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Himantopus himantopus mexicanus",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Himantopus himantopus mexicanus",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Himantopus himantopus mexicanus"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n222/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "AOU 1957, Check-list of North American Birds, 5.ª ed.",
+            "en": "AOU 1957, Check-list of North American Birds, 5th ed.",
+            "pt": "AOU 1957, Check-list of North American Birds, 5.ª ed."
+          },
+          "u": "https://archive.org/details/checklistofnort00amer/page/n226/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "2008",
+      "tipo": "lump",
+      "nombre": "Himantopus mexicanus",
+      "carril": "Himantopus mexicanus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Clements Checklist",
+      "decision": "2008",
+      "entrada": {
+        "es": "Clements, diciembre de 2008",
+        "en": "Clements, December 2008",
+        "pt": "Clements, dezembro de 2008"
+      },
+      "hermanas": [
+        "Himantopus melanurus"
+      ],
+      "resumen": {
+        "es": "El tero-real del sur, *Himantopus melanurus*, se une a esta especie.",
+        "en": "The southern form, *Himantopus melanurus*, is merged into this species.",
+        "pt": "O pernilongo do sul, *Himantopus melanurus*, se une a esta espécie."
+      },
+      "detalle": {
+        "es": "Clements dice que sigue al NACC y al SACC. AviList mantiene la unión (caso 749).",
+        "en": "Clements says it follows NACC and SACC. AviList keeps them merged (case 749).",
+        "pt": "O Clements diz que segue o NACC e o SACC. A AviList mantém a união (caso 749)."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "Clements no da el motivo.",
+        "en": "Clements does not give the reason.",
+        "pt": "O Clements não dá o motivo."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Clements, correcciones de diciembre de 2008",
+            "en": "Clements, corrections of December 2008",
+            "pt": "Clements, correções de dezembro de 2008"
+          },
+          "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/dec08overview/dec08/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "AviList, caso 749 (2025)",
+            "en": "AviList, case 749 (2025)",
+            "pt": "AviList, caso 749 (2025)"
+          },
+          "u": "https://github.com/aviantaxonomy/Proposals-Public/blob/main/v2025/taxonomic/issues/749.md",
+          "v": true
+        },
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Recurvirostridae",
+            "en": "SACC, baseline list, part 4, notes on Recurvirostridae",
+            "pt": "SACC, lista base, parte 4, notas sobre Recurvirostridae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

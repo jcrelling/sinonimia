@@ -1,0 +1,202 @@
+{
+  "slug": "tringa-flavipes",
+  "nombre": "Tringa flavipes",
+  "comunes": {
+    "en": "Lesser Yellowlegs",
+    "es": "Archibebe patigualdo chico",
+    "es_AR": "Pitotoy Chico",
+    "es_BO": "Playero Pata Amarilla Menor",
+    "es_CL": "Pitotoy chico",
+    "es_CR": "Patiamarillo Menor",
+    "es_CU": "Zarapico Patiamarillo Chico",
+    "es_DO": "Patas Amarillas Menor",
+    "es_EC": "Patiamarillo Menor",
+    "es_ES": "Archibebe patigualdo chico",
+    "es_HN": "Playero Patas Amarillas Menor",
+    "es_MX": "Patamarilla Menor",
+    "es_PA": "Patiamarillo Menor",
+    "es_PE": "Playero Pata Amarilla Menor",
+    "es_PR": "Playero Guineílla Menor",
+    "es_PY": "Pitotoi chico",
+    "es_UY": "Playero Menor Patas Amarillas",
+    "es_VE": "Tigüi-Tigüe Chico",
+    "pt_BR": "maçarico-de-perna-amarela",
+    "pt_PT": "Perna-amarela-pequeno",
+    "fr": "Petit Chevalier",
+    "de": "Gelbschenkel",
+    "it": "Totano zampegialle minore"
+  },
+  "familia": "Scolopacidae",
+  "imagen": "tringa-flavipes.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Tringa flavipes"
+  ],
+  "cambios": [
+    {
+      "anio": "1789",
+      "tipo": "original",
+      "nombre": "Scolopax flavipes",
+      "carril": "Tringa flavipes",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Johann Friedrich Gmelin",
+      "decision": "1789",
+      "resumen": {
+        "es": "Gmelin le pone nombre científico. El ave venía de Nueva York, en Estados Unidos.",
+        "en": "Gmelin gives it its scientific name. The bird came from New York, in the United States.",
+        "pt": "Gmelin lhe dá nome científico. A ave vinha de Nova York, nos Estados Unidos."
+      },
+      "detalle": {
+        "es": "Se publicó como *Scolopax flavipes*. El lugar de origen es el que da AviList. *Flavipes* quiere decir «de patas amarillas» en latín. Gmelin las describe así.",
+        "en": "It was published as *Scolopax flavipes*. The place of origin is the one given by AviList. *Flavipes* means \"yellow-footed\" in Latin. Gmelin describes the legs that way.",
+        "pt": "Foi publicado como *Scolopax flavipes*. O lugar de origem é o dado pela AviList. *Flavipes* quer dizer «de patas amarelas» em latim. Gmelin as descreve assim."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Gmelin 1789, Systema Naturae, 13.ª ed., vol. 1, parte 2, p. 659",
+            "en": "Gmelin 1789, Systema Naturae, 13th ed., vol. 1, part 2, p. 659",
+            "pt": "Gmelin 1789, Systema Naturae, 13.ª ed., vol. 1, parte 2, p. 659"
+          },
+          "u": "https://archive.org/details/carolilinnesyst2linn/page/n164/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1816",
+      "tipo": "genero",
+      "nombre": "Totanus flavipes",
+      "carril": "Tringa flavipes",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Louis Jean Pierre Vieillot",
+      "decision": "1816",
+      "resumen": {
+        "es": "Vieillot la pone en *Totanus*.",
+        "en": "Vieillot places it in *Totanus*.",
+        "pt": "Vieillot a coloca em *Totanus*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Ridgway (1919).",
+        "en": "It is the earliest use of this name we have found. Ridgway (1919) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Ridgway (1919) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "En esa página no explica el cambio.",
+        "en": "He does not explain the change on that page.",
+        "pt": "Nessa página não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Vieillot 1816, Nouveau dictionnaire d'histoire naturelle, tomo 6, p. 410",
+            "en": "Vieillot 1816, Nouveau dictionnaire d'histoire naturelle, vol. 6, p. 410",
+            "pt": "Vieillot 1816, Nouveau dictionnaire d'histoire naturelle, tomo 6, p. 410"
+          },
+          "u": "https://archive.org/details/b33488022_0006/page/n433/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Totanus flavipes",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Totanus flavipes",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Totanus flavipes"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n362/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1918",
+      "tipo": "genero",
+      "nombre": "Tringa flavipes",
+      "carril": "Tringa flavipes",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Outram Bangs & Thomas Penard",
+      "decision": "1918",
+      "resumen": {
+        "es": "Bangs y Penard la ponen en *Tringa*, el género que tiene hoy.",
+        "en": "Bangs and Penard place it in *Tringa*, the genus it has today.",
+        "pt": "Bangs e Penard a colocam em *Tringa*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registran Hellmayr y Conover (1948).",
+        "en": "It is the earliest use of this name we have found. Hellmayr and Conover (1948) list it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Tringa flavipes",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Tringa flavipes",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Tringa flavipes"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n122/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1919",
+      "tipo": "genero",
+      "nombre": "Neoglottis flavipes",
+      "carril": "Tringa flavipes",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Robert Ridgway",
+      "decision": "1919",
+      "resumen": {
+        "es": "Ridgway la pone en *Neoglottis*.",
+        "en": "Ridgway places it in *Neoglottis*.",
+        "pt": "Ridgway a coloca em *Neoglottis*."
+      },
+      "detalle": {
+        "es": "En su catálogo figura como *Neoglottis flavipes*.",
+        "en": "In his catalogue it appears as *Neoglottis flavipes*.",
+        "pt": "Em seu catálogo figura como *Neoglottis flavipes*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "El catálogo no explica el cambio.",
+        "en": "The catalogue does not explain the change.",
+        "pt": "O catálogo não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Neoglottis flavipes",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Neoglottis flavipes",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Neoglottis flavipes"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n353/mode/1up",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

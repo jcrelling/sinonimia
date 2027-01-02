@@ -1,0 +1,219 @@
+{
+  "slug": "phalaropus-fulicarius",
+  "nombre": "Phalaropus fulicarius",
+  "comunes": {
+    "en": "Red Phalarope",
+    "es": "Falaropo picogrueso",
+    "es_AR": "Falaropo Pico Grueso",
+    "es_BO": "Faláropo de Pico Grueso",
+    "es_CL": "Pollito de mar rojizo",
+    "es_CR": "Falaropo Rojo",
+    "es_CU": "Zarapico Rojo",
+    "es_EC": "Falaropo Rojo",
+    "es_ES": "Falaropo picogrueso",
+    "es_MX": "Falaropo Pico Grueso",
+    "es_PA": "Falaropo Rojo",
+    "es_PE": "Faláropo de Pico Grueso",
+    "es_PR": "Falaropo Piquigrueso",
+    "es_PY": "Falaropo pico grueso",
+    "es_UY": "Falaropo Pico Grueso",
+    "pt_BR": "pisa-n’água-de-bico-grosso",
+    "pt_PT": "Falaropo-de-bico-grosso",
+    "fr": "Phalarope à bec large",
+    "de": "Thorshühnchen",
+    "it": "Falaropo beccolargo"
+  },
+  "familia": "Scolopacidae",
+  "imagen": "phalaropus-fulicarius.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Phalaropus fulicarius"
+  ],
+  "cambios": [
+    {
+      "anio": "1758",
+      "tipo": "original",
+      "nombre": "Tringa fulicaria",
+      "carril": "Phalaropus fulicarius",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": {
+        "es": "Carl von Linné (Linneo)",
+        "en": "Carl Linnaeus",
+        "pt": "Carl von Linné (Lineu)"
+      },
+      "decision": "1758",
+      "resumen": {
+        "es": "Linneo le pone nombre científico. El ave venía de la bahía de Hudson.",
+        "en": "Linnaeus gives it its scientific name. The bird came from Hudson Bay.",
+        "pt": "Lineu lhe dá nome científico. A ave vinha da baía de Hudson."
+      },
+      "detalle": {
+        "es": "Se publicó como *Tringa fulicaria*. El lugar de origen es el que da AviList.",
+        "en": "It was published as *Tringa fulicaria*. The place of origin is the one given by AviList.",
+        "pt": "Foi publicado como *Tringa fulicaria*. O lugar de origem é o dado pela AviList."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Linnaeus 1758, Systema Naturae, 10.ª ed., p. 148",
+            "en": "Linnaeus 1758, Systema Naturae, 10th ed., p. 148",
+            "pt": "Linnaeus 1758, Systema Naturae, 10.ª ed., p. 148"
+          },
+          "u": "https://archive.org/details/bub_gb_E20ZAAAAYAAJ/page/n159/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1825",
+      "tipo": "genero",
+      "nombre": "Phalaropus fulicarius",
+      "carril": "Phalaropus fulicarius",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Charles Lucien Bonaparte",
+      "decision": "1825",
+      "resumen": {
+        "es": "Bonaparte la pone en *Phalaropus*.",
+        "en": "Bonaparte places it in *Phalaropus*.",
+        "pt": "Bonaparte a coloca em *Phalaropus*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Ridgway (1919).",
+        "en": "It is the earliest use of this name we have found. Ridgway (1919) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Ridgway (1919) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Phalaropus fulicarius",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Phalaropus fulicarius",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Phalaropus fulicarius"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n442/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1885",
+      "tipo": "genero",
+      "nombre": "Crymophilus fulicarius",
+      "carril": "Phalaropus fulicarius",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Leonhard Stejneger",
+      "decision": "1885",
+      "resumen": {
+        "es": "Stejneger la pone en *Crymophilus*.",
+        "en": "Stejneger places it in *Crymophilus*.",
+        "pt": "Stejneger a coloca em *Crymophilus*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Ridgway (1919).",
+        "en": "It is the earliest use of this name we have found. Ridgway (1919) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Ridgway (1919) o registra."
+      },
+      "motivo": {
+        "es": "Stejneger dice que Vieillot ya le había dado ese nombre al grupo, un año antes de que Cuvier usara *Phalaropus* para él.",
+        "en": "Stejneger says that Vieillot had already given that name to the group, a year before Cuvier used *Phalaropus* for it.",
+        "pt": "Stejneger diz que Vieillot já havia dado esse nome ao grupo, um ano antes de Cuvier usar *Phalaropus* para ele."
+      },
+      "docs": [
+        {
+          "t": "Stejneger 1885, The Auk 2, p. 183",
+          "u": "https://archive.org/details/sim_auk_1885-04_2_2/page/n62/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Crymophilus fulicarius",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Crymophilus fulicarius",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Crymophilus fulicarius"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n444/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "2002",
+      "tipo": "sinonimo",
+      "nombre": "Phalaropus fulicarius",
+      "carril": "Phalaropus fulicarius",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Normand David & Michel Gosselin",
+      "decision": "2002",
+      "resumen": {
+        "es": "La terminación se corrige: de *fulicaria* a *fulicarius*.",
+        "en": "The ending is corrected: from *fulicaria* to *fulicarius*.",
+        "pt": "A terminação é corrigida: de *fulicaria* para *fulicarius*."
+      },
+      "detalle": {
+        "es": "El SACC los cita. La AOU todavía escribía *fulicaria* en 1983. El NACC hizo la corrección en 2002, en su 43.º suplemento.",
+        "en": "SACC cites them. AOU still wrote *fulicaria* in 1983. NACC made the correction in 2002, in its 43rd supplement.",
+        "pt": "O SACC os cita. A AOU ainda escrevia *fulicaria* em 1983. O NACC fez a correção em 2002, em seu 43.º suplemento."
+      },
+      "motivo": {
+        "es": "El nombre de la especie tiene que concordar con *Phalaropus*, que es masculino.",
+        "en": "The species name must agree with *Phalaropus*, which is masculine.",
+        "pt": "O nome da espécie tem de concordar com *Phalaropus*, que é masculino."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Banks et al. 2002, NACC, 43.º suplemento",
+            "en": "Banks et al. 2002, NACC, supplement 43",
+            "pt": "Banks et al. 2002, NACC, 43.º suplemento"
+          },
+          "u": "https://americanornithology.org/wp-content/uploads/2022/08/NACC_Supplements_2000_2022.pdf",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 208",
+            "en": "AOU 1983, Check-list of North American Birds, 6th ed., p. 208",
+            "pt": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 208"
+          },
+          "u": "https://archive.org/details/checklistofnorth1983amer/page/n241/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Scolopacidae",
+            "en": "SACC, baseline list, part 4, notes on Scolopacidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Scolopacidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        },
+        {
+          "t": "David & Gosselin 2002, Bulletin of the British Ornithologists' Club 122: 14-49",
+          "v": false
+        }
+      ]
+    }
+  ]
+}

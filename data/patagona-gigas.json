@@ -101,31 +101,41 @@
    ]
   },
   {
-   "anio": "1850",
+   "anio": "1840",
    "tipo": "genero",
    "nombre": "Patagona gigas",
    "carril": "Patagona gigas",
    "estado": "respaldo",
    "evidencia": "original",
-   "autoridad": "Charles Lucien Bonaparte",
-   "decision": "1850",
+   "autoridad": "George Robert Gray",
+   "decision": "1840",
    "resumen": {
-    "es": "Bonaparte la pone en *Patagona*, el género que tiene hoy.",
-    "en": "Bonaparte places it in *Patagona*, the genus it has today.",
-    "pt": "Bonaparte a coloca em *Patagona*, o gênero que tem hoje."
+    "es": "Gray la pone en *Patagona*, el género que tiene hoy.",
+    "en": "Gray places it in *Patagona*, the genus it has today.",
+    "pt": "Gray a coloca em *Patagona*, o gênero que tem hoje."
    },
    "detalle": {
-    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos. Gray había creado *Patagona* en 1840.",
-    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked. Gray had created *Patagona* in 1840.",
-    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos. Gray havia criado *Patagona* em 1840."
+    "es": "Es el uso más antiguo de este nombre que encontramos. Gray creó *Patagona* en ese trabajo, con esta especie como tipo. Ocho años después él mismo la puso en *Hylocharis*. Bonaparte volvió a *Patagona* en 1850.",
+    "en": "It is the earliest use of this name we have found. Gray created *Patagona* in that work, with this species as its type. Eight years later he himself placed it in *Hylocharis*. Bonaparte went back to *Patagona* in 1850.",
+    "pt": "É o uso mais antigo deste nome que encontramos. Gray criou *Patagona* nesse trabalho, com esta espécie como tipo. Oito anos depois, ele mesmo a pôs em *Hylocharis*. Bonaparte voltou a *Patagona* em 1850."
    },
    "motivo": null,
    "sinMotivo": {
-    "es": "La obra de Bonaparte es una lista: pone el ave en ese género, pero no explica por qué.",
-    "en": "The work by Bonaparte is a list: it places the bird in that genus but does not explain why.",
-    "pt": "A obra de Bonaparte é uma lista: põe a ave nesse gênero, mas não explica por quê."
+    "es": "La obra de Gray es una lista: pone el ave en ese género, pero no explica por qué.",
+    "en": "The work by Gray is a list: it places the bird in that genus but does not explain why.",
+    "pt": "A obra de Gray é uma lista: põe a ave nesse gênero, mas não explica por quê."
    },
    "docs": [
+    {
+     "t": "Gray 1840, A List of the Genera of Birds, p. 14",
+     "u": "https://archive.org/details/listofgeneraofbi00gray/page/14/mode/1up",
+     "v": true
+    },
+    {
+     "t": "Gray 1848, The Genera of Birds, vol. 1, p. 114",
+     "u": "https://archive.org/details/generabirdsIGray/page/114/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Bonaparte 1850, Conspectus generum avium, tomo 1, p. 75",

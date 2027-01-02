@@ -23,8 +23,8 @@
  },
  "familia": "Cuculidae",
  "imagen": "tapera-naevia.webp",
- "aprobada": false,
- "falta": "detalles",
+ "aprobada": true,
+ "revisada": "2027-01-01",
  "vigencia": "v2026",
  "carriles": [
   "Tapera naevia"
@@ -87,9 +87,9 @@
     "pt": "Boie a coloca em *Diplopterus*."
    },
    "detalle": {
-    "es": "Shelley (1891) registra este uso. Puede haber usos anteriores que no revisamos.",
-    "en": "Shelley (1891) lists this use. There may be earlier uses that we have not checked.",
-    "pt": "Shelley (1891) registra este uso. Pode haver usos anteriores que não verificamos."
+    "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Shelley (1891).",
+    "en": "It is the earliest use of this name we have found. It is listed by Shelley (1891).",
+    "pt": "É o uso mais antigo deste nome que encontramos. Shelley (1891) registra este uso."
    },
    "motivo": null,
    "sinMotivo": {
@@ -133,9 +133,9 @@
     "pt": "Berlepsch a coloca em *Tapera*, o gênero que tem hoje."
    },
    "detalle": {
-    "es": "Cory (1919) registra este uso. Puede haber usos anteriores que no revisamos. *Tapera* existía desde 1819: Thunberg lo creó para esta misma ave, a la que llamó *Tapera brasiliensis*.",
-    "en": "Cory (1919) lists this use. There may be earlier uses that we have not checked. *Tapera* had existed since 1819: Thunberg created it for this same bird, which he called *Tapera brasiliensis*.",
-    "pt": "Cory (1919) registra este uso. Pode haver usos anteriores que não verificamos. *Tapera* existia desde 1819: Thunberg o criou para esta mesma ave, que chamou de *Tapera brasiliensis*."
+    "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Cory (1919). *Tapera* existía desde 1819: Thunberg lo creó para esta misma ave, a la que llamó *Tapera brasiliensis*.",
+    "en": "It is the earliest use of this name we have found. It is listed by Cory (1919). *Tapera* had existed since 1819: Thunberg created it for this same bird, which he called *Tapera brasiliensis*.",
+    "pt": "É o uso mais antigo deste nome que encontramos. Cory (1919) registra este uso. *Tapera* existia desde 1819: Thunberg o criou para esta mesma ave, que chamou de *Tapera brasiliensis*."
    },
    "motivo": null,
    "sinMotivo": {

@@ -20,8 +20,8 @@
  },
  "familia": "Trochilidae",
  "imagen": "hylocharis-sapphirina.webp",
- "aprobada": false,
- "falta": "detalles",
+ "aprobada": true,
+ "revisada": "2027-01-01",
  "vigencia": "v2026",
  "carriles": [
   "Hylocharis sapphirina"
@@ -66,31 +66,44 @@
    ]
   },
   {
-   "anio": "1850",
+   "anio": "1831",
    "tipo": "genero",
    "nombre": "Hylocharis sapphirina",
    "carril": "Hylocharis sapphirina",
    "estado": "respaldo",
    "evidencia": "original",
-   "autoridad": "Charles Lucien Bonaparte",
-   "decision": "1850",
+   "autoridad": "Friedrich Boie",
+   "decision": "1831",
    "resumen": {
-    "es": "Bonaparte la pone en *Hylocharis*, el género que tiene hoy.",
-    "en": "Bonaparte places it in *Hylocharis*, the genus it has today.",
-    "pt": "Bonaparte a coloca em *Hylocharis*, o gênero que tem hoje."
+    "es": "Boie la pone en *Hylocharis*, el género que tiene hoy.",
+    "en": "Boie places it in *Hylocharis*, the genus it has today.",
+    "pt": "Boie a coloca em *Hylocharis*, o gênero que tem hoje."
    },
    "detalle": {
-    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos. Boie había creado *Hylocharis* en 1831 y Gray también usó este nombre.",
-    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked. Boie had created *Hylocharis* in 1831 and Gray also used this name.",
-    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos. Boie havia criado *Hylocharis* em 1831 e Gray também usou este nome."
+    "es": "Es el uso más antiguo que encontramos. Boie creó *Hylocharis* en ese trabajo y la puso primera en la lista; en la página figura como *Troch. sapphirinus*. Gray la escribió *Hylocharis sapphirina* en 1840 y le atribuyó el nombre a Boie. Bonaparte la usó en 1850.",
+    "en": "It is the earliest use we have found. Boie created *Hylocharis* in that work and put this species first on the list; on the page it appears as *Troch. sapphirinus*. Gray wrote it *Hylocharis sapphirina* in 1840 and credited the name to Boie. Bonaparte used it in 1850.",
+    "pt": "É o uso mais antigo que encontramos. Boie criou *Hylocharis* nesse trabalho e a pôs em primeiro lugar na lista; na página figura como *Troch. sapphirinus*. Gray a escreveu *Hylocharis sapphirina* em 1840 e atribuiu o nome a Boie. Bonaparte a usou em 1850."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "La obra de Bonaparte es una lista: pone el ave en ese género, pero no explica por qué.",
-    "en": "The work by Bonaparte is a list: it places the bird in that genus but does not explain why.",
-    "pt": "A obra de Bonaparte é uma lista: põe a ave nesse gênero, mas não explica por quê."
+   "motivo": {
+    "es": "Boie reúne en el género a picaflores de dorso verde, garganta azul en el macho, pico recto y cola pareja.",
+    "en": "Boie groups in the genus hummingbirds with a green back, a blue throat in the male, a straight bill and an even tail.",
+    "pt": "Boie reúne no gênero beija-flores de dorso verde, garganta azul no macho, bico reto e cauda reta."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Boie 1831, Isis von Oken, columna 546",
+      "en": "Boie 1831, Isis von Oken, column 546",
+      "pt": "Boie 1831, Isis von Oken, coluna 546"
+     },
+     "u": "https://archive.org/details/isisvonoken1831oken/page/n298/mode/1up",
+     "v": true
+    },
+    {
+     "t": "Gray 1840, A List of the Genera of Birds, p. 14",
+     "u": "https://archive.org/details/listofgeneraofbi00gray/page/14/mode/1up",
+     "v": true
+    },
     {
      "t": {
       "es": "Bonaparte 1850, Conspectus generum avium, tomo 1, p. 74",

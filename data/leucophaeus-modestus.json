@@ -1,0 +1,181 @@
+{
+  "slug": "leucophaeus-modestus",
+  "nombre": "Leucophaeus modestus",
+  "comunes": {
+    "en": "Grey Gull",
+    "es": "Gaviota garuma",
+    "es_AR": "Gaviota Garuma",
+    "es_BO": "Gaviota Gris",
+    "es_CL": "Gaviota garuma",
+    "es_CR": "Gaviota Torero",
+    "es_EC": "Gaviota Gris",
+    "es_ES": "Gaviota garuma",
+    "es_MX": "Gaviota Gris",
+    "es_PA": "Gaviota Gris",
+    "es_PE": "Gaviota Gris",
+    "es_PY": "Gaviota garuma",
+    "es_UY": "Gaviota Garuma",
+    "pt_BR": "gaivota-cinzenta",
+    "pt_PT": "Gaivota-cinzenta",
+    "fr": "Goéland gris",
+    "de": "Graumöwe"
+  },
+  "familia": "Laridae",
+  "imagen": "leucophaeus-modestus.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Leucophaeus modestus"
+  ],
+  "cambios": [
+    {
+      "anio": "1843",
+      "tipo": "original",
+      "nombre": "Larus modestus",
+      "carril": "Leucophaeus modestus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Johann Jakob von Tschudi",
+      "decision": "1843",
+      "resumen": {
+        "es": "Tschudi le pone nombre científico. El ave venía de Lurín, al sur de Lima, Perú.",
+        "en": "Tschudi gives it its scientific name. The bird came from Lurín, south of Lima, Peru.",
+        "pt": "Tschudi lhe dá nome científico. A ave vinha de Lurín, ao sul de Lima, Peru."
+      },
+      "detalle": {
+        "es": "Se publicó como *Larus modestus*. El lugar de origen es el que da AviList.",
+        "en": "It was published as *Larus modestus*. The place of origin is the one given by AviList.",
+        "pt": "Foi publicado como *Larus modestus*. O lugar de origem é o dado pela AviList."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Tschudi 1843, Archiv für Naturgeschichte 9 (1), p. 389",
+          "u": "https://archive.org/details/archivfrnaturg43berl/page/n398/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1853",
+      "tipo": "sinonimo",
+      "nombre": "Blasipus bridgesii",
+      "carril": "Leucophaeus modestus",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Carl Friedrich Bruch",
+      "decision": "1853",
+      "resumen": {
+        "es": "Bruch usa otro nombre para esta ave: *Blasipus bridgesii*.",
+        "en": "Bruch uses another name for this bird: *Blasipus bridgesii*.",
+        "pt": "Bruch usa outro nome para esta ave: *Blasipus bridgesii*."
+      },
+      "detalle": {
+        "es": "Lo registran Hellmayr y Conover (1948). Sigue un nombre de Fraser, *Larus bridgesii*, de 1845.",
+        "en": "Hellmayr and Conover (1948) list it. It follows a name of Fraser's, *Larus bridgesii*, of 1845.",
+        "pt": "Hellmayr e Conover (1948) o registram. Segue um nome de Fraser, *Larus bridgesii*, de 1845."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Blasipus bridgesii",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Blasipus bridgesii",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Blasipus bridgesii"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n268/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "2007",
+      "tipo": "genero",
+      "nombre": "Leucophaeus modestus",
+      "carril": "Leucophaeus modestus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": {
+        "es": "SACC (comité sudamericano)",
+        "en": "SACC (South American committee)",
+        "pt": "SACC (comitê sul-americano)"
+      },
+      "decision": "2007",
+      "entrada": {
+        "es": "Clements, diciembre de 2008",
+        "en": "Clements, December 2008",
+        "pt": "Clements, dezembro de 2008"
+      },
+      "resumen": {
+        "es": "El comité sudamericano la pone en *Leucophaeus*, el género que tiene hoy.",
+        "en": "The South American committee places it in *Leucophaeus*, the genus it has today.",
+        "pt": "O comitê sul-americano a coloca em *Leucophaeus*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Es la propuesta 250 del SACC, aprobada el 26 de septiembre de 2007. El NACC adoptó el género en 2008.",
+        "en": "This is SACC proposal 250, approved on 26 September 2007. NACC adopted the genus in 2008.",
+        "pt": "É a proposta 250 do SACC, aprovada em 26 de setembro de 2007. O NACC adotou o gênero em 2008."
+      },
+      "motivo": {
+        "es": "El ADN mostró que el antiguo *Larus* reunía gaviotas que no forman un solo grupo. *Leucophaeus* se recupera para una de esas ramas.",
+        "en": "DNA showed that the old *Larus* brought together gulls that do not form a single group. *Leucophaeus* is revived for one of those branches.",
+        "pt": "O DNA mostrou que o antigo *Larus* reunia gaivotas que não formam um só grupo. *Leucophaeus* é recuperado para um desses ramos."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "SACC, propuesta 250",
+            "en": "SACC, proposal 250",
+            "pt": "SACC, proposta 250"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCprop250.htm",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista de propuestas con su resultado",
+            "en": "SACC, list of proposals with their outcome",
+            "pt": "SACC, lista de propostas com seu resultado"
+          },
+          "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Banks et al. 2008, NACC, 49.º suplemento",
+            "en": "Banks et al. 2008, NACC, supplement 49",
+            "pt": "Banks et al. 2008, NACC, 49.º suplemento"
+          },
+          "u": "https://americanornithology.org/wp-content/uploads/2022/08/NACC_Supplements_2000_2022.pdf",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Clements, correcciones de diciembre de 2008",
+            "en": "Clements, corrections of December 2008",
+            "pt": "Clements, correções de dezembro de 2008"
+          },
+          "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/dec08overview/dec08/",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

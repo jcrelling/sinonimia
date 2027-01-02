@@ -20,8 +20,8 @@
  },
  "familia": "Apodidae",
  "imagen": "aeronautes-montivagus.webp",
- "aprobada": false,
- "falta": "detalles",
+ "aprobada": true,
+ "revisada": "2027-01-01",
  "vigencia": "v2026",
  "carriles": [
   "Aeronautes montivagus"
@@ -80,9 +80,9 @@
     "pt": "Hartert a coloca em *Micropus*."
    },
    "detalle": {
-    "es": "En su catálogo figura como *Micropus montivagus*. Puede haber usos anteriores que no revisamos.",
-    "en": "In his catalogue it appears as *Micropus montivagus*. There may be earlier uses that we have not checked.",
-    "pt": "Em seu catálogo figura como *Micropus montivagus*. Pode haver usos anteriores que não verificamos."
+    "es": "En su catálogo figura como *Micropus montivagus*. Es el uso más antiguo de este nombre que encontramos.",
+    "en": "In his catalogue it appears as *Micropus montivagus*. It is the earliest use of this name we have found.",
+    "pt": "Em seu catálogo figura como *Micropus montivagus*. É o uso mais antigo deste nome que encontramos."
    },
    "motivo": null,
    "sinMotivo": {

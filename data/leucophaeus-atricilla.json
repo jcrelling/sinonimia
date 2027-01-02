@@ -1,0 +1,279 @@
+{
+  "slug": "leucophaeus-atricilla",
+  "nombre": "Leucophaeus atricilla",
+  "comunes": {
+    "en": "Laughing Gull",
+    "es": "Gaviota guanaguanare",
+    "es_AR": "Gaviota Reidora",
+    "es_BO": "Gaviota Reidora",
+    "es_CL": "Gaviota reidora",
+    "es_CR": "Gaviota Reidora",
+    "es_CU": "Galleguito",
+    "es_DO": "Gaviota Cabecinegra",
+    "es_EC": "Gaviota Reidora",
+    "es_ES": "Gaviota guanaguanare",
+    "es_HN": "Gaviota Risueña",
+    "es_MX": "Gaviota Reidora",
+    "es_PA": "Gaviota Reidora",
+    "es_PE": "Gaviota Reidora",
+    "es_PR": "Gaviota Gallega",
+    "es_PY": "Gaviota reidora",
+    "es_UY": "Gaviota Reidora",
+    "es_VE": "Guanaguanare",
+    "pt_BR": "gaivota-alegre",
+    "pt_PT": "Gaivota-alegre",
+    "fr": "Mouette atricille",
+    "de": "Aztekenmöwe",
+    "it": "Gabbiano sghignazzante"
+  },
+  "familia": "Laridae",
+  "imagen": "leucophaeus-atricilla.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Leucophaeus atricilla"
+  ],
+  "cambios": [
+    {
+      "anio": "1758",
+      "tipo": "original",
+      "nombre": "Larus atricilla",
+      "carril": "Leucophaeus atricilla",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": {
+        "es": "Carl von Linné (Linneo)",
+        "en": "Carl Linnaeus",
+        "pt": "Carl von Linné (Lineu)"
+      },
+      "decision": "1758",
+      "resumen": {
+        "es": "Linneo le pone nombre científico. El ave venía de las islas Bahamas.",
+        "en": "Linnaeus gives it its scientific name. The bird came from the Bahama Islands.",
+        "pt": "Lineu lhe dá nome científico. A ave vinha das ilhas Bahamas."
+      },
+      "detalle": {
+        "es": "Se publicó como *Larus atricilla*. El lugar de origen es el que da AviList. Linneo se basó en una lámina de Catesby.",
+        "en": "It was published as *Larus atricilla*. The place of origin is the one given by AviList. Linnaeus based it on a plate by Catesby.",
+        "pt": "Foi publicado como *Larus atricilla*. O lugar de origem é o dado pela AviList. Lineu se baseou em uma prancha de Catesby."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Linnaeus 1758, Systema Naturae, 10.ª ed., p. 136",
+            "en": "Linnaeus 1758, Systema Naturae, 10th ed., p. 136",
+            "pt": "Linnaeus 1758, Systema Naturae, 10.ª ed., p. 136"
+          },
+          "u": "https://archive.org/details/bub_gb_E20ZAAAAYAAJ/page/n147/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1822",
+      "tipo": "genero",
+      "nombre": "Xema atricilla",
+      "carril": "Leucophaeus atricilla",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Friedrich Boie",
+      "decision": "1822",
+      "resumen": {
+        "es": "Boie la pone en *Xema*.",
+        "en": "Boie places it in *Xema*.",
+        "pt": "Boie a coloca em *Xema*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Saunders (1896).",
+        "en": "It is the earliest use of this name we have found. Saunders (1896) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Saunders (1896) o registra."
+      },
+      "motivo": {
+        "es": "Boie reúne en *Xema* a las gaviotas de patas rojas que en la época de cría tienen la cabeza oscura.",
+        "en": "Boie groups in *Xema* the gulls with red legs that have a dark head in the breeding season.",
+        "pt": "Boie reúne em *Xema* as gaivotas de pernas vermelhas que na época de reprodução têm a cabeça escura."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Boie 1822, Isis von Oken, columna 563",
+            "en": "Boie 1822, Isis von Oken, column 563",
+            "pt": "Boie 1822, Isis von Oken, coluna 563"
+          },
+          "u": "https://archive.org/details/isisvonoken1822oken/page/n289/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Saunders 1896, Catalogue of the Birds in the British Museum, vol. 25, entrada Xema atricilla",
+            "en": "Saunders 1896, Catalogue of the Birds in the British Museum, vol. 25, entry Xema atricilla",
+            "pt": "Saunders 1896, Catalogue of the Birds in the British Museum, vol. 25, verbete Xema atricilla"
+          },
+          "u": "https://archive.org/details/catalogueofbirds25brit/page/n214/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1862",
+      "tipo": "genero",
+      "nombre": "Chroicocephalus atricilla",
+      "carril": "Leucophaeus atricilla",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Elliott Coues",
+      "decision": "1862",
+      "resumen": {
+        "es": "Coues la pone en *Chroicocephalus*.",
+        "en": "Coues places it in *Chroicocephalus*.",
+        "pt": "Coues a coloca em *Chroicocephalus*."
+      },
+      "detalle": {
+        "es": "Lo registran Hellmayr y Conover (1948).",
+        "en": "Hellmayr and Conover (1948) list it.",
+        "pt": "Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Chroicocephalus atricilla",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Chroicocephalus atricilla",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Chroicocephalus atricilla"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n287/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1925",
+      "tipo": "genero",
+      "nombre": "Hydrocoloeus atricilla",
+      "carril": "Leucophaeus atricilla",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Jonathan Dwight",
+      "decision": "1925",
+      "resumen": {
+        "es": "Dwight la pone en *Hydrocoloeus*.",
+        "en": "Dwight places it in *Hydrocoloeus*.",
+        "pt": "Dwight a coloca em *Hydrocoloeus*."
+      },
+      "detalle": {
+        "es": "Lo registran Hellmayr y Conover (1948).",
+        "en": "Hellmayr and Conover (1948) list it.",
+        "pt": "Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Hydrocoloeus atricilla",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Hydrocoloeus atricilla",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Hydrocoloeus atricilla"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n288/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "2007",
+      "tipo": "genero",
+      "nombre": "Leucophaeus atricilla",
+      "carril": "Leucophaeus atricilla",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": {
+        "es": "SACC (comité sudamericano)",
+        "en": "SACC (South American committee)",
+        "pt": "SACC (comitê sul-americano)"
+      },
+      "decision": "2007",
+      "entrada": {
+        "es": "Clements, diciembre de 2008",
+        "en": "Clements, December 2008",
+        "pt": "Clements, dezembro de 2008"
+      },
+      "resumen": {
+        "es": "El comité sudamericano la pone en *Leucophaeus*, el género que tiene hoy.",
+        "en": "The South American committee places it in *Leucophaeus*, the genus it has today.",
+        "pt": "O comitê sul-americano a coloca em *Leucophaeus*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Es la propuesta 250 del SACC, aprobada el 26 de septiembre de 2007. El NACC adoptó el género en 2008.",
+        "en": "This is SACC proposal 250, approved on 26 September 2007. NACC adopted the genus in 2008.",
+        "pt": "É a proposta 250 do SACC, aprovada em 26 de setembro de 2007. O NACC adotou o gênero em 2008."
+      },
+      "motivo": {
+        "es": "El ADN mostró que el antiguo *Larus* reunía gaviotas que no forman un solo grupo. *Leucophaeus* se recupera para una de esas ramas.",
+        "en": "DNA showed that the old *Larus* brought together gulls that do not form a single group. *Leucophaeus* is revived for one of those branches.",
+        "pt": "O DNA mostrou que o antigo *Larus* reunia gaivotas que não formam um só grupo. *Leucophaeus* é recuperado para um desses ramos."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "SACC, propuesta 250",
+            "en": "SACC, proposal 250",
+            "pt": "SACC, proposta 250"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCprop250.htm",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista de propuestas con su resultado",
+            "en": "SACC, list of proposals with their outcome",
+            "pt": "SACC, lista de propostas com seu resultado"
+          },
+          "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Banks et al. 2008, NACC, 49.º suplemento",
+            "en": "Banks et al. 2008, NACC, supplement 49",
+            "pt": "Banks et al. 2008, NACC, 49.º suplemento"
+          },
+          "u": "https://americanornithology.org/wp-content/uploads/2022/08/NACC_Supplements_2000_2022.pdf",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Clements, correcciones de diciembre de 2008",
+            "en": "Clements, corrections of December 2008",
+            "pt": "Clements, correções de dezembro de 2008"
+          },
+          "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/dec08overview/dec08/",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

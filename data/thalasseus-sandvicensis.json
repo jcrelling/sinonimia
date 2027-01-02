@@ -1,0 +1,353 @@
+{
+  "slug": "thalasseus-sandvicensis",
+  "nombre": "Thalasseus sandvicensis",
+  "comunes": {
+    "en": "Sandwich Tern",
+    "es": "Charrán patinegro",
+    "es_AR": "Gaviotín Pico Amarillo",
+    "es_BO": "Gaviotín de Pata Negra",
+    "es_CL": "Gaviotín de Sandwich",
+    "es_CR": "Pagaza Puntiamarilla",
+    "es_CU": "Gaviota de Sandwich",
+    "es_DO": "Charrán Piconegro",
+    "es_EC": "Gaviotín de Sandwich",
+    "es_ES": "Charrán patinegro",
+    "es_HN": "Gaviotín Punta Amarilla",
+    "es_MX": "Charrán de Sandwich",
+    "es_PA": "Gaviotín Puntiamarillo",
+    "es_PE": "Gaviotín de Pata Negra",
+    "es_PR": "Charrán Piquiagudo",
+    "es_PY": "Charrán patinegro",
+    "es_UY": "Gaviotín Pico Amarillo",
+    "es_VE": "Gaviota Patinegra",
+    "pt_BR": "trinta-réis-de-bando",
+    "pt_PT": "Garajau-de-bico-preto",
+    "fr": "Sterne caugek",
+    "de": "Brandseeschwalbe",
+    "it": "Beccapesci"
+  },
+  "familia": "Laridae",
+  "imagen": "thalasseus-sandvicensis.webp",
+  "aprobada": false,
+  "falta": "cambio",
+  "vigencia": "v2026",
+  "carriles": [
+    "Thalasseus sandvicensis"
+  ],
+  "cambios": [
+    {
+      "anio": "1787",
+      "tipo": "original",
+      "nombre": "Sterna sandvicensis",
+      "carril": "Thalasseus sandvicensis",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "John Latham",
+      "decision": "1787",
+      "resumen": {
+        "es": "Latham le pone nombre científico. El ave venía de Sandwich, en Inglaterra.",
+        "en": "Latham gives it its scientific name. The bird came from Sandwich, in England.",
+        "pt": "Latham lhe dá nome científico. A ave vinha de Sandwich, na Inglaterra."
+      },
+      "detalle": {
+        "es": "Se publicó como *Sterna sandvicensis*. El lugar de origen es el que da AviList. En la misma página, Latham la llama *Sandwich Tern*.",
+        "en": "It was published as *Sterna sandvicensis*. The place of origin is the one given by AviList. On the same page, Latham calls it *Sandwich Tern*.",
+        "pt": "Foi publicado como *Sterna sandvicensis*. O lugar de origem é o dado pela AviList. Na mesma página, Latham a chama de *Sandwich Tern*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Latham 1787, Supplement to the General Synopsis of Birds, p. 296",
+          "u": "https://archive.org/details/supplementtogene00lath/page/n333/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1789",
+      "tipo": "sinonimo",
+      "nombre": "Sterna cantiaca",
+      "carril": "Thalasseus sandvicensis",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Johann Friedrich Gmelin",
+      "decision": "1789",
+      "resumen": {
+        "es": "Gmelin usa otro nombre para esta ave: *Sterna cantiaca*.",
+        "en": "Gmelin uses another name for this bird: *Sterna cantiaca*.",
+        "pt": "Gmelin usa outro nome para esta ave: *Sterna cantiaca*."
+      },
+      "detalle": {
+        "es": "Lo registra Ridgway (1919).",
+        "en": "Ridgway (1919) lists it.",
+        "pt": "Ridgway (1919) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "En esa página no explica el cambio.",
+        "en": "He does not explain the change on that page.",
+        "pt": "Nessa página não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Gmelin 1789, Systema Naturae, 13.ª ed., vol. 1, parte 2, p. 606",
+            "en": "Gmelin 1789, Systema Naturae, 13th ed., vol. 1, part 2, p. 606",
+            "pt": "Gmelin 1789, Systema Naturae, 13.ª ed., vol. 1, parte 2, p. 606"
+          },
+          "u": "https://archive.org/details/carolilinnesyst2linn/page/n111/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Sterna cantiaca",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Sterna cantiaca",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Sterna cantiaca"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n489/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1822",
+      "tipo": "sinonimo",
+      "nombre": "Thalasseus cantiacus",
+      "carril": "Thalasseus sandvicensis",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Friedrich Boie",
+      "decision": "1822",
+      "resumen": {
+        "es": "Boie usa otro nombre para esta ave: *Thalasseus cantiacus*.",
+        "en": "Boie uses another name for this bird: *Thalasseus cantiacus*.",
+        "pt": "Boie usa outro nome para esta ave: *Thalasseus cantiacus*."
+      },
+      "detalle": {
+        "es": "Boie crea *Thalasseus* y lo escribe *cantiaca*.",
+        "en": "Boie creates *Thalasseus* and spells it *cantiaca*.",
+        "pt": "Boie cria *Thalasseus* e escreve *cantiaca*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "En esa página no explica el cambio.",
+        "en": "He does not explain the change on that page.",
+        "pt": "Nessa página não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Boie 1822, Isis von Oken, columna 563",
+            "en": "Boie 1822, Isis von Oken, column 563",
+            "pt": "Boie 1822, Isis von Oken, coluna 563"
+          },
+          "u": "https://archive.org/details/isisvonoken1822oken/page/n289/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1917",
+      "tipo": "genero",
+      "nombre": "Thalasseus sandvicensis",
+      "carril": "Thalasseus sandvicensis",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Harry Oberholser",
+      "decision": "1917",
+      "resumen": {
+        "es": "Oberholser la pone en *Thalasseus*.",
+        "en": "Oberholser places it in *Thalasseus*.",
+        "pt": "Oberholser a coloca em *Thalasseus*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Ridgway (1919).",
+        "en": "It is the earliest use of this name we have found. Ridgway (1919) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Ridgway (1919) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Thalasseus sandvicensis acuflavidus",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Thalasseus sandvicensis acuflavidus",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Thalasseus sandvicensis acuflavidus"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n501/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1959",
+      "tipo": "genero",
+      "nombre": "Sterna sandvicensis",
+      "carril": "Thalasseus sandvicensis",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Martin Moynihan",
+      "decision": "1959",
+      "resumen": {
+        "es": "Moynihan une *Thalasseus* con *Sterna*.",
+        "en": "Moynihan merges *Thalasseus* into *Sterna*.",
+        "pt": "Moynihan une *Thalasseus* a *Sterna*."
+      },
+      "detalle": {
+        "es": "La AOU también usó *Sterna* en 1983.",
+        "en": "AOU also used *Sterna* in 1983.",
+        "pt": "A AOU também usou *Sterna* em 1983."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La lista de esa página no da un motivo para cada género.",
+        "en": "The list on that page does not give a reason for each genus.",
+        "pt": "A lista dessa página não dá um motivo para cada gênero."
+      },
+      "docs": [
+        {
+          "t": "Moynihan 1959, American Museum Novitates 1928, p. 39",
+          "u": "https://archive.org/details/revisionfamilyl1928moyn/page/n38/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 226",
+            "en": "AOU 1983, Check-list of North American Birds, 6th ed., p. 226",
+            "pt": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 226"
+          },
+          "u": "https://archive.org/details/checklistofnorth1983amer/page/n259/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1977",
+      "tipo": "lump",
+      "nombre": "Sterna sandvicensis",
+      "carril": "Thalasseus sandvicensis",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Emmet Blake",
+      "decision": "1977",
+      "hermanas": [
+        "Sterna eurygnatha"
+      ],
+      "resumen": {
+        "es": "El gaviotín de pico amarillo de América del Sur, *Sterna eurygnatha*, se une a esta especie.",
+        "en": "The yellow-billed tern of South America, *Sterna eurygnatha*, is merged into this species.",
+        "pt": "O trinta-réis de bico amarelo da América do Sul, *Sterna eurygnatha*, se une a esta espécie."
+      },
+      "detalle": {
+        "es": "El SACC sigue a Blake (1977) y a la mayoría. Hellmayr y Conover las separaban en 1948. Estudios posteriores hallaron que se cruzan donde se encuentran y que el ADN casi no las distingue. AviList las mantiene unidas, y tampoco aceptó separar las formas de América como *Thalasseus acuflavidus* (caso 915). No sabemos cuándo entró en Clements.",
+        "en": "SACC follows Blake (1977) and the majority. Hellmayr and Conover separated them in 1948. Later studies found that they interbreed where they meet and that DNA hardly distinguishes them. AviList keeps them merged, and did not accept separating the American forms as *Thalasseus acuflavidus* either (case 915). We do not know when it entered Clements.",
+        "pt": "O SACC segue Blake (1977) e a maioria. Hellmayr e Conover as separavam em 1948. Estudos posteriores viram que se cruzam onde se encontram e que o DNA quase não as distingue. A AviList as mantém unidas, e tampouco aceitou separar as formas da América como *Thalasseus acuflavidus* (caso 915). Não sabemos quando entrou no Clements."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "El SACC no cuenta por qué las unió Blake.",
+        "en": "SACC does not say why Blake merged them.",
+        "pt": "O SACC não conta por que Blake as uniu."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Laridae",
+            "en": "SACC, baseline list, part 4, notes on Laridae",
+            "pt": "SACC, lista base, parte 4, notas sobre Laridae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Thalasseus eurygnathus",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Thalasseus eurygnathus",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Thalasseus eurygnathus"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n339/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "AviList, caso 915 (2025)",
+            "en": "AviList, case 915 (2025)",
+            "pt": "AviList, caso 915 (2025)"
+          },
+          "u": "https://github.com/aviantaxonomy/Proposals-Public/blob/main/v2025/taxonomic/issues/915.md",
+          "v": true
+        },
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "2006",
+      "tipo": "genero",
+      "nombre": "Thalasseus sandvicensis",
+      "carril": "Thalasseus sandvicensis",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": {
+        "es": "NACC (comité norteamericano)",
+        "en": "NACC (North American committee)",
+        "pt": "NACC (comitê norte-americano)"
+      },
+      "decision": "2006",
+      "resumen": {
+        "es": "El comité norteamericano la devuelve a *Thalasseus*, el género que tiene hoy.",
+        "en": "The North American committee returns it to *Thalasseus*, the genus it has today.",
+        "pt": "O comitê norte-americano a devolve a *Thalasseus*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Es el 47.º suplemento de su lista. El SACC también lo aprobó. No sabemos cuándo entró en Clements.",
+        "en": "It is the 47th supplement to its list. SACC also approved it. We do not know when it entered Clements.",
+        "pt": "É o 47.º suplemento de sua lista. O SACC também o aprovou. Não sabemos quando entrou no Clements."
+      },
+      "motivo": {
+        "es": "El ADN mostró que *Sterna*, tal como se usaba, no formaba un grupo natural. Los grupos del ADN coinciden con el dibujo de la corona.",
+        "en": "DNA showed that *Sterna*, as it was used, did not form a natural group. The DNA groups match the crown patterns.",
+        "pt": "O DNA mostrou que *Sterna*, tal como era usado, não formava um grupo natural. Os grupos do DNA coincidem com o desenho da coroa."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Banks et al. 2006, NACC, 47.º suplemento",
+            "en": "Banks et al. 2006, NACC, supplement 47",
+            "pt": "Banks et al. 2006, NACC, 47.º suplemento"
+          },
+          "u": "https://americanornithology.org/wp-content/uploads/2022/08/NACC_Supplements_2000_2022.pdf",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Laridae",
+            "en": "SACC, baseline list, part 4, notes on Laridae",
+            "pt": "SACC, lista base, parte 4, notas sobre Laridae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

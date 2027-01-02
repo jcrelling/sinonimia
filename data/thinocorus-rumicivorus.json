@@ -1,0 +1,69 @@
+{
+  "slug": "thinocorus-rumicivorus",
+  "nombre": "Thinocorus rumicivorus",
+  "comunes": {
+    "en": "Least Seedsnipe",
+    "es": "Agachona chica",
+    "es_AR": "Agachona Chica",
+    "es_BO": "Agachona Chica",
+    "es_CL": "Perdicita chica",
+    "es_EC": "Agachona Chica",
+    "es_ES": "Agachona chica",
+    "es_MX": "Agachona chica",
+    "es_PE": "Agachona Chica",
+    "es_PY": "Agachona chica",
+    "es_UY": "Agachona",
+    "pt_BR": "agachadeira-mirim",
+    "pt_PT": "Agachadeira-mirim",
+    "fr": "Thinocore de Patagonie",
+    "de": "Zwerghöhenläufer"
+  },
+  "familia": "Thinocoridae",
+  "imagen": "thinocorus-rumicivorus.webp",
+  "aprobada": true,
+  "revisada": "2027-01-01",
+  "vigencia": "v2026",
+  "carriles": [
+    "Thinocorus rumicivorus"
+  ],
+  "cambios": [
+    {
+      "anio": "1829",
+      "tipo": "original",
+      "nombre": "Thinocorus rumicivorus",
+      "carril": "Thinocorus rumicivorus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Johann Friedrich von Eschscholtz",
+      "decision": "1829",
+      "resumen": {
+        "es": "Eschscholtz le pone nombre científico. El ave venía de Concepción, en Chile.",
+        "en": "Eschscholtz gives it its scientific name. The bird came from Concepción, in Chile.",
+        "pt": "Eschscholtz lhe dá nome científico. A ave vinha de Concepción, no Chile."
+      },
+      "detalle": {
+        "es": "Se publicó como *Thinocorus rumicivorus*. El lugar de origen es el que da AviList. Eschscholtz crea también el género, *Thinocorus*, en la misma página.",
+        "en": "It was published as *Thinocorus rumicivorus*. The place of origin is the one given by AviList. Eschscholtz also creates the genus, *Thinocorus*, on the same page.",
+        "pt": "Foi publicado como *Thinocorus rumicivorus*. O lugar de origem é o dado pela AviList. Eschscholtz cria também o gênero, *Thinocorus*, na mesma página."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Eschscholtz 1829, Zoologischer Atlas, p. 2",
+          "u": "https://archive.org/details/bub_gb_Rg5JAAAAcAAJ/page/n18/mode/1up",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

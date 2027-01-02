@@ -1,0 +1,175 @@
+{
+  "slug": "rollandia-rolland",
+  "nombre": "Rollandia rolland",
+  "comunes": {
+    "en": "White-tufted Grebe",
+    "es": "Zampullín pimpollo",
+    "es_AR": "Macá Cara Blanca",
+    "es_BO": "Zambullidor Penacho Blanco",
+    "es_CL": "Pimpollo común",
+    "es_EC": "Zambullidor Pimpollo",
+    "es_ES": "Zampullín pimpollo",
+    "es_MX": "Zampullín pimpollo",
+    "es_PE": "Zambullidor Pimpollo",
+    "es_PY": "Macá chico",
+    "es_UY": "Macá Común",
+    "pt_BR": "mergulhão-de-orelha-branca",
+    "pt_PT": "Mergulhão-d'orelha-branca",
+    "fr": "Grèbe de Rolland",
+    "de": "Rollandtaucher"
+  },
+  "familia": "Podicipedidae",
+  "imagen": "rollandia-rolland.webp",
+  "aprobada": false,
+  "falta": "cambio",
+  "vigencia": "v2026",
+  "carriles": [
+    "Rollandia rolland"
+  ],
+  "cambios": [
+    {
+      "anio": "1823",
+      "tipo": "original",
+      "nombre": "Podiceps rolland",
+      "carril": "Rollandia rolland",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Joseph Paul Gaimard",
+      "decision": "1823",
+      "resumen": {
+        "es": "Gaimard le pone nombre científico. El ave venía de las islas Malvinas.",
+        "en": "Gaimard gives it its scientific name. The bird came from the Falkland Islands.",
+        "pt": "Gaimard lhe dá nome científico. A ave vinha das ilhas Malvinas."
+      },
+      "detalle": {
+        "es": "Se publicó como *Podiceps rolland*. El lugar de origen es el que da AviList.",
+        "en": "It was published as *Podiceps rolland*. The place of origin is the one given by AviList.",
+        "pt": "Foi publicado como *Podiceps rolland*. O lugar de origem é o dado pela AviList."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la descripción original.",
+        "en": "We have not opened the original description.",
+        "pt": "Não abrimos a descrição original."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Gaimard 1823, Bulletin général et universel des annonces et de nouvelles scientifiques 3: 53",
+          "v": false
+        }
+      ]
+    },
+    {
+      "anio": "1930",
+      "tipo": "lump",
+      "nombre": "Colymbus rolland",
+      "carril": "Rollandia rolland",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Alfred Laubmann",
+      "decision": "1930",
+      "hermanas": [
+        "Colymbus chilensis"
+      ],
+      "resumen": {
+        "es": "Laubmann le une el macá del continente, *Colymbus chilensis*, como subespecie.",
+        "en": "Laubmann merges the mainland grebe, *Colymbus chilensis*, into it as a subspecies.",
+        "pt": "Laubmann une a ela o mergulhão do continente, *Colymbus chilensis*, como subespécie."
+      },
+      "detalle": {
+        "es": "Usa *Colymbus* en lugar de *Podiceps*. Lo registran Hellmayr y Conover (1948). Peters todavía las separaba en 1931.",
+        "en": "He uses *Colymbus* instead of *Podiceps*. Hellmayr and Conover (1948) list this. Peters still separated them in 1931.",
+        "pt": "Usa *Colymbus* em lugar de *Podiceps*. Hellmayr e Conover (1948) registram isso. Peters ainda as separava em 1931."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación de Laubmann.",
+        "en": "We have not opened Laubmann's publication.",
+        "pt": "Não abrimos a publicação de Laubmann."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, entrada Colymbus rolland chilensis",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, entry Colymbus rolland chilensis",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, verbete Colymbus rolland chilensis"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1312hell/page/n43/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Peters 1931, Check-list of Birds of the World, vol. 1, entrada Colymbus chilensis",
+            "en": "Peters 1931, Check-list of Birds of the World, vol. 1, entry Colymbus chilensis",
+            "pt": "Peters 1931, Check-list of Birds of the World, vol. 1, verbete Colymbus chilensis"
+          },
+          "u": "https://archive.org/details/checklistofbirds11931pete/page/n59/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 1, notas sobre Podicipedidae",
+            "en": "SACC, baseline list, part 1, notes on Podicipedidae",
+            "pt": "SACC, lista base, parte 1, notas sobre Podicipedidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1963",
+      "tipo": "genero",
+      "nombre": "Rollandia rolland",
+      "carril": "Rollandia rolland",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Robert Storer",
+      "decision": "1963",
+      "resumen": {
+        "es": "Storer la pone en *Rollandia*, el género que tiene hoy.",
+        "en": "Storer places it in *Rollandia*, the genus it has today.",
+        "pt": "Storer a coloca em *Rollandia*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Lo cuenta el SACC. Otros autores la tuvieron en *Podiceps* hasta 1970. Bonaparte había creado *Rollandia* en 1856 para esta ave. No sabemos cuándo entró en Clements.",
+        "en": "SACC reports this. Other authors kept it in *Podiceps* until 1970. Bonaparte had created *Rollandia* in 1856 for this bird. We do not know when it entered Clements.",
+        "pt": "O SACC conta isso. Outros autores a mantiveram em *Podiceps* até 1970. Bonaparte havia criado *Rollandia* em 1856 para esta ave. Não sabemos quando entrou no Clements."
+      },
+      "motivo": {
+        "es": "Se basó en la forma del cuerpo y en los despliegues, según el SACC.",
+        "en": "He relied on body form and displays, according to SACC.",
+        "pt": "Baseou-se na forma do corpo e nas exibições, segundo o SACC."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "SACC, lista base, parte 1, notas sobre Podicipedidae",
+            "en": "SACC, baseline list, part 1, notes on Podicipedidae",
+            "pt": "SACC, lista base, parte 1, notas sobre Podicipedidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, entrada Podiceps",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, entry Podiceps",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, verbete Podiceps"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1312hell/page/n36/mode/1up",
+          "v": true
+        },
+        {
+          "t": "Storer 1963, Proceedings of the XIII International Ornithological Congress: 562-569",
+          "v": false
+        }
+      ]
+    }
+  ]
+}

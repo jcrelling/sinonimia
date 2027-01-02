@@ -1,0 +1,233 @@
+{
+  "slug": "calidris-virgata",
+  "nombre": "Calidris virgata",
+  "comunes": {
+    "en": "Surfbird",
+    "es": "Correlimos de rompientes",
+    "es_AR": "Playero de Rompiente",
+    "es_BO": "Chorlo de las Rompientes",
+    "es_CL": "Playero de las rompientes",
+    "es_CR": "Chorlito de Rompientes",
+    "es_EC": "Rompientero",
+    "es_ES": "Correlimos de rompientes",
+    "es_HN": "Playero Brincaolas",
+    "es_MX": "Playero Brincaolas",
+    "es_PA": "Rompientero",
+    "es_PE": "Chorlo de las Rompientes",
+    "es_PY": "Correlimos de rompientes",
+    "es_UY": "Playero de Rompiente",
+    "fr": "Bécasseau du ressac",
+    "de": "Gischtläufer"
+  },
+  "familia": "Scolopacidae",
+  "imagen": "calidris-virgata.webp",
+  "aprobada": true,
+  "revisada": "2027-01-01",
+  "vigencia": "v2026",
+  "carriles": [
+    "Calidris virgata"
+  ],
+  "cambios": [
+    {
+      "anio": "1789",
+      "tipo": "original",
+      "nombre": "Tringa virgata",
+      "carril": "Calidris virgata",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Johann Friedrich Gmelin",
+      "decision": "1789",
+      "resumen": {
+        "es": "Gmelin le pone nombre científico. El ave venía de la bahía Prince William, en Alaska.",
+        "en": "Gmelin gives it its scientific name. The bird came from Prince William Sound, in Alaska.",
+        "pt": "Gmelin lhe dá nome científico. A ave vinha da baía Prince William, no Alasca."
+      },
+      "detalle": {
+        "es": "Se publicó como *Tringa virgata*. El lugar de origen es el que da AviList. Gmelin se basó en una descripción de Latham.",
+        "en": "It was published as *Tringa virgata*. The place of origin is the one given by AviList. Gmelin based it on a description by Latham.",
+        "pt": "Foi publicado como *Tringa virgata*. O lugar de origem é o dado pela AviList. Gmelin se baseou em uma descrição de Latham."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Gmelin 1789, Systema Naturae, 13.ª ed., vol. 1, parte 2, p. 674",
+            "en": "Gmelin 1789, Systema Naturae, 13th ed., vol. 1, part 2, p. 674",
+            "pt": "Gmelin 1789, Systema Naturae, 13.ª ed., vol. 1, parte 2, p. 674"
+          },
+          "u": "https://archive.org/details/carolilinnesyst2linn/page/n179/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1839",
+      "tipo": "sinonimo",
+      "nombre": "Aphriza townsendi",
+      "carril": "Calidris virgata",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "John James Audubon",
+      "decision": "1839",
+      "resumen": {
+        "es": "Audubon usa otro nombre para esta ave: *Aphriza townsendi*.",
+        "en": "Audubon uses another name for this bird: *Aphriza townsendi*.",
+        "pt": "Audubon usa outro nome para esta ave: *Aphriza townsendi*."
+      },
+      "detalle": {
+        "es": "Lo registran Hellmayr y Conover (1948). Audubon crea *Aphriza* en esa obra.",
+        "en": "Hellmayr and Conover (1948) list it. Audubon creates *Aphriza* in that work.",
+        "pt": "Hellmayr e Conover (1948) o registram. Audubon cria *Aphriza* nessa obra."
+      },
+      "motivo": {
+        "es": "Audubon dice que el nombre del género alude a que el ave vive donde rompe la espuma.",
+        "en": "Audubon says the genus name refers to the bird's habit of living amid the surf.",
+        "pt": "Audubon diz que o nome do gênero alude ao hábito da ave de viver na espuma das ondas."
+      },
+      "docs": [
+        {
+          "t": "Audubon 1839, Ornithological Biography, vol. 5, p. 251",
+          "u": "https://archive.org/details/ornithologicalbi05audu/page/n294/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Aphriza townsendi",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Aphriza townsendi",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Aphriza townsendi"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n146/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1847",
+      "tipo": "genero",
+      "nombre": "Aphriza virgata",
+      "carril": "Calidris virgata",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "George Robert Gray",
+      "decision": "1847",
+      "resumen": {
+        "es": "Gray la pone en *Aphriza*.",
+        "en": "Gray places it in *Aphriza*.",
+        "pt": "Gray a coloca em *Aphriza*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registran Hellmayr y Conover (1948).",
+        "en": "It is the earliest use of this name we have found. Hellmayr and Conover (1948) list it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "En esa página no explica el cambio.",
+        "en": "He does not explain the change on that page.",
+        "pt": "Nessa página não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Gray 1847, The Genera of Birds, tomo 3",
+            "en": "Gray 1847, The Genera of Birds, vol. 3",
+            "pt": "Gray 1847, The Genera of Birds, tomo 3"
+          },
+          "u": "https://archive.org/details/generaofbirdscom03gray/page/n168/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Aphriza virgata",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Aphriza virgata",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Aphriza virgata"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n146/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "2013",
+      "tipo": "genero",
+      "nombre": "Calidris virgata",
+      "carril": "Calidris virgata",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": {
+        "es": "NACC (comité norteamericano)",
+        "en": "NACC (North American committee)",
+        "pt": "NACC (comitê norte-americano)"
+      },
+      "decision": "2013",
+      "entrada": {
+        "es": "eBird/Clements, agosto de 2013",
+        "en": "eBird/Clements, August 2013",
+        "pt": "eBird/Clements, agosto de 2013"
+      },
+      "resumen": {
+        "es": "El comité norteamericano une *Aphriza* con *Calidris*, el género que tiene hoy.",
+        "en": "The North American committee merges *Aphriza* into *Calidris*, the genus it has today.",
+        "pt": "O comitê norte-americano une *Aphriza* a *Calidris*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Es el 54.º suplemento de su lista. El SACC lo aprobó en mayo de 2015, en su propuesta 665.",
+        "en": "It is the 54th supplement to its list. SACC approved it in May 2015, in its proposal 665.",
+        "pt": "É o 54.º suplemento de sua lista. O SACC o aprovou em maio de 2015, em sua proposta 665."
+      },
+      "motivo": {
+        "es": "El ADN la ubica dentro de *Calidris*. Era la única especie de *Aphriza*.",
+        "en": "DNA places it within *Calidris*. It was the only species of *Aphriza*.",
+        "pt": "O DNA a situa dentro de *Calidris*. Era a única espécie de *Aphriza*."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Chesser et al. 2013, NACC, 54.º suplemento",
+            "en": "Chesser et al. 2013, NACC, supplement 54",
+            "pt": "Chesser et al. 2013, NACC, 54.º suplemento"
+          },
+          "u": "https://americanornithology.org/wp-content/uploads/2022/08/NACC_Supplements_2000_2022.pdf",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Clements, correcciones de agosto de 2013",
+            "en": "Clements, corrections of August 2013",
+            "pt": "Clements, correções de agosto de 2013"
+          },
+          "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/overview-august-2013/updates-and-corrections-august-2013/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, propuesta 665",
+            "en": "SACC, proposal 665",
+            "pt": "SACC, proposta 665"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCprop665.htm",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista de propuestas con su resultado",
+            "en": "SACC, list of proposals with their outcome",
+            "pt": "SACC, lista de propostas com seu resultado"
+          },
+          "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

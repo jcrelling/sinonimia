@@ -20,8 +20,8 @@
  },
  "familia": "Trochilidae",
  "imagen": "calliphlox-amethystina.webp",
- "aprobada": false,
- "falta": "detalles",
+ "aprobada": true,
+ "revisada": "2027-01-01",
  "vigencia": "v2026",
  "carriles": [
   "Calliphlox amethystina"
@@ -66,31 +66,39 @@
    ]
   },
   {
-   "anio": "1854",
+   "anio": "1831",
    "tipo": "genero",
    "nombre": "Calliphlox amethystina",
    "carril": "Calliphlox amethystina",
    "estado": "respaldo",
    "evidencia": "original",
-   "autoridad": "Ludwig Reichenbach",
-   "decision": "1854",
+   "autoridad": "Friedrich Boie",
+   "decision": "1831",
    "resumen": {
-    "es": "Reichenbach la pone en *Calliphlox*, el género que tiene hoy.",
-    "en": "Reichenbach places it in *Calliphlox*, the genus it has today.",
-    "pt": "Reichenbach a coloca em *Calliphlox*, o gênero que tem hoje."
+    "es": "Boie la pone en *Calliphlox*, el género que tiene hoy.",
+    "en": "Boie places it in *Calliphlox*, the genus it has today.",
+    "pt": "Boie a coloca em *Calliphlox*, o gênero que tem hoje."
    },
    "detalle": {
-    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos. Boie había creado *Calliphlox* en 1831. Esta es su especie tipo.",
-    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked. Boie had created *Calliphlox* in 1831. This is its type species.",
-    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos. Boie havia criado *Calliphlox* em 1831. Esta é sua espécie-tipo."
+    "es": "Es el uso más antiguo que encontramos. Boie creó *Calliphlox* en ese trabajo y la puso primera en la lista; en la página figura como *Troch. amethystinus*. Es la especie tipo del género. Reichenbach ya la escribía *Calliphlox amethystina* en 1854.",
+    "en": "It is the earliest use we have found. Boie created *Calliphlox* in that work and put this species first on the list; on the page it appears as *Troch. amethystinus*. It is the type species of the genus. Reichenbach was already writing it *Calliphlox amethystina* in 1854.",
+    "pt": "É o uso mais antigo que encontramos. Boie criou *Calliphlox* nesse trabalho e a pôs em primeiro lugar na lista; na página figura como *Troch. amethystinus*. É a espécie-tipo do gênero. Reichenbach já a escrevia *Calliphlox amethystina* em 1854."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "La obra de Reichenbach es una lista: pone el ave en ese género, pero no explica por qué.",
-    "en": "The work by Reichenbach is a list: it places the bird in that genus but does not explain why.",
-    "pt": "A obra de Reichenbach é uma lista: põe a ave nesse gênero, mas não explica por quê."
+   "motivo": {
+    "es": "Boie reúne en el género a picaflores muy chicos, de pico recto, con la garganta púrpura o violeta dorado y la cola ahorquillada en el macho.",
+    "en": "Boie groups in the genus very small hummingbirds with a straight bill and, in the male, a purple or golden-violet throat and a forked tail.",
+    "pt": "Boie reúne no gênero beija-flores muito pequenos, de bico reto, com a garganta púrpura ou violeta-dourada e a cauda bifurcada no macho."
    },
    "docs": [
+    {
+     "t": {
+      "es": "Boie 1831, Isis von Oken, columna 544",
+      "en": "Boie 1831, Isis von Oken, column 544",
+      "pt": "Boie 1831, Isis von Oken, coluna 544"
+     },
+     "u": "https://archive.org/details/isisvonoken1831oken/page/n297/mode/1up",
+     "v": true
+    },
     {
      "t": "Reichenbach 1854, Aufzählung der Colibris, p. 12",
      "u": "https://archive.org/details/biostor-127554/page/n11/mode/1up",

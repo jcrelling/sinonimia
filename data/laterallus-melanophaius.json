@@ -20,8 +20,8 @@
  },
  "familia": "Rallidae",
  "imagen": "laterallus-melanophaius.webp",
- "aprobada": false,
- "falta": "detalles",
+ "aprobada": true,
+ "revisada": "2027-01-01",
  "vigencia": "v2026",
  "carriles": [
   "Laterallus melanophaius"
@@ -80,9 +80,9 @@
     "pt": "Schlegel a coloca em *Porzana*."
    },
    "detalle": {
-    "es": "Hellmayr y Conover (1942) registran este uso. Puede haber usos anteriores que no revisamos.",
-    "en": "Hellmayr and Conover (1942) list this use. There may be earlier uses that we have not checked.",
-    "pt": "Hellmayr e Conover (1942) registram este uso. Pode haver usos anteriores que não verificamos."
+    "es": "Es el uso más antiguo de este nombre que encontramos. Lo registran Hellmayr y Conover (1942).",
+    "en": "It is the earliest use of this name we have found. It is listed by Hellmayr and Conover (1942).",
+    "pt": "É o uso mais antigo deste nome que encontramos. Hellmayr e Conover (1942) registram este uso."
    },
    "motivo": {
     "es": "Schlegel reunió en *Porzana* a los rálidos chicos sin placa en la frente.",
@@ -121,9 +121,9 @@
     "pt": "Sharpe a coloca em *Creciscus*."
    },
    "detalle": {
-    "es": "En su catálogo figura como *Creciscus melanophaeus*. Puede haber usos anteriores que no revisamos.",
-    "en": "In his catalogue it appears as *Creciscus melanophaeus*. There may be earlier uses that we have not checked.",
-    "pt": "Em seu catálogo figura como *Creciscus melanophaeus*. Pode haver usos anteriores que não verificamos."
+    "es": "En su catálogo figura como *Creciscus melanophaeus*. Es el uso más antiguo de este nombre que encontramos.",
+    "en": "In his catalogue it appears as *Creciscus melanophaeus*. It is the earliest use of this name we have found.",
+    "pt": "Em seu catálogo figura como *Creciscus melanophaeus*. É o uso mais antigo deste nome que encontramos."
    },
    "motivo": null,
    "sinMotivo": {

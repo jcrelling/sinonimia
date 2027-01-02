@@ -66,6 +66,53 @@
    ]
   },
   {
+   "anio": "1846",
+   "tipo": "genero",
+   "nombre": "Aramides sanguinolentus",
+   "carril": "Pardirallus sanguinolentus",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "George Robert Gray",
+   "decision": "1846",
+   "resumen": {
+    "es": "Gray la pone en *Aramides*.",
+    "en": "Gray places it in *Aramides*.",
+    "pt": "Gray a coloca em *Aramides*."
+   },
+   "detalle": {
+    "es": "Es el uso más antiguo de este nombre que encontramos. Sharpe (1894) cita esta página como *Rallus sanguinolentus*, pero Gray la tiene en *Aramides*. Otros autores siguieron con *Rallus*.",
+    "en": "It is the earliest use of this name we have found. Sharpe (1894) cites this page as *Rallus sanguinolentus*, but Gray has it in *Aramides*. Other authors kept using *Rallus*.",
+    "pt": "É o uso mais antigo deste nome que encontramos. Sharpe (1894) cita esta página como *Rallus sanguinolentus*, mas Gray a tem em *Aramides*. Outros autores continuaram com *Rallus*."
+   },
+   "motivo": null,
+   "sinMotivo": {
+    "es": "La obra de Gray es una lista: pone el ave en ese género, pero no explica por qué.",
+    "en": "The work by Gray is a list: it places the bird in that genus but does not explain why.",
+    "pt": "A obra de Gray é uma lista: põe a ave nesse gênero, mas não explica por quê."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Gray 1846, The Genera of Birds, tomo 3, p. 594",
+      "en": "Gray 1846, The Genera of Birds, vol. 3, p. 594",
+      "pt": "Gray 1846, The Genera of Birds, tomo 3, p. 594"
+     },
+     "u": "https://archive.org/details/generaofbirdscom03gray/page/n272/mode/1up",
+     "v": true
+    },
+    {
+     "t": {
+      "es": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entrada Limnopardalus sanguinolentus",
+      "en": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, entry Limnopardalus sanguinolentus",
+      "pt": "Sharpe 1894, Catalogue of the Birds in the British Museum, vol. 23, verbete Limnopardalus sanguinolentus"
+     },
+     "u": "https://archive.org/details/catalogueofbirds23brit",
+     "v": true
+    }
+   ]
+  },
+  {
    "anio": "1894",
    "tipo": "sinonimo",
    "nombre": "Limnopardalus rytirhynchus",
@@ -80,9 +127,9 @@
     "pt": "Sharpe a chama de *Limnopardalus rytirhynchus*. Usa um nome de Vieillot, de 1819."
    },
    "detalle": {
-    "es": "Puede haber usos anteriores que no revisamos.",
-    "en": "There may be earlier uses that we have not checked.",
-    "pt": "Pode haver usos anteriores que não verificamos."
+    "es": "Es el uso más antiguo de este nombre que encontramos.",
+    "en": "It is the earliest use of this name we have found.",
+    "pt": "É o uso mais antigo deste nome que encontramos."
    },
    "motivo": null,
    "sinMotivo": {
@@ -103,8 +150,40 @@
    ]
   },
   {
-   "anio": "1934",
+   "anio": "1925",
    "tipo": "genero",
+   "nombre": "Ortygonax sanguinolentus",
+   "carril": "Pardirallus sanguinolentus",
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Percy Lowe",
+   "decision": "1925",
+   "resumen": {
+    "es": "Lowe la pone en *Ortygonax*.",
+    "en": "Lowe places it in *Ortygonax*.",
+    "pt": "Lowe a coloca em *Ortygonax*."
+   },
+   "detalle": {
+    "es": "Es el uso más antiguo de este nombre que encontramos. Chubb la tenía en *Pardirallus*. Lowe también la consideraba una especie distinta de *rytirhynchus*, que para Chubb era la misma.",
+    "en": "It is the earliest use of this name we have found. Chubb had it in *Pardirallus*. Lowe also considered it a different species from *rytirhynchus*, which for Chubb was the same one.",
+    "pt": "É o uso mais antigo deste nome que encontramos. Chubb a tinha em *Pardirallus*. Lowe também a considerava uma espécie diferente de *rytirhynchus*, que para Chubb era a mesma."
+   },
+   "motivo": {
+    "es": "Lowe la sacó de *Pardirallus* porque su plumaje es muy distinto del de *maculatus*, la especie tipo de ese género.",
+    "en": "Lowe took it out of *Pardirallus* because its plumage is very different from that of *maculatus*, the type species of that genus.",
+    "pt": "Lowe a tirou de *Pardirallus* porque sua plumagem é muito diferente da de *maculatus*, a espécie-tipo desse gênero."
+   },
+   "docs": [
+    {
+     "t": "Lowe 1925, Bulletin of the British Ornithologists’ Club 46, p. 36-38",
+     "u": "https://archive.org/details/bulletinofbritis46tayl/page/n72/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
+   "anio": "1934",
+   "tipo": "sinonimo",
    "nombre": "Ortygonax rytirhynchos",
    "carril": "Pardirallus sanguinolentus",
    "estado": "respaldo",
@@ -112,20 +191,19 @@
    "autoridad": "James Lee Peters",
    "decision": "1934",
    "resumen": {
-    "es": "Peters la tiene en *Ortygonax*, con el nombre de Vieillot.",
-    "en": "Peters has it in *Ortygonax*, under Vieillot's name.",
-    "pt": "Peters a tem em *Ortygonax*, com o nome de Vieillot."
+    "es": "Peters la llama *Ortygonax rytirhynchos*, con el nombre de Vieillot.",
+    "en": "Peters calls it *Ortygonax rytirhynchos*, under Vieillot's name.",
+    "pt": "Peters a chama de *Ortygonax rytirhynchos*, com o nome de Vieillot."
    },
    "detalle": {
-    "es": "Peters creía que la descripción de Vieillot alcanzaba para reconocer a esta especie. Lowe ya usaba *Ortygonax* en 1925.",
-    "en": "Peters thought that Vieillot's description was enough to recognise this species. Lowe already used *Ortygonax* in 1925.",
-    "pt": "Peters acreditava que a descrição de Vieillot bastava para reconhecer esta espécie. Lowe já usava *Ortygonax* em 1925."
+    "es": "Mantiene el género que había usado Lowe.",
+    "en": "He keeps the genus that Lowe had used.",
+    "pt": "Mantém o gênero que Lowe havia usado."
    },
-   "motivo": null,
-   "sinMotivo": {
-    "es": "No explica el género.",
-    "en": "He does not explain the genus.",
-    "pt": "Não explica o gênero."
+   "motivo": {
+    "es": "Peters creía que la descripción de Vieillot, que es anterior a la de Swainson, alcanzaba para reconocer a esta especie.",
+    "en": "Peters thought that Vieillot's description, which is earlier than Swainson's, was enough to recognise this species.",
+    "pt": "Peters acreditava que a descrição de Vieillot, anterior à de Swainson, bastava para reconhecer esta espécie."
    },
    "docs": [
     {

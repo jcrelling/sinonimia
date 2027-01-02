@@ -18,8 +18,8 @@
  },
  "familia": "Trochilidae",
  "imagen": "thalurania-glaucopis.webp",
- "aprobada": false,
- "falta": "detalles",
+ "aprobada": true,
+ "revisada": "2027-01-01",
  "vigencia": "v2026",
  "carriles": [
   "Thalurania glaucopis"
@@ -64,6 +64,43 @@
    ]
   },
   {
+   "anio": "1831",
+   "tipo": "genero",
+   "nombre": "Mellisuga glaucopis",
+   "carril": "Thalurania glaucopis",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Friedrich Boie",
+   "decision": "1831",
+   "resumen": {
+    "es": "Boie la pone en *Mellisuga*.",
+    "en": "Boie places it in *Mellisuga*.",
+    "pt": "Boie a coloca em *Mellisuga*."
+   },
+   "detalle": {
+    "es": "En la página figura como *Troch. glaucopis*, dentro de *Mellisuga*. No fue el género que quedó.",
+    "en": "On the page it appears as *Troch. glaucopis*, within *Mellisuga*. It was not the genus that remained.",
+    "pt": "Na página figura como *Troch. glaucopis*, dentro de *Mellisuga*. Não foi o gênero que ficou."
+   },
+   "motivo": {
+    "es": "Boie reúne en el género a picaflores grandes, azules y verdes, de pico largo y recto y cola muy larga, rígida y ahorquillada.",
+    "en": "Boie groups in the genus large blue and green hummingbirds with a long, straight bill and a very long, stiff, forked tail.",
+    "pt": "Boie reúne no gênero beija-flores grandes, azuis e verdes, de bico longo e reto e cauda muito longa, rígida e bifurcada."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Boie 1831, Isis von Oken, columna 545",
+      "en": "Boie 1831, Isis von Oken, column 545",
+      "pt": "Boie 1831, Isis von Oken, coluna 545"
+     },
+     "u": "https://archive.org/details/isisvonoken1831oken/page/n298/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
    "anio": "1850",
    "tipo": "genero",
    "nombre": "Thalurania glaucopis",
@@ -78,9 +115,9 @@
     "pt": "Bonaparte a coloca em *Thalurania*, o gênero que tem hoje."
    },
    "detalle": {
-    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos. Gould había creado *Thalurania* en 1848.",
-    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked. Gould had created *Thalurania* in 1848.",
-    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos. Gould havia criado *Thalurania* em 1848."
+    "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Salvin (1892). Gould había creado *Thalurania* en 1848.",
+    "en": "It is the earliest use of this name we have found. It is listed by Salvin (1892). Gould had created *Thalurania* in 1848.",
+    "pt": "É o uso mais antigo deste nome que encontramos. Salvin (1892) registra este uso. Gould havia criado *Thalurania* em 1848."
    },
    "motivo": null,
    "sinMotivo": {

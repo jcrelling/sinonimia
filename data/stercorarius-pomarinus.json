@@ -1,0 +1,152 @@
+{
+  "slug": "stercorarius-pomarinus",
+  "nombre": "Stercorarius pomarinus",
+  "comunes": {
+    "en": "Pomarine Jaeger",
+    "es": "Págalo pomarino",
+    "es_AR": "Salteador Grande",
+    "es_BO": "Salteador Pomarino",
+    "es_CL": "Salteador pomarino",
+    "es_CR": "Págalo Pomarino",
+    "es_CU": "Estercorario Pomarino",
+    "es_DO": "Pagalo Pomarino",
+    "es_EC": "Págalo Pomarino",
+    "es_ES": "Págalo pomarino",
+    "es_HN": "Págalo Robusto",
+    "es_MX": "Salteador Robusto",
+    "es_PA": "Págalo Pomarino",
+    "es_PE": "Salteador Pomarino",
+    "es_PR": "Págalo Pomarino",
+    "es_PY": "Págalo pomarino",
+    "es_UY": "Salteador Grande",
+    "es_VE": "Salteador Pomarino",
+    "pt_BR": "mandrião-pomarino",
+    "pt_PT": "Moleiro-do-árctico",
+    "fr": "Labbe pomarin",
+    "de": "Spatelraubmöwe",
+    "it": "Stercorario mezzano"
+  },
+  "familia": "Stercorariidae",
+  "imagen": "stercorarius-pomarinus.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Stercorarius pomarinus"
+  ],
+  "cambios": [
+    {
+      "anio": "1815",
+      "tipo": "original",
+      "nombre": "Lestris pomarinus",
+      "carril": "Stercorarius pomarinus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Coenraad Jacob Temminck",
+      "decision": "1815",
+      "resumen": {
+        "es": "Temminck le pone nombre científico. El ave venía de las regiones árticas de Europa.",
+        "en": "Temminck gives it its scientific name. The bird came from the Arctic regions of Europe.",
+        "pt": "Temminck lhe dá nome científico. A ave vinha das regiões árticas da Europa."
+      },
+      "detalle": {
+        "es": "Se publicó como *Lestris pomarinus*. El lugar de origen es el que da AviList. Temminck dice que siempre la habían confundido con el salteador chico.",
+        "en": "It was published as *Lestris pomarinus*. The place of origin is the one given by AviList. Temminck says it had always been confused with the Parasitic Jaeger.",
+        "pt": "Foi publicado como *Lestris pomarinus*. O lugar de origem é o dado pela AviList. Temminck diz que sempre a haviam confundido com o mandrião-parasítico."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Temminck 1815, Manuel d'ornithologie, p. 514",
+          "u": "https://archive.org/details/manueldornithol00natugoog/page/n558/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1819",
+      "tipo": "genero",
+      "nombre": "Stercorarius pomarinus",
+      "carril": "Stercorarius pomarinus",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Louis Jean Pierre Vieillot",
+      "decision": "1819",
+      "resumen": {
+        "es": "Vieillot la pone en *Stercorarius*, el género que tiene hoy.",
+        "en": "Vieillot places it in *Stercorarius*, the genus it has today.",
+        "pt": "Vieillot a coloca em *Stercorarius*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Saunders (1896).",
+        "en": "It is the earliest use of this name we have found. Saunders (1896) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Saunders (1896) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Saunders 1896, Catalogue of the Birds in the British Museum, vol. 25, entrada Stercorarius pomarinus",
+            "en": "Saunders 1896, Catalogue of the Birds in the British Museum, vol. 25, entry Stercorarius pomarinus",
+            "pt": "Saunders 1896, Catalogue of the Birds in the British Museum, vol. 25, verbete Stercorarius pomarinus"
+          },
+          "u": "https://archive.org/details/catalogueofbirds25brit/page/n343/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1850",
+      "tipo": "genero",
+      "nombre": "Coprotheres pomarinus",
+      "carril": "Stercorarius pomarinus",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Ludwig Reichenbach",
+      "decision": "1850",
+      "resumen": {
+        "es": "Reichenbach la pone en *Coprotheres*.",
+        "en": "Reichenbach places it in *Coprotheres*.",
+        "pt": "Reichenbach a coloca em *Coprotheres*."
+      },
+      "detalle": {
+        "es": "Lo registra Saunders (1896). Ridgway todavía lo usaba en 1919.",
+        "en": "Saunders (1896) lists it. Ridgway still used it in 1919.",
+        "pt": "Saunders (1896) o registra. Ridgway ainda o usava em 1919."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Saunders 1896, Catalogue of the Birds in the British Museum, vol. 25, entrada Coprotheres pomarinus",
+            "en": "Saunders 1896, Catalogue of the Birds in the British Museum, vol. 25, entry Coprotheres pomarinus",
+            "pt": "Saunders 1896, Catalogue of the Birds in the British Museum, vol. 25, verbete Coprotheres pomarinus"
+          },
+          "u": "https://archive.org/details/catalogueofbirds25brit/page/n343/mode/1up",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

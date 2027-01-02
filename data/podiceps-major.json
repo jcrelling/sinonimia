@@ -1,0 +1,277 @@
+{
+  "slug": "podiceps-major",
+  "nombre": "Podiceps major",
+  "comunes": {
+    "en": "Great Grebe",
+    "es": "Somormujo macachón",
+    "es_AR": "Macá Grande",
+    "es_BO": "Zambullidor Grande",
+    "es_CL": "Huala",
+    "es_EC": "Zambullidor Grande",
+    "es_ES": "Somormujo macachón",
+    "es_MX": "Somormujo macachón",
+    "es_PE": "Zambullidor Grande",
+    "es_PY": "Macá grande",
+    "es_UY": "Macá Grande",
+    "pt_BR": "mergulhão-grande",
+    "pt_PT": "Mergulhão-grande",
+    "fr": "Grand Grèbe",
+    "de": "Magellantaucher"
+  },
+  "familia": "Podicipedidae",
+  "imagen": "podiceps-major.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Podiceps major"
+  ],
+  "cambios": [
+    {
+      "anio": "1783",
+      "tipo": "original",
+      "nombre": "Colymbus major",
+      "carril": "Podiceps major",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Pieter Boddaert",
+      "decision": "1783",
+      "resumen": {
+        "es": "Boddaert le pone nombre científico.",
+        "en": "Boddaert gives it its scientific name.",
+        "pt": "Boddaert lhe dá nome científico."
+      },
+      "detalle": {
+        "es": "Se publicó como *Colymbus major*. Boddaert decía que venía de Cayena; AviList lo considera un error. *Major* quiere decir «más grande» en latín. Boddaert nombra así al *Grand Grèbe* de Buffon.",
+        "en": "It was published as *Colymbus major*. Boddaert said it came from Cayenne; AviList considers this an error. *Major* means \"larger\" in Latin. Boddaert uses it to name Buffon's *Grand Grèbe*.",
+        "pt": "Foi publicado como *Colymbus major*. Boddaert dizia que vinha de Caiena; a AviList considera isso um erro. *Major* quer dizer «maior» em latim. Boddaert nomeia assim o *Grand Grèbe* de Buffon."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Boddaert 1783, Table des planches enluminéez, p. 24",
+          "u": "https://archive.org/details/tabledesplanches00bodd/page/n45/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1790",
+      "tipo": "sinonimo",
+      "nombre": "Podiceps cayanus",
+      "carril": "Podiceps major",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "John Latham",
+      "decision": "1790",
+      "resumen": {
+        "es": "Latham usa otro nombre para esta ave: *Podiceps cayanus*.",
+        "en": "Latham uses another name for this bird: *Podiceps cayanus*.",
+        "pt": "Latham usa outro nome para esta ave: *Podiceps cayanus*."
+      },
+      "detalle": {
+        "es": "Lo registran Hellmayr y Conover (1948). Latham se basa en la misma lámina que Boddaert.",
+        "en": "Hellmayr and Conover (1948) list it. Latham relies on the same plate as Boddaert.",
+        "pt": "Hellmayr e Conover (1948) o registram. Latham se baseia na mesma prancha que Boddaert."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "En esa página no explica el cambio.",
+        "en": "He does not explain the change on that page.",
+        "pt": "Nessa página não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": "Latham 1790, Index ornithologicus, vol. 2, p. 781",
+          "u": "https://archive.org/details/indexornithologi21790lath/page/n320/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, entrada Podiceps cayanus",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, entry Podiceps cayanus",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, verbete Podiceps cayanus"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1312hell/page/n50/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1846",
+      "tipo": "genero",
+      "nombre": "Podiceps major",
+      "carril": "Podiceps major",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "George Robert Gray",
+      "decision": "1846",
+      "resumen": {
+        "es": "Gray la pone en *Podiceps*.",
+        "en": "Gray places it in *Podiceps*.",
+        "pt": "Gray a coloca em *Podiceps*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Ogilvie-Grant (1898).",
+        "en": "It is the earliest use of this name we have found. Ogilvie-Grant (1898) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Ogilvie-Grant (1898) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "En esa página no explica el cambio.",
+        "en": "He does not explain the change on that page.",
+        "pt": "Nessa página não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Gray 1844-1849, The Genera of Birds, tomo 3, p. 633",
+            "en": "Gray 1844-1849, The Genera of Birds, vol. 3, p. 633",
+            "pt": "Gray 1844-1849, The Genera of Birds, tomo 3, p. 633"
+          },
+          "u": "https://archive.org/details/generaofbirdscom03gray/page/n357/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Ogilvie-Grant 1898, Catalogue of the Birds in the British Museum, vol. 26, entrada Podiceps major",
+            "en": "Ogilvie-Grant 1898, Catalogue of the Birds in the British Museum, vol. 26, entry Podiceps major",
+            "pt": "Ogilvie-Grant 1898, Catalogue of the Birds in the British Museum, vol. 26, verbete Podiceps major"
+          },
+          "u": "https://archive.org/details/catalogueofbirds26brit/page/n573/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1876",
+      "tipo": "genero",
+      "nombre": "Aechmophorus major",
+      "carril": "Podiceps major",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Henry Durnford",
+      "decision": "1876",
+      "resumen": {
+        "es": "Durnford la pone en *Aechmophorus*.",
+        "en": "Durnford places it in *Aechmophorus*.",
+        "pt": "Durnford a coloca em *Aechmophorus*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registran Hellmayr y Conover (1948).",
+        "en": "It is the earliest use of this name we have found. Hellmayr and Conover (1948) list it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, entrada Aechmophorus major",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 2, entry Aechmophorus major",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 2, verbete Aechmophorus major"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1312hell/page/n51/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1954",
+      "tipo": "genero",
+      "nombre": "Podiceps major",
+      "carril": "Podiceps major",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Alexander Wetmore & Kenneth Parkes",
+      "decision": "1954",
+      "resumen": {
+        "es": "Wetmore y Parkes la devuelven a *Podiceps*, el género que tiene hoy.",
+        "en": "Wetmore and Parkes return it to *Podiceps*, the genus it has today.",
+        "pt": "Wetmore e Parkes a devolvem a *Podiceps*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "El SACC remite a ellos para el cambio. No sabemos cuándo entró en Clements.",
+        "en": "SACC refers to them for the change. We do not know when it entered Clements.",
+        "pt": "O SACC remete a eles para a mudança. Não sabemos quando entrou no Clements."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "El SACC no cuenta el motivo.",
+        "en": "SACC does not give the reason.",
+        "pt": "O SACC não conta o motivo."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "SACC, lista base, parte 1, notas sobre Podicipedidae",
+            "en": "SACC, baseline list, part 1, notes on Podicipedidae",
+            "pt": "SACC, lista base, parte 1, notas sobre Podicipedidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+          "v": true
+        },
+        {
+          "t": "Wetmore & Parkes 1954, Journal of the Washington Academy of Sciences 44: 126-127",
+          "v": false
+        }
+      ]
+    },
+    {
+      "anio": "1994",
+      "tipo": "genero",
+      "nombre": "Podicephorus major",
+      "carril": "Podiceps major",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Zbigniew Bochenski",
+      "decision": "1994",
+      "resumen": {
+        "es": "Bochenski propone un género solo para ella: *Podicephorus*.",
+        "en": "Bochenski proposes a genus just for it: *Podicephorus*.",
+        "pt": "Bochenski propõe um gênero só para ela: *Podicephorus*."
+      },
+      "detalle": {
+        "es": "Lo cuenta el SACC, que pide una propuesta para tratarlo. AviList la mantiene en *Podiceps*.",
+        "en": "SACC reports this and calls for a proposal to deal with it. AviList keeps it in *Podiceps*.",
+        "pt": "O SACC conta isso e pede uma proposta para tratar do assunto. A AviList a mantém em *Podiceps*."
+      },
+      "motivo": {
+        "es": "Se basó en diferencias en la forma del cuerpo, según el SACC.",
+        "en": "He relied on differences in body form, according to SACC.",
+        "pt": "Baseou-se em diferenças na forma do corpo, segundo o SACC."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "SACC, lista base, parte 1, notas sobre Podicipedidae",
+            "en": "SACC, baseline list, part 1, notes on Podicipedidae",
+            "pt": "SACC, lista base, parte 1, notas sobre Podicipedidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline01.htm",
+          "v": true
+        },
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

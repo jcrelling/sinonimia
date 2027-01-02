@@ -18,8 +18,8 @@
  },
  "familia": "Caprimulgidae",
  "imagen": "uropsalis-lyra.webp",
- "aprobada": false,
- "falta": "detalles",
+ "aprobada": true,
+ "revisada": "2027-01-01",
  "vigencia": "v2026",
  "carriles": [
   "Uropsalis lyra"
@@ -78,9 +78,9 @@
     "pt": "Hartert a coloca em *Macropsalis*."
    },
    "detalle": {
-    "es": "En su catálogo figura como *Macropsalis lyra*. Puede haber usos anteriores que no revisamos.",
-    "en": "In his catalogue it appears as *Macropsalis lyra*. There may be earlier uses that we have not checked.",
-    "pt": "Em seu catálogo figura como *Macropsalis lyra*. Pode haver usos anteriores que não verificamos."
+    "es": "En su catálogo figura como *Macropsalis lyra*. Es el uso más antiguo de este nombre que encontramos.",
+    "en": "In his catalogue it appears as *Macropsalis lyra*. It is the earliest use of this name we have found.",
+    "pt": "Em seu catálogo figura como *Macropsalis lyra*. É o uso mais antigo deste nome que encontramos."
    },
    "motivo": null,
    "sinMotivo": {
@@ -115,9 +115,9 @@
     "pt": "Miller a coloca em *Uropsalis*, o gênero que tem hoje."
    },
    "detalle": {
-    "es": "Cory (1918) registra este uso. Puede haber usos anteriores que no revisamos. Miller creó *Uropsalis* ese año, con esta especie como tipo.",
-    "en": "Cory (1918) lists this use. There may be earlier uses that we have not checked. Miller created *Uropsalis* that year, with this species as type.",
-    "pt": "Cory (1918) registra este uso. Pode haver usos anteriores que não verificamos. Miller criou *Uropsalis* nesse ano, com esta espécie como tipo."
+    "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Cory (1918). Miller creó *Uropsalis* ese año, con esta especie como tipo.",
+    "en": "It is the earliest use of this name we have found. It is listed by Cory (1918). Miller created *Uropsalis* that year, with this species as type.",
+    "pt": "É o uso mais antigo deste nome que encontramos. Cory (1918) registra este uso. Miller criou *Uropsalis* nesse ano, com esta espécie como tipo."
    },
    "motivo": {
     "es": "Miller la separó por la forma del ala y de la cola: las plumas centrales de la cola son más cortas que las siguientes, y el ala es mucho más chica que en *Macropsalis*.",

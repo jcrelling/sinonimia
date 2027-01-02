@@ -1,0 +1,104 @@
+{
+  "slug": "thinocorus-orbignyianus",
+  "nombre": "Thinocorus orbignyianus",
+  "comunes": {
+    "en": "Grey-breasted Seedsnipe",
+    "es": "Agachona mediana",
+    "es_AR": "Agachona de Collar",
+    "es_BO": "Agachona de Collar",
+    "es_CL": "Perdicita cojón",
+    "es_EC": "Agachona de Pecho Gris",
+    "es_ES": "Agachona mediana",
+    "es_MX": "Agachona mediana",
+    "es_PE": "Agachona de Pecho Gris",
+    "es_PY": "Agachona mediana",
+    "es_UY": "Agachona de Collar",
+    "fr": "Thinocore de d'Orbigny",
+    "de": "Graubrust-Höhenläufer"
+  },
+  "familia": "Thinocoridae",
+  "imagen": "thinocorus-orbignyianus.webp",
+  "aprobada": true,
+  "revisada": "2027-01-01",
+  "vigencia": "v2026",
+  "carriles": [
+    "Thinocorus orbignyianus"
+  ],
+  "cambios": [
+    {
+      "anio": "1831",
+      "tipo": "original",
+      "nombre": "Tinochorus orbignyianus",
+      "carril": "Thinocorus orbignyianus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Isidore Geoffroy Saint-Hilaire & René Primevère Lesson",
+      "decision": "1831",
+      "resumen": {
+        "es": "Geoffroy Saint-Hilaire y Lesson le ponen nombre científico. El ave venía de Santiago, en Chile.",
+        "en": "Geoffroy Saint-Hilaire and Lesson give it its scientific name. The bird came from Santiago, in Chile.",
+        "pt": "Geoffroy Saint-Hilaire e Lesson lhe dão nome científico. A ave vinha de Santiago, no Chile."
+      },
+      "detalle": {
+        "es": "Se publicó como *Tinochorus orbignyianus*. El lugar de origen es el que da AviList. En la página dice *Tinochorus*. AviList usa la grafía original del género, *Thinocorus*.",
+        "en": "It was published as *Tinochorus orbignyianus*. The place of origin is the one given by AviList. The page reads *Tinochorus*. AviList uses the original spelling of the genus, *Thinocorus*.",
+        "pt": "Foi publicado como *Tinochorus orbignyianus*. O lugar de origem é o dado pela AviList. Na página está *Tinochorus*. A AviList usa a grafia original do gênero, *Thinocorus*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Geoffroy Saint-Hilaire & Lesson 1831, Centurie zoologique, p. 137",
+          "u": "https://archive.org/details/centuriezoologiq00less/page/n234/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1844",
+      "tipo": "genero",
+      "nombre": "Thinocorus orbignyianus",
+      "carril": "Thinocorus orbignyianus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "George Robert Gray",
+      "decision": "1844",
+      "resumen": {
+        "es": "Gray la pone en *Thinocorus*, el género que tiene hoy.",
+        "en": "Gray places it in *Thinocorus*, the genus it has today.",
+        "pt": "Gray a coloca em *Thinocorus*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos.",
+        "en": "It is the earliest use of this name we have found.",
+        "pt": "É o uso mais antigo deste nome que encontramos."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "En esa página no explica el cambio.",
+        "en": "He does not explain the change on that page.",
+        "pt": "Nessa página não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Gray 1844, List of the Specimens of Birds in the Collection of the British Museum, parte 3, p. 51",
+            "en": "Gray 1844, List of the Specimens of Birds in the Collection of the British Museum, part 3, p. 51",
+            "pt": "Gray 1844, List of the Specimens of Birds in the Collection of the British Museum, parte 3, p. 51"
+          },
+          "u": "https://archive.org/details/listspeci00britrich/page/n122/mode/1up",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

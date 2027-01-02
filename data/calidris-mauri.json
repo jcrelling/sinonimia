@@ -1,0 +1,163 @@
+{
+  "slug": "calidris-mauri",
+  "nombre": "Calidris mauri",
+  "comunes": {
+    "en": "Western Sandpiper",
+    "es": "Correlimos de Alaska",
+    "es_BO": "Playerito Occidental",
+    "es_CL": "Playero occidental",
+    "es_CR": "Correlimos Occidental",
+    "es_CU": "Zarapico Chico",
+    "es_DO": "Playero Occidental",
+    "es_EC": "Playero Occidental",
+    "es_ES": "Correlimos de Alaska",
+    "es_HN": "Playerito Occidental",
+    "es_MX": "Playero Occidental",
+    "es_PA": "Playero Occidental",
+    "es_PE": "Playerito Occidental",
+    "es_PR": "Playero Occidental",
+    "es_PY": "Correlimos de Alaska",
+    "es_UY": "Playerito Occidental",
+    "es_VE": "Playerito Occidental",
+    "pt_BR": "maçarico-do-alasca",
+    "pt_PT": "Pilrito-miúdo",
+    "fr": "Bécasseau d'Alaska",
+    "de": "Bergstrandläufer",
+    "it": "Gambecchio dell'Alaska"
+  },
+  "familia": "Scolopacidae",
+  "imagen": "calidris-mauri.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Calidris mauri"
+  ],
+  "cambios": [
+    {
+      "anio": "1857",
+      "tipo": "original",
+      "nombre": "Ereunetes mauri",
+      "carril": "Calidris mauri",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Jean Cabanis",
+      "decision": "1857",
+      "resumen": {
+        "es": "Cabanis le pone nombre científico. El ave venía de Cuba.",
+        "en": "Cabanis gives it its scientific name. The bird came from Cuba.",
+        "pt": "Cabanis lhe dá nome científico. A ave vinha de Cuba."
+      },
+      "detalle": {
+        "es": "Se publicó como *Ereunetes mauri*. El lugar de origen es el que da AviList.",
+        "en": "It was published as *Ereunetes mauri*. The place of origin is the one given by AviList.",
+        "pt": "Foi publicado como *Ereunetes mauri*. O lugar de origem é o dado pela AviList."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la descripción original.",
+        "en": "We have not opened the original description.",
+        "pt": "Não abrimos a descrição original."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Cabanis 1857, Journal für Ornithologie 4: 419",
+          "v": false
+        }
+      ]
+    },
+    {
+      "anio": "1864",
+      "tipo": "sinonimo",
+      "nombre": "Ereunetes occidentalis",
+      "carril": "Calidris mauri",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "George Newbold Lawrence",
+      "decision": "1864",
+      "resumen": {
+        "es": "Lawrence usa otro nombre para esta ave: *Ereunetes occidentalis*.",
+        "en": "Lawrence uses another name for this bird: *Ereunetes occidentalis*.",
+        "pt": "Lawrence usa outro nome para esta ave: *Ereunetes occidentalis*."
+      },
+      "detalle": {
+        "es": "Lo registran Hellmayr y Conover (1948).",
+        "en": "Hellmayr and Conover (1948) list it.",
+        "pt": "Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Ereunetes occidentalis",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Ereunetes occidentalis",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Ereunetes occidentalis"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n190/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1965",
+      "tipo": "genero",
+      "nombre": "Calidris mauri",
+      "carril": "Calidris mauri",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Charles Vaurie",
+      "decision": "1965",
+      "resumen": {
+        "es": "*Ereunetes* se une a *Calidris*, el género que tiene hoy.",
+        "en": "*Ereunetes* is merged into *Calidris*, the genus it has today.",
+        "pt": "*Ereunetes* se une a *Calidris*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "El SACC cita a Vaurie (1965) y a Jehl (1968) como base de la unión. La AOU ya la tenía en *Calidris* en su lista de 1983. No sabemos cuándo entró en Clements.",
+        "en": "SACC cites Vaurie (1965) and Jehl (1968) as the basis for the merger. AOU already had it in *Calidris* in its 1983 list. We do not know when it entered Clements.",
+        "pt": "O SACC cita Vaurie (1965) e Jehl (1968) como base da união. A AOU já a tinha em *Calidris* em sua lista de 1983. Não sabemos quando entrou no Clements."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos el libro de Vaurie.",
+        "en": "We have not opened Vaurie's book.",
+        "pt": "Não abrimos o livro de Vaurie."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Scolopacidae",
+            "en": "SACC, baseline list, part 4, notes on Scolopacidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Scolopacidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 194",
+            "en": "AOU 1983, Check-list of North American Birds, 6th ed., p. 194",
+            "pt": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 194"
+          },
+          "u": "https://archive.org/details/checklistofnorth1983amer/page/n227/mode/1up",
+          "v": true
+        },
+        {
+          "t": "Vaurie 1965, The Birds of the Palearctic Fauna: Non-Passeriformes",
+          "v": false
+        }
+      ]
+    }
+  ]
+}

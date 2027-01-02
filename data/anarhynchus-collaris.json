@@ -1,0 +1,243 @@
+{
+  "slug": "anarhynchus-collaris",
+  "nombre": "Anarhynchus collaris",
+  "comunes": {
+    "en": "Collared Plover",
+    "es": "Chorlitejo de Azara",
+    "es_AR": "Chorlito de Collar",
+    "es_BO": "Chorlo de Collar",
+    "es_CL": "Chorlo de collar",
+    "es_CR": "Chorlitejo Collarejo",
+    "es_EC": "Chorlo Collarejo (de Collar)",
+    "es_ES": "Chorlitejo de Azara",
+    "es_HN": "Chorlito Collarejo",
+    "es_MX": "Chorlo de Collar",
+    "es_PA": "Chorlo Collarejo",
+    "es_PE": "Chorlo Acollarado",
+    "es_PY": "Chorlito de collar",
+    "es_UY": "Chorlito de Collar",
+    "es_VE": "Turillo",
+    "pt_BR": "batuíra-de-coleira",
+    "pt_PT": "Batuíra-de-coleira",
+    "fr": "Pluvier d'Azara",
+    "de": "Schlankschnabel-Regenpfeifer"
+  },
+  "familia": "Charadriidae",
+  "imagen": "anarhynchus-collaris.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Anarhynchus collaris"
+  ],
+  "cambios": [
+    {
+      "anio": "1818",
+      "tipo": "original",
+      "nombre": "Charadrius collaris",
+      "carril": "Anarhynchus collaris",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Louis Jean Pierre Vieillot",
+      "decision": "1818",
+      "resumen": {
+        "es": "Vieillot le pone nombre científico. El ave venía de Paraguay.",
+        "en": "Vieillot gives it its scientific name. The bird came from Paraguay.",
+        "pt": "Vieillot lhe dá nome científico. A ave vinha do Paraguai."
+      },
+      "detalle": {
+        "es": "Se publicó como *Charadrius collaris*. El lugar de origen es el que da AviList. Vieillot se basó en la descripción de Azara.",
+        "en": "It was published as *Charadrius collaris*. The place of origin is the one given by AviList. Vieillot based it on Azara's description.",
+        "pt": "Foi publicado como *Charadrius collaris*. O lugar de origem é o dado pela AviList. Vieillot se baseou na descrição de Azara."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Vieillot 1818, Nouveau dictionnaire d'histoire naturelle, tomo 27, p. 136",
+            "en": "Vieillot 1818, Nouveau dictionnaire d'histoire naturelle, vol. 27, p. 136",
+            "pt": "Vieillot 1818, Nouveau dictionnaire d'histoire naturelle, tomo 27, p. 136"
+          },
+          "u": "https://archive.org/details/b33488022_0027/page/n149/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1860",
+      "tipo": "genero",
+      "nombre": "Hiaticula collaris",
+      "carril": "Anarhynchus collaris",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Philip Lutley Sclater",
+      "decision": "1860",
+      "resumen": {
+        "es": "Sclater la pone en *Hiaticula*.",
+        "en": "Sclater places it in *Hiaticula*.",
+        "pt": "Sclater a coloca em *Hiaticula*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registran Hellmayr y Conover (1948). Antes se la había citado como *Hiaticula azarae*, en 1841.",
+        "en": "It is the earliest use of this name we have found. Hellmayr and Conover (1948) list it. It had earlier been cited as *Hiaticula azarae*, in 1841.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Hellmayr e Conover (1948) o registram. Antes havia sido citada como *Hiaticula azarae*, em 1841."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Hiaticula collaris",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Hiaticula collaris",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Hiaticula collaris"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n78/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1866",
+      "tipo": "genero",
+      "nombre": "Aegialitis collaris",
+      "carril": "Anarhynchus collaris",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Philip Lutley Sclater & Osbert Salvin",
+      "decision": "1866",
+      "resumen": {
+        "es": "Sclater y Salvin la ponen en *Aegialitis*.",
+        "en": "Sclater and Salvin place it in *Aegialitis*.",
+        "pt": "Sclater e Salvin a colocam em *Aegialitis*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registran Hellmayr y Conover (1948).",
+        "en": "It is the earliest use of this name we have found. Hellmayr and Conover (1948) list it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Aegialitis collaris",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Aegialitis collaris",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Aegialitis collaris"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n78/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1919",
+      "tipo": "genero",
+      "nombre": "Charadrius collaris",
+      "carril": "Anarhynchus collaris",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Robert Ridgway",
+      "decision": "1919",
+      "resumen": {
+        "es": "Ridgway la devuelve a *Charadrius*.",
+        "en": "Ridgway returns it to *Charadrius*.",
+        "pt": "Ridgway a devolve a *Charadrius*."
+      },
+      "detalle": {
+        "es": "En su catálogo figura como *Charadrius collaris*.",
+        "en": "In his catalogue it appears as *Charadrius collaris*.",
+        "pt": "Em seu catálogo figura como *Charadrius collaris*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "El catálogo no explica el cambio.",
+        "en": "The catalogue does not explain the change.",
+        "pt": "O catálogo não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Charadrius collaris",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Charadrius collaris",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Charadrius collaris"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n163/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "2023",
+      "tipo": "genero",
+      "nombre": "Anarhynchus collaris",
+      "carril": "Anarhynchus collaris",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "WGAC & Clements Checklist",
+      "decision": "2023",
+      "entrada": {
+        "es": "eBird/Clements v2023, octubre de 2023",
+        "en": "eBird/Clements v2023, October 2023",
+        "pt": "eBird/Clements v2023, outubro de 2023"
+      },
+      "resumen": {
+        "es": "El género *Charadrius* se divide y esta especie pasa a *Anarhynchus*, el género que tiene hoy.",
+        "en": "The genus *Charadrius* is divided and this species moves to *Anarhynchus*, the genus it has today.",
+        "pt": "O gênero *Charadrius* é dividido e esta espécie passa a *Anarhynchus*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "El SACC también aprobó el cambio. Otra propuesta, la de usar *Ochthodromus*, no se aprobó.",
+        "en": "SACC also approved the change. Another proposal, to use *Ochthodromus*, was not approved.",
+        "pt": "O SACC também aprovou a mudança. Outra proposta, a de usar *Ochthodromus*, não foi aprovada."
+      },
+      "motivo": {
+        "es": "El ADN mostró que *Charadrius* reunía ramas que no son parientes directas entre sí. *Anarhynchus* es el nombre más antiguo para esta rama.",
+        "en": "DNA showed that *Charadrius* brought together branches that are not directly related to each other. *Anarhynchus* is the oldest name for this branch.",
+        "pt": "O DNA mostrou que *Charadrius* reunia ramos que não são parentes diretos entre si. *Anarhynchus* é o nome mais antigo para este ramo."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Clements, correcciones de octubre de 2023",
+            "en": "Clements, corrections of October 2023",
+            "pt": "Clements, correções de outubro de 2023"
+          },
+          "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/october-2023/updates-and-corrections/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Charadriidae",
+            "en": "SACC, baseline list, part 4, notes on Charadriidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Charadriidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        },
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

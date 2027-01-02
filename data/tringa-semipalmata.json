@@ -1,0 +1,353 @@
+{
+  "slug": "tringa-semipalmata",
+  "nombre": "Tringa semipalmata",
+  "comunes": {
+    "en": "Saltmarsh Willet",
+    "es": "Playero aliblanco oriental",
+    "es_AR": "Playero Ala Blanca Chico",
+    "es_BO": "Playero de las Marismas",
+    "es_CL": "Playero grande de pico grueso",
+    "es_CR": "Pigüilo Oriental",
+    "es_CU": "Zarapico Real del Este",
+    "es_DO": "Chorlo del Este",
+    "es_EC": "Vadeador Aliblanco Oriental",
+    "es_ES": "Playero aliblanco oriental",
+    "es_HN": "Playero Ala Blanca Menor",
+    "es_MX": "Pihuihuí Pico Grueso",
+    "es_PA": "Playero Aliblanco Oriental",
+    "es_PE": "Playero de las Marismas",
+    "es_PR": "Playero Aliblanco Oriental",
+    "es_PY": "Playero aliblanco oriental",
+    "es_UY": "Playero Ala Blanca",
+    "es_VE": "Playero Aliblanco Menor",
+    "pt_BR": "maçarico-de-asa-branca",
+    "pt_PT": "Maçarico-d'asa-branca",
+    "fr": "Chevalier semipalmé",
+    "de": "Küstenschlammtreter"
+  },
+  "familia": "Scolopacidae",
+  "imagen": "tringa-semipalmata.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Tringa semipalmata"
+  ],
+  "cambios": [
+    {
+      "anio": "1789",
+      "tipo": "original",
+      "nombre": "Scolopax semipalmata",
+      "carril": "Tringa semipalmata",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Johann Friedrich Gmelin",
+      "decision": "1789",
+      "resumen": {
+        "es": "Gmelin le pone nombre científico. El ave venía de Nueva York, en Estados Unidos.",
+        "en": "Gmelin gives it its scientific name. The bird came from New York, in the United States.",
+        "pt": "Gmelin lhe dá nome científico. A ave vinha de Nova York, nos Estados Unidos."
+      },
+      "detalle": {
+        "es": "Se publicó como *Scolopax semipalmata*. El lugar de origen es el que da AviList. Gmelin dice que tiene membranas a medias entre los dedos.",
+        "en": "It was published as *Scolopax semipalmata*. The place of origin is the one given by AviList. Gmelin says that its feet are half-webbed.",
+        "pt": "Foi publicado como *Scolopax semipalmata*. O lugar de origem é o dado pela AviList. Gmelin diz que tem membranas pela metade entre os dedos."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Gmelin 1789, Systema Naturae, 13.ª ed., vol. 1, parte 2, p. 659",
+            "en": "Gmelin 1789, Systema Naturae, 13th ed., vol. 1, part 2, p. 659",
+            "pt": "Gmelin 1789, Systema Naturae, 13.ª ed., vol. 1, parte 2, p. 659"
+          },
+          "u": "https://archive.org/details/carolilinnesyst2linn/page/n164/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1820",
+      "tipo": "genero",
+      "nombre": "Totanus semipalmatus",
+      "carril": "Tringa semipalmata",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Coenraad Jacob Temminck",
+      "decision": "1820",
+      "resumen": {
+        "es": "Temminck la pone en *Totanus*.",
+        "en": "Temminck places it in *Totanus*.",
+        "pt": "Temminck a coloca em *Totanus*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Ridgway (1919).",
+        "en": "It is the earliest use of this name we have found. Ridgway (1919) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Ridgway (1919) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Totanus semipalmatus",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Totanus semipalmatus",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Totanus semipalmatus"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n340/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1838",
+      "tipo": "genero",
+      "nombre": "Catoptrophorus semipalmatus",
+      "carril": "Tringa semipalmata",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Charles Lucien Bonaparte",
+      "decision": "1838",
+      "resumen": {
+        "es": "Bonaparte la pone en *Catoptrophorus*.",
+        "en": "Bonaparte places it in *Catoptrophorus*.",
+        "pt": "Bonaparte a coloca em *Catoptrophorus*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Ridgway (1919). Bonaparte había creado *Catoptrophorus* para esta ave en 1827.",
+        "en": "It is the earliest use of this name we have found. Ridgway (1919) lists it. Bonaparte had created *Catoptrophorus* for this bird in 1827.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Ridgway (1919) o registra. Bonaparte havia criado *Catoptrophorus* para esta ave em 1827."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Catoptrophorus semipalmatus",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Catoptrophorus semipalmatus",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Catoptrophorus semipalmatus"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n341/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1845",
+      "tipo": "genero",
+      "nombre": "Symphemia semipalmata",
+      "carril": "Tringa semipalmata",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Gustav Hartlaub",
+      "decision": "1845",
+      "resumen": {
+        "es": "Hartlaub la pone en *Symphemia*.",
+        "en": "Hartlaub places it in *Symphemia*.",
+        "pt": "Hartlaub a coloca em *Symphemia*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Ridgway (1919). Hartlaub defiende el género, pero en esa página no escribe el nombre completo.",
+        "en": "It is the earliest use of this name we have found. Ridgway (1919) lists it. Hartlaub argues for the genus, but does not write the full name on that page.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Ridgway (1919) o registra. Hartlaub defende o gênero, mas nessa página não escreve o nome completo."
+      },
+      "motivo": {
+        "es": "Hartlaub prefiere el nombre de Rafinesque por ser más antiguo que el de Bonaparte.",
+        "en": "Hartlaub prefers Rafinesque's name because it is older than Bonaparte's.",
+        "pt": "Hartlaub prefere o nome de Rafinesque por ser mais antigo que o de Bonaparte."
+      },
+      "docs": [
+        {
+          "t": "Hartlaub 1845, Revue zoologique 8, p. 343",
+          "u": "https://archive.org/details/revuezoologiquep45soci/page/n352/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Symphemia semipalmata",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Symphemia semipalmata",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Symphemia semipalmata"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n341/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "2006",
+      "tipo": "genero",
+      "nombre": "Tringa semipalmata",
+      "carril": "Tringa semipalmata",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": {
+        "es": "NACC (comité norteamericano)",
+        "en": "NACC (North American committee)",
+        "pt": "NACC (comitê norte-americano)"
+      },
+      "decision": "2006",
+      "entrada": {
+        "es": "Clements, a más tardar en octubre de 2007",
+        "en": "Clements, by October 2007 at the latest",
+        "pt": "Clements, no máximo em outubro de 2007"
+      },
+      "resumen": {
+        "es": "El comité norteamericano une *Catoptrophorus* con *Tringa*, el género que tiene hoy.",
+        "en": "The North American committee merges *Catoptrophorus* into *Tringa*, the genus it has today.",
+        "pt": "O comitê norte-americano une *Catoptrophorus* a *Tringa*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Es el 47.º suplemento de su lista. El SACC lo aprobó el 27 de diciembre de 2006, en su propuesta 227. Vaurie ya lo había propuesto en 1965.",
+        "en": "It is the 47th supplement to its list. SACC approved it on 27 December 2006, in its proposal 227. Vaurie had already proposed it in 1965.",
+        "pt": "É o 47.º suplemento de sua lista. O SACC o aprovou em 27 de dezembro de 2006, em sua proposta 227. Vaurie já o havia proposto em 1965."
+      },
+      "motivo": {
+        "es": "El ADN la ubica dentro de *Tringa*.",
+        "en": "DNA places it within *Tringa*.",
+        "pt": "O DNA a situa dentro de *Tringa*."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Banks et al. 2006, NACC, 47.º suplemento",
+            "en": "Banks et al. 2006, NACC, supplement 47",
+            "pt": "Banks et al. 2006, NACC, 47.º suplemento"
+          },
+          "u": "https://americanornithology.org/wp-content/uploads/2022/08/NACC_Supplements_2000_2022.pdf",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, propuesta 227",
+            "en": "SACC, proposal 227",
+            "pt": "SACC, proposta 227"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCprop227.htm",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista de propuestas con su resultado",
+            "en": "SACC, list of proposals with their outcome",
+            "pt": "SACC, lista de propostas com seu resultado"
+          },
+          "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Clements, correcciones de octubre de 2007",
+            "en": "Clements, corrections of October 2007",
+            "pt": "Clements, correções de outubro de 2007"
+          },
+          "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/oct07overview/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Scolopacidae",
+            "en": "SACC, baseline list, part 4, notes on Scolopacidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Scolopacidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "2026",
+      "tipo": "split",
+      "nombre": "Tringa semipalmata",
+      "carril": "Tringa semipalmata",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "AviList",
+      "decision": "2026",
+      "entrada": {
+        "es": "AviList v2026 y eBird/Clements v2026, octubre de 2026",
+        "en": "AviList v2026 and eBird/Clements v2026, October 2026",
+        "pt": "AviList v2026 e eBird/Clements v2026, outubro de 2026"
+      },
+      "hermanas": [
+        "Tringa inornata"
+      ],
+      "resumen": {
+        "es": "La forma de las praderas pasa a ser otra especie, *Tringa inornata*. Esta conserva el nombre.",
+        "en": "The prairie form becomes another species, *Tringa inornata*. This one keeps its name.",
+        "pt": "A forma das pradarias passa a ser outra espécie, *Tringa inornata*. Esta conserva o nome."
+      },
+      "detalle": {
+        "es": "Es el caso 67 de 2026. Clements y el comité norteamericano la separaron el mismo mes. El SACC todavía las mantiene unidas.",
+        "en": "It is case 67 of 2026. Clements and the North American committee separated it the same month. SACC still keeps them merged.",
+        "pt": "É o caso 67 de 2026. O Clements e o comitê norte-americano a separaram no mesmo mês. O SACC ainda as mantém unidas."
+      },
+      "motivo": {
+        "es": "Difieren en el tamaño, en las voces y en el ambiente: *inornata* cría en praderas del interior y esta, en marismas de la costa.",
+        "en": "They differ in size, voice and habitat: *inornata* breeds in inland prairies and this one in coastal saltmarshes.",
+        "pt": "Diferem no tamanho, nas vozes e no ambiente: *inornata* cria em pradarias do interior e esta, em marismas da costa."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "AviList, caso 67 (2026)",
+            "en": "AviList, case 67 (2026)",
+            "pt": "AviList, caso 67 (2026)"
+          },
+          "u": "https://github.com/aviantaxonomy/Proposals-Public/blob/main/v2026/taxonomic/issues/67.md",
+          "v": true
+        },
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Clements, correcciones de octubre de 2026",
+            "en": "Clements, corrections of October 2026",
+            "pt": "Clements, correções de outubro de 2026"
+          },
+          "u": "https://www.birds.cornell.edu/clementschecklist/updates-and-corrections-october-2026/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Audubon 2026, cambios de nombres de aves",
+            "en": "Audubon 2026, bird name updates",
+            "pt": "Audubon 2026, mudanças de nomes de aves"
+          },
+          "u": "https://www.audubon.org/magazine/2026-bird-name-updates-species-splits",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Scolopacidae",
+            "en": "SACC, baseline list, part 4, notes on Scolopacidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Scolopacidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

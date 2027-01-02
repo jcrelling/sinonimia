@@ -1,0 +1,197 @@
+{
+  "slug": "limosa-haemastica",
+  "nombre": "Limosa haemastica",
+  "comunes": {
+    "en": "Hudsonian Godwit",
+    "es": "Aguja café",
+    "es_AR": "Becasa de Mar",
+    "es_BO": "Aguja de Mar",
+    "es_CL": "Zarapito de pico recto",
+    "es_CR": "Aguja Lomiblanca",
+    "es_CU": "Avoceta Pechirroja",
+    "es_DO": "Barga Aliblanca",
+    "es_EC": "Aguja Hudsoniana (de Hudson)",
+    "es_ES": "Aguja café",
+    "es_HN": "Picopando del Este",
+    "es_MX": "Picopando del Este",
+    "es_PA": "Aguja Lomiblanca",
+    "es_PE": "Aguja de Mar",
+    "es_PR": "Barga Aliblanca",
+    "es_PY": "Becasa de mar",
+    "es_UY": "Becasa de Mar",
+    "es_VE": "Becasa de Mar",
+    "pt_BR": "maçarico-de-bico-virado",
+    "pt_PT": "Maçaricão-de-bico-virado",
+    "fr": "Barge hudsonienne",
+    "de": "Hudsonschnepfe"
+  },
+  "familia": "Scolopacidae",
+  "imagen": "limosa-haemastica.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Limosa haemastica"
+  ],
+  "cambios": [
+    {
+      "anio": "1758",
+      "tipo": "original",
+      "nombre": "Scolopax haemastica",
+      "carril": "Limosa haemastica",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": {
+        "es": "Carl von Linné (Linneo)",
+        "en": "Carl Linnaeus",
+        "pt": "Carl von Linné (Lineu)"
+      },
+      "decision": "1758",
+      "resumen": {
+        "es": "Linneo le pone nombre científico. El ave venía de la bahía de Hudson.",
+        "en": "Linnaeus gives it its scientific name. The bird came from Hudson Bay.",
+        "pt": "Lineu lhe dá nome científico. A ave vinha da baía de Hudson."
+      },
+      "detalle": {
+        "es": "Se publicó como *Scolopax haemastica*. El lugar de origen es el que da AviList. Linneo se basó en una lámina de Edwards.",
+        "en": "It was published as *Scolopax haemastica*. The place of origin is the one given by AviList. Linnaeus based it on a plate by Edwards.",
+        "pt": "Foi publicado como *Scolopax haemastica*. O lugar de origem é o dado pela AviList. Lineu se baseou em uma prancha de Edwards."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Linnaeus 1758, Systema Naturae, 10.ª ed., p. 147",
+            "en": "Linnaeus 1758, Systema Naturae, 10th ed., p. 147",
+            "pt": "Linnaeus 1758, Systema Naturae, 10.ª ed., p. 147"
+          },
+          "u": "https://archive.org/details/bub_gb_E20ZAAAAYAAJ/page/n158/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1831",
+      "tipo": "sinonimo",
+      "nombre": "Limosa hudsonica",
+      "carril": "Limosa haemastica",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "William Swainson",
+      "decision": "1831",
+      "resumen": {
+        "es": "Swainson usa otro nombre para esta ave: *Limosa hudsonica*.",
+        "en": "Swainson uses another name for this bird: *Limosa hudsonica*.",
+        "pt": "Swainson usa outro nome para esta ave: *Limosa hudsonica*."
+      },
+      "detalle": {
+        "es": "Lo registra Ridgway (1919).",
+        "en": "Ridgway (1919) lists it.",
+        "pt": "Ridgway (1919) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Limosa hudsonica",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Limosa hudsonica",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Limosa hudsonica"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n217/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1874",
+      "tipo": "genero",
+      "nombre": "Limosa haemastica",
+      "carril": "Limosa haemastica",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Elliott Coues",
+      "decision": "1874",
+      "resumen": {
+        "es": "Coues la pone en *Limosa*, el género que tiene hoy.",
+        "en": "Coues places it in *Limosa*, the genus it has today.",
+        "pt": "Coues a coloca em *Limosa*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Ridgway (1919).",
+        "en": "It is the earliest use of this name we have found. Ridgway (1919) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Ridgway (1919) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Limosa haemastica",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Limosa haemastica",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Limosa haemastica"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n216/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1919",
+      "tipo": "genero",
+      "nombre": "Vetola haemastica",
+      "carril": "Limosa haemastica",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Robert Ridgway",
+      "decision": "1919",
+      "resumen": {
+        "es": "Ridgway la pone en *Vetola*.",
+        "en": "Ridgway places it in *Vetola*.",
+        "pt": "Ridgway a coloca em *Vetola*."
+      },
+      "detalle": {
+        "es": "En su catálogo figura como *Vetola haemastica*. Según el SACC, es probable que esa separación deje a *Limosa* incompleta.",
+        "en": "In his catalogue it appears as *Vetola haemastica*. According to SACC, that separation would likely leave *Limosa* incomplete.",
+        "pt": "Em seu catálogo figura como *Vetola haemastica*. Segundo o SACC, é provável que essa separação deixe *Limosa* incompleto."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "El catálogo no explica el cambio.",
+        "en": "The catalogue does not explain the change.",
+        "pt": "O catálogo não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Vetola haemastica",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Vetola haemastica",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Vetola haemastica"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n206/mode/1up",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

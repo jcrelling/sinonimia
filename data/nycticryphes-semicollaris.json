@@ -1,0 +1,248 @@
+{
+  "slug": "nycticryphes-semicollaris",
+  "nombre": "Nycticryphes semicollaris",
+  "comunes": {
+    "en": "South American Painted-snipe",
+    "es": "Aguatero americano",
+    "es_AR": "Aguatero",
+    "es_BO": "Becasina Pintada",
+    "es_CL": "Becacina pintada",
+    "es_EC": "Becacina pintada",
+    "es_ES": "Aguatero americano",
+    "es_MX": "Aguatero americano",
+    "es_PY": "Aguatero",
+    "es_UY": "Aguatero",
+    "pt_BR": "narceja-de-bico-torto",
+    "pt_PT": "Narceja-de-bico-torto",
+    "fr": "Rhynchée de Saint-Hilaire",
+    "de": "Weißflecken-Goldschnepfe"
+  },
+  "familia": "Rostratulidae",
+  "imagen": "nycticryphes-semicollaris.webp",
+  "aprobada": true,
+  "revisada": "2027-01-01",
+  "vigencia": "v2026",
+  "carriles": [
+    "Nycticryphes semicollaris"
+  ],
+  "cambios": [
+    {
+      "anio": "1816",
+      "tipo": "original",
+      "nombre": "Totanus semicollaris",
+      "carril": "Nycticryphes semicollaris",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Louis Jean Pierre Vieillot",
+      "decision": "1816",
+      "resumen": {
+        "es": "Vieillot le pone nombre científico. El ave venía de Paraguay.",
+        "en": "Vieillot gives it its scientific name. The bird came from Paraguay.",
+        "pt": "Vieillot lhe dá nome científico. A ave vinha do Paraguai."
+      },
+      "detalle": {
+        "es": "Se publicó como *Totanus semicollaris*. El lugar de origen es el que da AviList. Vieillot se basó en la descripción de Azara.",
+        "en": "It was published as *Totanus semicollaris*. The place of origin is the one given by AviList. Vieillot based it on Azara's description.",
+        "pt": "Foi publicado como *Totanus semicollaris*. O lugar de origem é o dado pela AviList. Vieillot se baseou na descrição de Azara."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Vieillot 1816, Nouveau dictionnaire d'histoire naturelle, tomo 6, p. 402",
+            "en": "Vieillot 1816, Nouveau dictionnaire d'histoire naturelle, vol. 6, p. 402",
+            "pt": "Vieillot 1816, Nouveau dictionnaire d'histoire naturelle, tomo 6, p. 402"
+          },
+          "u": "https://archive.org/details/b33488022_0006/page/n425/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1841",
+      "tipo": "genero",
+      "nombre": "Rhynchaea semicollaris",
+      "carril": "Nycticryphes semicollaris",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "George Robert Gray",
+      "decision": "1841",
+      "resumen": {
+        "es": "Gray la pone en *Rhynchaea*.",
+        "en": "Gray places it in *Rhynchaea*.",
+        "pt": "Gray a coloca em *Rhynchaea*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registran Hellmayr y Conover (1948). La obra da a Gray como autor del nombre.",
+        "en": "It is the earliest use of this name we have found. Hellmayr and Conover (1948) list it. The work gives Gray as the author of the name.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Hellmayr e Conover (1948) o registram. A obra dá Gray como autor do nome."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "En esa página no explica el cambio.",
+        "en": "He does not explain the change on that page.",
+        "pt": "Nessa página não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Gould, Gray & Darwin 1841, The Zoology of the Voyage of H.M.S. Beagle, parte 3, p. 131",
+            "en": "Gould, Gray & Darwin 1841, The Zoology of the Voyage of H.M.S. Beagle, part 3, p. 131",
+            "pt": "Gould, Gray & Darwin 1841, The Zoology of the Voyage of H.M.S. Beagle, parte 3, p. 131"
+          },
+          "u": "https://archive.org/details/zoologyofvoyageo31841fitz/page/n146/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Rhynchaea semicollaris",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Rhynchaea semicollaris",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Rhynchaea semicollaris"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n27/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1896",
+      "tipo": "genero",
+      "nombre": "Rostratula semicollaris",
+      "carril": "Nycticryphes semicollaris",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Richard Bowdler Sharpe",
+      "decision": "1896",
+      "resumen": {
+        "es": "Sharpe la pone en *Rostratula*.",
+        "en": "Sharpe places it in *Rostratula*.",
+        "pt": "Sharpe a coloca em *Rostratula*."
+      },
+      "detalle": {
+        "es": "En su catálogo figura como *Rostratula semicollaris*.",
+        "en": "In his catalogue it appears as *Rostratula semicollaris*.",
+        "pt": "Em seu catálogo figura como *Rostratula semicollaris*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "El catálogo no explica el cambio.",
+        "en": "The catalogue does not explain the change.",
+        "pt": "O catálogo não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entrada Rostratula semicollaris",
+            "en": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entry Rostratula semicollaris",
+            "pt": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, verbete Rostratula semicollaris"
+          },
+          "u": "https://archive.org/details/catalogueofbirds24brit/page/n705/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1923",
+      "tipo": "genero",
+      "nombre": "Nycticryphes semicollaris",
+      "carril": "Nycticryphes semicollaris",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "James Lee Peters",
+      "decision": "1923",
+      "resumen": {
+        "es": "Peters la pone en *Nycticryphes*, el género que tiene hoy.",
+        "en": "Peters places it in *Nycticryphes*, the genus it has today.",
+        "pt": "Peters a coloca em *Nycticryphes*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registran Hellmayr y Conover (1948). El género se creó ese mismo año para esta ave.",
+        "en": "It is the earliest use of this name we have found. Hellmayr and Conover (1948) list it. The genus was created that same year for this bird.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Hellmayr e Conover (1948) o registram. O gênero foi criado nesse mesmo ano para esta ave."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "En esa página no explica el cambio.",
+        "en": "He does not explain the change on that page.",
+        "pt": "Nessa página não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": "Peters 1923, Bulletin of the Museum of Comparative Zoology 65, p. 298",
+          "u": "https://archive.org/details/bulletinofmuseum6519211924harv/page/n329/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Nycticryphes semicollaris",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Nycticryphes semicollaris",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Nycticryphes semicollaris"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n28/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "2008",
+      "tipo": "genero",
+      "nombre": "Nycticryphes semicollaris",
+      "carril": "Nycticryphes semicollaris",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Clements Checklist",
+      "decision": "2008",
+      "entrada": {
+        "es": "Clements, diciembre de 2008",
+        "en": "Clements, December 2008",
+        "pt": "Clements, dezembro de 2008"
+      },
+      "resumen": {
+        "es": "Clements la pasa de *Rostratula* a *Nycticryphes*.",
+        "en": "Clements moves it from *Rostratula* to *Nycticryphes*.",
+        "pt": "O Clements a passa de *Rostratula* para *Nycticryphes*."
+      },
+      "detalle": {
+        "es": "Dice que sigue al SACC. El SACC cita a Kirwan (1996).",
+        "en": "It says it follows SACC. SACC cites Kirwan (1996).",
+        "pt": "Diz que segue o SACC. O SACC cita Kirwan (1996)."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "Clements no da el motivo.",
+        "en": "Clements does not give the reason.",
+        "pt": "O Clements não dá o motivo."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Clements, correcciones de diciembre de 2008",
+            "en": "Clements, corrections of December 2008",
+            "pt": "Clements, correções de dezembro de 2008"
+          },
+          "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/dec08overview/dec08/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Rostratulidae",
+            "en": "SACC, baseline list, part 4, notes on Rostratulidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Rostratulidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "slug": "xema-sabini",
+  "nombre": "Xema sabini",
+  "comunes": {
+    "en": "Sabine's Gull",
+    "es": "Gaviota de Sabine",
+    "es_AR": "Gaviota de Sabine",
+    "es_BO": "Gaviota de Sabine",
+    "es_CL": "Gaviota de Sabine",
+    "es_CR": "Gaviota de Sabine",
+    "es_CU": "Galleguito de Cola Ahorquillada",
+    "es_EC": "Gaviota de Sabine",
+    "es_ES": "Gaviota de Sabine",
+    "es_HN": "Gaviota de Sabine",
+    "es_MX": "Gaviota Cola Hendida",
+    "es_PA": "Gaviota de Sabine",
+    "es_PE": "Gaviota de Sabine",
+    "es_PR": "Gaviota de Sabine",
+    "es_PY": "Gaviota de Sabine",
+    "es_UY": "Gaviota de Sabine",
+    "pt_BR": "gaivota-de-sabine",
+    "pt_PT": "Gaivota-de-sabine",
+    "fr": "Mouette de Sabine",
+    "de": "Schwalbenmöwe",
+    "it": "Gabbiano di Sabine"
+  },
+  "familia": "Laridae",
+  "imagen": "xema-sabini.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Xema sabini"
+  ],
+  "cambios": [
+    {
+      "anio": "1819",
+      "tipo": "original",
+      "nombre": "Larus sabini",
+      "carril": "Xema sabini",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Joseph Sabine",
+      "decision": "1819",
+      "resumen": {
+        "es": "Sabine le pone nombre científico. El ave venía de la costa oeste de Groenlandia.",
+        "en": "Sabine gives it its scientific name. The bird came from the west coast of Greenland.",
+        "pt": "Sabine lhe dá nome científico. A ave vinha da costa oeste da Groenlândia."
+      },
+      "detalle": {
+        "es": "Se publicó como *Larus sabini*. El lugar de origen es el que da AviList. Sabine se niega a crear un género nuevo solo por la cola ahorquillada.",
+        "en": "It was published as *Larus sabini*. The place of origin is the one given by AviList. Sabine refuses to create a new genus merely for the forked tail.",
+        "pt": "Foi publicado como *Larus sabini*. O lugar de origem é o dado pela AviList. Sabine se recusa a criar um gênero novo só pela cauda bifurcada."
+      },
+      "motivo": {
+        "es": "Lleva el apellido de quien la descubrió, según la costumbre. Lo dice el propio Joseph Sabine.",
+        "en": "It bears the surname of its discoverer, as was the custom. Joseph Sabine himself says so.",
+        "pt": "Leva o sobrenome de quem a descobriu, segundo o costume. É o próprio Joseph Sabine que diz isso."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Sabine 1819, Transactions of the Linnean Society of London 12 (2), p. 522",
+          "u": "https://archive.org/details/transactionsofli12lond/page/n605/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1819",
+      "tipo": "genero",
+      "nombre": "Xema sabini",
+      "carril": "Xema sabini",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "William Elford Leach",
+      "decision": "1819",
+      "resumen": {
+        "es": "Leach la pone en *Xema*, el género que tiene hoy.",
+        "en": "Leach places it in *Xema*, the genus it has today.",
+        "pt": "Leach a coloca em *Xema*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Saunders (1896).",
+        "en": "It is the earliest use of this name we have found. Saunders (1896) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Saunders (1896) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Saunders 1896, Catalogue of the Birds in the British Museum, vol. 25, entrada Xema sabinii",
+            "en": "Saunders 1896, Catalogue of the Birds in the British Museum, vol. 25, entry Xema sabinii",
+            "pt": "Saunders 1896, Catalogue of the Birds in the British Museum, vol. 25, verbete Xema sabinii"
+          },
+          "u": "https://archive.org/details/catalogueofbirds25brit/page/n181/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1959",
+      "tipo": "genero",
+      "nombre": "Larus sabini",
+      "carril": "Xema sabini",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Martin Moynihan",
+      "decision": "1959",
+      "resumen": {
+        "es": "Moynihan une *Xema* con *Larus*.",
+        "en": "Moynihan merges *Xema* into *Larus*.",
+        "pt": "Moynihan une *Xema* a *Larus*."
+      },
+      "detalle": {
+        "es": "El SACC nombra también a Vaurie (1965) y a Blake (1977). El SACC y AviList mantienen *Xema*.",
+        "en": "SACC also names Vaurie (1965) and Blake (1977). SACC and AviList keep *Xema*.",
+        "pt": "O SACC também cita Vaurie (1965) e Blake (1977). O SACC e a AviList mantêm *Xema*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La lista de esa página no da un motivo para cada género.",
+        "en": "The list on that page does not give a reason for each genus.",
+        "pt": "A lista dessa página não dá um motivo para cada gênero."
+      },
+      "docs": [
+        {
+          "t": "Moynihan 1959, American Museum Novitates 1928, p. 39",
+          "u": "https://archive.org/details/revisionfamilyl1928moyn/page/n38/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Laridae",
+            "en": "SACC, baseline list, part 4, notes on Laridae",
+            "pt": "SACC, lista base, parte 4, notas sobre Laridae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

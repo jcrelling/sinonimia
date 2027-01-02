@@ -1,0 +1,157 @@
+{
+  "slug": "stercorarius-longicaudus",
+  "nombre": "Stercorarius longicaudus",
+  "comunes": {
+    "en": "Long-tailed Jaeger",
+    "es": "Págalo rabero",
+    "es_AR": "Salteador Coludo",
+    "es_BO": "Salteador de Cola Larga",
+    "es_CL": "Salteador de cola larga",
+    "es_CR": "Págalo Colilargo",
+    "es_CU": "Estercorario Rabero",
+    "es_DO": "Pagalo Rabero",
+    "es_EC": "Págalo Colilargo",
+    "es_ES": "Págalo rabero",
+    "es_HN": "Págalo Cola Larga",
+    "es_MX": "Salteador Cola Larga",
+    "es_PA": "Págalo Rabudo",
+    "es_PE": "Salteador de Cola Larga",
+    "es_PR": "Págalo Rabero",
+    "es_PY": "Págalo rabero",
+    "es_UY": "Salteador Coludo",
+    "es_VE": "Salteador Colilargo",
+    "pt_BR": "mandrião-de-cauda-comprida",
+    "pt_PT": "Moleiro-rabilongo",
+    "fr": "Labbe à longue queue",
+    "de": "Falkenraubmöwe",
+    "it": "Labbo codalunga"
+  },
+  "familia": "Stercorariidae",
+  "imagen": "stercorarius-longicaudus.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Stercorarius longicaudus"
+  ],
+  "cambios": [
+    {
+      "anio": "1819",
+      "tipo": "original",
+      "nombre": "Stercorarius longicaudus",
+      "carril": "Stercorarius longicaudus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Louis Jean Pierre Vieillot",
+      "decision": "1819",
+      "resumen": {
+        "es": "Vieillot le pone nombre científico. El ave venía del norte de Europa.",
+        "en": "Vieillot gives it its scientific name. The bird came from northern Europe.",
+        "pt": "Vieillot lhe dá nome científico. A ave vinha do norte da Europa."
+      },
+      "detalle": {
+        "es": "Se publicó como *Stercorarius longicaudus*. El lugar de origen es el que da AviList. Vieillot destaca las dos plumas centrales de la cola, muy largas.",
+        "en": "It was published as *Stercorarius longicaudus*. The place of origin is the one given by AviList. Vieillot points out the two very long central tail feathers.",
+        "pt": "Foi publicado como *Stercorarius longicaudus*. O lugar de origem é o dado pela AviList. Vieillot destaca as duas penas centrais da cauda, muito longas."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Vieillot 1819, Nouveau dictionnaire d'histoire naturelle, tomo 32, p. 157",
+            "en": "Vieillot 1819, Nouveau dictionnaire d'histoire naturelle, vol. 32, p. 157",
+            "pt": "Vieillot 1819, Nouveau dictionnaire d'histoire naturelle, tomo 32, p. 157"
+          },
+          "u": "https://archive.org/details/b33488022_0032/page/n172/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1822",
+      "tipo": "sinonimo",
+      "nombre": "Lestris buffonii",
+      "carril": "Stercorarius longicaudus",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Heinrich Boie",
+      "decision": "1822",
+      "resumen": {
+        "es": "Boie usa otro nombre para esta ave: *Lestris buffonii*.",
+        "en": "Boie uses another name for this bird: *Lestris buffonii*.",
+        "pt": "Boie usa outro nome para esta ave: *Lestris buffonii*."
+      },
+      "detalle": {
+        "es": "Lo registra Ridgway (1919). Lo escribió *buffoni*.",
+        "en": "Ridgway (1919) lists it. He spelled it *buffoni*.",
+        "pt": "Ridgway (1919) o registra. Escreveu *buffoni*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Lestris buffonii",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Lestris buffonii",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Lestris buffonii"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n721/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1896",
+      "tipo": "sinonimo",
+      "nombre": "Stercorarius parasiticus",
+      "carril": "Stercorarius longicaudus",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Howard Saunders",
+      "decision": "1896",
+      "resumen": {
+        "es": "Saunders usa otro nombre para esta ave: *Stercorarius parasiticus*.",
+        "en": "Saunders uses another name for this bird: *Stercorarius parasiticus*.",
+        "pt": "Saunders usa outro nome para esta ave: *Stercorarius parasiticus*."
+      },
+      "detalle": {
+        "es": "En su catálogo figura como *Stercorarius parasiticus*. Para Saunders, el *Larus parasiticus* de Linneo era esta especie.",
+        "en": "In his catalogue it appears as *Stercorarius parasiticus*. For Saunders, Linnaeus's *Larus parasiticus* was this species.",
+        "pt": "Em seu catálogo figura como *Stercorarius parasiticus*. Para Saunders, o *Larus parasiticus* de Lineu era esta espécie."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "El catálogo no explica el cambio.",
+        "en": "The catalogue does not explain the change.",
+        "pt": "O catálogo não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Saunders 1896, Catalogue of the Birds in the British Museum, vol. 25, entrada Stercorarius parasiticus",
+            "en": "Saunders 1896, Catalogue of the Birds in the British Museum, vol. 25, entry Stercorarius parasiticus",
+            "pt": "Saunders 1896, Catalogue of the Birds in the British Museum, vol. 25, verbete Stercorarius parasiticus"
+          },
+          "u": "https://archive.org/details/catalogueofbirds25brit/page/n353/mode/1up",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

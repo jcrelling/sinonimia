@@ -1,0 +1,194 @@
+{
+  "slug": "creagrus-furcatus",
+  "nombre": "Creagrus furcatus",
+  "comunes": {
+    "en": "Swallow-tailed Gull",
+    "es": "Gaviota tijereta",
+    "es_AR": "Gaviota Tijereta",
+    "es_BO": "Gaviota Tijereta",
+    "es_CL": "Gaviota de las Galápagos",
+    "es_CR": "Gaviota Tijereta",
+    "es_EC": "Gaviota Tijereta",
+    "es_ES": "Gaviota tijereta",
+    "es_MX": "Gaviota Tijereta",
+    "es_PA": "Gaviota Rabihorcada",
+    "es_PE": "Gaviota Tijereta",
+    "es_PY": "Gaviota tijereta",
+    "es_UY": "Gaviota Tijereta",
+    "fr": "Mouette à queue fourchue",
+    "de": "Gabelschwanzmöwe"
+  },
+  "familia": "Laridae",
+  "imagen": "creagrus-furcatus.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Creagrus furcatus"
+  ],
+  "cambios": [
+    {
+      "anio": "1842",
+      "tipo": "original",
+      "nombre": "Larus furcatus",
+      "carril": "Creagrus furcatus",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Adolphe-Simon Néboux",
+      "decision": "1842",
+      "resumen": {
+        "es": "Néboux le pone nombre científico. El ave venía de las islas Galápagos.",
+        "en": "Néboux gives it its scientific name. The bird came from the Galápagos Islands.",
+        "pt": "Néboux lhe dá nome científico. A ave vinha das ilhas Galápagos."
+      },
+      "detalle": {
+        "es": "Se publicó como *Larus furcatus*. El lugar de origen es el que da AviList. Néboux ya la había descripto en 1840, pero solo con un nombre en francés: gaviota de cola ahorquillada. La daba para California, por error.",
+        "en": "It was published as *Larus furcatus*. The place of origin is the one given by AviList. Néboux had already described it in 1840, but only under a French name: fork-tailed gull. He gave California as its home, in error.",
+        "pt": "Foi publicado como *Larus furcatus*. O lugar de origem é o dado pela AviList. Néboux já a havia descrito em 1840, mas só com um nome em francês: gaivota-de-cauda-bifurcada. Dava-a para a Califórnia, por erro."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la descripción original.",
+        "en": "We have not opened the original description.",
+        "pt": "Não abrimos a descrição original."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Néboux 1840, Revue zoologique 3, p. 290",
+          "u": "https://archive.org/details/revuezoologiquep03soci/page/n299/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Néboux 1842, Voyage autour du monde sur la frégate La Vénus, Atlas, lámina 10",
+            "en": "Néboux 1842, Voyage autour du monde sur la frégate La Vénus, Atlas, plate 10",
+            "pt": "Néboux 1842, Voyage autour du monde sur la frégate La Vénus, Atlas, prancha 10"
+          },
+          "v": false
+        }
+      ]
+    },
+    {
+      "anio": "1853",
+      "tipo": "genero",
+      "nombre": "Xema furcatus",
+      "carril": "Creagrus furcatus",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Carl Friedrich Bruch",
+      "decision": "1853",
+      "resumen": {
+        "es": "Bruch la pone en *Xema*.",
+        "en": "Bruch places it in *Xema*.",
+        "pt": "Bruch a coloca em *Xema*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Saunders (1896). Saunders todavía lo usaba en 1896.",
+        "en": "It is the earliest use of this name we have found. Saunders (1896) lists it. Saunders still used it in 1896.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Saunders (1896) o registra. Saunders ainda o usava em 1896."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Saunders 1896, Catalogue of the Birds in the British Museum, vol. 25, entrada Xema furcatus",
+            "en": "Saunders 1896, Catalogue of the Birds in the British Museum, vol. 25, entry Xema furcatus",
+            "pt": "Saunders 1896, Catalogue of the Birds in the British Museum, vol. 25, verbete Xema furcatus"
+          },
+          "u": "https://archive.org/details/catalogueofbirds25brit/page/n184/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1854",
+      "tipo": "genero",
+      "nombre": "Creagrus furcatus",
+      "carril": "Creagrus furcatus",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Charles Lucien Bonaparte",
+      "decision": "1854",
+      "resumen": {
+        "es": "Bonaparte la pone en *Creagrus*, el género que tiene hoy.",
+        "en": "Bonaparte places it in *Creagrus*, the genus it has today.",
+        "pt": "Bonaparte a coloca em *Creagrus*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Saunders (1896).",
+        "en": "It is the earliest use of this name we have found. Saunders (1896) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Saunders (1896) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Saunders 1896, Catalogue of the Birds in the British Museum, vol. 25, entrada Creagrus furcatus",
+            "en": "Saunders 1896, Catalogue of the Birds in the British Museum, vol. 25, entry Creagrus furcatus",
+            "pt": "Saunders 1896, Catalogue of the Birds in the British Museum, vol. 25, verbete Creagrus furcatus"
+          },
+          "u": "https://archive.org/details/catalogueofbirds25brit/page/n184/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1959",
+      "tipo": "genero",
+      "nombre": "Larus furcatus",
+      "carril": "Creagrus furcatus",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Martin Moynihan",
+      "decision": "1959",
+      "resumen": {
+        "es": "Moynihan une *Creagrus* con *Larus*.",
+        "en": "Moynihan merges *Creagrus* into *Larus*.",
+        "pt": "Moynihan une *Creagrus* a *Larus*."
+      },
+      "detalle": {
+        "es": "Blake también usó *Larus* en 1977, según el SACC. El SACC y AviList mantienen *Creagrus*.",
+        "en": "Blake also used *Larus* in 1977, according to SACC. SACC and AviList keep *Creagrus*.",
+        "pt": "Blake também usou *Larus* em 1977, segundo o SACC. O SACC e a AviList mantêm *Creagrus*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La lista de esa página no da un motivo para cada género.",
+        "en": "The list on that page does not give a reason for each genus.",
+        "pt": "A lista dessa página não dá um motivo para cada gênero."
+      },
+      "docs": [
+        {
+          "t": "Moynihan 1959, American Museum Novitates 1928, p. 39",
+          "u": "https://archive.org/details/revisionfamilyl1928moyn/page/n38/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Laridae",
+            "en": "SACC, baseline list, part 4, notes on Laridae",
+            "pt": "SACC, lista base, parte 4, notas sobre Laridae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

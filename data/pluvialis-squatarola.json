@@ -1,0 +1,215 @@
+{
+  "slug": "pluvialis-squatarola",
+  "nombre": "Pluvialis squatarola",
+  "comunes": {
+    "en": "Grey Plover",
+    "es": "Chorlito gris",
+    "es_AR": "Chorlo Artico",
+    "es_BO": "Chorlo Vientre Negro",
+    "es_CL": "Chorlo ártico",
+    "es_CR": "Chorlito Gris",
+    "es_CU": "Pluvial Cabezón",
+    "es_DO": "Chorlo Gris",
+    "es_EC": "Chorlo Gris",
+    "es_ES": "Chorlito gris",
+    "es_HN": "Chorlo Vientre Negro",
+    "es_MX": "Chorlo Gris",
+    "es_PA": "Chorlo Gris",
+    "es_PE": "Chorlo Gris",
+    "es_PR": "Chorlito Cabezón",
+    "es_PY": "Chorlo ártico",
+    "es_UY": "Chorlo Ártico",
+    "es_VE": "Playero Cabezón",
+    "pt_BR": "batuiruçu-de-axila-preta",
+    "pt_PT": "Tarambola-cinzenta",
+    "fr": "Pluvier argenté",
+    "de": "Kiebitzregenpfeifer",
+    "it": "Pivieressa"
+  },
+  "familia": "Charadriidae",
+  "imagen": "pluvialis-squatarola.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Pluvialis squatarola"
+  ],
+  "cambios": [
+    {
+      "anio": "1758",
+      "tipo": "original",
+      "nombre": "Tringa squatarola",
+      "carril": "Pluvialis squatarola",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": {
+        "es": "Carl von Linné (Linneo)",
+        "en": "Carl Linnaeus",
+        "pt": "Carl von Linné (Lineu)"
+      },
+      "decision": "1758",
+      "resumen": {
+        "es": "Linneo le pone nombre científico. El ave venía de Suecia.",
+        "en": "Linnaeus gives it its scientific name. The bird came from Sweden.",
+        "pt": "Lineu lhe dá nome científico. A ave vinha da Suécia."
+      },
+      "detalle": {
+        "es": "Se publicó como *Tringa squatarola*. El lugar de origen es el que da AviList.",
+        "en": "It was published as *Tringa squatarola*. The place of origin is the one given by AviList.",
+        "pt": "Foi publicado como *Tringa squatarola*. O lugar de origem é o dado pela AviList."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Linnaeus 1758, Systema Naturae, 10.ª ed., p. 149",
+            "en": "Linnaeus 1758, Systema Naturae, 10th ed., p. 149",
+            "pt": "Linnaeus 1758, Systema Naturae, 10.ª ed., p. 149"
+          },
+          "u": "https://archive.org/details/bub_gb_E20ZAAAAYAAJ/page/n160/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1817",
+      "tipo": "genero",
+      "nombre": "Squatarola squatarola",
+      "carril": "Pluvialis squatarola",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Georges Cuvier",
+      "decision": "1817",
+      "resumen": {
+        "es": "Cuvier la pone en *Squatarola*.",
+        "en": "Cuvier places it in *Squatarola*.",
+        "pt": "Cuvier a coloca em *Squatarola*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Ridgway (1919).",
+        "en": "It is the earliest use of this name we have found. Ridgway (1919) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Ridgway (1919) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Squatarola squatarola",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Squatarola squatarola",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Squatarola squatarola"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n97/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1842",
+      "tipo": "genero",
+      "nombre": "Pluvialis squatarola",
+      "carril": "Pluvialis squatarola",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "William Macgillivray",
+      "decision": "1842",
+      "resumen": {
+        "es": "Macgillivray la pone en *Pluvialis*.",
+        "en": "Macgillivray places it in *Pluvialis*.",
+        "pt": "Macgillivray a coloca em *Pluvialis*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Ridgway (1919). Peters, en 1934, todavía usaba *Squatarola*.",
+        "en": "It is the earliest use of this name we have found. Ridgway (1919) lists it. Peters still used *Squatarola* in 1934.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Ridgway (1919) o registra. Peters ainda usava *Squatarola* em 1934."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "En esa página no explica el cambio.",
+        "en": "He does not explain the change on that page.",
+        "pt": "Nessa página não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Macgillivray 1842, A Manual of British Ornithology, parte 2, p. 48",
+            "en": "Macgillivray 1842, A Manual of British Ornithology, part 2, p. 48",
+            "pt": "Macgillivray 1842, A Manual of British Ornithology, parte 2, p. 48"
+          },
+          "u": "https://archive.org/details/manualofbritisho21842macg/page/n55/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Pluvialis squatarola",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Pluvialis squatarola",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Pluvialis squatarola"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n98/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1958",
+      "tipo": "genero",
+      "nombre": "Pluvialis squatarola",
+      "carril": "Pluvialis squatarola",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Walter Bock",
+      "decision": "1958",
+      "resumen": {
+        "es": "Bock la devuelve a *Pluvialis*, el género que tiene hoy.",
+        "en": "Bock returns it to *Pluvialis*, the genus it has today.",
+        "pt": "Bock a devolve a *Pluvialis*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Une *Squatarola* con *Pluvialis*. La pone junto a los chorlos dorados. No sabemos cuándo entró en Clements.",
+        "en": "He merges *Squatarola* into *Pluvialis*. He places it with the golden plovers. We do not know when it entered Clements.",
+        "pt": "Une *Squatarola* a *Pluvialis*. Coloca-a junto às batuíras-douradas. Não sabemos quando entrou no Clements."
+      },
+      "motivo": {
+        "es": "Según Bock, los chorlos, sin contar las avefrías, son tan parecidos que alcanza con un género grande, *Charadrius*, uno muy cercano y tres chicos.",
+        "en": "According to Bock, the plovers, leaving aside the lapwings, are so similar that one large genus, *Charadrius*, one very close to it and three small ones are enough.",
+        "pt": "Segundo Bock, as batuíras, sem contar os quero-queros, são tão parecidas que bastam um gênero grande, *Charadrius*, um muito próximo e três pequenos."
+      },
+      "docs": [
+        {
+          "t": "Bock 1958, Bulletin of the Museum of Comparative Zoology 118, p. 58",
+          "u": "https://archive.org/details/biostor-858/page/n33/mode/1up",
+          "v": true
+        },
+        {
+          "t": "Bock 1958, Bulletin of the Museum of Comparative Zoology 118, p. 56",
+          "u": "https://archive.org/details/biostor-858/page/n31/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Charadriidae",
+            "en": "SACC, baseline list, part 4, notes on Charadriidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Charadriidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

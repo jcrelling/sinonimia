@@ -1,0 +1,238 @@
+{
+  "slug": "calidris-bairdii",
+  "nombre": "Calidris bairdii",
+  "comunes": {
+    "en": "Baird's Sandpiper",
+    "es": "Correlimos de Baird",
+    "es_AR": "Playerito Unicolor",
+    "es_BO": "Playerito de Baird",
+    "es_CL": "Playero de Baird",
+    "es_CR": "Correlimos de Baird",
+    "es_DO": "Playero de Baird",
+    "es_EC": "Playero de Baird",
+    "es_ES": "Correlimos de Baird",
+    "es_HN": "Playerito de Baird",
+    "es_MX": "Playero de Baird",
+    "es_PA": "Playero de Baird",
+    "es_PE": "Playerito de Baird",
+    "es_PR": "Playero de Baird",
+    "es_PY": "Playerito unicolor",
+    "es_UY": "Playerito Pico Fino",
+    "es_VE": "Playero Lomiescamado",
+    "pt_BR": "maçarico-de-bico-fino",
+    "pt_PT": "Pilrito-de-bico-fino",
+    "fr": "Bécasseau de Baird",
+    "de": "Bairdstrandläufer",
+    "it": "Gambecchio di Baird"
+  },
+  "familia": "Scolopacidae",
+  "imagen": "calidris-bairdii.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Calidris bairdii"
+  ],
+  "cambios": [
+    {
+      "anio": "1861",
+      "tipo": "original",
+      "nombre": "Actodromas bairdii",
+      "carril": "Calidris bairdii",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Elliott Coues",
+      "decision": "1861",
+      "resumen": {
+        "es": "Coues le pone nombre científico. El ave venía de Fort Resolution, en el Gran Lago del Esclavo, Canadá.",
+        "en": "Coues gives it its scientific name. The bird came from Fort Resolution, on Great Slave Lake, Canada.",
+        "pt": "Coues lhe dá nome científico. A ave vinha de Fort Resolution, no Grande Lago do Escravo, Canadá."
+      },
+      "detalle": {
+        "es": "Se publicó como *Actodromas bairdii*. El lugar de origen es el que da AviList. Coues la separa de la especie que Cassin llamaba *Tringa bonapartei*.",
+        "en": "It was published as *Actodromas bairdii*. The place of origin is the one given by AviList. Coues separates it from the species that Cassin called *Tringa bonapartei*.",
+        "pt": "Foi publicado como *Actodromas bairdii*. O lugar de origem é o dado pela AviList. Coues a separa da espécie que Cassin chamava de *Tringa bonapartei*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Coues 1861, Proceedings of the Academy of Natural Sciences of Philadelphia 13, p. 194",
+          "u": "https://archive.org/details/proceedingsofaca13acad/page/n205/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1896",
+      "tipo": "genero",
+      "nombre": "Heteropygia bairdi",
+      "carril": "Calidris bairdii",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Richard Bowdler Sharpe",
+      "decision": "1896",
+      "resumen": {
+        "es": "Sharpe la pone en *Heteropygia*.",
+        "en": "Sharpe places it in *Heteropygia*.",
+        "pt": "Sharpe a coloca em *Heteropygia*."
+      },
+      "detalle": {
+        "es": "En su catálogo figura como *Heteropygia bairdi*.",
+        "en": "In his catalogue it appears as *Heteropygia bairdi*.",
+        "pt": "Em seu catálogo figura como *Heteropygia bairdi*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "El catálogo no explica el cambio.",
+        "en": "The catalogue does not explain the change.",
+        "pt": "O catálogo não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entrada Heteropygia bairdi",
+            "en": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entry Heteropygia bairdi",
+            "pt": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, verbete Heteropygia bairdi"
+          },
+          "u": "https://archive.org/details/catalogueofbirds24brit/page/n585/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1908",
+      "tipo": "genero",
+      "nombre": "Pisobia bairdii",
+      "carril": "Calidris bairdii",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "American Ornithologists' Union",
+      "decision": "1908",
+      "resumen": {
+        "es": "La AOU la pone en *Pisobia*.",
+        "en": "AOU places it in *Pisobia*.",
+        "pt": "A AOU a coloca em *Pisobia*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Ridgway (1919).",
+        "en": "It is the earliest use of this name we have found. Ridgway (1919) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Ridgway (1919) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Pisobia bairdii",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Pisobia bairdii",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Pisobia bairdii"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n306/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1921",
+      "tipo": "genero",
+      "nombre": "Erolia bairdii",
+      "carril": "Calidris bairdii",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Richard Wace",
+      "decision": "1921",
+      "resumen": {
+        "es": "Wace la pone en *Erolia*.",
+        "en": "Wace places it in *Erolia*.",
+        "pt": "Wace a coloca em *Erolia*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registran Hellmayr y Conover (1948).",
+        "en": "It is the earliest use of this name we have found. Hellmayr and Conover (1948) list it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Erolia bairdii",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Erolia bairdii",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Erolia bairdii"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n202/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1965",
+      "tipo": "genero",
+      "nombre": "Calidris bairdii",
+      "carril": "Calidris bairdii",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Charles Vaurie",
+      "decision": "1965",
+      "resumen": {
+        "es": "*Erolia* se une a *Calidris*, el género que tiene hoy.",
+        "en": "*Erolia* is merged into *Calidris*, the genus it has today.",
+        "pt": "*Erolia* se une a *Calidris*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "El SACC cita a Vaurie (1965) y a Jehl (1968) como base de la unión. La AOU ya la tenía en *Calidris* en su lista de 1983. Bennett ya la llamaba *Calidris bairdii* en 1926. No sabemos cuándo entró en Clements.",
+        "en": "SACC cites Vaurie (1965) and Jehl (1968) as the basis for the merger. AOU already had it in *Calidris* in its 1983 list. Bennett already called it *Calidris bairdii* in 1926. We do not know when it entered Clements.",
+        "pt": "O SACC cita Vaurie (1965) e Jehl (1968) como base da união. A AOU já a tinha em *Calidris* em sua lista de 1983. Bennett já a chamava de *Calidris bairdii* em 1926. Não sabemos quando entrou no Clements."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos el libro de Vaurie.",
+        "en": "We have not opened Vaurie's book.",
+        "pt": "Não abrimos o livro de Vaurie."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Scolopacidae",
+            "en": "SACC, baseline list, part 4, notes on Scolopacidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Scolopacidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 197",
+            "en": "AOU 1983, Check-list of North American Birds, 6th ed., p. 197",
+            "pt": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 197"
+          },
+          "u": "https://archive.org/details/checklistofnorth1983amer/page/n230/mode/1up",
+          "v": true
+        },
+        {
+          "t": "Vaurie 1965, The Birds of the Palearctic Fauna: Non-Passeriformes",
+          "v": false
+        }
+      ]
+    }
+  ]
+}

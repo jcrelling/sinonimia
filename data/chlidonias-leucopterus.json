@@ -1,0 +1,188 @@
+{
+  "slug": "chlidonias-leucopterus",
+  "nombre": "Chlidonias leucopterus",
+  "comunes": {
+    "en": "White-winged Tern",
+    "es": "Fumarel aliblanco",
+    "es_AR": "Gaviotín Ala Blanca",
+    "es_BO": "Gaviotín Ala Blanca",
+    "es_EC": "Gaviotín Ala Blanca",
+    "es_ES": "Fumarel aliblanco",
+    "es_MX": "Fumarel aliblanco",
+    "es_PR": "Fumarel Aliblanco",
+    "es_PY": "Fumarel aliblanco",
+    "es_UY": "Gaviotín Ala Blanca",
+    "pt_BR": "trinta-réis-negro-de-asa-branca",
+    "pt_PT": "Gaivina-d'asa-branca",
+    "fr": "Guifette leucoptère",
+    "de": "Weißflügel-Seeschwalbe",
+    "it": "Mignattino alibianche"
+  },
+  "familia": "Laridae",
+  "imagen": "chlidonias-leucopterus.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Chlidonias leucopterus"
+  ],
+  "cambios": [
+    {
+      "anio": "1815",
+      "tipo": "original",
+      "nombre": "Sterna leucoptera",
+      "carril": "Chlidonias leucopterus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Coenraad Jacob Temminck",
+      "decision": "1815",
+      "resumen": {
+        "es": "Temminck le pone nombre científico. El ave venía de la costa del Mediterráneo.",
+        "en": "Temminck gives it its scientific name. The bird came from the Mediterranean coast.",
+        "pt": "Temminck lhe dá nome científico. A ave vinha da costa do Mediterrâneo."
+      },
+      "detalle": {
+        "es": "Se publicó como *Sterna leucoptera*. El lugar de origen es el que da AviList. *Leucoptera* quiere decir «de alas blancas» en griego. Temminck describe blancas las coberteras del ala.",
+        "en": "It was published as *Sterna leucoptera*. The place of origin is the one given by AviList. *Leucoptera* means \"white-winged\" in Greek. Temminck describes the wing coverts as white.",
+        "pt": "Foi publicado como *Sterna leucoptera*. O lugar de origem é o dado pela AviList. *Leucoptera* quer dizer «de asas brancas» em grego. Temminck descreve brancas as coberteiras da asa."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Temminck 1815, Manuel d'ornithologie, p. 483",
+          "u": "https://archive.org/details/manueldornithol00natugoog/page/n527/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1822",
+      "tipo": "genero",
+      "nombre": "Hydrochelidon leucoptera",
+      "carril": "Chlidonias leucopterus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Friedrich Boie",
+      "decision": "1822",
+      "resumen": {
+        "es": "Boie la pone en *Hydrochelidon*.",
+        "en": "Boie places it in *Hydrochelidon*.",
+        "pt": "Boie a coloca em *Hydrochelidon*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Ridgway (1919).",
+        "en": "It is the earliest use of this name we have found. Ridgway (1919) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Ridgway (1919) o registra."
+      },
+      "motivo": {
+        "es": "Para Boie, lo que distingue al género es el plumaje oscuro.",
+        "en": "For Boie, the dark plumage is what distinguishes the genus.",
+        "pt": "Para Boie, o que distingue o gênero é a plumagem escura."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Boie 1822, Isis von Oken, columna 563",
+            "en": "Boie 1822, Isis von Oken, column 563",
+            "pt": "Boie 1822, Isis von Oken, coluna 563"
+          },
+          "u": "https://archive.org/details/isisvonoken1822oken/page/n289/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Hydrochelidon leucoptera",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Hydrochelidon leucoptera",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Hydrochelidon leucoptera"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n561/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1921",
+      "tipo": "genero",
+      "nombre": "Chlidonias leucoptera",
+      "carril": "Chlidonias leucopterus",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Arthur Cleveland Bent",
+      "decision": "1921",
+      "resumen": {
+        "es": "Bent la pone en *Chlidonias*.",
+        "en": "Bent places it in *Chlidonias*.",
+        "pt": "Bent a coloca em *Chlidonias*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registran Hellmayr y Conover (1948).",
+        "en": "It is the earliest use of this name we have found. Hellmayr and Conover (1948) list it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Chlidonias leucoptera",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Chlidonias leucoptera",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Chlidonias leucoptera"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n305/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1957",
+      "tipo": "sinonimo",
+      "nombre": "Chlidonias leucopterus",
+      "carril": "Chlidonias leucopterus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "American Ornithologists' Union",
+      "decision": "1957",
+      "resumen": {
+        "es": "La terminación se corrige: de *leucoptera* a *leucopterus*.",
+        "en": "The ending is corrected: from *leucoptera* to *leucopterus*.",
+        "pt": "A terminação é corrigida: de *leucoptera* para *leucopterus*."
+      },
+      "detalle": {
+        "es": "Es la lista más antigua que encontramos con esa forma. No sabemos cuándo entró en Clements.",
+        "en": "It is the earliest list we have found with that form. We do not know when it entered Clements.",
+        "pt": "É a lista mais antiga que encontramos com essa forma. Não sabemos quando entrou no Clements."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La AOU no da el motivo.",
+        "en": "AOU does not give the reason.",
+        "pt": "A AOU não dá o motivo."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "AOU 1957, Check-list of North American Birds, 5.ª ed., p. 243",
+            "en": "AOU 1957, Check-list of North American Birds, 5th ed., p. 243",
+            "pt": "AOU 1957, Check-list of North American Birds, 5.ª ed., p. 243"
+          },
+          "u": "https://archive.org/details/checklistofnort00amer/page/n260/mode/1up",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

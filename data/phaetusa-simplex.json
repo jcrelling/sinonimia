@@ -1,0 +1,227 @@
+{
+  "slug": "phaetusa-simplex",
+  "nombre": "Phaetusa simplex",
+  "comunes": {
+    "en": "Large-billed Tern",
+    "es": "Charrán picudo",
+    "es_AR": "Atí",
+    "es_BO": "Gaviotín Pico Grande",
+    "es_CL": "Gaviotín de pico grande",
+    "es_CR": "Charrán Picudo",
+    "es_CU": "Gaviota de Pico Largo",
+    "es_EC": "Gaviotín Picudo",
+    "es_ES": "Charrán picudo",
+    "es_MX": "Charrán picudo",
+    "es_PA": "Gaviotín Piquigrande",
+    "es_PE": "Gaviotín de Pico Grande",
+    "es_PY": "Atí",
+    "es_UY": "Atí",
+    "es_VE": "Guanaguanare Fluvial",
+    "pt_BR": "trinta-réis-grande",
+    "pt_PT": "Trinta-reis-grande",
+    "fr": "Sterne à gros bec",
+    "de": "Großschnabel-Seeschwalbe"
+  },
+  "familia": "Laridae",
+  "imagen": "phaetusa-simplex.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Phaetusa simplex"
+  ],
+  "cambios": [
+    {
+      "anio": "1789",
+      "tipo": "original",
+      "nombre": "Sterna simplex",
+      "carril": "Phaetusa simplex",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Johann Friedrich Gmelin",
+      "decision": "1789",
+      "resumen": {
+        "es": "Gmelin le pone nombre científico. El ave venía de Cayena, en la Guayana Francesa.",
+        "en": "Gmelin gives it its scientific name. The bird came from Cayenne, in French Guiana.",
+        "pt": "Gmelin lhe dá nome científico. A ave vinha de Caiena, na Guiana Francesa."
+      },
+      "detalle": {
+        "es": "Se publicó como *Sterna simplex*. El lugar de origen es el que da AviList. Gmelin se basó en el *Simple Tern* de Latham.",
+        "en": "It was published as *Sterna simplex*. The place of origin is the one given by AviList. Gmelin based it on Latham's *Simple Tern*.",
+        "pt": "Foi publicado como *Sterna simplex*. O lugar de origem é o dado pela AviList. Gmelin se baseou no *Simple Tern* de Latham."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Gmelin 1789, Systema Naturae, 13.ª ed., vol. 1, parte 2, p. 606",
+            "en": "Gmelin 1789, Systema Naturae, 13th ed., vol. 1, part 2, p. 606",
+            "pt": "Gmelin 1789, Systema Naturae, 13.ª ed., vol. 1, parte 2, p. 606"
+          },
+          "u": "https://archive.org/details/carolilinnesyst2linn/page/n111/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1832",
+      "tipo": "sinonimo",
+      "nombre": "Phaetusa magnirostris",
+      "carril": "Phaetusa simplex",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Johann Georg Wagler",
+      "decision": "1832",
+      "resumen": {
+        "es": "Wagler usa otro nombre para esta ave: *Phaetusa magnirostris*.",
+        "en": "Wagler uses another name for this bird: *Phaetusa magnirostris*.",
+        "pt": "Wagler usa outro nome para esta ave: *Phaetusa magnirostris*."
+      },
+      "detalle": {
+        "es": "Lo registra Ridgway (1919). Sigue un nombre de Lichtenstein, de 1823.",
+        "en": "Ridgway (1919) lists it. It follows a name of Lichtenstein's, of 1823.",
+        "pt": "Ridgway (1919) o registra. Segue um nome de Lichtenstein, de 1823."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Phaetusa magnirostris",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Phaetusa magnirostris",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Phaetusa magnirostris"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n566/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1913",
+      "tipo": "sinonimo",
+      "nombre": "Phaetusa chloropoda",
+      "carril": "Phaetusa simplex",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Witmer Stone",
+      "decision": "1913",
+      "resumen": {
+        "es": "Stone usa otro nombre para esta ave: *Phaetusa chloropoda*.",
+        "en": "Stone uses another name for this bird: *Phaetusa chloropoda*.",
+        "pt": "Stone usa outro nome para esta ave: *Phaetusa chloropoda*."
+      },
+      "detalle": {
+        "es": "Lo registran Hellmayr y Conover (1948). Sigue un nombre de Vieillot, de 1819. Ridgway también lo usó en 1919: según el SACC, dudaba de que *simplex* fuera esta ave.",
+        "en": "Hellmayr and Conover (1948) list it. It follows a name of Vieillot's, of 1819. Ridgway also used it in 1919: according to SACC, he doubted whether *simplex* was this bird.",
+        "pt": "Hellmayr e Conover (1948) o registram. Segue um nome de Vieillot, de 1819. Ridgway também o usou em 1919: segundo o SACC, duvidava de que *simplex* fosse esta ave."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Phaetusa simplex chloropoda",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Phaetusa simplex chloropoda",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Phaetusa simplex chloropoda"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n308/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1926",
+      "tipo": "sinonimo",
+      "nombre": "Phaetusa simplex",
+      "carril": "Phaetusa simplex",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Alexander Wetmore",
+      "decision": "1926",
+      "resumen": {
+        "es": "Wetmore vuelve a un nombre más antiguo: *Phaetusa simplex*.",
+        "en": "Wetmore returns to an older name: *Phaetusa simplex*.",
+        "pt": "Wetmore volta a um nome mais antigo: *Phaetusa simplex*."
+      },
+      "detalle": {
+        "es": "Lo registran Hellmayr y Conover (1948).",
+        "en": "Hellmayr and Conover (1948) list it.",
+        "pt": "Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "En esa página no explica el cambio.",
+        "en": "He does not explain the change on that page.",
+        "pt": "Nessa página não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": "Wetmore 1926, Bulletin of the United States National Museum 133, p. 140",
+          "u": "https://archive.org/details/bulletinunitedst1331926unit/page/n159/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Phaetusa simplex chloropoda",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Phaetusa simplex chloropoda",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Phaetusa simplex chloropoda"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n309/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1959",
+      "tipo": "genero",
+      "nombre": "Sterna simplex",
+      "carril": "Phaetusa simplex",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Martin Moynihan",
+      "decision": "1959",
+      "resumen": {
+        "es": "Moynihan une *Phaetusa* con *Sterna*.",
+        "en": "Moynihan merges *Phaetusa* into *Sterna*.",
+        "pt": "Moynihan une *Phaetusa* a *Sterna*."
+      },
+      "detalle": {
+        "es": "AviList mantiene *Phaetusa*.",
+        "en": "AviList keeps *Phaetusa*.",
+        "pt": "A AviList mantém *Phaetusa*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La lista de esa página no da un motivo para cada género.",
+        "en": "The list on that page does not give a reason for each genus.",
+        "pt": "A lista dessa página não dá um motivo para cada gênero."
+      },
+      "docs": [
+        {
+          "t": "Moynihan 1959, American Museum Novitates 1928, p. 39",
+          "u": "https://archive.org/details/revisionfamilyl1928moyn/page/n38/mode/1up",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

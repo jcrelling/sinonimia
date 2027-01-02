@@ -1,0 +1,292 @@
+{
+  "slug": "calidris-alba",
+  "nombre": "Calidris alba",
+  "comunes": {
+    "en": "Sanderling",
+    "es": "Correlimos tridáctilo",
+    "es_AR": "Playerito Blanco",
+    "es_BO": "Playero Arenero",
+    "es_CL": "Playero blanco",
+    "es_CR": "Playero Arenero",
+    "es_CU": "Zarapico Blanco",
+    "es_DO": "Playerito Blanquito",
+    "es_EC": "Playero Arenero",
+    "es_ES": "Correlimos tridáctilo",
+    "es_HN": "Playerito Blanco",
+    "es_MX": "Playero Blanco",
+    "es_PA": "Playero Arenero",
+    "es_PE": "Playero Arenero",
+    "es_PR": "Playero Arenero",
+    "es_PY": "Playerito blanco",
+    "es_UY": "Playerito Blanco",
+    "es_VE": "Playero Arenero",
+    "pt_BR": "maçarico-branco",
+    "pt_PT": "Pilrito-das-praias",
+    "fr": "Bécasseau sanderling",
+    "it": "Piovanello tridattilo"
+  },
+  "familia": "Scolopacidae",
+  "imagen": "calidris-alba.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Calidris alba"
+  ],
+  "cambios": [
+    {
+      "anio": "1764",
+      "tipo": "original",
+      "nombre": "Trynga alba",
+      "carril": "Calidris alba",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Peter Simon Pallas",
+      "decision": "1764",
+      "resumen": {
+        "es": "Pallas le pone nombre científico. El ave venía de la costa del mar del Norte.",
+        "en": "Pallas gives it its scientific name. The bird came from the North Sea coast.",
+        "pt": "Pallas lhe dá nome científico. A ave vinha da costa do mar do Norte."
+      },
+      "detalle": {
+        "es": "Se publicó como *Trynga alba*. El lugar de origen es el que da AviList. Pallas aclara que es una *Trynga* y no un *Charadrius*.",
+        "en": "It was published as *Trynga alba*. The place of origin is the one given by AviList. Pallas makes clear that it is a *Trynga* and not a *Charadrius*.",
+        "pt": "Foi publicado como *Trynga alba*. O lugar de origem é o dado pela AviList. Pallas esclarece que é uma *Trynga* e não um *Charadrius*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Pallas 1764, en Vroeg, Beredeneerde catalogus, Adumbratiunculae, p. 7",
+            "en": "Pallas 1764, in Vroeg, Beredeneerde catalogus, Adumbratiunculae, p. 7",
+            "pt": "Pallas 1764, em Vroeg, Beredeneerde catalogus, Adumbratiunculae, p. 7"
+          },
+          "u": "https://archive.org/details/beredeneerdecat00vroe/page/n82/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1766",
+      "tipo": "sinonimo",
+      "nombre": "Tringa arenaria",
+      "carril": "Calidris alba",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": {
+        "es": "Carl von Linné (Linneo)",
+        "en": "Carl Linnaeus",
+        "pt": "Carl von Linné (Lineu)"
+      },
+      "decision": "1766",
+      "resumen": {
+        "es": "Linneo usa otro nombre para esta ave: *Tringa arenaria*.",
+        "en": "Linnaeus uses another name for this bird: *Tringa arenaria*.",
+        "pt": "Lineu usa outro nome para esta ave: *Tringa arenaria*."
+      },
+      "detalle": {
+        "es": "Lo registran Hellmayr y Conover (1948).",
+        "en": "Hellmayr and Conover (1948) list it.",
+        "pt": "Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Tringa arenaria",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Tringa arenaria",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Tringa arenaria"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n182/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1811",
+      "tipo": "sinonimo",
+      "nombre": "Calidris arenaria",
+      "carril": "Calidris alba",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Johann Karl Wilhelm Illiger",
+      "decision": "1811",
+      "resumen": {
+        "es": "Illiger usa otro nombre para esta ave: *Calidris arenaria*.",
+        "en": "Illiger uses another name for this bird: *Calidris arenaria*.",
+        "pt": "Illiger usa outro nome para esta ave: *Calidris arenaria*."
+      },
+      "detalle": {
+        "es": "Lo registra Ridgway (1919).",
+        "en": "Ridgway (1919) lists it.",
+        "pt": "Ridgway (1919) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Calidris arenaria",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Calidris arenaria",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Calidris arenaria"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n333/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1903",
+      "tipo": "genero",
+      "nombre": "Calidris alba",
+      "carril": "Calidris alba",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Charles Wallace Richmond",
+      "decision": "1903",
+      "resumen": {
+        "es": "Richmond la pone en *Calidris*, el género que tiene hoy.",
+        "en": "Richmond places it in *Calidris*, the genus it has today.",
+        "pt": "Richmond a coloca em *Calidris*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registran Hellmayr y Conover (1948). Recupera el nombre de Pallas, más antiguo que el de Linneo.",
+        "en": "It is the earliest use of this name we have found. Hellmayr and Conover (1948) list it. It restores Pallas's name, older than Linnaeus's.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Hellmayr e Conover (1948) o registram. Recupera o nome de Pallas, mais antigo que o de Lineu."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "En esa página no explica el cambio.",
+        "en": "He does not explain the change on that page.",
+        "pt": "Nessa página não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": "Richmond 1903, Smithsonian Miscellaneous Collections 47, p. 347",
+          "u": "https://archive.org/details/smithsonianmisce471905smit/page/n488/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Calidris alba",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Calidris alba",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Calidris alba"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n184/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1920",
+      "tipo": "genero",
+      "nombre": "Crocethia alba",
+      "carril": "Calidris alba",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Roberto Dabbene",
+      "decision": "1920",
+      "resumen": {
+        "es": "Dabbene la pone en *Crocethia*.",
+        "en": "Dabbene places it in *Crocethia*.",
+        "pt": "Dabbene a coloca em *Crocethia*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registran Hellmayr y Conover (1948). Peters (1934) y Hellmayr y Conover (1948) también usaron *Crocethia*.",
+        "en": "It is the earliest use of this name we have found. Hellmayr and Conover (1948) list it. Peters (1934) and Hellmayr and Conover (1948) also used *Crocethia*.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Hellmayr e Conover (1948) o registram. Peters (1934) e Hellmayr e Conover (1948) também usaram *Crocethia*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "En esa página no explica el cambio.",
+        "en": "He does not explain the change on that page.",
+        "pt": "Nessa página não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": "Dabbene 1920, El Hornero 2, p. 121",
+          "u": "https://archive.org/details/elhornero2192022asoc/page/n306/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Crocethia alba",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Crocethia alba",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Crocethia alba"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n184/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1965",
+      "tipo": "genero",
+      "nombre": "Calidris alba",
+      "carril": "Calidris alba",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Charles Vaurie",
+      "decision": "1965",
+      "resumen": {
+        "es": "*Crocethia* se une a *Calidris*, el género que tiene hoy.",
+        "en": "*Crocethia* is merged into *Calidris*, the genus it has today.",
+        "pt": "*Crocethia* se une a *Calidris*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "El SACC cita a Vaurie (1965) y a Jehl (1968) como base de la unión. La AOU ya la tenía en *Calidris* en su lista de 1983. *Crocethia* se basaba sobre todo en que le falta el dedo de atrás. No sabemos cuándo entró en Clements.",
+        "en": "SACC cites Vaurie (1965) and Jehl (1968) as the basis for the merger. AOU already had it in *Calidris* in its 1983 list. *Crocethia* was based mainly on its lack of a hind toe. We do not know when it entered Clements.",
+        "pt": "O SACC cita Vaurie (1965) e Jehl (1968) como base da união. A AOU já a tinha em *Calidris* em sua lista de 1983. *Crocethia* se baseava sobretudo em que lhe falta o dedo de trás. Não sabemos quando entrou no Clements."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos el libro de Vaurie.",
+        "en": "We have not opened Vaurie's book.",
+        "pt": "Não abrimos o livro de Vaurie."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Scolopacidae",
+            "en": "SACC, baseline list, part 4, notes on Scolopacidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Scolopacidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 192",
+            "en": "AOU 1983, Check-list of North American Birds, 6th ed., p. 192",
+            "pt": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 192"
+          },
+          "u": "https://archive.org/details/checklistofnorth1983amer/page/n225/mode/1up",
+          "v": true
+        },
+        {
+          "t": "Vaurie 1965, The Birds of the Palearctic Fauna: Non-Passeriformes",
+          "v": false
+        }
+      ]
+    }
+  ]
+}

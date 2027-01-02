@@ -1,0 +1,72 @@
+{
+  "slug": "sterna-vittata",
+  "nombre": "Sterna vittata",
+  "comunes": {
+    "en": "Antarctic Tern",
+    "es": "Charrán antártico",
+    "es_AR": "Gaviotín Antártico",
+    "es_BO": "Gaviotín Antártico",
+    "es_CL": "Gaviotín antártico",
+    "es_EC": "Gaviotín antártico",
+    "es_ES": "Charrán antártico",
+    "es_MX": "Charrán antártico",
+    "es_PY": "Charrán antártico",
+    "es_UY": "Gaviotín Antártico",
+    "pt_BR": "trinta-réis-antártico",
+    "pt_PT": "Trinta-reis-antárctico",
+    "fr": "Sterne couronnée",
+    "de": "Antarktisseeschwalbe"
+  },
+  "familia": "Laridae",
+  "imagen": "sterna-vittata.webp",
+  "aprobada": true,
+  "revisada": "2027-01-01",
+  "vigencia": "v2026",
+  "carriles": [
+    "Sterna vittata"
+  ],
+  "cambios": [
+    {
+      "anio": "1789",
+      "tipo": "original",
+      "nombre": "Sterna vittata",
+      "carril": "Sterna vittata",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Johann Friedrich Gmelin",
+      "decision": "1789",
+      "resumen": {
+        "es": "Gmelin le pone nombre científico. El ave venía de las islas Kerguelen.",
+        "en": "Gmelin gives it its scientific name. The bird came from the Kerguelen Islands.",
+        "pt": "Gmelin lhe dá nome científico. A ave vinha das ilhas Kerguelen."
+      },
+      "detalle": {
+        "es": "Se publicó como *Sterna vittata*. El lugar de origen es el que da AviList. Gmelin la da para la «isla de la Natividad de Cristo». Hoy se entiende que es un puerto de las Kerguelen.",
+        "en": "It was published as *Sterna vittata*. The place of origin is the one given by AviList. Gmelin gives its home as the \"Island of the Nativity of Christ\". Today this is understood to be a harbour in the Kerguelen Islands.",
+        "pt": "Foi publicado como *Sterna vittata*. O lugar de origem é o dado pela AviList. Gmelin indica como origem a «ilha da Natividade de Cristo». Hoje se entende que é um porto das Kerguelen."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Gmelin 1789, Systema Naturae, 13.ª ed., vol. 1, parte 2, p. 609",
+            "en": "Gmelin 1789, Systema Naturae, 13th ed., vol. 1, part 2, p. 609",
+            "pt": "Gmelin 1789, Systema Naturae, 13.ª ed., vol. 1, parte 2, p. 609"
+          },
+          "u": "https://archive.org/details/carolilinnesyst2linn/page/n114/mode/1up",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

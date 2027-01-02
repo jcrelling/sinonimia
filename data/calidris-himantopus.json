@@ -1,0 +1,204 @@
+{
+  "slug": "calidris-himantopus",
+  "nombre": "Calidris himantopus",
+  "comunes": {
+    "en": "Stilt Sandpiper",
+    "es": "Correlimos zancolín",
+    "es_AR": "Playero Zancudo",
+    "es_BO": "Playero Pata Larga",
+    "es_CL": "Playero de patas largas",
+    "es_CR": "Correlimos Patilargo",
+    "es_CU": "Zarapico Patilargo",
+    "es_DO": "Playero Zancudo",
+    "es_EC": "Playero Tarsilargo",
+    "es_ES": "Correlimos zancolín",
+    "es_HN": "Playero de Patas Largas",
+    "es_MX": "Playero Zancón",
+    "es_PA": "Playero Patilargo",
+    "es_PE": "Playero de Pata Larga",
+    "es_PR": "Playero Patilargo",
+    "es_PY": "Playerito zancudo",
+    "es_UY": "Playero Zancudo",
+    "es_VE": "Playero Patilargo",
+    "pt_BR": "maçarico-pernilongo",
+    "pt_PT": "Pilrito-pernilongo",
+    "fr": "Bécasseau à échasses",
+    "de": "Bindenstrandläufer"
+  },
+  "familia": "Scolopacidae",
+  "imagen": "calidris-himantopus.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Calidris himantopus"
+  ],
+  "cambios": [
+    {
+      "anio": "1826",
+      "tipo": "original",
+      "nombre": "Tringa himantopus",
+      "carril": "Calidris himantopus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Charles Lucien Bonaparte",
+      "decision": "1826",
+      "resumen": {
+        "es": "Bonaparte le pone nombre científico. El ave venía de Nueva Jersey, en Estados Unidos.",
+        "en": "Bonaparte gives it its scientific name. The bird came from New Jersey, in the United States.",
+        "pt": "Bonaparte lhe dá nome científico. A ave vinha de Nova Jersey, nos Estados Unidos."
+      },
+      "detalle": {
+        "es": "Se publicó como *Tringa himantopus*. El lugar de origen es el que da AviList. Bonaparte destaca las patas, muy largas.",
+        "en": "It was published as *Tringa himantopus*. The place of origin is the one given by AviList. Bonaparte points out its very long legs.",
+        "pt": "Foi publicado como *Tringa himantopus*. O lugar de origem é o dado pela AviList. Bonaparte destaca as pernas, muito longas."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Bonaparte 1826, Annals of the Lyceum of Natural History of New York 2, p. 157",
+          "u": "https://archive.org/details/annalsoflyceumof21828lyce/page/n166/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1838",
+      "tipo": "genero",
+      "nombre": "Hemipalama himantopus",
+      "carril": "Calidris himantopus",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Charles Lucien Bonaparte",
+      "decision": "1838",
+      "resumen": {
+        "es": "Bonaparte la pone en *Hemipalama*.",
+        "en": "Bonaparte places it in *Hemipalama*.",
+        "pt": "Bonaparte a coloca em *Hemipalama*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Ridgway (1919).",
+        "en": "It is the earliest use of this name we have found. Ridgway (1919) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Ridgway (1919) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Hemipalama himantopus",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Hemipalama himantopus",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Hemipalama himantopus"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n230/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1858",
+      "tipo": "genero",
+      "nombre": "Micropalama himantopus",
+      "carril": "Calidris himantopus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "John Cassin",
+      "decision": "1858",
+      "resumen": {
+        "es": "Cassin la pone en *Micropalama*.",
+        "en": "Cassin places it in *Micropalama*.",
+        "pt": "Cassin a coloca em *Micropalama*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Ridgway (1919).",
+        "en": "It is the earliest use of this name we have found. Ridgway (1919) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Ridgway (1919) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "En esa página no explica el cambio.",
+        "en": "He does not explain the change on that page.",
+        "pt": "Nessa página não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": "Baird, Cassin & Lawrence 1858, Reports of Explorations and Surveys for a Railroad Route to the Pacific Ocean 9, p. 726",
+          "u": "https://archive.org/details/reportsofexplora91858unit/page/n789/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Micropalama himantopus",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Micropalama himantopus",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Micropalama himantopus"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n230/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1968",
+      "tipo": "genero",
+      "nombre": "Calidris himantopus",
+      "carril": "Calidris himantopus",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Joseph Jehl",
+      "decision": "1968",
+      "resumen": {
+        "es": "*Micropalama* se une a *Calidris*, el género que tiene hoy.",
+        "en": "*Micropalama* is merged into *Calidris*, the genus it has today.",
+        "pt": "*Micropalama* se une a *Calidris*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "El SACC cita a Jehl (1968) por la forma del cuerpo y a Dittmann y Zink (1991) por el ADN. La AOU ya la tenía en *Calidris* en su lista de 1983. No sabemos cuándo entró en Clements.",
+        "en": "SACC cites Jehl (1968) for body form and Dittmann and Zink (1991) for DNA. AOU already had it in *Calidris* in its 1983 list. We do not know when it entered Clements.",
+        "pt": "O SACC cita Jehl (1968) pela forma do corpo e Dittmann e Zink (1991) pelo DNA. A AOU já a tinha em *Calidris* em sua lista de 1983. Não sabemos quando entrou no Clements."
+      },
+      "motivo": {
+        "es": "Esos estudios la ubican dentro de *Calidris*. *Micropalama* se había separado sobre todo por el largo de las patas.",
+        "en": "Those studies place it within *Calidris*. *Micropalama* had been separated mainly on leg length.",
+        "pt": "Esses estudos a situam dentro de *Calidris*. *Micropalama* havia sido separado sobretudo pelo comprimento das pernas."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Scolopacidae",
+            "en": "SACC, baseline list, part 4, notes on Scolopacidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Scolopacidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 200",
+            "en": "AOU 1983, Check-list of North American Birds, 6th ed., p. 200",
+            "pt": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 200"
+          },
+          "u": "https://archive.org/details/checklistofnorth1983amer/page/n233/mode/1up",
+          "v": true
+        },
+        {
+          "t": "Jehl 1968, Relationships in the Charadrii (shorebirds), San Diego Society of Natural History Memoir 3",
+          "v": false
+        }
+      ]
+    }
+  ]
+}

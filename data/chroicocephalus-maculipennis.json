@@ -1,0 +1,236 @@
+{
+  "slug": "chroicocephalus-maculipennis",
+  "nombre": "Chroicocephalus maculipennis",
+  "comunes": {
+    "en": "Brown-hooded Gull",
+    "es": "Gaviota cahuil",
+    "es_AR": "Gaviota Capucho Café",
+    "es_BO": "Gaviota de Capucha Café",
+    "es_CL": "Gaviota cáhuil",
+    "es_EC": "Gaviota de Capucha Café",
+    "es_ES": "Gaviota cahuil",
+    "es_MX": "Gaviota cahuil",
+    "es_PE": "Gaviota de Capucha Café",
+    "es_PY": "Gaviota capucho café",
+    "es_UY": "Gaviota Capucho Café",
+    "pt_BR": "gaivota-maria-velha",
+    "pt_PT": "Gaivota-maria-velha",
+    "fr": "Mouette de Patagonie",
+    "de": "Patagonienmöwe"
+  },
+  "familia": "Laridae",
+  "imagen": "chroicocephalus-maculipennis.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Chroicocephalus maculipennis"
+  ],
+  "cambios": [
+    {
+      "anio": "1823",
+      "tipo": "original",
+      "nombre": "Larus maculipennis",
+      "carril": "Chroicocephalus maculipennis",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Martin Lichtenstein",
+      "decision": "1823",
+      "resumen": {
+        "es": "Lichtenstein le pone nombre científico. El ave venía de Montevideo, en Uruguay.",
+        "en": "Lichtenstein gives it its scientific name. The bird came from Montevideo, in Uruguay.",
+        "pt": "Lichtenstein lhe dá nome científico. A ave vinha de Montevidéu, no Uruguai."
+      },
+      "detalle": {
+        "es": "Se publicó como *Larus maculipennis*. El lugar de origen es el que da AviList. *Maculipennis* quiere decir «de alas manchadas» en latín. Lichtenstein la reconoce por el dibujo de las alas.",
+        "en": "It was published as *Larus maculipennis*. The place of origin is the one given by AviList. *Maculipennis* means \"spotted-winged\" in Latin. Lichtenstein recognises it by the wing pattern.",
+        "pt": "Foi publicado como *Larus maculipennis*. O lugar de origem é o dado pela AviList. *Maculipennis* quer dizer «de asas manchadas» em latim. Lichtenstein a reconhece pelo desenho das asas."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "Lichtenstein 1823, Verzeichniss der Doubletten, p. 83",
+          "u": "https://archive.org/details/verzeichnissderd00lich/page/n102/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1925",
+      "tipo": "genero",
+      "nombre": "Hydrocoloeus maculipennis",
+      "carril": "Chroicocephalus maculipennis",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Jonathan Dwight",
+      "decision": "1925",
+      "resumen": {
+        "es": "Dwight la pone en *Hydrocoloeus*.",
+        "en": "Dwight places it in *Hydrocoloeus*.",
+        "pt": "Dwight a coloca em *Hydrocoloeus*."
+      },
+      "detalle": {
+        "es": "Lo registran Hellmayr y Conover (1948).",
+        "en": "Hellmayr and Conover (1948) list it.",
+        "pt": "Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Hydrocoloeus maculipennis",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Hydrocoloeus maculipennis",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Hydrocoloeus maculipennis"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n296/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1934",
+      "tipo": "lump",
+      "nombre": "Larus ridibundus",
+      "carril": "Chroicocephalus maculipennis",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Alfred Laubmann",
+      "decision": "1934",
+      "hermanas": [
+        "Larus ridibundus"
+      ],
+      "hermanasHoy": {
+        "Larus ridibundus": "Chroicocephalus ridibundus"
+      },
+      "resumen": {
+        "es": "Laubmann la une a *Larus ridibundus*, del Viejo Mundo.",
+        "en": "Laubmann merges it into *Larus ridibundus*, of the Old World.",
+        "pt": "Laubmann a une a *Larus ridibundus*, do Velho Mundo."
+      },
+      "detalle": {
+        "es": "Lo registran Hellmayr y Conover (1948), que hacen lo mismo. El SACC y AviList las separan.",
+        "en": "Hellmayr and Conover (1948) list this and do the same. SACC and AviList separate them.",
+        "pt": "Hellmayr e Conover (1948) registram isso e fazem o mesmo. O SACC e a AviList as separam."
+      },
+      "motivo": {
+        "es": "Según Hellmayr y Conover, se parece tanto a la forma europea que siguen a Laubmann sin dudar.",
+        "en": "According to Hellmayr and Conover, it is so like the European form that they follow Laubmann without hesitation.",
+        "pt": "Segundo Hellmayr e Conover, parece-se tanto com a forma europeia que seguem Laubmann sem hesitar."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Larus ridibundus maculipennis",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Larus ridibundus maculipennis",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Larus ridibundus maculipennis"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n293/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Laridae",
+            "en": "SACC, baseline list, part 4, notes on Laridae",
+            "pt": "SACC, lista base, parte 4, notas sobre Laridae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        },
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "2007",
+      "tipo": "genero",
+      "nombre": "Chroicocephalus maculipennis",
+      "carril": "Chroicocephalus maculipennis",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": {
+        "es": "SACC (comité sudamericano)",
+        "en": "SACC (South American committee)",
+        "pt": "SACC (comitê sul-americano)"
+      },
+      "decision": "2007",
+      "entrada": {
+        "es": "Clements, diciembre de 2008",
+        "en": "Clements, December 2008",
+        "pt": "Clements, dezembro de 2008"
+      },
+      "resumen": {
+        "es": "El comité sudamericano la pone en *Chroicocephalus*, el género que tiene hoy.",
+        "en": "The South American committee places it in *Chroicocephalus*, the genus it has today.",
+        "pt": "O comitê sul-americano a coloca em *Chroicocephalus*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Es la propuesta 250 del SACC, aprobada el 26 de septiembre de 2007. El NACC adoptó el género en 2008.",
+        "en": "This is SACC proposal 250, approved on 26 September 2007. NACC adopted the genus in 2008.",
+        "pt": "É a proposta 250 do SACC, aprovada em 26 de setembro de 2007. O NACC adotou o gênero em 2008."
+      },
+      "motivo": {
+        "es": "El ADN mostró que el antiguo *Larus* reunía gaviotas que no forman un solo grupo. *Chroicocephalus* se recupera para una de esas ramas.",
+        "en": "DNA showed that the old *Larus* brought together gulls that do not form a single group. *Chroicocephalus* is revived for one of those branches.",
+        "pt": "O DNA mostrou que o antigo *Larus* reunia gaivotas que não formam um só grupo. *Chroicocephalus* é recuperado para um desses ramos."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "SACC, propuesta 250",
+            "en": "SACC, proposal 250",
+            "pt": "SACC, proposta 250"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCprop250.htm",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista de propuestas con su resultado",
+            "en": "SACC, list of proposals with their outcome",
+            "pt": "SACC, lista de propostas com seu resultado"
+          },
+          "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Banks et al. 2008, NACC, 49.º suplemento",
+            "en": "Banks et al. 2008, NACC, supplement 49",
+            "pt": "Banks et al. 2008, NACC, 49.º suplemento"
+          },
+          "u": "https://americanornithology.org/wp-content/uploads/2022/08/NACC_Supplements_2000_2022.pdf",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Clements, correcciones de diciembre de 2008",
+            "en": "Clements, corrections of December 2008",
+            "pt": "Clements, correções de dezembro de 2008"
+          },
+          "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/dec08overview/dec08/",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

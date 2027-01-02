@@ -1,0 +1,168 @@
+{
+  "slug": "arenaria-interpres",
+  "nombre": "Arenaria interpres",
+  "comunes": {
+    "en": "Ruddy Turnstone",
+    "es": "Vuelvepiedras común",
+    "es_AR": "Vuelvepiedras",
+    "es_BO": "Vuelvepiedras Rojizo",
+    "es_CL": "Playero vuelvepiedras",
+    "es_CR": "Vuelvepiedras Rojizo",
+    "es_CU": "Revuelvepiedras",
+    "es_DO": "Playero Turco",
+    "es_EC": "Vuelvepiedras Rojizo",
+    "es_ES": "Vuelvepiedras común",
+    "es_HN": "Vuelvepiedras Rojizo",
+    "es_MX": "Vuelvepiedras Rojizo",
+    "es_PA": "Vuelvepiedras Rojizo",
+    "es_PE": "Vuelvepiedras Rojizo",
+    "es_PR": "Playero Turco",
+    "es_PY": "Vuelvepiedras",
+    "es_UY": "Vuelvepiedras",
+    "es_VE": "Playero Turco",
+    "pt_BR": "vira-pedras",
+    "pt_PT": "Rola-do-mar",
+    "fr": "Tournepierre à collier",
+    "de": "Steinwälzer",
+    "it": "Voltapietre"
+  },
+  "familia": "Scolopacidae",
+  "imagen": "arenaria-interpres.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Arenaria interpres"
+  ],
+  "cambios": [
+    {
+      "anio": "1758",
+      "tipo": "original",
+      "nombre": "Tringa interpres",
+      "carril": "Arenaria interpres",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": {
+        "es": "Carl von Linné (Linneo)",
+        "en": "Carl Linnaeus",
+        "pt": "Carl von Linné (Lineu)"
+      },
+      "decision": "1758",
+      "resumen": {
+        "es": "Linneo le pone nombre científico. El ave venía de la isla de Gotland, en Suecia.",
+        "en": "Linnaeus gives it its scientific name. The bird came from the island of Gotland, in Sweden.",
+        "pt": "Lineu lhe dá nome científico. A ave vinha da ilha de Gotland, na Suécia."
+      },
+      "detalle": {
+        "es": "Se publicó como *Tringa interpres*. El lugar de origen es el que da AviList.",
+        "en": "It was published as *Tringa interpres*. The place of origin is the one given by AviList.",
+        "pt": "Foi publicado como *Tringa interpres*. O lugar de origem é o dado pela AviList."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Linnaeus 1758, Systema Naturae, 10.ª ed., p. 148",
+            "en": "Linnaeus 1758, Systema Naturae, 10th ed., p. 148",
+            "pt": "Linnaeus 1758, Systema Naturae, 10.ª ed., p. 148"
+          },
+          "u": "https://archive.org/details/bub_gb_E20ZAAAAYAAJ/page/n159/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1811",
+      "tipo": "genero",
+      "nombre": "Strepsilas interpres",
+      "carril": "Arenaria interpres",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Johann Karl Wilhelm Illiger",
+      "decision": "1811",
+      "resumen": {
+        "es": "Illiger la pone en *Strepsilas*.",
+        "en": "Illiger places it in *Strepsilas*.",
+        "pt": "Illiger a coloca em *Strepsilas*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Ridgway (1919).",
+        "en": "It is the earliest use of this name we have found. Ridgway (1919) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Ridgway (1919) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Strepsilas interpres",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Strepsilas interpres",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Strepsilas interpres"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n71/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1819",
+      "tipo": "genero",
+      "nombre": "Arenaria interpres",
+      "carril": "Arenaria interpres",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Louis Jean Pierre Vieillot",
+      "decision": "1819",
+      "resumen": {
+        "es": "Vieillot la pone en *Arenaria*, el género que tiene hoy.",
+        "en": "Vieillot places it in *Arenaria*, the genus it has today.",
+        "pt": "Vieillot a coloca em *Arenaria*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Ridgway (1919).",
+        "en": "It is the earliest use of this name we have found. Ridgway (1919) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Ridgway (1919) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "En esa página no explica el cambio.",
+        "en": "He does not explain the change on that page.",
+        "pt": "Nessa página não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Vieillot 1819, Nouveau dictionnaire d'histoire naturelle, tomo 34, p. 345",
+            "en": "Vieillot 1819, Nouveau dictionnaire d'histoire naturelle, vol. 34, p. 345",
+            "pt": "Vieillot 1819, Nouveau dictionnaire d'histoire naturelle, tomo 34, p. 345"
+          },
+          "u": "https://archive.org/details/b33488022_0034/page/n362/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Arenaria interpres",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Arenaria interpres",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Arenaria interpres"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n70/mode/1up",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

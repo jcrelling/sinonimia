@@ -1,0 +1,186 @@
+{
+  "slug": "chroicocephalus-cirrocephalus",
+  "nombre": "Chroicocephalus cirrocephalus",
+  "comunes": {
+    "en": "Grey-headed Gull",
+    "es": "Gaviota cabecigrís",
+    "es_AR": "Gaviota Capucho Gris",
+    "es_BO": "Gaviota de Capucha Gris",
+    "es_CL": "Gaviota de capucho gris",
+    "es_CR": "Gaviota Cabecigris",
+    "es_EC": "Gaviota Cabecigrís",
+    "es_ES": "Gaviota cabecigrís",
+    "es_MX": "Gaviota cabecigrís",
+    "es_PA": "Gaviota Cabecigrís",
+    "es_PE": "Gaviota de Capucha Gris",
+    "es_PY": "Gaviota capucho gris",
+    "es_UY": "Gaviota Capucho Gris",
+    "pt_BR": "gaivota-de-cabeça-cinza",
+    "pt_PT": "Gaivota-de-cabeça-cinzenta",
+    "fr": "Mouette à tête grise",
+    "de": "Graukopfmöwe",
+    "it": "Gabbiano testagrigia"
+  },
+  "familia": "Laridae",
+  "imagen": "chroicocephalus-cirrocephalus.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Chroicocephalus cirrocephalus"
+  ],
+  "cambios": [
+    {
+      "anio": "1818",
+      "tipo": "original",
+      "nombre": "Larus cirrocephalus",
+      "carril": "Chroicocephalus cirrocephalus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Louis Jean Pierre Vieillot",
+      "decision": "1818",
+      "resumen": {
+        "es": "Vieillot le pone nombre científico. El ave venía de Brasil.",
+        "en": "Vieillot gives it its scientific name. The bird came from Brazil.",
+        "pt": "Vieillot lhe dá nome científico. A ave vinha do Brasil."
+      },
+      "detalle": {
+        "es": "Se publicó como *Larus cirrocephalus*. El lugar de origen es el que da AviList. Vieillot la llama en francés gaviota de cabeza cenicienta.",
+        "en": "It was published as *Larus cirrocephalus*. The place of origin is the one given by AviList. Vieillot calls it in French the ash-headed gull.",
+        "pt": "Foi publicado como *Larus cirrocephalus*. O lugar de origem é o dado pela AviList. Vieillot a chama em francês de gaivota-de-cabeça-acinzentada."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Vieillot 1818, Nouveau dictionnaire d'histoire naturelle, tomo 21, p. 502",
+            "en": "Vieillot 1818, Nouveau dictionnaire d'histoire naturelle, vol. 21, p. 502",
+            "pt": "Vieillot 1818, Nouveau dictionnaire d'histoire naturelle, tomo 21, p. 502"
+          },
+          "u": "https://archive.org/details/b33488022_0021/page/n513/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1925",
+      "tipo": "genero",
+      "nombre": "Hydrocoloeus cirrhocephalus",
+      "carril": "Chroicocephalus cirrocephalus",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Jonathan Dwight",
+      "decision": "1925",
+      "resumen": {
+        "es": "Dwight la pone en *Hydrocoloeus*.",
+        "en": "Dwight places it in *Hydrocoloeus*.",
+        "pt": "Dwight a coloca em *Hydrocoloeus*."
+      },
+      "detalle": {
+        "es": "Lo registran Hellmayr y Conover (1948).",
+        "en": "Hellmayr and Conover (1948) list it.",
+        "pt": "Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Hydrocoloeus cirrhocephalus",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Hydrocoloeus cirrhocephalus",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Hydrocoloeus cirrhocephalus"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n290/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "2007",
+      "tipo": "genero",
+      "nombre": "Chroicocephalus cirrocephalus",
+      "carril": "Chroicocephalus cirrocephalus",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": {
+        "es": "SACC (comité sudamericano)",
+        "en": "SACC (South American committee)",
+        "pt": "SACC (comitê sul-americano)"
+      },
+      "decision": "2007",
+      "entrada": {
+        "es": "Clements, diciembre de 2008",
+        "en": "Clements, December 2008",
+        "pt": "Clements, dezembro de 2008"
+      },
+      "resumen": {
+        "es": "El comité sudamericano la pone en *Chroicocephalus*, el género que tiene hoy.",
+        "en": "The South American committee places it in *Chroicocephalus*, the genus it has today.",
+        "pt": "O comitê sul-americano a coloca em *Chroicocephalus*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Es la propuesta 250 del SACC, aprobada el 26 de septiembre de 2007. El NACC adoptó el género en 2008.",
+        "en": "This is SACC proposal 250, approved on 26 September 2007. NACC adopted the genus in 2008.",
+        "pt": "É a proposta 250 do SACC, aprovada em 26 de setembro de 2007. O NACC adotou o gênero em 2008."
+      },
+      "motivo": {
+        "es": "El ADN mostró que el antiguo *Larus* reunía gaviotas que no forman un solo grupo. *Chroicocephalus* se recupera para una de esas ramas.",
+        "en": "DNA showed that the old *Larus* brought together gulls that do not form a single group. *Chroicocephalus* is revived for one of those branches.",
+        "pt": "O DNA mostrou que o antigo *Larus* reunia gaivotas que não formam um só grupo. *Chroicocephalus* é recuperado para um desses ramos."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "SACC, propuesta 250",
+            "en": "SACC, proposal 250",
+            "pt": "SACC, proposta 250"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCprop250.htm",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista de propuestas con su resultado",
+            "en": "SACC, list of proposals with their outcome",
+            "pt": "SACC, lista de propostas com seu resultado"
+          },
+          "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Banks et al. 2008, NACC, 49.º suplemento",
+            "en": "Banks et al. 2008, NACC, supplement 49",
+            "pt": "Banks et al. 2008, NACC, 49.º suplemento"
+          },
+          "u": "https://americanornithology.org/wp-content/uploads/2022/08/NACC_Supplements_2000_2022.pdf",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Clements, correcciones de diciembre de 2008",
+            "en": "Clements, corrections of December 2008",
+            "pt": "Clements, correções de dezembro de 2008"
+          },
+          "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/dec08overview/dec08/",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "slug": "gallinago-magellanica",
+  "nombre": "Gallinago magellanica",
+  "comunes": {
+    "en": "Magellanic Snipe",
+    "es": "Agachadiza magallánica",
+    "es_AR": "Becasina Patagónica",
+    "es_BO": "Becasina de Magallanes",
+    "es_CL": "Becacina común",
+    "es_EC": "Becasina de Magallanes",
+    "es_ES": "Agachadiza magallánica",
+    "es_MX": "Agachadiza magallánica",
+    "es_PE": "Becasina de Magallanes",
+    "es_PY": "Becasina Magallánica",
+    "es_UY": "Becasina Magallánica",
+    "fr": "Bécassine de Magellan",
+    "de": "Magellanbekassine"
+  },
+  "familia": "Scolopacidae",
+  "imagen": "gallinago-magellanica.webp",
+  "aprobada": false,
+  "falta": "cambio",
+  "vigencia": "v2026",
+  "carriles": [
+    "Gallinago magellanica"
+  ],
+  "cambios": [
+    {
+      "anio": "1828",
+      "tipo": "original",
+      "nombre": "Scolopax magellanicus",
+      "carril": "Gallinago magellanica",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Phillip Parker King",
+      "decision": "1828",
+      "resumen": {
+        "es": "King le pone nombre científico. El ave venía del estrecho de Magallanes.",
+        "en": "King gives it its scientific name. The bird came from the Strait of Magellan.",
+        "pt": "King lhe dá nome científico. A ave vinha do estreito de Magalhães."
+      },
+      "detalle": {
+        "es": "Se publicó como *Scolopax magellanicus*. El lugar de origen es el que da AviList. King la compara con la becasina europea.",
+        "en": "It was published as *Scolopax magellanicus*. The place of origin is the one given by AviList. King compares it with the European snipe.",
+        "pt": "Foi publicado como *Scolopax magellanicus*. O lugar de origem é o dado pela AviList. King a compara com a narceja europeia."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": "King 1828, Zoological Journal 4, p. 93",
+          "u": "https://archive.org/details/zoologicaljourna418281829sowe/page/n104/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1844",
+      "tipo": "genero",
+      "nombre": "Gallinago magellanica",
+      "carril": "Gallinago magellanica",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "George Robert Gray",
+      "decision": "1844",
+      "resumen": {
+        "es": "Gray la pone en *Gallinago*, el género que tiene hoy.",
+        "en": "Gray places it in *Gallinago*, the genus it has today.",
+        "pt": "Gray a coloca em *Gallinago*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Sharpe (1896). Gray escribe *magellanicus*.",
+        "en": "It is the earliest use of this name we have found. Sharpe (1896) lists it. Gray spells it *magellanicus*.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Sharpe (1896) o registra. Gray escreve *magellanicus*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entrada Gallinago magellanica",
+            "en": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entry Gallinago magellanica",
+            "pt": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, verbete Gallinago magellanica"
+          },
+          "u": "https://archive.org/details/catalogueofbirds24brit/page/n665/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1886",
+      "tipo": "lump",
+      "nombre": "Scolopax frenata",
+      "carril": "Gallinago magellanica",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Henry Seebohm",
+      "decision": "1886",
+      "hermanas": [
+        "Scolopax frenata"
+      ],
+      "hermanasHoy": {
+        "Scolopax frenata": "Gallinago paraguaiae"
+      },
+      "resumen": {
+        "es": "Seebohm la une a la becasina de Paraguay, con el nombre de *Scolopax frenata*.",
+        "en": "Seebohm merges it into the snipe of Paraguay, under the name *Scolopax frenata*.",
+        "pt": "Seebohm a une à narceja do Paraguai, com o nome de *Scolopax frenata*."
+      },
+      "detalle": {
+        "es": "*Scolopax frenata* es otro nombre de *Gallinago paraguaiae*. Lo registran Hellmayr y Conover (1948), que también la trataron como subespecie, dentro de *Capella paraguaiae*.",
+        "en": "*Scolopax frenata* is another name for *Gallinago paraguaiae*. Hellmayr and Conover (1948) list this; they also treated it as a subspecies, within *Capella paraguaiae*.",
+        "pt": "*Scolopax frenata* é outro nome de *Gallinago paraguaiae*. Hellmayr e Conover (1948) registram isso; também a trataram como subespécie, dentro de *Capella paraguaiae*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación de Seebohm.",
+        "en": "We have not opened Seebohm's publication.",
+        "pt": "Não abrimos a publicação de Seebohm."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Capella paraguaiae magellanica",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Capella paraguaiae magellanica",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Capella paraguaiae magellanica"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n167/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "2020",
+      "tipo": "split",
+      "nombre": "Gallinago magellanica",
+      "carril": "Gallinago magellanica",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": {
+        "es": "SACC (comité sudamericano)",
+        "en": "SACC (South American committee)",
+        "pt": "SACC (comitê sul-americano)"
+      },
+      "decision": "2020",
+      "hermanas": [
+        "Gallinago paraguaiae"
+      ],
+      "resumen": {
+        "es": "El comité sudamericano la vuelve a separar de *Gallinago paraguaiae*.",
+        "en": "The South American committee separates it again from *Gallinago paraguaiae*.",
+        "pt": "O comitê sul-americano volta a separá-la de *Gallinago paraguaiae*."
+      },
+      "detalle": {
+        "es": "Es la propuesta 843 del SACC, aprobada el 8 de junio de 2020. No sabemos cuándo entró en Clements.",
+        "en": "This is SACC proposal 843, approved on 8 June 2020. We do not know when it entered Clements.",
+        "pt": "É a proposta 843 do SACC, aprovada em 8 de junho de 2020. Não sabemos quando entrou no Clements."
+      },
+      "motivo": {
+        "es": "Las voces y los vuelos de exhibición de las dos son distintos, según grabaciones medidas por Miller et al. (2019).",
+        "en": "The voices and display flights of the two are different, according to recordings measured by Miller et al. (2019).",
+        "pt": "As vozes e os voos de exibição das duas são diferentes, segundo gravações medidas por Miller et al. (2019)."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "SACC, propuesta 843",
+            "en": "SACC, proposal 843",
+            "pt": "SACC, proposta 843"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCprop843.htm",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista de propuestas con su resultado",
+            "en": "SACC, list of proposals with their outcome",
+            "pt": "SACC, lista de propostas com seu resultado"
+          },
+          "u": "https://faculty.lsu.edu/_underconstruction/saccbaseline/saccproproster.php",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Scolopacidae",
+            "en": "SACC, baseline list, part 4, notes on Scolopacidae",
+            "pt": "SACC, lista base, parte 4, notas sobre Scolopacidae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

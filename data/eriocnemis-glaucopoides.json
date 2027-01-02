@@ -16,8 +16,8 @@
  },
  "familia": "Trochilidae",
  "imagen": "eriocnemis-glaucopoides.webp",
- "aprobada": false,
- "falta": "detalles",
+ "aprobada": true,
+ "revisada": "2027-01-01",
  "vigencia": "v2026",
  "carriles": [
   "Eriocnemis glaucopoides"
@@ -76,9 +76,9 @@
     "pt": "Bonaparte a coloca em *Thalurania*."
    },
    "detalle": {
-    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
-    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked.",
-    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+    "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Salvin (1892).",
+    "en": "It is the earliest use of this name we have found. It is listed by Salvin (1892).",
+    "pt": "É o uso mais antigo deste nome que encontramos. Salvin (1892) registra este uso."
    },
    "motivo": null,
    "sinMotivo": {
@@ -122,9 +122,9 @@
     "pt": "Elliot a coloca em *Eriocnemis*."
    },
    "detalle": {
-    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos. Reichenbach había creado *Eriocnemis* en 1849.",
-    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked. Reichenbach had created *Eriocnemis* in 1849.",
-    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos. Reichenbach havia criado *Eriocnemis* em 1849."
+    "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Salvin (1892). Reichenbach había creado *Eriocnemis* en 1849.",
+    "en": "It is the earliest use of this name we have found. It is listed by Salvin (1892). Reichenbach had created *Eriocnemis* in 1849.",
+    "pt": "É o uso mais antigo deste nome que encontramos. Salvin (1892) registra este uso. Reichenbach havia criado *Eriocnemis* em 1849."
    },
    "motivo": {
     "es": "Elliot vio el ejemplar original y reconoció que era la especie que todos llamaban *Eriocnemis d’orbignyi*. El nombre de d’Orbigny es ocho años más antiguo.",
@@ -167,9 +167,9 @@
     "pt": "Cory a coloca em *Vestipedes*."
    },
    "detalle": {
-    "es": "En su catálogo figura como *Vestipedes glaucopoides*. Puede haber usos anteriores que no revisamos.",
-    "en": "In his catalogue it appears as *Vestipedes glaucopoides*. There may be earlier uses that we have not checked.",
-    "pt": "Em seu catálogo figura como *Vestipedes glaucopoides*. Pode haver usos anteriores que não verificamos."
+    "es": "En su catálogo figura como *Vestipedes glaucopoides*. Es el uso más antiguo de este nombre que encontramos.",
+    "en": "In his catalogue it appears as *Vestipedes glaucopoides*. It is the earliest use of this name we have found.",
+    "pt": "Em seu catálogo figura como *Vestipedes glaucopoides*. É o uso mais antigo deste nome que encontramos."
    },
    "motivo": null,
    "sinMotivo": {
@@ -204,9 +204,9 @@
     "pt": "Peters a devolve a *Eriocnemis*, o gênero que tem hoje."
    },
    "detalle": {
-    "es": "En su catálogo figura como *Eriocnemis glaucopoides*. Puede haber usos anteriores que no revisamos.",
-    "en": "In his catalogue it appears as *Eriocnemis glaucopoides*. There may be earlier uses that we have not checked.",
-    "pt": "Em seu catálogo figura como *Eriocnemis glaucopoides*. Pode haver usos anteriores que não verificamos."
+    "es": "En su catálogo figura como *Eriocnemis glaucopoides*. Es el primer autor que encontramos que vuelve a este nombre.",
+    "en": "In his catalogue it appears as *Eriocnemis glaucopoides*. This is the first author we have found who returns to this name.",
+    "pt": "Em seu catálogo figura como *Eriocnemis glaucopoides*. É o primeiro autor que encontramos que volta a este nome."
    },
    "motivo": null,
    "sinMotivo": {

@@ -1,0 +1,227 @@
+{
+  "slug": "numenius-borealis",
+  "nombre": "Numenius borealis",
+  "comunes": {
+    "en": "Eskimo Curlew",
+    "es": "Zarapito esquimal",
+    "es_AR": "Playero Esquimal",
+    "es_BO": "Playero Esquimal",
+    "es_CL": "Zarapito boreal",
+    "es_CR": "Zarapito Boreal",
+    "es_EC": "Zarapito boreal",
+    "es_ES": "Zarapito esquimal",
+    "es_MX": "Zarapito Boreal",
+    "es_PR": "Zarapito Esquimal",
+    "es_PY": "Campesino",
+    "es_UY": "Playero Esquimal",
+    "pt_BR": "maçarico-esquimó",
+    "pt_PT": "Maçarico-esquimó",
+    "fr": "Courlis esquimau",
+    "de": "Eskimobrachvogel"
+  },
+  "familia": "Scolopacidae",
+  "imagen": "numenius-borealis.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Numenius borealis"
+  ],
+  "cambios": [
+    {
+      "anio": "1772",
+      "tipo": "original",
+      "nombre": "Scolopax borealis",
+      "carril": "Numenius borealis",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Johann Reinhold Forster",
+      "decision": "1772",
+      "resumen": {
+        "es": "Forster le pone nombre científico. El ave venía de Fort Albany, en la bahía de Hudson.",
+        "en": "Forster gives it its scientific name. The bird came from Fort Albany, on Hudson Bay.",
+        "pt": "Forster lhe dá nome científico. A ave vinha de Fort Albany, na baía de Hudson."
+      },
+      "detalle": {
+        "es": "Se publicó como *Scolopax borealis*. El lugar de origen es el que da AviList. Forster la da como especie nueva, desconocida para los ornitólogos.",
+        "en": "It was published as *Scolopax borealis*. The place of origin is the one given by AviList. Forster gives it as a new species, unknown to ornithologists.",
+        "pt": "Foi publicado como *Scolopax borealis*. O lugar de origem é o dado pela AviList. Forster a dá como espécie nova, desconhecida dos ornitólogos."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Forster 1772, Philosophical Transactions 62, p. 411 y 431",
+            "en": "Forster 1772, Philosophical Transactions 62, pp. 411 and 431",
+            "pt": "Forster 1772, Philosophical Transactions 62, p. 411 e 431"
+          },
+          "u": "https://archive.org/details/philtrans05323410/page/n29/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1790",
+      "tipo": "genero",
+      "nombre": "Numenius borealis",
+      "carril": "Numenius borealis",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "John Latham",
+      "decision": "1790",
+      "resumen": {
+        "es": "Latham la pone en *Numenius*.",
+        "en": "Latham places it in *Numenius*.",
+        "pt": "Latham a coloca em *Numenius*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Sharpe (1896).",
+        "en": "It is the earliest use of this name we have found. Sharpe (1896) lists it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Sharpe (1896) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "En esa página no explica el cambio.",
+        "en": "He does not explain the change on that page.",
+        "pt": "Nessa página não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": "Latham 1790, Index ornithologicus, vol. 2, p. 712",
+          "u": "https://archive.org/details/indexornithologi21790lath/page/n251/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entrada Numenius borealis",
+            "en": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, entry Numenius borealis",
+            "pt": "Sharpe 1896, Catalogue of the Birds in the British Museum, vol. 24, verbete Numenius borealis"
+          },
+          "u": "https://archive.org/details/catalogueofbirds24brit/page/n383/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1919",
+      "tipo": "genero",
+      "nombre": "Mesoscolopax borealis",
+      "carril": "Numenius borealis",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Robert Ridgway",
+      "decision": "1919",
+      "resumen": {
+        "es": "Ridgway la pone en *Mesoscolopax*.",
+        "en": "Ridgway places it in *Mesoscolopax*.",
+        "pt": "Ridgway a coloca em *Mesoscolopax*."
+      },
+      "detalle": {
+        "es": "En su catálogo figura como *Mesoscolopax borealis*.",
+        "en": "In his catalogue it appears as *Mesoscolopax borealis*.",
+        "pt": "Em seu catálogo figura como *Mesoscolopax borealis*."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "El catálogo no explica el cambio.",
+        "en": "The catalogue does not explain the change.",
+        "pt": "O catálogo não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Mesoscolopax borealis",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Mesoscolopax borealis",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Mesoscolopax borealis"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n435/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1927",
+      "tipo": "genero",
+      "nombre": "Phaeopus borealis",
+      "carril": "Numenius borealis",
+      "paralelo": true,
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Alexander Wetmore",
+      "decision": "1927",
+      "resumen": {
+        "es": "Wetmore la pone en *Phaeopus*.",
+        "en": "Wetmore places it in *Phaeopus*.",
+        "pt": "Wetmore a coloca em *Phaeopus*."
+      },
+      "detalle": {
+        "es": "Es el uso más antiguo de este nombre que encontramos. Lo registran Hellmayr y Conover (1948).",
+        "en": "It is the earliest use of this name we have found. Hellmayr and Conover (1948) list it.",
+        "pt": "É o uso mais antigo deste nome que encontramos. Hellmayr e Conover (1948) o registram."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Hellmayr y Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, entrada Phaeopus borealis",
+            "en": "Hellmayr and Conover 1948, Catalogue of Birds of the Americas, part I, no. 3, entry Phaeopus borealis",
+            "pt": "Hellmayr e Conover 1948, Catalogue of Birds of the Americas, parte I, n.º 3, verbete Phaeopus borealis"
+          },
+          "u": "https://archive.org/details/catalogueofbirds1313hell/page/n105/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1934",
+      "tipo": "genero",
+      "nombre": "Numenius borealis",
+      "carril": "Numenius borealis",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "James Lee Peters",
+      "decision": "1934",
+      "resumen": {
+        "es": "Peters la devuelve a *Numenius*, el género que tiene hoy.",
+        "en": "Peters returns it to *Numenius*, the genus it has today.",
+        "pt": "Peters a devolve a *Numenius*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "En su catálogo figura como *Numenius borealis*. Según el SACC, desde Peters se la mantiene en *Numenius*.",
+        "en": "In his catalogue it appears as *Numenius borealis*. According to SACC, it has been kept in *Numenius* since Peters.",
+        "pt": "Em seu catálogo figura como *Numenius borealis*. Segundo o SACC, desde Peters ela é mantida em *Numenius*."
+      },
+      "motivo": {
+        "es": "Peters incluye *Mesoscolopax* en *Numenius* y no ve utilidad en reconocer *Phaeopus*.",
+        "en": "Peters includes *Mesoscolopax* in *Numenius* and sees no use in recognising *Phaeopus*.",
+        "pt": "Peters inclui *Mesoscolopax* em *Numenius* e não vê utilidade em reconhecer *Phaeopus*."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Peters 1934, Check-list of Birds of the World, vol. 2, entrada Numenius borealis",
+            "en": "Peters 1934, Check-list of Birds of the World, vol. 2, entry Numenius borealis",
+            "pt": "Peters 1934, Check-list of Birds of the World, vol. 2, verbete Numenius borealis"
+          },
+          "u": "https://archive.org/details/checklistofbirds21934pete/page/n281/mode/1up",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

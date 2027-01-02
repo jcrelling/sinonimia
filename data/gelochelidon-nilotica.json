@@ -1,0 +1,391 @@
+{
+  "slug": "gelochelidon-nilotica",
+  "nombre": "Gelochelidon nilotica",
+  "comunes": {
+    "en": "Gull-billed Tern",
+    "es": "Pagaza piconegra",
+    "es_AR": "Gaviotín Pico Grueso",
+    "es_BO": "Gaviotín de Pico Negro",
+    "es_CL": "Gaviotín de pico negro",
+    "es_CR": "Charrán Piquinegro",
+    "es_CU": "Gaviotica de Pico Corto",
+    "es_DO": "Charrán Piquigrueso",
+    "es_EC": "Gaviotín Piquigrueso",
+    "es_ES": "Pagaza piconegra",
+    "es_HN": "Gaviotín Pico Grueso",
+    "es_MX": "Charrán Pico Grueso",
+    "es_PA": "Gaviotín Piquigrueso",
+    "es_PE": "Gaviotín de Pico Negro",
+    "es_PR": "Charrán Piquicorto",
+    "es_PY": "Gaviotín pico grueso",
+    "es_UY": "Gaviotín Pico Grueso",
+    "es_VE": "Gaviota Pico Gordo",
+    "pt_BR": "trinta-réis-de-bico-preto",
+    "pt_PT": "Tagaz",
+    "fr": "Sterne hansel",
+    "de": "Lachseeschwalbe",
+    "it": "Sterna zampenere"
+  },
+  "familia": "Laridae",
+  "imagen": "gelochelidon-nilotica.webp",
+  "aprobada": false,
+  "falta": "detalles",
+  "vigencia": "v2026",
+  "carriles": [
+    "Gelochelidon nilotica"
+  ],
+  "cambios": [
+    {
+      "anio": "1789",
+      "tipo": "original",
+      "nombre": "Sterna nilotica",
+      "carril": "Gelochelidon nilotica",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Johann Friedrich Gmelin",
+      "decision": "1789",
+      "resumen": {
+        "es": "Gmelin le pone nombre científico. El ave venía de Egipto.",
+        "en": "Gmelin gives it its scientific name. The bird came from Egypt.",
+        "pt": "Gmelin lhe dá nome científico. A ave vinha do Egito."
+      },
+      "detalle": {
+        "es": "Se publicó como *Sterna nilotica*. El lugar de origen es el que da AviList. Gmelin dice que vive en Egipto, sobre el limo que deja el Nilo.",
+        "en": "It was published as *Sterna nilotica*. The place of origin is the one given by AviList. Gmelin says it lives in Egypt, on the silt left by the Nile.",
+        "pt": "Foi publicado como *Sterna nilotica*. O lugar de origem é o dado pela AviList. Gmelin diz que vive no Egito, sobre o limo que o Nilo deixa."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La descripción original no explica el nombre.",
+        "en": "The original description does not explain the name.",
+        "pt": "A descrição original não explica o nome."
+      },
+      "docs": [
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Gmelin 1789, Systema Naturae, 13.ª ed., vol. 1, parte 2, p. 606",
+            "en": "Gmelin 1789, Systema Naturae, 13th ed., vol. 1, part 2, p. 606",
+            "pt": "Gmelin 1789, Systema Naturae, 13.ª ed., vol. 1, parte 2, p. 606"
+          },
+          "u": "https://archive.org/details/carolilinnesyst2linn/page/n111/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1822",
+      "tipo": "sinonimo",
+      "nombre": "Thalasseus anglicus",
+      "carril": "Gelochelidon nilotica",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Friedrich Boie",
+      "decision": "1822",
+      "resumen": {
+        "es": "Boie usa otro nombre para esta ave: *Thalasseus anglicus*.",
+        "en": "Boie uses another name for this bird: *Thalasseus anglicus*.",
+        "pt": "Boie usa outro nome para esta ave: *Thalasseus anglicus*."
+      },
+      "detalle": {
+        "es": "Boie lo escribe *anglica*. Sigue un nombre de Montagu, de 1813.",
+        "en": "Boie spells it *anglica*. It follows a name of Montagu's, of 1813.",
+        "pt": "Boie escreve *anglica*. Segue um nome de Montagu, de 1813."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "En esa página no explica el cambio.",
+        "en": "He does not explain the change on that page.",
+        "pt": "Nessa página não explica a mudança."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Boie 1822, Isis von Oken, columna 563",
+            "en": "Boie 1822, Isis von Oken, column 563",
+            "pt": "Boie 1822, Isis von Oken, coluna 563"
+          },
+          "u": "https://archive.org/details/isisvonoken1822oken/page/n289/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1831",
+      "tipo": "sinonimo",
+      "nombre": "Gelochelidon meridionalis",
+      "carril": "Gelochelidon nilotica",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Christian Ludwig Brehm",
+      "decision": "1831",
+      "resumen": {
+        "es": "Brehm usa otro nombre para esta ave: *Gelochelidon meridionalis*.",
+        "en": "Brehm uses another name for this bird: *Gelochelidon meridionalis*.",
+        "pt": "Brehm usa outro nome para esta ave: *Gelochelidon meridionalis*."
+      },
+      "detalle": {
+        "es": "Lo registra Ridgway (1919). Brehm creó *Gelochelidon* para esta ave en 1830, según Hellmayr y Conover.",
+        "en": "Ridgway (1919) lists it. Brehm created *Gelochelidon* for this bird in 1830, according to Hellmayr and Conover.",
+        "pt": "Ridgway (1919) o registra. Brehm criou *Gelochelidon* para esta ave em 1830, segundo Hellmayr e Conover."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Gelochelidon meridionalis",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Gelochelidon meridionalis",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Gelochelidon meridionalis"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n507/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1838",
+      "tipo": "sinonimo",
+      "nombre": "Gelochelidon anglica",
+      "carril": "Gelochelidon nilotica",
+      "estado": "respaldo",
+      "evidencia": "posteriores",
+      "autoridad": "Charles Lucien Bonaparte",
+      "decision": "1838",
+      "resumen": {
+        "es": "Bonaparte usa otro nombre para esta ave: *Gelochelidon anglica*.",
+        "en": "Bonaparte uses another name for this bird: *Gelochelidon anglica*.",
+        "pt": "Bonaparte usa outro nome para esta ave: *Gelochelidon anglica*."
+      },
+      "detalle": {
+        "es": "Lo registra Ridgway (1919).",
+        "en": "Ridgway (1919) lists it.",
+        "pt": "Ridgway (1919) o registra."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "No abrimos la publicación original.",
+        "en": "We have not opened the original publication.",
+        "pt": "Não abrimos a publicação original."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Ridgway 1919, The Birds of North and Middle America, parte 8, entrada Gelochelidon anglica",
+            "en": "Ridgway 1919, The Birds of North and Middle America, part 8, entry Gelochelidon anglica",
+            "pt": "Ridgway 1919, The Birds of North and Middle America, parte 8, verbete Gelochelidon anglica"
+          },
+          "u": "https://archive.org/details/bulletinunitedst5081919unit/page/n506/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1884",
+      "tipo": "sinonimo",
+      "nombre": "Gelochelidon nilotica",
+      "carril": "Gelochelidon nilotica",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Leonhard Stejneger",
+      "decision": "1884",
+      "resumen": {
+        "es": "Stejneger vuelve a un nombre más antiguo: *Gelochelidon nilotica*.",
+        "en": "Stejneger returns to an older name: *Gelochelidon nilotica*.",
+        "pt": "Stejneger volta a um nome mais antigo: *Gelochelidon nilotica*."
+      },
+      "detalle": {
+        "es": "Lo registra Saunders (1896). Mantiene el género aparte porque le parecen suficientes las diferencias de estructura.",
+        "en": "Saunders (1896) lists it. He keeps the genus separate because he considers the structural differences sufficient.",
+        "pt": "Saunders (1896) o registra. Mantém o gênero à parte porque lhe parecem suficientes as diferenças de estrutura."
+      },
+      "motivo": {
+        "es": "Stejneger sostiene que la descripción de Hasselquist, en la que se basó Gmelin, corresponde a esta ave.",
+        "en": "Stejneger argues that Hasselquist's description, on which Gmelin relied, fits this bird.",
+        "pt": "Stejneger sustenta que a descrição de Hasselquist, na qual Gmelin se baseou, corresponde a esta ave."
+      },
+      "docs": [
+        {
+          "t": "Stejneger 1884, The Auk 1, p. 365",
+          "u": "https://archive.org/details/sim_auk_1884-10_1_4/page/n56/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "Saunders 1896, Catalogue of the Birds in the British Museum, vol. 25, entrada Gelochelidon nilotica",
+            "en": "Saunders 1896, Catalogue of the Birds in the British Museum, vol. 25, entry Gelochelidon nilotica",
+            "pt": "Saunders 1896, Catalogue of the Birds in the British Museum, vol. 25, verbete Gelochelidon nilotica"
+          },
+          "u": "https://archive.org/details/catalogueofbirds25brit/page/n47/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "1959",
+      "tipo": "genero",
+      "nombre": "Sterna nilotica",
+      "carril": "Gelochelidon nilotica",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Martin Moynihan",
+      "decision": "1959",
+      "resumen": {
+        "es": "Moynihan une *Gelochelidon* con *Sterna*.",
+        "en": "Moynihan merges *Gelochelidon* into *Sterna*.",
+        "pt": "Moynihan une *Gelochelidon* a *Sterna*."
+      },
+      "detalle": {
+        "es": "La AOU también usó *Sterna* en 1983.",
+        "en": "AOU also used *Sterna* in 1983.",
+        "pt": "A AOU também usou *Sterna* em 1983."
+      },
+      "motivo": null,
+      "sinMotivo": {
+        "es": "La lista de esa página no da un motivo para cada género.",
+        "en": "The list on that page does not give a reason for each genus.",
+        "pt": "A lista dessa página não dá um motivo para cada gênero."
+      },
+      "docs": [
+        {
+          "t": "Moynihan 1959, American Museum Novitates 1928, p. 39",
+          "u": "https://archive.org/details/revisionfamilyl1928moyn/page/n38/mode/1up",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 226",
+            "en": "AOU 1983, Check-list of North American Birds, 6th ed., p. 226",
+            "pt": "AOU 1983, Check-list of North American Birds, 6.ª ed., p. 226"
+          },
+          "u": "https://archive.org/details/checklistofnorth1983amer/page/n259/mode/1up",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "2006",
+      "tipo": "genero",
+      "nombre": "Gelochelidon nilotica",
+      "carril": "Gelochelidon nilotica",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": {
+        "es": "NACC (comité norteamericano)",
+        "en": "NACC (North American committee)",
+        "pt": "NACC (comitê norte-americano)"
+      },
+      "decision": "2006",
+      "resumen": {
+        "es": "El comité norteamericano la devuelve a *Gelochelidon*, el género que tiene hoy.",
+        "en": "The North American committee returns it to *Gelochelidon*, the genus it has today.",
+        "pt": "O comitê norte-americano a devolve a *Gelochelidon*, o gênero que tem hoje."
+      },
+      "detalle": {
+        "es": "Es el 47.º suplemento de su lista. El SACC también lo aprobó. No sabemos cuándo entró en Clements.",
+        "en": "It is the 47th supplement to its list. SACC also approved it. We do not know when it entered Clements.",
+        "pt": "É o 47.º suplemento de sua lista. O SACC também o aprovou. Não sabemos quando entrou no Clements."
+      },
+      "motivo": {
+        "es": "El ADN mostró que *Sterna*, tal como se usaba, no formaba un grupo natural. Los grupos del ADN coinciden con el dibujo de la corona.",
+        "en": "DNA showed that *Sterna*, as it was used, did not form a natural group. The DNA groups match the crown patterns.",
+        "pt": "O DNA mostrou que *Sterna*, tal como era usado, não formava um grupo natural. Os grupos do DNA coincidem com o desenho da coroa."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Banks et al. 2006, NACC, 47.º suplemento",
+            "en": "Banks et al. 2006, NACC, supplement 47",
+            "pt": "Banks et al. 2006, NACC, 47.º suplemento"
+          },
+          "u": "https://americanornithology.org/wp-content/uploads/2022/08/NACC_Supplements_2000_2022.pdf",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Laridae",
+            "en": "SACC, baseline list, part 4, notes on Laridae",
+            "pt": "SACC, lista base, parte 4, notas sobre Laridae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        }
+      ]
+    },
+    {
+      "anio": "2023",
+      "tipo": "split",
+      "nombre": "Gelochelidon nilotica",
+      "carril": "Gelochelidon nilotica",
+      "estado": "respaldo",
+      "evidencia": "original",
+      "autoridad": "Clements Checklist",
+      "decision": "2023",
+      "entrada": {
+        "es": "eBird/Clements v2023, octubre de 2023",
+        "en": "eBird/Clements v2023, October 2023",
+        "pt": "eBird/Clements v2023, outubro de 2023"
+      },
+      "hermanas": [
+        "Gelochelidon macrotarsa"
+      ],
+      "resumen": {
+        "es": "El gaviotín de Australia pasa a ser otra especie, *Gelochelidon macrotarsa*. Esta conserva el nombre.",
+        "en": "The Australian tern becomes another species, *Gelochelidon macrotarsa*. This one keeps its name.",
+        "pt": "O trinta-réis da Austrália passa a ser outra espécie, *Gelochelidon macrotarsa*. Esta conserva o nome."
+      },
+      "detalle": {
+        "es": "AviList también las separa (caso 989). Del Hoyo y Collar ya lo habían hecho en 2014. El SACC todavía no lo trató.",
+        "en": "AviList also separates them (case 989). Del Hoyo and Collar had already done so in 2014. SACC has not yet dealt with it.",
+        "pt": "A AviList também as separa (caso 989). Del Hoyo e Collar já o haviam feito em 2014. O SACC ainda não tratou disso."
+      },
+      "motivo": {
+        "es": "Difieren en el plumaje, las medidas y el ambiente. Se encuentran en parte del norte de Australia y se las distingue.",
+        "en": "They differ in plumage, measurements and habitat. They meet in part of northern Australia and can be told apart.",
+        "pt": "Diferem na plumagem, nas medidas e no ambiente. Encontram-se em parte do norte da Austrália e são distinguíveis."
+      },
+      "docs": [
+        {
+          "t": {
+            "es": "Clements, correcciones de octubre de 2023",
+            "en": "Clements, corrections of October 2023",
+            "pt": "Clements, correções de outubro de 2023"
+          },
+          "u": "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/october-2023/updates-and-corrections/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "AviList, caso 989 (2025)",
+            "en": "AviList, case 989 (2025)",
+            "pt": "AviList, caso 989 (2025)"
+          },
+          "u": "https://github.com/aviantaxonomy/Proposals-Public/blob/main/v2025/taxonomic/issues/989.md",
+          "v": true
+        },
+        {
+          "t": "AviList Core Team 2026, AviList v2026",
+          "u": "https://explore.avilist.org/",
+          "v": true
+        },
+        {
+          "t": {
+            "es": "SACC, lista base, parte 4, notas sobre Laridae",
+            "en": "SACC, baseline list, part 4, notes on Laridae",
+            "pt": "SACC, lista base, parte 4, notas sobre Laridae"
+          },
+          "u": "https://www.museum.lsu.edu/~Remsen/SACCBaseline04.htm",
+          "v": true
+        }
+      ]
+    }
+  ]
+}

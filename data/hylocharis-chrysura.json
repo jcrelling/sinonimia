@@ -102,6 +102,43 @@
    ]
   },
   {
+   "anio": "1831",
+   "tipo": "genero",
+   "nombre": "Glaucis ruficollis",
+   "carril": "Hylocharis chrysura",
+   "paralelo": true,
+   "estado": "respaldo",
+   "evidencia": "original",
+   "autoridad": "Friedrich Boie",
+   "decision": "1831",
+   "resumen": {
+    "es": "Boie la pone en *Glaucis*.",
+    "en": "Boie places it in *Glaucis*.",
+    "pt": "Boie a coloca em *Glaucis*."
+   },
+   "detalle": {
+    "es": "En la página figura como *Troch. ruficollis*, dentro de *Glaucis*. No fue el género que quedó.",
+    "en": "On the page it appears as *Troch. ruficollis*, within *Glaucis*. It was not the genus that remained.",
+    "pt": "Na página figura como *Troch. ruficollis*, dentro de *Glaucis*. Não foi o gênero que ficou."
+   },
+   "motivo": {
+    "es": "Boie reúne en el género a picaflores de vientre gris o pardusco, pico curvo y cola redondeada con la punta rojiza.",
+    "en": "Boie groups in the genus hummingbirds with grey or brownish underparts, a curved bill and a rounded tail with reddish tips.",
+    "pt": "Boie reúne no gênero beija-flores de ventre cinza ou pardacento, bico curvo e cauda arredondada com a ponta avermelhada."
+   },
+   "docs": [
+    {
+     "t": {
+      "es": "Boie 1831, Isis von Oken, columna 545",
+      "en": "Boie 1831, Isis von Oken, column 545",
+      "pt": "Boie 1831, Isis von Oken, coluna 545"
+     },
+     "u": "https://archive.org/details/isisvonoken1831oken/page/n298/mode/1up",
+     "v": true
+    }
+   ]
+  },
+  {
    "anio": "1850",
    "tipo": "genero",
    "nombre": "Chrysuronia chrysura",
@@ -116,9 +153,9 @@
     "pt": "Bonaparte a coloca em *Chrysuronia*."
    },
    "detalle": {
-    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos.",
-    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked.",
-    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos."
+    "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Salvin (1892).",
+    "en": "It is the earliest use of this name we have found. It is listed by Salvin (1892).",
+    "pt": "É o uso mais antigo deste nome que encontramos. Salvin (1892) registra este uso."
    },
    "motivo": null,
    "sinMotivo": {
@@ -199,9 +236,9 @@
     "pt": "Hartert a coloca em *Hylocharis*."
    },
    "detalle": {
-    "es": "Cory (1918) registra este uso. Puede haber usos anteriores que no revisamos.",
-    "en": "Cory (1918) lists this use. There may be earlier uses that we have not checked.",
-    "pt": "Cory (1918) registra este uso. Pode haver usos anteriores que não verificamos."
+    "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Cory (1918).",
+    "en": "It is the earliest use of this name we have found. It is listed by Cory (1918).",
+    "pt": "É o uso mais antigo deste nome que encontramos. Cory (1918) registra este uso."
    },
    "motivo": {
     "es": "Hartert no veía razón para separar *Chrysuronia* de *Hylocharis*, salvo en una sola especie, *oenone*, de pico más duro y cola de otra forma.",

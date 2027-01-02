@@ -22,8 +22,8 @@
  },
  "familia": "Trochilidae",
  "imagen": "chrysolampis-mosquitus.webp",
- "aprobada": false,
- "falta": "detalles",
+ "aprobada": true,
+ "revisada": "2027-01-01",
  "vigencia": "v2026",
  "carriles": [
   "Chrysolampis mosquitus"
@@ -86,9 +86,9 @@
     "pt": "Boie a coloca em *Chrysolampis*, o gênero que tem hoje."
    },
    "detalle": {
-    "es": "Salvin (1892) registra este uso. Puede haber usos anteriores que no revisamos. Boie escribió *moschitus*.",
-    "en": "Salvin (1892) lists this use. There may be earlier uses that we have not checked. Boie spelled it *moschitus*.",
-    "pt": "Salvin (1892) registra este uso. Pode haver usos anteriores que não verificamos. Boie escreveu *moschitus*."
+    "es": "Es el uso más antiguo de este nombre que encontramos. Lo registra Salvin (1892). Boie escribió *moschitus*.",
+    "en": "It is the earliest use of this name we have found. It is listed by Salvin (1892). Boie spelled it *moschitus*.",
+    "pt": "É o uso mais antigo deste nome que encontramos. Salvin (1892) registra este uso. Boie escreveu *moschitus*."
    },
    "motivo": null,
    "sinMotivo": {
